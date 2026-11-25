@@ -7,6 +7,7 @@
 # ------------------------------------------------------------------------------
 # Explicitly excluded local ROMs, backups, firmware dumps, and videos
 OPPO_CUSTOM/
+audio_packs/minecraft_audio
 
 # ------------------------------------------------------------------------------
 # 2. GitHub File Size Safety (> 100MB Hard Limit Protection)
