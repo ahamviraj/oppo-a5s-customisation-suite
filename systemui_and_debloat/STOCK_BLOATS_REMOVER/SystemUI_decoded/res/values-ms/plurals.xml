@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s dan %3$d yang lain</item>
+        <item quantity="one">%1$s, %2$s dan %3$d yang lain</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">%s lagi pemberitahuan di dalam.</item>
+        <item quantity="one">%s lagi pemberitahuan di dalam.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">1 daripada %d kategori pemberitahuan daripada apl ini</item>
+        <item quantity="one">1 daripada %d kategori pemberitahuan daripada apl ini</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">%d skrin dalam Gambaran Keseluruhan</item>
+        <item quantity="one">1 skrin dalam Gambaran Keseluruhan</item>
+    </plurals>
+</resources>

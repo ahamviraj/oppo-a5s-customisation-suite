@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_vertical" android:id="@id/controls" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="?android:listPreferredItemHeight"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center" android:id="@id/contact_background_sizer" android:background="@drawable/oppo_contacts_photo_background" android:layout_width="@dimen/color_detail_photo_background_size" android:layout_height="@dimen/color_detail_photo_background_size" android:layout_centerHorizontal="true">
+        <com.oppo.contacts.widget.ColorRoundLocalImageView android:layout_gravity="center_horizontal" android:id="@id/detail_photo" android:focusable="true" android:layout_width="@dimen/color_detail_photo_size" android:layout_height="@dimen/color_detail_photo_size" android:src="@oppo:drawable/color_ic_contact_picture" android:scaleType="centerCrop" android:contentDescription="@string/attach_photo_dialog_title" />
+    </RelativeLayout>
+    <ImageView android:id="@id/vip_contact" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/oppo_vip_icon_margin_top" android:src="@drawable/oppo_vip_contact" android:layout_marginStart="@dimen/oppo_vip_icon_margin_start" />
+    <LinearLayout android:orientation="vertical" android:id="@id/weather_detail" android:paddingTop="@oppo:dimen/M1" android:paddingBottom="@oppo:dimen/M9" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/contact_background_sizer" android:layout_centerHorizontal="true" android:paddingStart="@oppo:dimen/M7" android:paddingEnd="@oppo:dimen/M7">
+        <TextView android:textSize="@oppo:dimen/TD11" android:textColor="#fff0f4ff" android:ellipsize="end" android:gravity="center_horizontal" android:id="@id/main_title" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <TextView android:textSize="@oppo:dimen/TD07" android:textColor="#ff96a2c4" android:ellipsize="end" android:gravity="center_horizontal" android:id="@id/sub_title_pinyin" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <TextView android:textSize="@oppo:dimen/TD07" android:textColor="#ff96a2c4" android:ellipsize="end" android:gravity="center_horizontal" android:id="@id/sub_title_nickname" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <TextView android:textSize="@oppo:dimen/TD07" android:textColor="#ff96a2c4" android:ellipsize="end" android:gravity="center_horizontal" android:id="@id/sub_title_company" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+</RelativeLayout>

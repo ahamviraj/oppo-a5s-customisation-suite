@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>தொடர்புகளிலிருந்து தேர்ந்தெடு</item>
+        <item>கைமுறையில் எண்ணை உள்ளிடு</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>ஆங்கிலம்</item>
+        <item>எளிய சீனம்</item>
+        <item>பாரம்பரிய சீனம்</item>
+        <item>ஜப்பானீஸ்</item>
+        <item>கொரியன்</item>
+        <item>ரஷ்யன்</item>
+        <item>பிரஞ்சு</item>
+        <item>ஜெர்மன்</item>
+        <item>டேனிஷ்</item>
+        <item>டச்சு</item>
+        <item>பின்னிஷ்</item>
+        <item>ஹங்கேரியன்</item>
+        <item>இத்தாலியன்</item>
+        <item>நார்வேஜியன்</item>
+        <item>போர்ச்சுகீஸ்</item>
+        <item>ஸ்பானிஷ்</item>
+        <item>ஸ்வீடிஷ்</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>எப்படியும் சேர்</item>
+        <item>இருக்கின்ற தொடர்பை மாற்று</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>குறிக்கப்படாத</item>
+        <item>விளம்பரம்</item>
+        <item>காப்பீடு விற்பனை</item>
+        <item>சந்தேகத்திற்கிடமான மோசடி</item>
+        <item>தொல்லைதரும் அழைப்புகள்</item>
+        <item>ரியல் எஸ்டேட் முகவர்கள்</item>
+        <item>கூரியர் மற்றும் பார்சல்</item>
+        <item>கொரியர் மற்றும் பார்சல்</item>
+        <item>டாக்ஸி ஓட்டுநர்</item>
+        <item>ஹெட்ஹன்டர்</item>
+        <item>நிதிச் சேவைகள்</item>
+        <item>புதுப்பிப்பு மற்றும் பழுதுநீக்கம்</item>
+        <item>அடிக்கடி அழைத்த எண்</item>
+        <item>வாடிக்கையாளர் சேவை எண்</item>
+        <item>புகாரளிக்கப்பட்ட சந்தேகத்திற்கிடமான எண்</item>
+    </string-array>
+</resources>

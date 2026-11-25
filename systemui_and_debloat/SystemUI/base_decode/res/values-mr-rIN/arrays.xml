@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="battery_options">
+        <item>प्रत्येकवेळी टक्केवारी मध्ये प्रदर्शित करा</item>
+        <item>चार्ज होत असताना बॅटरी पॉवरची टक्केवारी प्रदर्शित करा (पूर्वनिर्धारित)</item>
+        <item>हे चिन्ह प्रदर्शित करू नका</item>
+    </string-array>
+    <string-array name="clock_options">
+        <item>तास, मिनिटे आणि सेकंद प्रदर्शित करा</item>
+        <item>तास आणि मिनिटे प्रदर्शित करा (पूर्वनिर्धारित)</item>
+        <item>हे चिन्ह प्रदर्शित करू नका</item>
+    </string-array>
+    <string-array name="nav_bar_buttons">
+        <item>क्लिपबोर्ड</item>
+        <item>की कोड</item>
+        <item>कीबोर्ड स्विच करणारे</item>
+        <item>काहीही नाही</item>
+    </string-array>
+    <string-array name="nav_bar_layouts">
+        <item>सामान्य</item>
+        <item>संक्षिप्त</item>
+        <item>डावीकडे ठेवा</item>
+        <item>उजवीकडे ठेवा</item>
+    </string-array>
+</resources>

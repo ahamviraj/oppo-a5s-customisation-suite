@@ -1,0 +1,24 @@
+version: 2.11.1
+apkFileName: InCallUI.apk
+isFrameworkApk: false
+usesFramework:
+  ids:
+  - 1
+  - 12
+  tag: null
+sdkInfo:
+  minSdkVersion: 19
+  targetSdkVersion: 27
+packageInfo:
+  forcedPackageId: 127
+  renameManifestPackage: null
+versionInfo:
+  versionCode: 3010
+  versionName: 3.1.0
+sharedLibrary: false
+sparseResources: false
+compactEntries: false
+doNotCompress:
+- arsc
+- png
+- com/ted/number/entrys/RequestData.aidl

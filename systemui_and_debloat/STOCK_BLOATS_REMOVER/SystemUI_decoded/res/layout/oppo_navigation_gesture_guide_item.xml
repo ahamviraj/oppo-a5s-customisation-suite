@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@oppo:dimen/M7" android:layout_marginBottom="@oppo:dimen/M3" android:paddingStart="@oppo:dimen/M7" android:layout_marginEnd="@oppo:dimen/M3">
+        <TextView android:textSize="@oppo:dimen/TD07" android:textColor="?oppo:C20" android:id="@id/guide_mode_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginEnd="@oppo:dimen/M4" android:layout_toStartOf="@id/check_box" android:layout_alignParentStart="true" />
+        <CheckBox android:id="@id/check_box" android:focusable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:button="@oppo:drawable/oppo_btn_radio" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <ImageView android:id="@id/guide_Image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@string/app_name" android:paddingStart="@oppo:dimen/M7" android:paddingEnd="@oppo:dimen/M7" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/guide_tip_container" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@oppo:dimen/M9" android:layoutDirection="ltr" android:paddingStart="@oppo:dimen/M7" android:paddingEnd="@oppo:dimen/M7">
+        <TextView android:textSize="@oppo:dimen/TD05" android:textColor="?oppo:C20" android:gravity="center_horizontal" android:id="@id/guide_tip_0" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="@dimen/oppo_guide_tips_gap" />
+        <TextView android:textSize="@oppo:dimen/TD05" android:textColor="?oppo:C20" android:gravity="center_horizontal" android:id="@id/guide_tip_1" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/oppo_guide_tips_gap" android:layout_marginEnd="@dimen/oppo_guide_tips_gap" />
+        <TextView android:textSize="@oppo:dimen/TD05" android:textColor="?oppo:C20" android:gravity="center_horizontal" android:id="@id/guide_tip_2" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/oppo_guide_tips_gap" />
+    </LinearLayout>
+    <View android:id="@id/gap" android:background="?oppo:C26" android:layout_width="fill_parent" android:layout_height="@oppo:dimen/M5" />
+</LinearLayout>

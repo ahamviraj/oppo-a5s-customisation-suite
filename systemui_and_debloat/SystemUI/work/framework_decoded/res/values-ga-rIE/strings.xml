@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="android_upgrading_apk">%1$d| %2$d| ag ullmhú córais nua, fan, le do thoil …</string>
+    <string name="android_upgrading_complete">Ag críochú bútála</string>
+    <string name="android_upgrading_starting_apps">Ag críochú bútála</string>
+    <string name="android_upgrading_title">Tá ColorOS ag uasghrádú</string>
+    <string name="date_and_time" formatted="false">%b %-e, %Y, %-l:%M:%S %p</string>
+    <string name="date_time">%1$s, %2$s</string>
+    <string name="lock_to_app_toast">Chun an scáileán seo a dhíphionnáil, brúigh agus coinnigh an eochair aicearra Iltaisce brúite.</string>
+    <string name="lockscreen_carrier_default">Gan seirbhís</string>
+    <string name="month_day_year" formatted="false">%B %-e, %Y</string>
+    <string name="notification_hidden_text">Iontráil chun inneachar teachtaireachta a fheiceáil</string>
+    <string name="oppo_sla_cancel">Cealaigh</string>
+    <string name="oppo_sla_go_and_set">Téigh chuig Socruithe</string>
+    <string name="oppo_sla_reminder">Braitear go bhfuil droch-staid ag baint leis an Wi-Fi reatha. Cas air “Luasghéarú Líonra Chainéal Dúbailte” chun Wi-Fi agus Sonraí Ceallacha a Úsáid san Am Céanna agus Eispéireas Idirlín Níos Fearr a fháil.</string>
+    <string name="perms_new_perm_prefix">NUA:</string>
+    <string name="tethered_notification_message">Tapáil le socrú</string>
+    <string name="time_of_day" formatted="false">%-l:%M:%S %p</string>
+    <string name="vpn_text_long">Nasctha le %s, tapáil chun an líonra a bhainistiú</string>
+    <string name="wlan_switch_data_checkbox">Ná meabhraigh</string>
+</resources>

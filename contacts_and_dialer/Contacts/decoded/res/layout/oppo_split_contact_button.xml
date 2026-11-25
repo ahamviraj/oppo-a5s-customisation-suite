@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="@oppo:style/TextAppearance.OPPO.FocusTitle" android:textSize="@oppo:dimen/TD08" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/button_add_field" android:background="@oppo:drawable/color_listitem_backgroud_tail" android:paddingTop="@dimen/oppo_padding_top" android:paddingBottom="@dimen/oppo_padding_bottom" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/cancel_aggregate" />
+    <ImageView android:id="@id/split_divider" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignTop="@id/button_add_field" style="@style/LeftPaddingDividerStyle" />
+</RelativeLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:paddingTop="@dimen/oppo_padding_top" android:paddingBottom="@dimen/oppo_padding_bottom" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@oppo:dimen/M7" android:paddingEnd="@oppo:dimen/M7">
+        <RelativeLayout android:layout_gravity="center_vertical" android:id="@id/accountItem" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageView android:id="@id/icon" android:visibility="gone" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_centerVertical="true" android:layout_marginStart="4.0dip" />
+            <TextView android:textAppearance="?android:textAppearanceLarge" android:id="@id/label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAlignment="viewStart" android:layout_toStartOf="@id/contacts_count" android:layout_toEndOf="@id/icon" android:layout_alignParentStart="true" />
+            <TextView android:textAppearance="?android:textAppearanceSmall" android:id="@id/name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/label" android:textAlignment="viewStart" android:layout_toStartOf="@id/contacts_count" android:layout_alignStart="@id/label" />
+            <TextView android:ellipsize="end" android:gravity="end" android:id="@id/contacts_count" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/item_subtitle_max_width" android:layout_centerVertical="true" android:layout_alignParentEnd="true" style="@style/oppo_contact_small_text" />
+        </RelativeLayout>
+        <RadioButton android:layout_gravity="center_vertical" android:id="@id/checkbox" android:focusable="false" android:visibility="gone" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <ImageView android:gravity="bottom" android:id="@id/divider" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/LeftPaddingDividerStyle" />
+</LinearLayout>

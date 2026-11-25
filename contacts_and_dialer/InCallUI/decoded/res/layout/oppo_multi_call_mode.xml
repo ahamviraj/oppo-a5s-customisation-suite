@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.incallui.OppoMultiCallView android:id="@id/oppo_multi_call_mode_layout" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="top" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_alignParentTop="true" android:layoutDirection="ltr">
+        <ImageView android:id="@id/multi_call_shadow_photo" android:background="@drawable/oppo_call_card_shadow" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <LinearLayout android:orientation="vertical" android:id="@id/oppo_multicall_state" android:background="@null" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/oppo_call_card_first_line_margin_top_for_multi_call">
+            <include android:id="@id/oppo_call_info_bar_1" layout="@layout/oppo_call_info_bar" />
+            <include android:id="@id/oppo_call_info_bar_2" layout="@layout/oppo_call_info_bar" />
+            <include android:id="@id/oppo_call_info_bar_3" layout="@layout/oppo_call_info_bar" />
+            <include android:id="@id/oppo_call_info_bar_4" layout="@layout/oppo_call_info_bar" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/oppo_conference_wrapper" android:background="@null" android:paddingLeft="@dimen/oppo_multicallcard_paddingLeft" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/oppo_conferencecard_item_height" android:layout_marginTop="@dimen/oppo_conference_margin_top" android:layout_weight="1.0">
+                <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@oppo:dimen/color_font_size_3" android:textColor="?oppo:C12" android:gravity="left" android:id="@id/oppo_conference_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" />
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="1.0">
+                        <ImageView android:gravity="left" android:id="@id/oppo_conference_hd_voice_icon" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dip" android:src="@drawable/oppo_hd_voice_icon" android:contentDescription="@string/oppo_conference_description" />
+                        <TextView android:textSize="@oppo:dimen/color_font_size_13" android:textColor="?oppo:C12" android:gravity="left" android:id="@id/oppo_conference_time" android:paddingLeft="3.5dip" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                    </LinearLayout>
+                </LinearLayout>
+                <Button android:id="@id/oppo_conference_manage_btn" android:background="@drawable/oppo_conference_call_list_btn" android:layout_width="@dimen/oppo_conference_manage_btn_width" android:layout_height="@dimen/oppo_conference_manage_btn_height" android:layout_marginRight="15.0dip" android:contentDescription="@string/oppo_conference_description" />
+                <Button android:id="@id/oppo_swap_cdma_btn" android:background="@drawable/oppo_swap_cdma_call_btn_bg" android:visibility="gone" android:layout_width="@dimen/oppo_conference_manage_btn_width" android:layout_height="@dimen/oppo_conference_manage_btn_height" android:layout_marginRight="15.0dip" android:contentDescription="@string/oppo_swap_cdma_description" />
+            </LinearLayout>
+        </LinearLayout>
+    </RelativeLayout>
+</com.android.incallui.OppoMultiCallView>

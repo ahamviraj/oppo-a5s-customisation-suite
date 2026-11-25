@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d учасник(ів)</item>
+        <item quantity="one">%1$d учасник</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d учасник(ів)</item>
+        <item quantity="one">%d учасник</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">Контактів: %d</item>
+        <item quantity="one">1 контакт</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d Голосові повідомлення</item>
+        <item quantity="one">Голосова пошта</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d контакти з %2$s</item>
+        <item quantity="one">%1$d контакти з %2$s</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">Помилка імпорту. %1$d контакти(ів) імпортовано</item>
+        <item quantity="one">Помилка імпорту. %1$d контакт імпортовано</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">ЗНАЙДЕНО КОНТАКТІВ: %d</item>
+        <item quantity="one">ЗНАЙДЕНО 1 КОНТАКТ</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">ЗНАЙДЕНО %1$d КОНТАКТІВ ОНЛАЙН-ОБМІНУ (%2$s)</item>
+        <item quantity="one">ЗНАЙДЕНО 1 КОНТАКТ ОНЛАЙН-ОБМІНУ (%2$s)</item>
+    </plurals>
+</resources>

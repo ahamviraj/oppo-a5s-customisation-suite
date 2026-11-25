@@ -1,0 +1,489 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>Unmarked</item>
+        <item>Advertisement</item>
+        <item>Insurance Sales</item>
+        <item>Suspected Fraud</item>
+        <item>Harassment Calls</item>
+        <item>Real Estate Agents</item>
+        <item>Courier and Takeaways</item>
+        <item>Courier and Takeaways</item>
+        <item>Taxi Driver</item>
+        <item>Headhunter</item>
+        <item>Financial Services</item>
+        <item>Renovation and Repair</item>
+        <item>Frequently Called Number</item>
+        <item>Customer Service Number</item>
+        <item>Reported Suspicious Number</item>
+    </string-array>
+    <string-array name="absent_num">
+        <item>ABSENT NUMBER</item>
+        <item>ABSENTNUMBER</item>
+    </string-array>
+    <string-array name="international_idp">
+        <item>+33</item>
+    </string-array>
+    <string-array name="international_idp_values">
+        <item>0033</item>
+    </string-array>
+    <string-array name="voicemail_notification_vibrate_when_values">
+        <item>always</item>
+        <item>silent</item>
+        <item>never</item>
+    </string-array>
+    <string-array name="areaOfnumber">
+        <item>中国移动客服</item>
+        <item>中国联通客服</item>
+        <item>中国电信</item>
+        <item>中国铁通</item>
+        <item>中国邮政</item>
+        <item>中国工商银行</item>
+        <item>中国农业银行</item>
+        <item>中国银行</item>
+        <item>中国建设银行</item>
+        <item>交通银行</item>
+        <item>中信银行</item>
+        <item>浦发银行</item>
+        <item>广东发展银行</item>
+        <item>深圳发展银行</item>
+        <item>招商银行</item>
+        <item>兴业银行</item>
+        <item>光大银行</item>
+        <item>民生银行</item>
+        <item>华夏银行</item>
+        <item>中国银联客服热线</item>
+        <item>深圳航空</item>
+        <item>东方航空</item>
+        <item>南方航空</item>
+        <item>海南航空</item>
+        <item>春秋航空</item>
+        <item>中国国际航空</item>
+        <item>中国太平洋保险</item>
+        <item>平安保险</item>
+        <item>中国人寿保险</item>
+        <item>泰康人寿保险</item>
+        <item>新华人寿保险</item>
+        <item>中国移动话费充值</item>
+        <item>中国联通话费充值</item>
+        <item>OPPO官方客服</item>
+        <item>山东航空</item>
+        <item>北京银行</item>
+        <item>春秋航空</item>
+        <item>宁波商业银行</item>
+        <item>中国国际航空</item>
+        <item>中国电信号码百事通</item>
+        <item>携程</item>
+    </string-array>
+    <array name="background_colors">
+        <item>#ff00796b</item>
+        <item>#ff3367d6</item>
+        <item>#ff303f9f</item>
+        <item>#ff7b1fa2</item>
+        <item>#ffc2185b</item>
+        <item>#ffc53929</item>
+    </array>
+    <array name="background_colors_dark">
+        <item>#ff00695c</item>
+        <item>#ff2a56c6</item>
+        <item>#ff283593</item>
+        <item>#ff6a1b9a</item>
+        <item>#ffad1457</item>
+        <item>#ffb93221</item>
+    </array>
+    <array name="enhance_incoming_call_bidirectional_video_accept_request_targets">
+        <item>@drawable/ic_enhance_answer_video</item>
+        <item>@drawable/ic_enhance_decline_video</item>
+    </array>
+    <array name="enhance_incoming_call_video_receive_accept_request_targets">
+        <item>@drawable/ic_enhance_answer_rx_video</item>
+        <item>@drawable/ic_enhance_decline_video</item>
+    </array>
+    <array name="enhance_incoming_call_video_transmit_accept_request_targets">
+        <item>@drawable/ic_enhance_answer_tx_video</item>
+        <item>@drawable/ic_enhance_decline_video</item>
+    </array>
+    <array name="enhance_incoming_call_widget_video_upgrade_request_targets">
+        <item>@drawable/ic_enhance_answer_video</item>
+        <item>@null</item>
+        <item>@drawable/ic_enhance_decline_video</item>
+        <item>@drawable/ic_enhance_answer_rx_video</item>
+    </array>
+    <array name="enhance_incoming_call_widget_video_with_sms_targets">
+        <item>@drawable/ic_enhance_answer_video</item>
+        <item>@drawable/ic_lockscreen_text</item>
+        <item>@drawable/ic_lockscreen_decline</item>
+        <item>@drawable/ic_lockscreen_answer</item>
+        <item>@drawable/ic_enhance_answer_rx_video</item>
+        <item>@null</item>
+    </array>
+    <array name="enhance_incoming_call_widget_video_without_sms_targets">
+        <item>@drawable/ic_lockscreen_answer</item>
+        <item>@drawable/ic_enhance_answer_rx_video</item>
+        <item>@drawable/ic_lockscreen_decline</item>
+        <item>@drawable/ic_enhance_answer_video</item>
+    </array>
+    <string-array name="incoming_call_widget_audio_with_sms_direction_descriptions">
+        <item>@string/description_direction_right</item>
+        <item>@string/description_direction_up</item>
+        <item>@string/description_direction_left</item>
+        <item>@null</item>
+    </string-array>
+    <string-array name="incoming_call_widget_audio_with_sms_target_descriptions">
+        <item>@string/description_target_answer</item>
+        <item>@string/description_target_send_sms</item>
+        <item>@string/description_target_decline</item>
+        <item>@null</item>
+    </string-array>
+    <array name="incoming_call_widget_audio_with_sms_targets">
+        <item>@drawable/ic_lockscreen_answer</item>
+        <item>@drawable/ic_lockscreen_text</item>
+        <item>@drawable/ic_lockscreen_decline</item>
+        <item>@null</item>
+    </array>
+    <string-array name="incoming_call_widget_audio_without_sms_direction_descriptions">
+        <item>@string/description_direction_right</item>
+        <item>@null</item>
+        <item>@string/description_direction_left</item>
+        <item>@null</item>
+    </string-array>
+    <string-array name="incoming_call_widget_audio_without_sms_target_descriptions">
+        <item>@string/description_target_answer</item>
+        <item>@null</item>
+        <item>@string/description_target_decline</item>
+        <item>@null</item>
+    </string-array>
+    <array name="incoming_call_widget_audio_without_sms_targets">
+        <item>@drawable/ic_lockscreen_answer</item>
+        <item>@null</item>
+        <item>@drawable/ic_lockscreen_decline</item>
+        <item>@null</item>
+    </array>
+    <string-array name="incoming_call_widget_video_request_target_descriptions">
+        <item>@string/description_target_accept_upgrade_to_video_request</item>
+        <item>@null</item>
+        <item>@string/description_target_decline_upgrade_to_video_request</item>
+        <item>@null</item>
+    </string-array>
+    <string-array name="incoming_call_widget_video_request_target_direction_descriptions">
+        <item>@string/description_direction_right</item>
+        <item>@null</item>
+        <item>@string/description_direction_left</item>
+        <item>@null</item>
+    </string-array>
+    <array name="incoming_call_widget_video_request_targets">
+        <item>@drawable/ic_lockscreen_answer_video</item>
+        <item>@drawable/ic_lockscreen_decline_video</item>
+    </array>
+    <string-array name="incoming_call_widget_video_with_sms_direction_descriptions">
+        <item>@string/description_direction_right</item>
+        <item>@string/description_direction_up</item>
+        <item>@string/description_direction_left</item>
+        <item>@string/description_direction_down</item>
+    </string-array>
+    <string-array name="incoming_call_widget_video_with_sms_target_descriptions">
+        <item>@string/description_target_answer_audio_call</item>
+        <item>@string/description_target_send_sms</item>
+        <item>@string/description_target_decline</item>
+        <item>@string/description_target_answer_video_call</item>
+    </string-array>
+    <array name="incoming_call_widget_video_with_sms_targets">
+        <item>@drawable/ic_lockscreen_answer</item>
+        <item>@drawable/ic_lockscreen_text</item>
+        <item>@drawable/ic_lockscreen_decline</item>
+        <item>@drawable/ic_lockscreen_answer_video</item>
+    </array>
+    <string-array name="incoming_call_widget_video_without_sms_direction_descriptions">
+        <item>@string/description_direction_right</item>
+        <item>@null</item>
+        <item>@string/description_direction_left</item>
+        <item>@string/description_direction_down</item>
+    </string-array>
+    <string-array name="incoming_call_widget_video_without_sms_target_descriptions">
+        <item>@string/description_target_answer_audio_call</item>
+        <item>@null</item>
+        <item>@string/description_target_decline</item>
+        <item>@string/description_target_answer_video_call</item>
+    </string-array>
+    <array name="incoming_call_widget_video_without_sms_targets">
+        <item>@drawable/ic_lockscreen_answer</item>
+        <item>@null</item>
+        <item>@drawable/ic_lockscreen_decline</item>
+        <item>@drawable/ic_lockscreen_answer_video</item>
+    </array>
+    <string-array name="iso3_languages">
+        <item>USA</item>
+        <item>CHN</item>
+        <item>TWN</item>
+        <item>HKG</item>
+        <item>THA</item>
+        <item>RUS</item>
+        <item>IDN</item>
+        <item>VNM</item>
+        <item>ISR</item>
+        <item>NULL</item>
+        <item>NULL</item>
+        <item>NULL</item>
+        <item>NULL</item>
+        <item>NULL</item>
+        <item>NULL</item>
+        <item>DNK</item>
+        <item>DEU</item>
+        <item>GRC</item>
+        <item>ZAF</item>
+        <item>ESP</item>
+        <item>NULL</item>
+        <item>NULL</item>
+        <item>NULL</item>
+        <item>NULL</item>
+        <item>FRA</item>
+        <item>NULL</item>
+        <item>NULL</item>
+        <item>NULL</item>
+        <item>ITA</item>
+        <item>NULL</item>
+        <item>JPN</item>
+        <item>NULL</item>
+        <item>NULL</item>
+        <item>NULL</item>
+        <item>NULL</item>
+        <item>NOR</item>
+        <item>NLD</item>
+        <item>NULL</item>
+        <item>PRT</item>
+        <item>NULL</item>
+        <item>NULL</item>
+        <item>NULL</item>
+        <item>NULL</item>
+        <item>NULL</item>
+        <item>SWE</item>
+        <item>NULL</item>
+        <item>NULL</item>
+        <item>TUR</item>
+        <item>NULL</item>
+        <item>NULL</item>
+        <item>NULL</item>
+    </string-array>
+    <array name="letter_tile_colors">
+        <item>#ffdb4437</item>
+        <item>#ffe91e63</item>
+        <item>#ff9c27b0</item>
+        <item>#ff673ab7</item>
+        <item>#ff3f51b5</item>
+        <item>#ff4285f4</item>
+        <item>#ff039be5</item>
+        <item>#ff0097a7</item>
+        <item>#ff009688</item>
+        <item>#ff0f9d58</item>
+        <item>#ff689f38</item>
+        <item>#ffef6c00</item>
+        <item>#ffff5722</item>
+        <item>#ff757575</item>
+    </array>
+    <array name="letter_tile_colors_dark">
+        <item>#ffc53929</item>
+        <item>#ffc2185b</item>
+        <item>#ff7b1fa2</item>
+        <item>#ff512da8</item>
+        <item>#ff303f9f</item>
+        <item>#ff3367d6</item>
+        <item>#ff0277bd</item>
+        <item>#ff006064</item>
+        <item>#ff00796b</item>
+        <item>#ff0b8043</item>
+        <item>#ff33691e</item>
+        <item>#ffe65100</item>
+        <item>#ffe64a19</item>
+        <item>#ff424242</item>
+    </array>
+    <string-array name="numberOfserver">
+        <item>10086</item>
+        <item>10010</item>
+        <item>10000</item>
+        <item>10050</item>
+        <item>11185</item>
+        <item>95588</item>
+        <item>95599</item>
+        <item>95566</item>
+        <item>95533</item>
+        <item>95559</item>
+        <item>95558</item>
+        <item>95528</item>
+        <item>95508</item>
+        <item>95501</item>
+        <item>95555</item>
+        <item>95561</item>
+        <item>95595</item>
+        <item>95568</item>
+        <item>95577</item>
+        <item>95516</item>
+        <item>95080</item>
+        <item>95530</item>
+        <item>95539</item>
+        <item>950712</item>
+        <item>4008206222</item>
+        <item>95583</item>
+        <item>95500</item>
+        <item>95511</item>
+        <item>95519</item>
+        <item>95522</item>
+        <item>95567</item>
+        <item>13800138000</item>
+        <item>10011</item>
+        <item>4001666888</item>
+        <item>4006096777</item>
+        <item>95526</item>
+        <item>4006006222</item>
+        <item>96528</item>
+        <item>4008100999</item>
+        <item>114</item>
+        <item>10106666</item>
+    </string-array>
+    <string-array name="oppo_navigation_app_list">
+        <item>com.baidu.baidumaps.MapsActivity</item>
+        <item>com.autonavi.map.activity.NewMapActivity</item>
+        <item>com.tencent.map.ama.MapActivity</item>
+        <item>com.google.android.maps.MapsActivity</item>
+        <item>com.didi.sdk.app.MainActivity</item>
+    </string-array>
+    <string-array name="other_special_number">
+        <item>12580</item>
+        <item>12306</item>
+        <item>10101234</item>
+        <item>10106666</item>
+        <item>95071095</item>
+        <item>95071950</item>
+        <item>95105105</item>
+        <item>02096585</item>
+        <item>02138784988</item>
+        <item>02195524</item>
+    </string-array>
+    <string-array name="qti_incoming_call_widget_audio_with_sms_direction_descriptions">
+        <item>@string/description_direction_right</item>
+        <item>@string/description_direction_up</item>
+        <item>@string/description_direction_left</item>
+        <item>@string/description_direction_down</item>
+    </string-array>
+    <string-array name="qti_incoming_call_widget_audio_with_sms_target_descriptions">
+        <item>@string/description_target_answer</item>
+        <item>@string/description_target_send_sms</item>
+        <item>@string/description_target_decline</item>
+        <item>@string/qti_description_target_deflect</item>
+    </string-array>
+    <array name="qti_incoming_call_widget_audio_with_sms_targets">
+        <item>@drawable/ic_lockscreen_answer</item>
+        <item>@drawable/ic_lockscreen_text</item>
+        <item>@drawable/ic_lockscreen_decline</item>
+        <item>@drawable/qti_ic_lockscreen_deflect</item>
+    </array>
+    <string-array name="qti_incoming_call_widget_audio_without_sms_direction_descriptions">
+        <item>@string/description_direction_right</item>
+        <item>@null</item>
+        <item>@string/description_direction_left</item>
+        <item>@string/description_direction_down</item>
+    </string-array>
+    <string-array name="qti_incoming_call_widget_audio_without_sms_target_descriptions">
+        <item>@string/description_target_answer</item>
+        <item>@null</item>
+        <item>@string/description_target_decline</item>
+        <item>@string/qti_description_target_deflect</item>
+    </string-array>
+    <array name="qti_incoming_call_widget_audio_without_sms_targets">
+        <item>@drawable/ic_lockscreen_answer</item>
+        <item>@null</item>
+        <item>@drawable/ic_lockscreen_decline</item>
+        <item>@drawable/qti_ic_lockscreen_deflect</item>
+    </array>
+    <array name="qti_incoming_call_widget_bidirectional_video_accept_reject_request_targets">
+        <item>@drawable/ic_lockscreen_answer_video</item>
+        <item>@drawable/ic_lockscreen_decline</item>
+    </array>
+    <array name="qti_incoming_call_widget_video_receive_accept_reject_request_targets">
+        <item>@drawable/qti_ic_lockscreen_answer_rx_video</item>
+        <item>@drawable/ic_lockscreen_decline</item>
+    </array>
+    <string-array name="qti_incoming_call_widget_video_receive_request_target_descriptions">
+        <item>@string/description_target_accept_upgrade_to_video_receive_request</item>
+        <item>@string/description_target_decline_upgrade_to_video_receive_request</item>
+    </string-array>
+    <string-array name="qti_incoming_call_widget_video_request_target_descriptions">
+        <item>@string/description_target_accept_upgrade_to_video_request</item>
+        <item>@null</item>
+        <item>@string/description_target_decline_upgrade_to_video_request</item>
+        <item>@null</item>
+    </string-array>
+    <string-array name="qti_incoming_call_widget_video_request_target_direction_descriptions">
+        <item>@string/description_direction_right</item>
+        <item>@null</item>
+        <item>@string/description_direction_left</item>
+        <item>@null</item>
+    </string-array>
+    <array name="qti_incoming_call_widget_video_request_targets">
+        <item>@drawable/ic_lockscreen_answer_video</item>
+        <item>@drawable/ic_lockscreen_decline_video</item>
+        <item>@drawable/ic_lockscreen_answer</item>
+        <item>@drawable/qti_ic_lockscreen_answer_tx_video</item>
+        <item>@drawable/qti_ic_lockscreen_answer_rx_video</item>
+    </array>
+    <array name="qti_incoming_call_widget_video_transmit_accept_reject_request_targets">
+        <item>@drawable/qti_ic_lockscreen_answer_tx_video</item>
+        <item>@drawable/ic_lockscreen_decline</item>
+    </array>
+    <string-array name="qti_incoming_call_widget_video_transmit_request_target_descriptions">
+        <item>@string/description_target_accept_upgrade_to_video_transmit_request</item>
+        <item>@string/description_target_decline_upgrade_to_video_transmit_request</item>
+    </string-array>
+    <string-array name="qti_incoming_call_widget_video_with_sms_direction_descriptions">
+        <item>@string/description_direction_right</item>
+        <item>@string/description_direction_up</item>
+        <item>@string/description_direction_left</item>
+        <item>@string/description_direction_down</item>
+    </string-array>
+    <string-array name="qti_incoming_call_widget_video_with_sms_target_descriptions">
+        <item>@string/description_target_answer_video_call</item>
+        <item>@string/description_target_send_sms</item>
+        <item>@string/description_target_decline</item>
+        <item>@string/description_target_answer_audio_call</item>
+    </string-array>
+    <array name="qti_incoming_call_widget_video_with_sms_targets">
+        <item>@drawable/ic_lockscreen_answer_video</item>
+        <item>@drawable/ic_lockscreen_text</item>
+        <item>@drawable/ic_lockscreen_decline</item>
+        <item>@drawable/ic_lockscreen_answer</item>
+        <item>@drawable/qti_ic_lockscreen_answer_tx_video</item>
+        <item>@drawable/qti_ic_lockscreen_answer_rx_video</item>
+    </array>
+    <string-array name="qti_incoming_call_widget_video_without_sms_direction_descriptions">
+        <item>@string/description_direction_right</item>
+        <item>@null</item>
+        <item>@string/description_direction_left</item>
+        <item>@string/description_direction_down</item>
+    </string-array>
+    <string-array name="qti_incoming_call_widget_video_without_sms_target_descriptions">
+        <item>@string/description_target_answer_video_call</item>
+        <item>@null</item>
+        <item>@string/description_target_decline</item>
+        <item>@string/description_target_answer_audio_call</item>
+    </string-array>
+    <array name="qti_incoming_call_widget_video_without_sms_targets">
+        <item>@drawable/ic_lockscreen_answer_video</item>
+        <item>@null</item>
+        <item>@drawable/ic_lockscreen_decline</item>
+        <item>@drawable/ic_lockscreen_answer</item>
+        <item>@drawable/qti_ic_lockscreen_answer_tx_video</item>
+        <item>@drawable/qti_ic_lockscreen_answer_rx_video</item>
+    </array>
+    <string-array name="select_dialog_audio">
+        <item>@string/oppo_audio_mode_bluetooth_string</item>
+        <item>@string/oppo_audio_mode_earpiece_string</item>
+        <item>@string/oppo_audio_mode_speaker_string</item>
+    </string-array>
+    <string-array name="show_full_screen_activity_list">
+        <item>com.android.packageinstaller.permission.ui.GrantPermissionsActivity</item>
+    </string-array>
+    <array name="sim_icons">
+        <item>@drawable/ic_sim_icon_1</item>
+        <item>@drawable/ic_sim_icon_2</item>
+        <item>@null</item>
+    </array>
+</resources>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list android:oneshot="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element4_00" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element4_01" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element4_02" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element4_03" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element4_04" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element4_05" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element4_06" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element4_07" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element4_08" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element4_09" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element4_10" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element4_11" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element4_12" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element4_13" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element4_14" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element4_15" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element4_16" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element4_17" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element4_18" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element4_19" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element4_20" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element4_21" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element4_22" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element4_23" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element4_24" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element4_25" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element4_26" />
+</animation-list>

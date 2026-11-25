@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>Tidak bertanda</item>
+        <item>Iklan</item>
+        <item>Penjualan Asuransi</item>
+        <item>Diduga Penipuan</item>
+        <item>Panggilan Melecehkan</item>
+        <item>Agen Real Estat</item>
+        <item>Kurir dan Makanan Bungkus</item>
+        <item>Kurir dan Makanan Bungkus</item>
+        <item>Sopir Taksi</item>
+        <item>Pencari karyawan</item>
+        <item>Jasa Keuangan</item>
+        <item>Renovasi dan Perbaikan</item>
+        <item>Nomor Sering Dipanggil</item>
+        <item>Nomor Layanan Pelanggan</item>
+        <item>Nomor Mencurigakan yang Dilaporkan</item>
+    </string-array>
+</resources>

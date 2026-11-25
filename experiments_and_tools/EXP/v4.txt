@@ -1,0 +1,40 @@
+enforce: Permissive
+u:r:volte_imsm_93:s0           root          1248     1   17984   2496 hrtimer_nanosleep   0 S volte_imsm_93
+u:r:volte_stack:s0             system        1249     1   25208   6828 hrtimer_nanosleep   0 S volte_stack
+u:r:volte_ua:s0                root          1250     1   21724   3556 hrtimer_nanosleep   0 S volte_ua
+u:r:volte_imcb:s0              system        1251     1   26588  10440 futex_wait_queue_me 0 S volte_imcb
+u:r:rild:s0                    radio         1379     1 1174452  23624 binder_thread_read  0 S mtkfusionrild
+== AVC
+== HWSERVICEMANAGER
+11-01 14:15:07.125  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:15:08.130  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:15:09.136  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:15:10.141  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:15:11.146  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:15:12.152  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:15:13.157  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:15:14.163  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:15:15.168  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:15:15.292   371   371 I hwservicemanager: getTransport: Cannot find entry vendor.samsung.hardware.light@2.0::ISecLight/default in either framework or device manifest.
+11-01 14:15:15.295   371   371 I hwservicemanager: getTransport: Cannot find entry vendor.samsung.hardware.light@3.0::ISehLight/default in either framework or device manifest.
+11-01 14:15:15.297   371   371 I hwservicemanager: getTransport: Cannot find entry vendor.huawei.hardware.light@2.0::ILight/default in either framework or device manifest.
+11-01 14:15:16.172  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:15:17.177  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:15:18.182  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:15:19.188  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:15:20.192  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:15:20.496   371   371 I hwservicemanager: getTransport: Cannot find entry vendor.samsung.hardware.light@2.0::ISecLight/default in either framework or device manifest.
+11-01 14:15:20.498   371   371 I hwservicemanager: getTransport: Cannot find entry vendor.samsung.hardware.light@3.0::ISehLight/default in either framework or device manifest.
+11-01 14:15:20.499   371   371 I hwservicemanager: getTransport: Cannot find entry vendor.huawei.hardware.light@2.0::ILight/default in either framework or device manifest.
+11-01 14:15:21.196  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:15:22.202  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:15:23.207  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:15:24.212  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:15:25.217  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:15:26.222  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:15:27.228  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:15:28.233  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:15:29.237  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:15:30.243  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+== lshal imsa
+== LIBS

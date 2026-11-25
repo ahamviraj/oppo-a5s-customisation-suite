@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>Nemarcat</item>
+        <item>Reclamă</item>
+        <item>Vânzări asigurări</item>
+        <item>Fraudă suspectată</item>
+        <item>Apeluri de hărțuire</item>
+        <item>Agenți imobiliari</item>
+        <item>Curier și livrări acasă</item>
+        <item>Curier și livrări acasă</item>
+        <item>Șofer de taxi</item>
+        <item>Headhunter</item>
+        <item>Servicii financiare</item>
+        <item>Renovări și reparații</item>
+        <item>Număr apelat frecvent</item>
+        <item>Număr Serviciu Clienți</item>
+        <item>Număr suspect raportat</item>
+    </string-array>
+</resources>

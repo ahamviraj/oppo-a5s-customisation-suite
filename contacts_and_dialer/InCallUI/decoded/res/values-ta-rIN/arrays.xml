@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>குறிக்கப்படாதவை</item>
+        <item>விளம்பரம்</item>
+        <item>காப்பீடு விற்பனை</item>
+        <item>சந்தேகத்திற்கிடமான மோசடி</item>
+        <item>தொல்லைதரும் அழைப்புகள்</item>
+        <item>ரியல் எஸ்டேட் முகவர்கள்</item>
+        <item>கூரியர் மற்றும் பார்சல்</item>
+        <item>கொரியர் மற்றும் பார்சல்</item>
+        <item>டாக்ஸி ஓட்டுநர்</item>
+        <item>ஹெட்ஹன்டர்</item>
+        <item>நிதிச் சேவைகள்</item>
+        <item>புதுப்பிப்பு மற்றும் பழுதுநீக்கம்</item>
+        <item>அடிக்கடி அழைத்த எண்</item>
+        <item>வாடிக்கையாளர் சேவை எண்</item>
+        <item>புகாரளிக்கப்பட்ட சந்தேகத்திற்கிடமான எண்</item>
+    </string-array>
+</resources>

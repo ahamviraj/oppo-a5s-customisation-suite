@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="duration_hours">
+        <item quantity="other">%d ore</item>
+        <item quantity="one">1 oră</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d minute</item>
+        <item quantity="one">1 min</item>
+    </plurals>
+    <plurals name="duration_seconds">
+        <item quantity="other">%dSecunde</item>
+        <item quantity="one">1 secundă</item>
+    </plurals>
+</resources>

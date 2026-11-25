@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">„%1$s“, „%2$s“ ir dar %3$d kanalų</item>
+        <item quantity="one">„%1$s“, „%2$s“ ir dar %3$d kanalas</item>
+        <item quantity="few">„%1$s“, „%2$s“ ir dar %3$d kanalai</item>
+        <item quantity="many">„%1$s“, „%2$s“ ir dar %3$d kanalo</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">Grupėje yra dar %s pranešimų.</item>
+        <item quantity="one">Grupėje yra dar %s pranešimas.</item>
+        <item quantity="few">Grupėje yra dar %s pranešimai.</item>
+        <item quantity="many">Grupėje yra dar %s pranešimo.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">1 iš %d šios programos pranešimų kategorijų</item>
+        <item quantity="one">1 iš %d šios programos pranešimų kategorijos</item>
+        <item quantity="few">1 iš %d šios programos pranešimų kategorijų</item>
+        <item quantity="many">1 iš %d šios programos pranešimų kategorijos</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">%d ekranų apžvalga</item>
+        <item quantity="one">%d ekrano apžvalga</item>
+        <item quantity="few">%d ekranų apžvalga</item>
+        <item quantity="many">%d ekrano apžvalga</item>
+    </plurals>
+</resources>

@@ -1,0 +1,1657 @@
+Manifest-Version: 1.0
+Built-By: Generated-by-ADT
+Created-By: Android Gradle 2.3.0
+
+Name: AndroidManifest.xml
+SHA-256-Digest: dzl1gBbS05WqOpH+/pTxPBFl5q3MUfHaADRFcmQxTMw=
+
+Name: META-INF/README
+SHA-256-Digest: tRYaujBqt7j0KKFNRsDd7s4xOrIL4kRjLsFHo8jxwdI=
+
+Name: META-INF/services/org.apache.james.mime4j.dom.MessageServiceFact
+ ory
+SHA-256-Digest: y6ZFX2gqeiz91WWtHw1LmY5q+eIXfzetRsQw36tloHg=
+
+Name: assets/IS_BCRAllTemplete.dat
+SHA-256-Digest: R60DIS13qJvTXOnPebtNn5ZlAVdoZ2bfqDs+eJwlDNk=
+
+Name: assets/IS_BCRTemplete_AddressParse.dat
+SHA-256-Digest: zVAZJQbxQ4jY0J2gJ7+aTVP4ozlPqkNgViUEWYEdHSI=
+
+Name: assets/br_plugins/1/1_v1.config
+SHA-256-Digest: GsmyP8I8miq//LnKB6L6jvdOmzGzKcoz2fiGvj4R6y8=
+
+Name: assets/br_plugins/272/272_v1.config
+SHA-256-Digest: u9D8uP1cPXNawu143jAVveAOsDXYi9I26rk7cuQPUac=
+
+Name: assets/namecard_templete_version.xml
+SHA-256-Digest: oTJ0u40M1qlISYhTS+F3cermado2NHcoaeuNEIZYvog=
+
+Name: assets/operator_number.xml
+SHA-256-Digest: 7faNMTVPUp45ifvakCYSlVe7iMEAg3+FzP4oPHLwwIE=
+
+Name: com/nearme/ocloud/aidl/IOCloudOperation.aidl
+SHA-256-Digest: 5rrNoUR2mDDkoTeJNPugjB3JHJkQm4eFjJzy1EmJMBw=
+
+Name: com/nearme/ocloud/aidl/OperationCallBack.aidl
+SHA-256-Digest: 4F+/MS3GSqp2W1fNtw1k3E1Ccy5TRjruvrhHm4EnXCs=
+
+Name: com/ted/number/entrys/RecognitionNumber.aidl
+SHA-256-Digest: CkNBymCZee79gHONke1synPx9X7dqaDiFGvZRe8RSNo=
+
+Name: com/ted/number/entrys/RequestData.aidl
+SHA-256-Digest: CzH9vZIup2RiTlMC0E3fsVGjW7PQOFu20ZHKuCQDYPk=
+
+Name: lib/armeabi/libBCREngine.so
+SHA-256-Digest: JnIapzeJ+EV3ctDIr7woIPhOMQHvlWE0oJ4d2OfSi2E=
+
+Name: lib/armeabi/libcoloros_contactsprovider.so
+SHA-256-Digest: s7whaPnJd58W2l4y7xVa/JCQO3Bqupoty4rYfybn3h8=
+
+Name: res/anim/menu_text_state_animator.xml
+SHA-256-Digest: +BX/b8y3J1am22BfrcrfFwIYkdVmPGvEZ0crXQopKsw=
+
+Name: res/anim/progressbar_open.xml
+SHA-256-Digest: pum2EpZld7lTplobIEDmRg1q29bs+ighAUomY08uGqw=
+
+Name: res/color/co_oppo_dial_text.xml
+SHA-256-Digest: tM9ODKdJpjxdhkvwnErNMjYJTLlrNnN+zitwRcID/8E=
+
+Name: res/color/oppo_dialpad_buttons_ripplecolor.xml
+SHA-256-Digest: E1Rreghux35bz8WH75KZcA+ezVLjNsSv9+En51lB/7g=
+
+Name: res/color/primary_text_color.xml
+SHA-256-Digest: s7XyWBu+TQ/Fgp+QN8u3OM2m87bkDCk5cSX4XRTgyvQ=
+
+Name: res/color/secondary_text_color.xml
+SHA-256-Digest: gV+X2VhUG4vjYvTjmllgz620px0+nq2sE46aQblNeWY=
+
+Name: res/color/step_button_color_selector.xml
+SHA-256-Digest: 3z/01zcCq5OQpLXFB1Ky/4tX0AnKt4BXHailWSJiyPo=
+
+Name: res/color/take_pictures_tips_color.xml
+SHA-256-Digest: 6j7vmVXCl+0r9Egk0aHaM8oOD0jRb2dNIZxVL8sCaQw=
+
+Name: res/color/text_color_selector.xml
+SHA-256-Digest: AHq9keBcq/lAGsypIuTtft5rnuw7PGsaLeB62sdrJn8=
+
+Name: res/drawable-nodpi-v4/badge_action_call.png
+SHA-256-Digest: aq//yGqIkLbzBOpa1kJWqkDuTvAOSoDRd0Fr5USYTVY=
+
+Name: res/drawable-nodpi-v4/badge_action_sms.png
+SHA-256-Digest: KULAYhQV/ogITbcebx+UhwIuHxKYBXcJ6TdbBmGDvJI=
+
+Name: res/drawable-nodpi-v4/bg_people_updates_holo.9.png
+SHA-256-Digest: rzRLLQOvJ8e7fpWVuEyFu3uYbLrV9QEMKsh1ALU2+vE=
+
+Name: res/drawable-nodpi-v4/bg_status_contact_widget.9.png
+SHA-256-Digest: 9DMVwjZ5OwCT/2h+mWWmA1oQEEkxBKWMLmXl9M4Pwb4=
+
+Name: res/drawable-nodpi-v4/ic_call_voicemail_holo_dark.png
+SHA-256-Digest: 3MID/MUqUxetsMIRaobPRFT/zZtN/cpAcxR/EufHGww=
+
+Name: res/drawable-nodpi-v4/ic_hold_pause_disabled_holo_dark.png
+SHA-256-Digest: EjISqoTQ3boxZbEGeV8f+2KD4RODVS0lrI9OPoctCqc=
+
+Name: res/drawable-nodpi-v4/ic_hold_pause_holo_dark.png
+SHA-256-Digest: 07WWYaDvwp3QF4Xf3wVWWruJEJgqtHYwXK1HY8v/bR0=
+
+Name: res/drawable-nodpi-v4/ic_list_default_mime_holo_dark.png
+SHA-256-Digest: ZMIgd4/JRERcykuvf40J/d02bAIdWuT6MFiarNLLGUI=
+
+Name: res/drawable-nodpi-v4/ic_menu_add_field_holo_light.png
+SHA-256-Digest: JpDrt9wdHGubzNoX38+zl3gMXQ/tz0k73gOnmidmefc=
+
+Name: res/drawable-nodpi-v4/ic_menu_compose_holo_dark.png
+SHA-256-Digest: uExDNd//wQubsIPgz1osACsOxOg55hwaZhUjUqEiGjk=
+
+Name: res/drawable-nodpi-v4/ic_menu_trash_holo_light.png
+SHA-256-Digest: 1pEiRJ9bD5G68DXaOjeoTzJKjbBCv+6+EhAdYNNVd/Q=
+
+Name: res/drawable-nodpi-v4/ic_minus_disabled_holo_dark.png
+SHA-256-Digest: fp3ijLXfrv7Nx4GeWlVdAFcDXouTfIe4qCf/RRW9TLc=
+
+Name: res/drawable-nodpi-v4/ic_minus_holo_dark.png
+SHA-256-Digest: B2ZU21bXTrfilzs0tdwTkf+K71XljKyZaLwSjz3tn+8=
+
+Name: res/drawable-nodpi-v4/ic_play_disabled_holo_dark.png
+SHA-256-Digest: v0xKEirhVTZx+alnG/dB5GyVkDhvuDE51mIxXZbV+IA=
+
+Name: res/drawable-nodpi-v4/ic_play_holo_dark.png
+SHA-256-Digest: UOCKdoVe3iP3GoLf5YCyaTIF9zCLIF2E6ga8mMTlKdQ=
+
+Name: res/drawable-nodpi-v4/ic_plus_disabled_holo_dark.png
+SHA-256-Digest: cquPyev09Rc81gPBGIe3Q/DNzo0ueRbtOt9TcEw2h6Y=
+
+Name: res/drawable-nodpi-v4/ic_plus_holo_dark.png
+SHA-256-Digest: U6vAFKF9Yb8EC8IU9i0dPJ062gJFdIy+9b8wm5PB0Fo=
+
+Name: res/drawable-nodpi-v4/ic_sound_off_speakerphone_disabled_holo_da
+ rk.png
+SHA-256-Digest: K+l8/ja5+x15WGWVEviM1WUSLHh5nPDbvWjjD24mZQU=
+
+Name: res/drawable-nodpi-v4/ic_sound_off_speakerphone_holo_dark.png
+SHA-256-Digest: ZBOzD03fa5w2IkUVC0blUdshofzqskqb+WHRWdLn4gw=
+
+Name: res/drawable-nodpi-v4/ic_sound_speakerphone_disabled_holo_dark.p
+ ng
+SHA-256-Digest: 06D36l3xlruLm25W0T8vsNiH+VpNROcMDFJdoQcsya0=
+
+Name: res/drawable-nodpi-v4/ic_sound_speakerphone_holo_dark.png
+SHA-256-Digest: sn7d7w+OAE2PfHF9TgVLKVxuzGZvxYftfs0lKbAryyc=
+
+Name: res/drawable-nodpi-v4/ic_tab_selected_contacts.png
+SHA-256-Digest: uEU5hfLpTsfOsHa1gSykTZdvmoyk7bFlzh9pBxiQgv4=
+
+Name: res/drawable-nodpi-v4/ic_tab_unselected_contacts.png
+SHA-256-Digest: n5Wvzbxf/frFBkpm0JtpWd7moSpjynSBCty/F2d16YE=
+
+Name: res/drawable-nodpi-v4/list_activated_holo.9.png
+SHA-256-Digest: 28CvYfRAuz9TgrjqP6V4ZZ92x6au9iCmivxDqQny4OU=
+
+Name: res/drawable-nodpi-v4/list_background_holo.9.png
+SHA-256-Digest: nyntC/ip5eDTto021E1Yen/MO8NyeDfUullEAzpYIrI=
+
+Name: res/drawable-nodpi-v4/list_section_divider_holo_custom.9.png
+SHA-256-Digest: KYNrVuk1SccGxxK8nL+EXSRsEY5gzbjCkFdsWwmvbA0=
+
+Name: res/drawable-nodpi-v4/list_title_holo.9.png
+SHA-256-Digest: 3zs0bREJIgRyRqWlLyDotV6cu3/Wl2msoljAXsLKK2g=
+
+Name: res/drawable-nodpi-v4/oppo_edit_photo_normal.9.png
+SHA-256-Digest: oFDSFYEOjFDCbyI0ZJ/yOPAAGgjr4sigw8VyYYJqv4k=
+
+Name: res/drawable-nodpi-v4/oppo_edit_photo_pressed.png
+SHA-256-Digest: otoPR/fapR1u2neegTMDlzCA+fwA3z7xAsCoYIlNgwQ=
+
+Name: res/drawable-nodpi-v4/oppo_recent_background.9.png
+SHA-256-Digest: ierAUTU5UeGVsgXJRsb5PzwPxbym9/YFFAsIoc3WvzY=
+
+Name: res/drawable-nodpi-v4/quickcontact_badge_overlay_focused_dark.9.
+ png
+SHA-256-Digest: Zt3tnP0z3AkHMT7QbKBC0s+Chd44p+k1A3qJqABoZXg=
+
+Name: res/drawable-nodpi-v4/quickcontact_badge_overlay_normal_dark.9.p
+ ng
+SHA-256-Digest: olg2mLEfYRn77Z7uB6y11nosYhXfttwDSbauIOBQdvE=
+
+Name: res/drawable-nodpi-v4/quickcontact_badge_overlay_pressed_dark.9.
+ png
+SHA-256-Digest: cBY1dlrW7Ytm8g14HRL/3RROR0z4kOaE+VPefVmHjoU=
+
+Name: res/drawable-nodpi-v4/sym_action_audiochat_holo_light.png
+SHA-256-Digest: 4T4ULXL+kkZnpPXHwpiPX0gJ2PGSimcDxH3IynNqnbQ=
+
+Name: res/drawable-nodpi-v4/sym_action_videochat_holo_light.png
+SHA-256-Digest: 6K30FOT45LGlm/LrleGEeDHgIsuutuVvMZoy7suoQi0=
+
+Name: res/drawable-xhdpi-v4/add_photo_remind.png
+SHA-256-Digest: DZWy5eXIq33enIe1eKz3cZB9hdUMTbQyxzozyqkLfhA=
+
+Name: res/drawable-xhdpi-v4/btn_dial_action_right_normal.png
+SHA-256-Digest: 8ljNhxXLfl2azjBSlhpIKNFgdSwgmo1KWaAtXc3jADA=
+
+Name: res/drawable-xhdpi-v4/color_detail_ic_call_normal.png
+SHA-256-Digest: y09TeobzD1o/LU9ks9+RzhrOmc3Ntr4tvvzzkydnwVs=
+
+Name: res/drawable-xhdpi-v4/color_detail_wifi_ic_call.png
+SHA-256-Digest: gHECXFkr26InC8Zc6JHm5XAqnq0PXDOPhiObxCnTZvc=
+
+Name: res/drawable-xhdpi-v4/color_ic_bussiness_card_group.png
+SHA-256-Digest: n7PETKm82d5D2k9dG3cSJeXN7D7hmVLMZYHxKwIymwc=
+
+Name: res/drawable-xhdpi-v4/color_listitem_backgroud_middle_left_press
+ ed.9.png
+SHA-256-Digest: oKqOW/7aG7SfzceyZDGNoaRvWKbq2T8Ppz1PT2h+sss=
+
+Name: res/drawable-xhdpi-v4/color_listitem_backgroud_middle_right_pres
+ sed.9.png
+SHA-256-Digest: 2e/MLNOuwYaNOd4E6w+nAo09WTOJsqVUeo4AxnNzF68=
+
+Name: res/drawable-xhdpi-v4/color_menu_email_icon_normal.png
+SHA-256-Digest: WpWYHVN65V1JD2Ty3QNXyZOEgQuzErjsna/cbje5Xuk=
+
+Name: res/drawable-xhdpi-v4/color_menu_ic_mail_normal.png
+SHA-256-Digest: j7fmyTlI4lYhmXwdp90Z5utKfSYSNH8ZVEA9SOeujc8=
+
+Name: res/drawable-xhdpi-v4/color_menu_ic_photo_normal.png
+SHA-256-Digest: cZnWCO1UaRKXtH5TlcUEQy3VuAw5f0PEp34sgPBHJiY=
+
+Name: res/drawable-xhdpi-v4/color_menu_ic_read_normal.png
+SHA-256-Digest: DwjSxZ2ouxgwm4fKeij3Z/Twiv0OV+Bu9+oOx+fv85o=
+
+Name: res/drawable-xhdpi-v4/color_menu_ic_scan_card_normal.png
+SHA-256-Digest: y1Obiji+JHJOwjH2VeZtrAA+9NN4FadrNeTiWa2IvDo=
+
+Name: res/drawable-xhdpi-v4/color_take_picture_guide.9.png
+SHA-256-Digest: 7SjVx5OqBE1asWtil3AOQRzQSfIkpRDRLx2fNEYoNr8=
+
+Name: res/drawable-xhdpi-v4/dial_background.9.png
+SHA-256-Digest: woRDlyJFQvUkKVHQ1fs2wnvqS6zGy3Qmzmqgu1mFGtg=
+
+Name: res/drawable-xhdpi-v4/dial_background_empty.9.png
+SHA-256-Digest: knUUB6YE6ZCgHSbvbnHv8sndI1oaGQACgu8XKlL3myQ=
+
+Name: res/drawable-xhdpi-v4/dial_input_background.9.png
+SHA-256-Digest: bnVlXmuFWn+yqvkFBu+JSCf6HU1b3IjF+1O1IgCByBg=
+
+Name: res/drawable-xhdpi-v4/dialpad_query_contacts.png
+SHA-256-Digest: ZkOOQDV6/Fed9mBhUddLZpiRWSgTHeNOSL2Qw1x1dy0=
+
+Name: res/drawable-xhdpi-v4/dialpad_query_contacts_cn.png
+SHA-256-Digest: yx5tmN8YGfz1JbB+0FGy/JVWTJxvIkcnYZ3eKF6ZnfU=
+
+Name: res/drawable-xhdpi-v4/dialpad_query_contacts_strokes.png
+SHA-256-Digest: xvV4JEY9K9dvlIASGMleVMwe+m/Z8g8b9poG2uaORjM=
+
+Name: res/drawable-xhdpi-v4/editor_vertical_divider.9.png
+SHA-256-Digest: V2LjZsdfyu4oJojYyutTWkOBZywoocbOsxyTR1iZKqU=
+
+Name: res/drawable-xhdpi-v4/flash_switch_off.png
+SHA-256-Digest: oFhx6yLnXjBPM9UXDo+K82Z4VHjIwm9TsxZwPZSEgjA=
+
+Name: res/drawable-xhdpi-v4/flash_switch_on.png
+SHA-256-Digest: SHBM2jI4CTP2S5KeJvOxlScNc5UNHOF3UAD4VAMI5oA=
+
+Name: res/drawable-xhdpi-v4/float_panel_arrow_down.png
+SHA-256-Digest: csc2GD6UJCaPyD6rc49BdaBOpegFbr+iZA6/MW+7ND0=
+
+Name: res/drawable-xhdpi-v4/float_panel_arrow_up.png
+SHA-256-Digest: BKE+lB6FCS1rOw6J0uCH0wh7/+taOa9BfSUid2nFAtk=
+
+Name: res/drawable-xhdpi-v4/float_panel_background.9.png
+SHA-256-Digest: nzJLRkFzrpLtiXH6hBQnGXmdkCCSUR0Bl0Xr9WyGsCk=
+
+Name: res/drawable-xhdpi-v4/float_panel_separator.9.png
+SHA-256-Digest: Dvez2fnYkKSOT8zA2wcxW9b8ynBJRS4gonppvSIIBBU=
+
+Name: res/drawable-xhdpi-v4/ic_arrow_down.png
+SHA-256-Digest: ne1+S8GZEB3XbPLLkYc1GPuqnxmfDkPuFThh0F4duAk=
+
+Name: res/drawable-xhdpi-v4/ic_arrow_up.png
+SHA-256-Digest: VPGrgyE1n1Sm75mas2XvIo4vqO66fX6Or4YJLYaUu2E=
+
+Name: res/drawable-xhdpi-v4/ic_bt_cellphone.png
+SHA-256-Digest: vZt75j4rr/x//XHLGyre9UegDkFrbxTXgB7u+kjEQGM=
+
+Name: res/drawable-xhdpi-v4/ic_bt_headphones_a2dp.png
+SHA-256-Digest: sW9oCWmATgSTR7Cd7Sf0Vgpa6z8EZv5BzM7mCT4mfJA=
+
+Name: res/drawable-xhdpi-v4/ic_bt_headset_hfp.png
+SHA-256-Digest: ZMxv4cg8cC4HMGrzcbxD0FiT1tHQ4uWzn8I/DkPW1kY=
+
+Name: res/drawable-xhdpi-v4/ic_bt_imaging.png
+SHA-256-Digest: JhekRZ6jtqP2oof6ey/ykgZouNyz8vWkN+h17IGaIok=
+
+Name: res/drawable-xhdpi-v4/ic_bt_laptop.png
+SHA-256-Digest: WkD7EEu7I/RpItq0wAleQp21L4w/mKQB+4VEFWK25Yw=
+
+Name: res/drawable-xhdpi-v4/ic_bt_misc_hid.png
+SHA-256-Digest: 1N9uJ6nBCwMr79ce+02j9fMIW4sHK6vltL34lVKrpbI=
+
+Name: res/drawable-xhdpi-v4/ic_bt_pointing_hid.png
+SHA-256-Digest: C9xPhzfcNfUgbBtWdHLV4R0cqI1LJaLXnoCVNAyzrOA=
+
+Name: res/drawable-xhdpi-v4/ic_call_declined_holo_dark.png
+SHA-256-Digest: wmZIrOnK8rI4ck9aGyDisWvlYZvXMzumgS3nuWVXg/Y=
+
+Name: res/drawable-xhdpi-v4/ic_call_declined_video.png
+SHA-256-Digest: +sXQ5XW+VQVPRXArSpVYFZ0wNoOAk8pnOt+UZ/T+k+8=
+
+Name: res/drawable-xhdpi-v4/ic_call_incoming_holo_dark.png
+SHA-256-Digest: dTzycmVdTi0/AxlASQSFy7hPqvSxWhCHEwzMoJjR21Y=
+
+Name: res/drawable-xhdpi-v4/ic_call_incoming_video.png
+SHA-256-Digest: Fs1KD/zXh0y1Y/HasUpH+NQuuGFQXOO6hvlcIlrKXz8=
+
+Name: res/drawable-xhdpi-v4/ic_call_incoming_wifi_exp.png
+SHA-256-Digest: IlJofd5/M3kEvEKNQBQqY2DD0Akw4QTuSlX57m3r79Q=
+
+Name: res/drawable-xhdpi-v4/ic_call_missed_holo_dark.png
+SHA-256-Digest: V5Y10K++1q0H07xJF5ZJo12u2Ka+dSp3wJM0fpg6v3c=
+
+Name: res/drawable-xhdpi-v4/ic_call_missed_video.png
+SHA-256-Digest: k/tk2UPSVDQ2by+O8kvRDTAvD84/KX3UbmL+EvhnZsc=
+
+Name: res/drawable-xhdpi-v4/ic_call_outgoing_holo_dark.png
+SHA-256-Digest: XrBBx3yemgZM9tQiJfLf1bxnFaEZz8fmkEeT92hw4Tc=
+
+Name: res/drawable-xhdpi-v4/ic_call_outgoing_video.png
+SHA-256-Digest: KRZxxai5jVT4nk4XXX8FB09zUMmt84fJwa7Pt3Md3Qw=
+
+Name: res/drawable-xhdpi-v4/ic_call_outgoing_wifi_exp.png
+SHA-256-Digest: jO++eLkK8C/l63yxW0s8ErYTqe+8zFK0XvW68wSFKzo=
+
+Name: res/drawable-xhdpi-v4/ic_calllog_header_tip_cross.png
+SHA-256-Digest: tg1l5DZdPnJA3BfCAhby/1NCFnz4XmFg6yCTiV7qa7g=
+
+Name: res/drawable-xhdpi-v4/ic_focus_indicator.9.png
+SHA-256-Digest: WFeYNF9zH01ka9TzZIzDftwN26E6bHJd21dnHdklwCc=
+
+Name: res/drawable-xhdpi-v4/ic_item_video_normal.png
+SHA-256-Digest: jyrlW+w1NGtbi8FO1Xixv9xSeBKAZwcCXkGziVpGtGo=
+
+Name: res/drawable-xhdpi-v4/ic_launcher_contacts.png
+SHA-256-Digest: RYjOgte5IL0q2ALBDDVOVVMQ6S8Gt05rEox/hD87tOE=
+
+Name: res/drawable-xhdpi-v4/ic_launcher_dialer.png
+SHA-256-Digest: mK/73o0bJ9lUr0kIbWCj/vvPIYk8kP4+L6mvOPc5o48=
+
+Name: res/drawable-xhdpi-v4/ic_lockscreen_ime.png
+SHA-256-Digest: uTyxxcrY3sVIJXFCUkWIV5xKpfcG/6KBWZ1k+Pa19iE=
+
+Name: res/drawable-xhdpi-v4/ic_mms_comment_normal.png
+SHA-256-Digest: 3iofsrWIi6/1JYgFWHBAEkCIbj6C8ORC/ou3tKtXJ0E=
+
+Name: res/drawable-xhdpi-v4/ic_oppo_bluetooth_settings.png
+SHA-256-Digest: UonHsQirKn8K+r/vp8uRGcBPVuXDdpFRIjLz9t98kY4=
+
+Name: res/drawable-xhdpi-v4/ic_oppo_phone_book.png
+SHA-256-Digest: UXOVmG8+E6Y5ECv+hOVuxQEDt5DSlJCfyfBjj63O9Fg=
+
+Name: res/drawable-xhdpi-v4/ic_voicemail_delete.png
+SHA-256-Digest: AOuiHgQUhkyPeJh4DrapGk4TQtmZ9DvbI7A4+qPSduU=
+
+Name: res/drawable-xhdpi-v4/ic_voicemail_normal.png
+SHA-256-Digest: 0doK7XGTF86sixyjEW+5kGrJ6An9/gI8eHJ30pk4V7A=
+
+Name: res/drawable-xhdpi-v4/ic_voicemail_pause.png
+SHA-256-Digest: NGJytojZVV+Q8ExguSHHoRs/f8NYjmr/81uV9vTjEXk=
+
+Name: res/drawable-xhdpi-v4/ic_voicemail_press.png
+SHA-256-Digest: XzOrWbKeLStTxtn32xotbRSel++/qx84RoaaiWTTRUk=
+
+Name: res/drawable-xhdpi-v4/ic_voicemail_resume.png
+SHA-256-Digest: BgTMJXNoHB9/IlROrmhdeyHg7jfqSbJ+44tbPIKOlkE=
+
+Name: res/drawable-xhdpi-v4/ic_voicemail_seekbar_thumb.png
+SHA-256-Digest: ZBx7/UTMpDMZe41n9g1zD1MGlXmz3yzM8e/TKl5e/2k=
+
+Name: res/drawable-xhdpi-v4/ic_voicemail_unread.png
+SHA-256-Digest: Vk0XJfrLvz9dlvcUrQ3ltdiN9H4R2jlPsfluoWFs5Qo=
+
+Name: res/drawable-xhdpi-v4/ic_volumn_off.png
+SHA-256-Digest: 8hKZRRBEM2HdDllkfLuBgsPLZSLiUxg8QoqNoSFk/2o=
+
+Name: res/drawable-xhdpi-v4/ic_volumn_on.png
+SHA-256-Digest: AMJL+0WvaYbqlhrycFTXcjTjBFRtQM9dR3KO4Llirtc=
+
+Name: res/drawable-xhdpi-v4/icon_android.png
+SHA-256-Digest: 7coOM7nmxOHajKVlCBhhP/VnX84DEP9j10WJ1nyByik=
+
+Name: res/drawable-xhdpi-v4/icon_bluetooth.png
+SHA-256-Digest: 6BY8zwaA4aq30D0/sDj8NtJBFwG7+KKF/+G7ZU71BWQ=
+
+Name: res/drawable-xhdpi-v4/icon_iphone.png
+SHA-256-Digest: XMRUEcS8ZxSuCqBTS5mDvj24uWsQZ55LychNW0JSsCw=
+
+Name: res/drawable-xhdpi-v4/mask_bottom.9.png
+SHA-256-Digest: y51ZsLjf2hpJfvDa+al0wziPX9euciSxZtmj/b1Tkqk=
+
+Name: res/drawable-xhdpi-v4/number_view_background.9.png
+SHA-256-Digest: uWRJCxDXg+1Aq+QlMKQhyXyADq3f8vy4K1E1DAPMcUg=
+
+Name: res/drawable-xhdpi-v4/oppo_add_shortcut.png
+SHA-256-Digest: lnANmFI4xefRYxxpUApNHD5TE11CtKZAh7lYRrddvOE=
+
+Name: res/drawable-xhdpi-v4/oppo_calls_sim1.png
+SHA-256-Digest: i2jdxXS455YaZyn+hNaNnWOkHhYmCvf0wFVdzY9qsZM=
+
+Name: res/drawable-xhdpi-v4/oppo_calls_sim2.png
+SHA-256-Digest: 97ztJa5erxShaKvHJ+NphXN+XSrDYycgL5owblZ+MhE=
+
+Name: res/drawable-xhdpi-v4/oppo_card_language_setting_normal.png
+SHA-256-Digest: 9g76Lp/VbTdb37Tmh5RQ/zxyuco5P3qzXC7RmASzbz4=
+
+Name: res/drawable-xhdpi-v4/oppo_contacts__notify_error.png
+SHA-256-Digest: BasfXAnXoa1EtJg+2DkULc6Z7a8BkGqmDRsYnVEIOg0=
+
+Name: res/drawable-xhdpi-v4/oppo_contacts_download.png
+SHA-256-Digest: 14odisCs/KyvBWAf+/R6LJcVZ4J3fiM6GoCR4S8YvRo=
+
+Name: res/drawable-xhdpi-v4/oppo_contacts_photo_background.png
+SHA-256-Digest: Zmiqjpd3lntWJRd3b8o2HLcVIxj3rybZtQeZKyYBgo0=
+
+Name: res/drawable-xhdpi-v4/oppo_contacts_upload.png
+SHA-256-Digest: oAhZmqHEPo+STYYQBhhhq7m9Rt/iYqs9CNb/aTMQ6WE=
+
+Name: res/drawable-xhdpi-v4/oppo_dial_button_pound.png
+SHA-256-Digest: bVpjEg1GgB1gH/Ek3XV3E/SW3lzkaZw5sIkfgbK59ZQ=
+
+Name: res/drawable-xhdpi-v4/oppo_dial_button_star.png
+SHA-256-Digest: Cakb7UtIEFsAOzbywQWQ8Ew3d+peNtKOb6Yo9+oVZO0=
+
+Name: res/drawable-xhdpi-v4/oppo_dial_button_zero.png
+SHA-256-Digest: n/ZJX68PQwaQ7b2lO2Gc0ZcW5Cw6kD7gG6BWd9OwmjU=
+
+Name: res/drawable-xhdpi-v4/oppo_dial_key_eight.png
+SHA-256-Digest: TNu9l6vFQtDLbtX/vWYuKRxURPNBMbDORkuhzUz+X5k=
+
+Name: res/drawable-xhdpi-v4/oppo_dial_key_five.png
+SHA-256-Digest: 3N1bPJKl/yZZaEOAxzmu7c9D6Bfokf1Tc9DMB2AusZk=
+
+Name: res/drawable-xhdpi-v4/oppo_dial_key_four.png
+SHA-256-Digest: GZXJFkK3nVThlYinPPQdCGedIE+McFs9d7Io+l6Z+/k=
+
+Name: res/drawable-xhdpi-v4/oppo_dial_key_nine.png
+SHA-256-Digest: SMUe6e5OsCjcGBy4REa6nhLzbzgV91v+xdEvavIrLc4=
+
+Name: res/drawable-xhdpi-v4/oppo_dial_key_one.png
+SHA-256-Digest: w/A/Vl+ZGWKoe/UWPFZNPdJcQapwzQrRG4UN9nlQEDY=
+
+Name: res/drawable-xhdpi-v4/oppo_dial_key_seven.png
+SHA-256-Digest: RrzLCFAEaqaOCmcEqEhxThzlJKWCIUcvapbLyIHFrnI=
+
+Name: res/drawable-xhdpi-v4/oppo_dial_key_six.png
+SHA-256-Digest: fE9dzv7FQxhhWYDi8Vn5kpDwV1LaZZOsV2GQpzgXNcc=
+
+Name: res/drawable-xhdpi-v4/oppo_dial_key_three.png
+SHA-256-Digest: 1kGc4E47CvIyZTZ9VZDjpx6ym5Dc66D5yA3rBMeLxBA=
+
+Name: res/drawable-xhdpi-v4/oppo_dial_key_two.png
+SHA-256-Digest: jUIIqt7fsbOIKXusf6TSdS/BNmSwdIzwDuT8X8qOtsI=
+
+Name: res/drawable-xhdpi-v4/oppo_dial_key_zero.png
+SHA-256-Digest: ZSZCv8caDUcHH6JsclqHNFinNkgslVcBNb64cj2e1gs=
+
+Name: res/drawable-xhdpi-v4/oppo_dial_stroke_button_eight.png
+SHA-256-Digest: nKOAYytdhuD8TNBMijku8AKMsFhs1eI+R51FaNThF80=
+
+Name: res/drawable-xhdpi-v4/oppo_dial_stroke_button_five.png
+SHA-256-Digest: +QKMaD7TGJBKxGnRh9io2CwnngzLhh7JrKxpBmCD8c0=
+
+Name: res/drawable-xhdpi-v4/oppo_dial_stroke_button_four.png
+SHA-256-Digest: wOR2Do2zkJc2atcIweF8LnUTEyXK1zDCYMVCfs8nPXg=
+
+Name: res/drawable-xhdpi-v4/oppo_dial_stroke_button_nine.png
+SHA-256-Digest: z9wclFRf4vMb7mJAsu0LQVwQ3+4QlKyLFEDSsapvKVk=
+
+Name: res/drawable-xhdpi-v4/oppo_dial_stroke_button_one.png
+SHA-256-Digest: VhI9Uo6E4Z+jeZXydUKsAbACPcBh8T+ATtnFBba3JWI=
+
+Name: res/drawable-xhdpi-v4/oppo_dial_stroke_button_seven.png
+SHA-256-Digest: 6M1c8ed7KcqIbKeGzqEh2Q8vCBqcq4uYYoPQJG4+t/I=
+
+Name: res/drawable-xhdpi-v4/oppo_dial_stroke_button_six.png
+SHA-256-Digest: KflSA58GzvfwCnp/FVT/yQ+BLeGiHtW3/p2j6468YK4=
+
+Name: res/drawable-xhdpi-v4/oppo_dial_stroke_button_three.png
+SHA-256-Digest: MSjhtW/AOQvbAqzaKIy0IIW17YYqHJpZ5+3BIEfZhuQ=
+
+Name: res/drawable-xhdpi-v4/oppo_dial_stroke_button_two.png
+SHA-256-Digest: 0U5sBkqrXgJyVJQdgpFhGakuwt/eupYN+uIFnC88ulU=
+
+Name: res/drawable-xhdpi-v4/oppo_edit_photo_pressed.png
+SHA-256-Digest: CVAAGJpYvWpZclBi1pzsST/O82al5l3Dtx/FKa7hrxU=
+
+Name: res/drawable-xhdpi-v4/oppo_hangup_src_normal.png
+SHA-256-Digest: +BU0kB1CGJY0fI1TRH4+dxefce7cJZc7lEVDQFDFnFU=
+
+Name: res/drawable-xhdpi-v4/oppo_hangup_src_press.png
+SHA-256-Digest: 8Y2+zf0ZZYWRtHxjvHcve6h6tXCyaJ0uyYkgbaqhUZQ=
+
+Name: res/drawable-xhdpi-v4/oppo_phone_flag_background.9.png
+SHA-256-Digest: ZAsJLqC/oacOfLbeBpviISNSAic4lxISrGbeTT5wQVg=
+
+Name: res/drawable-xhdpi-v4/oppo_phone_flag_background_red.9.png
+SHA-256-Digest: Eh+gG29wP1MHm6Gj5rDZHYfvODozYsZc3juOdI3Ypzo=
+
+Name: res/drawable-xhdpi-v4/oppo_quick_tab_line.9.png
+SHA-256-Digest: cAAcJxh3whgINzOKcfgNGP1uw6F4b6mucZhNLyujhaQ=
+
+Name: res/drawable-xhdpi-v4/oppo_relation_add_normal.png
+SHA-256-Digest: ofaOXpeXH1VOeK36vQ7JOg8NXgWh3jiXOy6K80H3ULo=
+
+Name: res/drawable-xhdpi-v4/oppo_show_dialpad_src_normal.png
+SHA-256-Digest: SN05QR6CN64TRnKot0Cf67qacaVPfzUKEGKfFaPMw04=
+
+Name: res/drawable-xhdpi-v4/oppo_show_dialpad_src_press.png
+SHA-256-Digest: YTsq8PYvC6bq2GSQtWaginoPCszp0SlBrg2KRiQt6Ec=
+
+Name: res/drawable-xhdpi-v4/oppo_speed_dial_sim_dual_background.png
+SHA-256-Digest: Sn+ZPA5Kacqvsera4sqP8DYVrDvQ6H6wWPBUM40Tz8A=
+
+Name: res/drawable-xhdpi-v4/oppo_tab_add_normal.png
+SHA-256-Digest: rJVDV3AjPdYwVvXGsStkyM/GRA/M0Oz/ptl/LKj3Phk=
+
+Name: res/drawable-xhdpi-v4/oppo_tab_export_normal.png
+SHA-256-Digest: 8LqvJS2v2kKPFK/UZXAEGAahNUvkq60qcne2+qyaw8I=
+
+Name: res/drawable-xhdpi-v4/oppo_tab_import_normal.png
+SHA-256-Digest: 9GgbRIJtjZ7A4WxR0R2ARebXXiuRMV9KkeLfg9TsZ70=
+
+Name: res/drawable-xhdpi-v4/oppo_tab_remove_normal.png
+SHA-256-Digest: MBcxLraweOLvEfTIC5XN10XD7WAvj8nXrUm93lNHSqY=
+
+Name: res/drawable-xhdpi-v4/oppo_tab_ring_normal.png
+SHA-256-Digest: mOsvBWnvUExo1ykuZD0wYDdr5waOUXBaNfPvzO2dGN4=
+
+Name: res/drawable-xhdpi-v4/oppo_vip_contact.png
+SHA-256-Digest: Qp84E4lZQ0VpM+L7La25+RRcOsihuB+vF6rsg+fSSmk=
+
+Name: res/drawable-xhdpi-v4/oppo_voice_mail_photo.png
+SHA-256-Digest: w6JpRTBVJNpkK2q6Lk+pzp/bpSS3i9mUTtQeNz+F7b0=
+
+Name: res/drawable-xhdpi-v4/oppo_wifi_hangup_normal.png
+SHA-256-Digest: tqyKzBQEgoed4iTg8OIznbpQ6dstQvezSC51GIFvkl0=
+
+Name: res/drawable-xhdpi-v4/oppo_wifi_hangup_pressed.png
+SHA-256-Digest: jJprMY8zy96MSDvCE9bPtT/o9Ip58yy4p2vj8rlWhg8=
+
+Name: res/drawable-xhdpi-v4/rcs_ic_group_chat.png
+SHA-256-Digest: XeRk19HOT3VE9M+2cbqfT7b3PS05gh/WNgjG7nxSEOA=
+
+Name: res/drawable-xhdpi-v4/sim1_dial_btn_src_normal.png
+SHA-256-Digest: 0gd5ooS7pSFQEHcVNCw3yYrqIy2Xg24JMOHtZSz7OgM=
+
+Name: res/drawable-xhdpi-v4/sim1_dial_btn_src_press.png
+SHA-256-Digest: 3gpimV1jM916irSNSVGAVwkzLiKRfxmJRyfpJEJ/jnM=
+
+Name: res/drawable-xhdpi-v4/sim1_wifi_dial_btn_normal.png
+SHA-256-Digest: AN8D7RNEjO3hjYev4imLBDFV3pcZ4jebOd4y7PUMvtI=
+
+Name: res/drawable-xhdpi-v4/sim1_wifi_dial_btn_pressed.png
+SHA-256-Digest: rYxdzmkhQ9y3ftoqqYBpOS/ApBvPKQO/du15Fg1VHv4=
+
+Name: res/drawable-xhdpi-v4/sim2_dial_btn_src_normal.png
+SHA-256-Digest: FY/qwEE9dFD3fJmAgIqE4EFKTlSXb+2iaWDBQm/ZDzU=
+
+Name: res/drawable-xhdpi-v4/sim2_dial_btn_src_press.png
+SHA-256-Digest: 6wl/cM/EIZFU0gZWfXa+vbJSfUhPgIlqz20a2+5BnBI=
+
+Name: res/drawable-xhdpi-v4/sim2_wifi_dial_btn_normal.png
+SHA-256-Digest: gx/p1nK+v9XAnxlpJwbMbawgziS2i2AOaSQRHdKp4ts=
+
+Name: res/drawable-xhdpi-v4/sim2_wifi_dial_btn_pressed.png
+SHA-256-Digest: hYXqvWMDGuLuzRXAWg0N20KX739ggHfgueqZY/xh5pI=
+
+Name: res/drawable-xhdpi-v4/speed_dial_default_photo.png
+SHA-256-Digest: Q2cKhUL60HbM8yx7Peb8ryjuJowmpayg4GLm8DX9Rmk=
+
+Name: res/drawable-xhdpi-v4/speed_dial_num_1.png
+SHA-256-Digest: 8h6R73VCx9THUnIvIogvyHBx9lyDEg7y+w4qH+GkWEw=
+
+Name: res/drawable-xhdpi-v4/speed_dial_num_add.png
+SHA-256-Digest: 5gEfNNOPJk2hp7aknS3koZdZ+pdK22UXz8HT9/AkPJM=
+
+Name: res/drawable-xhdpi-v4/speed_dial_num_normal.9.png
+SHA-256-Digest: lotamJ6cvQeHoYXBX+MyTWGMZHfylsGIAUu4PuSts/A=
+
+Name: res/drawable-xhdpi-v4/speed_dial_num_pressed.9.png
+SHA-256-Digest: ePqKMj1NxY4AUUtkKoWHThxMALuG3q/MMg5m5uInfEQ=
+
+Name: res/drawable-xhdpi-v4/speed_dial_progress_0.png
+SHA-256-Digest: NLFBHLSNrfKAdckDM8IUUlyGUEdG+9d5SfOje3LHBR4=
+
+Name: res/drawable-xhdpi-v4/speed_dial_progress_1.png
+SHA-256-Digest: ZSauMbbSXys0sEIBk55+Xrq8Io8z/1r+rE7rm4IKBcg=
+
+Name: res/drawable-xhdpi-v4/speed_dial_progress_2.png
+SHA-256-Digest: 1GTpM3z0gvmaLUbsXCRntH7u+0RnGeQ3OCm7olpM5aw=
+
+Name: res/drawable-xhdpi-v4/speed_dial_progress_3.png
+SHA-256-Digest: eJKpWB7ZhvFgmTpAaJmspApYHOF2Xy+RIFenAQJ1QvI=
+
+Name: res/drawable-xhdpi-v4/speed_dial_progress_4.png
+SHA-256-Digest: WKkEYPcRYKcTf8zBJz9s5JpLELZf6qpru510ONyDLf0=
+
+Name: res/drawable-xhdpi-v4/speed_dial_progress_5.png
+SHA-256-Digest: K4oTFrRv2NoBaRMA93TQtnaUmsi/AYjlhrnOtKfcBfQ=
+
+Name: res/drawable-xhdpi-v4/spinner_background_normal.9.png
+SHA-256-Digest: cymip2/Ziy2G/YaUu22+J8hada7/1tcE0KBJBN+xPuA=
+
+Name: res/drawable-xhdpi-v4/spinner_background_normal_no_dropdown.9.pn
+ g
+SHA-256-Digest: 5VdEVNVHCrKICx0IxsV3SgrQ1o7MyYuZpJF39bYLFyk=
+
+Name: res/drawable-xhdpi-v4/stat_notify_voicemail.png
+SHA-256-Digest: sy653tj28xkvbcqeZ67vImFNl1QqSvqSug/z6/A1YeI=
+
+Name: res/drawable-xhdpi-v4/take_picture_normal.png
+SHA-256-Digest: MwChU+7MAXsUroNu9dKRN9eT+CdWMwIJFwDab1E5clw=
+
+Name: res/drawable/android_button_selector.xml
+SHA-256-Digest: +HBjBk/elUfWya1+czr21aZDiDXrAIIeCXMQizn9Wg8=
+
+Name: res/drawable/btn_dial_delete.xml
+SHA-256-Digest: Nas3QfhrMgPnDKFhfSEUU/I6Pj3NZqfTkeke0iJ8c/Q=
+
+Name: res/drawable/color_ic_call.xml
+SHA-256-Digest: QYch7/FUdqhqKcs4NFyBoubU9Z66eQ1gw6KLTYz6+BU=
+
+Name: res/drawable/color_listitem_backgroud_middle_left.xml
+SHA-256-Digest: BBH4a1WVCtUqL8Vpa0vzWx4G4Py+8+9f7KAgQefW96A=
+
+Name: res/drawable/color_listitem_backgroud_middle_right.xml
+SHA-256-Digest: gHMD8tnPUy6voFsXMxxH9UNhugZF6MKJZ1pdpWq8CkQ=
+
+Name: res/drawable/color_menu_email_icon.xml
+SHA-256-Digest: 12F/cj43a+uW76Lj5XPEVKAyosb7+KAvvH1GrIq+2zY=
+
+Name: res/drawable/color_menu_ic_mail.xml
+SHA-256-Digest: 2TSjmgE48HbTi2tyQVUhKzB3+HnOLOfdpgCOSJnL7vY=
+
+Name: res/drawable/color_menu_ic_photo.xml
+SHA-256-Digest: QwTNReAYnB4raWefRO5PYeGRgLZfqBg1jwjCStHVe+4=
+
+Name: res/drawable/color_menu_ic_scan_card.xml
+SHA-256-Digest: oOg/RsZ/tfIGtSYk6gSy9flVK1HpR7yQ/neBYlh+ULI=
+
+Name: res/drawable/color_menu_tab_ic_voicemail.xml
+SHA-256-Digest: TwDp+46QbWjf4WOSe27Xe5/aN1h1y/1447kswtWQ6vg=
+
+Name: res/drawable/color_wifi_ic_call.xml
+SHA-256-Digest: KE2iQw0HpR/074VIGFVKkoc5nUWXA7u3QhlUgMcKB8k=
+
+Name: res/drawable/dr_calllog_header_tip_cross.xml
+SHA-256-Digest: br00eMSTs2tFN9ExghsVg701sJ8aDXLpRLvTPHsvCok=
+
+Name: res/drawable/dr_oppo_dial_key_eight.xml
+SHA-256-Digest: AlmsyLExGOKjAc6s1K/f///kXesVlMN69ssbnUJrSkQ=
+
+Name: res/drawable/dr_oppo_dial_key_five.xml
+SHA-256-Digest: 98BDk6zvvfqT4N2cTm6BmaZ0b+VZNS/b0Sg/dcX2AQY=
+
+Name: res/drawable/dr_oppo_dial_key_four.xml
+SHA-256-Digest: yQlob3JWXlpJUam7SOPUo+E+PIMOvfU+eHAoxznAnbc=
+
+Name: res/drawable/dr_oppo_dial_key_nine.xml
+SHA-256-Digest: A/bjnsJjOfqO+A+0tqKZWgi1GYbRLLr7/H3WJMgY4mM=
+
+Name: res/drawable/dr_oppo_dial_key_one.xml
+SHA-256-Digest: rI5/mizgM1fEWQg2inV0jTLdN85INAB95M1IA0YyuKI=
+
+Name: res/drawable/dr_oppo_dial_key_pound.xml
+SHA-256-Digest: XhfeEQ1ieAjXW3wWIjn0TBSxVLqpHgTaA91eb0btT1w=
+
+Name: res/drawable/dr_oppo_dial_key_seven.xml
+SHA-256-Digest: 1pvyP+IQl3i6M/85TKZ9BlYso+8awB/cIDyIZaZSjiA=
+
+Name: res/drawable/dr_oppo_dial_key_six.xml
+SHA-256-Digest: gYeWOtKh8upVKJSqfKSsMfcNbDhuaLWT/vJ32ddJMQI=
+
+Name: res/drawable/dr_oppo_dial_key_star.xml
+SHA-256-Digest: ZHg76tu5UdWC1IjJgmKJy4AK2iBuzxtYqcoaQ5D+og8=
+
+Name: res/drawable/dr_oppo_dial_key_three.xml
+SHA-256-Digest: DxxhBWWJ4BykaAWQRcxGOVcXt5j8tnvzXYhx3Tz5ynQ=
+
+Name: res/drawable/dr_oppo_dial_key_two.xml
+SHA-256-Digest: MjEy6IstFLwbuThgZV2w8ZlJHJLkgj/klHmp+t3meao=
+
+Name: res/drawable/dr_oppo_dial_key_zero.xml
+SHA-256-Digest: yLj7DybPh6PyZUdvrRyyIFy6BW6Fu63KEMrZrkaxw/A=
+
+Name: res/drawable/dr_oppo_dial_stroke_button_eight.xml
+SHA-256-Digest: fmEP1A9pyvVdYNl9uhHi6ejk/Hr30YWYCyA8Ha8bJs0=
+
+Name: res/drawable/dr_oppo_dial_stroke_button_five.xml
+SHA-256-Digest: zqqY4tpX1BfKqiOVgvevQr0nQDfvonGE9onFNfkq1hw=
+
+Name: res/drawable/dr_oppo_dial_stroke_button_four.xml
+SHA-256-Digest: pdjOfrnwUWtAXaMjdGM6G6JsVPkTPEY4xCE5iI/exnI=
+
+Name: res/drawable/dr_oppo_dial_stroke_button_nine.xml
+SHA-256-Digest: TPNQoNLsc5ZfE1PK7ijfhBfVZ6kbc5ZG0gGgY80rqNE=
+
+Name: res/drawable/dr_oppo_dial_stroke_button_one.xml
+SHA-256-Digest: YxF6r504TMih+Y8c64XM/F9EwMHY7lc4xm2kOR2Dyvo=
+
+Name: res/drawable/dr_oppo_dial_stroke_button_seven.xml
+SHA-256-Digest: PVYi2bD+XPocdwTpoVx6Q0PJ8sQLfyia8rkWrQiZil8=
+
+Name: res/drawable/dr_oppo_dial_stroke_button_six.xml
+SHA-256-Digest: FttOaFSLJshi8SugC65CbOKG+1DvpvByXXJXPO10YRY=
+
+Name: res/drawable/dr_oppo_dial_stroke_button_three.xml
+SHA-256-Digest: 2T5kaX3HmeG24PylPxQ0YmxJyY78hKlKbz1OEiw5TBY=
+
+Name: res/drawable/dr_oppo_dial_stroke_button_two.xml
+SHA-256-Digest: WW4OVhMg62nV/867wJ7NRVqpTQkVNdvYSv0Ow54Egws=
+
+Name: res/drawable/dr_oppo_dial_stroke_button_zero.xml
+SHA-256-Digest: rc15ZtXNoaYJIU7lIp2x0bh6LSldmRloi6O8Evxwvpc=
+
+Name: res/drawable/dr_voicemail_delete.xml
+SHA-256-Digest: OmW+L0dyCUH0JG3UPsRnjN09sEH1oYBFTeXXax/OzYU=
+
+Name: res/drawable/dr_voicemail_pause.xml
+SHA-256-Digest: ZrxcoT67JAITAVpRi73Sdrm65Bb3xQv8BRxy07OEQvs=
+
+Name: res/drawable/dr_voicemail_resume.xml
+SHA-256-Digest: vEMlH5DY7jntQj4j8ogehNPFJ+KSoQ0cLkj/pcEBPRg=
+
+Name: res/drawable/dr_voicemail_volume_off.xml
+SHA-256-Digest: e2QBrxPeYw52QemHRIxofw+Y1IFPV8kfvOlSOJm5iHc=
+
+Name: res/drawable/dr_voicemail_volume_on.xml
+SHA-256-Digest: 2KguoSPvfJUnuqxmWSsmy/2gg4i0T2Fuqdi/ZhB5fG8=
+
+Name: res/drawable/frame_thumbnail_contact_widget_holo.xml
+SHA-256-Digest: J+N0ohRn7P8cPEkYBSMx6meP2eL5QoMX+qQmWtg9dlM=
+
+Name: res/drawable/ic_hold_pause.xml
+SHA-256-Digest: fUOqFBkRCkXAzBRX0SasxqGm5MtdEBTOwV+S69tOWC0=
+
+Name: res/drawable/ic_item_video.xml
+SHA-256-Digest: l/tkYQPICZ1RrudHaGleUl9XzMxln2trQV6QxJAlWXU=
+
+Name: res/drawable/ic_minus.xml
+SHA-256-Digest: bYSpBFpL4+hisc0u5Z/9pKSeF2GLHv9YXm6+zRC0Wko=
+
+Name: res/drawable/ic_mms_comment.xml
+SHA-256-Digest: ntHaiDO7HeobGMia1bj9yyF65/pRlnWo6+W2VJJPZtc=
+
+Name: res/drawable/ic_play.xml
+SHA-256-Digest: WT9HpNU/L/x/eSBwPNgMHzOJPYmTAUW6Ef49DJfogz8=
+
+Name: res/drawable/ic_plus.xml
+SHA-256-Digest: Y/Up8Xeozx/JmFH0QWNYZ4wg4xHdTuz7uY4ZdZSttbM=
+
+Name: res/drawable/ic_speakerphone_off.xml
+SHA-256-Digest: 5zHyTikp489Ey5g/u1w5Xl4FXpLvbo+rLtA8w4gfLxA=
+
+Name: res/drawable/ic_speakerphone_on.xml
+SHA-256-Digest: Nvv6uVtMfrwWEtIytGMvN2V8flUrXrrkwIZLdc7iNtQ=
+
+Name: res/drawable/ic_tab_contacts.xml
+SHA-256-Digest: qY8dCkv9dgIsCenCN6gPgCnm6ZeP8YSLclx6INJJYps=
+
+Name: res/drawable/ic_voicemail_seek_handle.xml
+SHA-256-Digest: 9suFHA97rETmvgn2ANZBgNaHOj67viJg6B3+LCP1V68=
+
+Name: res/drawable/ic_voicemail_seek_handle_disabled.xml
+SHA-256-Digest: yAq0LVIa5RXjmdNByLG2UOi2WtxxwPz1qk8G085Lcrs=
+
+Name: res/drawable/iphone_button_selector.xml
+SHA-256-Digest: dRLV3BFdkqwEv5n8Ev+U+QhYV9TgUI66FXha6fxT8b8=
+
+Name: res/drawable/list_item_activated_background.xml
+SHA-256-Digest: XoVa3z/nUjoVAdlApilxLsvJFp1BEIs9BU56qCve3wM=
+
+Name: res/drawable/oppo_card_language_setting.xml
+SHA-256-Digest: AuKnfdykHtlkBbeT0pwAIwhhkgR8VkbXpnj/snQ1QDQ=
+
+Name: res/drawable/oppo_edit_photo_background.xml
+SHA-256-Digest: F29VFHixT7mOFn10dh8jxjc/zPLIFWpE0ne03TT+Ai0=
+
+Name: res/drawable/oppo_hangup_src_selector.xml
+SHA-256-Digest: vSm3bN+FZUsdw241a5SpJYy3uY16y2Ton0PNEWE75Ns=
+
+Name: res/drawable/oppo_left_padding_divider.xml
+SHA-256-Digest: NiawK9SZc3Z4SI4lOY/F15vjYh+htzs8DqdlSOPOtgg=
+
+Name: res/drawable/oppo_menu_ic_read.xml
+SHA-256-Digest: LSWKH9By7mQ27qQdSyEpq75Yh32KuKGu6qXjakrzlN0=
+
+Name: res/drawable/oppo_relation_add_selector.xml
+SHA-256-Digest: xCGxIDyrO5Hegx1y1Kn1/5Q6nxPYpDOxaP+2H9m8O30=
+
+Name: res/drawable/oppo_show_dialpad_src_selector.xml
+SHA-256-Digest: gfwOvUShboK5bTZS7V40/jGNkWM8YnyToCAH58UXitA=
+
+Name: res/drawable/oppo_tab_add.xml
+SHA-256-Digest: X3Rm1bj8DFJM4x2pIQsB2cH1LxAFmhxm1wE2s47cHsg=
+
+Name: res/drawable/oppo_tab_export.xml
+SHA-256-Digest: L6gknIskG6ikFFv61oWfTcRm17Df1VPUa5YXefHM8ug=
+
+Name: res/drawable/oppo_tab_import.xml
+SHA-256-Digest: nbzdIZMxXRouZUhIm4x+TT4xbnRah43NiHrj6VENfUw=
+
+Name: res/drawable/oppo_tab_remove.xml
+SHA-256-Digest: E2VenjXS4zxAUt38Kr2II6dR+t2/kPrWCkfCgB8csbI=
+
+Name: res/drawable/oppo_tab_ring.xml
+SHA-256-Digest: LYw3j9aL/fb3jOzjck03AlnRyfc6nSFnLhEx6YtbYak=
+
+Name: res/drawable/oppo_wifi_hangup_selector.xml
+SHA-256-Digest: hIYckYBoSsOmG5r1b31tqDNeCJQv5ZxZI1SZJmMXwME=
+
+Name: res/drawable/oval_ripple.xml
+SHA-256-Digest: OGzZrKTFUWqnPKQnWPZrrM0phE+GvGk77pJ7emdlGgQ=
+
+Name: res/drawable/playback_seekbar_progress.xml
+SHA-256-Digest: 5YZ8FRDvB6orbo0W1ItIASwQvpSZS9Ba0Om0RGgSlRk=
+
+Name: res/drawable/quickcontact_badge_overlay_dark.xml
+SHA-256-Digest: xByj1ncziVHwhEmNUkd8f+sHBgls3ukwVQdsNoZQovg=
+
+Name: res/drawable/seek_bar_thumb.xml
+SHA-256-Digest: /MfuzBIaD+HU/9K89PC8/TeruU3wQjPjRajHc79oMqk=
+
+Name: res/drawable/seekbar_drawable.xml
+SHA-256-Digest: yBTsA+KIkjiOkAzW1fvbwo63s+cpFq3ZU1XwgmlZm1I=
+
+Name: res/drawable/sim1_dial_btn_src_selector.xml
+SHA-256-Digest: +hXI1f74QatzV0oidbvS2jAUJ4+6vd0X/A/magA/Rx4=
+
+Name: res/drawable/sim1_wifi_dial_btn_selector.xml
+SHA-256-Digest: VLzPxoXiuELBp/e3d9wkMY1i2dlEtivuzsEZUog1Q7g=
+
+Name: res/drawable/sim2_dial_btn_src_selector.xml
+SHA-256-Digest: DYKRShZLtIrLPFVyLJwG3gFsDBKILRsLks+5Xd+Rsb4=
+
+Name: res/drawable/sim2_wifi_dial_btn_selector.xml
+SHA-256-Digest: durKqR7KnBClaJSQcG2GlP1BilZAzBwpxEUYXwrjNo0=
+
+Name: res/drawable/speed_dial_num_background.xml
+SHA-256-Digest: sjb3WxTIbb3D+hjjUuoY8frpt4pFMi7lIEsicTcx/E4=
+
+Name: res/drawable/spinner_background.xml
+SHA-256-Digest: f7zvLnDO0ZoLd1gPZ03xgvkcaxL5dmNU2pz41BxE82U=
+
+Name: res/drawable/take_pic_button.xml
+SHA-256-Digest: WawIBBJ7aUT9Nq2tCWAiEW0bLDSKoWKzilJdlQD3XPk=
+
+Name: res/drawable/voicemail_seek_background.xml
+SHA-256-Digest: 2EH7g7Kfr4IEdrx8+4uFz0gDU6ik9/6Qwnb43lHeNz4=
+
+Name: res/layout-v21/view_camera_menu.xml
+SHA-256-Digest: EZmcGU+9yunF970YR4u7C6NJhWZ9u8opX52ww3Y32C8=
+
+Name: res/layout/account_selector_list_item.xml
+SHA-256-Digest: Er7HE4WNbyDQj8h0GS0zrd54NgVzZW2eTV+cw8tYvaU=
+
+Name: res/layout/activity_camera.xml
+SHA-256-Digest: alKp767MXOrjq+dT65kOWhihNp7qvnthokMl9BfapDM=
+
+Name: res/layout/activity_voicemail_detail.xml
+SHA-256-Digest: kw1COfiYfB4jBQgYbK6ZSZUwgl3u/8U5HWP97LDYQXk=
+
+Name: res/layout/attach_list_dialog_item.xml
+SHA-256-Digest: lce7P1OwY+qZQFpksKJG6mtkMxQRc8M4bf62opAFNtQ=
+
+Name: res/layout/attach_list_item.xml
+SHA-256-Digest: CtNTWqZnUkcUyzAXxsy29EB/kEqjDXRyf7RXJZ7q0Pk=
+
+Name: res/layout/bt_option_menubar.xml
+SHA-256-Digest: BzgwNIqzwiZuMvdoyYJ7tQBSwSWL2p0QyMpzPAMyMzU=
+
+Name: res/layout/call_detail_history_item.xml
+SHA-256-Digest: Fm3U7yjXpiDw++exDmkf/qKmwQEO+x+hlF2D9yvGBqc=
+
+Name: res/layout/call_detail_history_sim_seprator.xml
+SHA-256-Digest: 22fSBMqU4zb4R3UAoEeAQ1D+3vPPik8N07O8jkg2WIw=
+
+Name: res/layout/call_history_group_item.xml
+SHA-256-Digest: 1/+5OiBCRFRsopcNI90qTMrostLPZUfWNJiVob+SUGA=
+
+Name: res/layout/call_log_fragment.xml
+SHA-256-Digest: whVI0Vjncn5o0ElhFA0pKutsVEBBFQHlRE6PLzweDHE=
+
+Name: res/layout/call_log_list_item1.xml
+SHA-256-Digest: r6QIuSKopAfbuCuF9KZO5nFVF9WAZJ3vlcBVm4ALEeU=
+
+Name: res/layout/call_log_title_view.xml
+SHA-256-Digest: 40WokaqmIrtrpPvZUZ75bNkdOQXzNbJkiF0bEqclP0w=
+
+Name: res/layout/call_log_voicemail_status.xml
+SHA-256-Digest: rViWQTvrd8YBX8pdjI2GdCzZ2eRc99buAmgpMVaeC2g=
+
+Name: res/layout/carousel_about_tab.xml
+SHA-256-Digest: fvKoq16iwNIUq1fN2Mo8tA6ddLWpuRARP1Vi198QjA4=
+
+Name: res/layout/carousel_updates_tab.xml
+SHA-256-Digest: 41VxnEdNfM+gj+n7MuaFD/EJSaCANwFtYfS1dyP7nSc=
+
+Name: res/layout/color_editor_account_separator.xml
+SHA-256-Digest: 3VbGiGkyvyX/jld4XORr0BluITQSG6ktqEt80/VI4ko=
+
+Name: res/layout/color_refresh_header.xml
+SHA-256-Digest: 17Q1bF6wz043XApctHeszAlW63J54syhq0RGIFPxEfw=
+
+Name: res/layout/contact_detail_about_fragment_container.xml
+SHA-256-Digest: DDDYq9GUhFljl42bNU1YH33LSlRlxKNwZ/i1qZ/N4Gg=
+
+Name: res/layout/contact_detail_activity.xml
+SHA-256-Digest: 5mnowapS2suYUkbdp56NFvmrz7zopb8WIAIlGJoMAkc=
+
+Name: res/layout/contact_detail_container.xml
+SHA-256-Digest: FDRe3MsG+6eJqGOWkMPYT46HQm5iug9XZh9WJx+SgpI=
+
+Name: res/layout/contact_detail_fragment.xml
+SHA-256-Digest: +KbDUTOpmCj2lJDTlN9Bj3+EbtKdAxeAbJQ8KNZFtXA=
+
+Name: res/layout/contact_detail_fragment_carousel.xml
+SHA-256-Digest: EGIMsQphGsebigYGQI9aD40kM+8slf8EFIvL0UlwiNo=
+
+Name: res/layout/contact_detail_list_item_note.xml
+SHA-256-Digest: N2Hk+7RZXVlc6Zoh2O9oXlJ/SI+K/BTIz+86fqG4Ga8=
+
+Name: res/layout/contact_detail_list_item_phone.xml
+SHA-256-Digest: ngIgfvrWfYv1EkdL0+ayLbRyz8zsEGl5hSqG/bWj2zc=
+
+Name: res/layout/contact_detail_loader_fragment.xml
+SHA-256-Digest: Hf2r4vLnDMjeDjie1Q2DyX7CBEs29/o5uC76Ck9mlbo=
+
+Name: res/layout/contact_detail_network_title_entry_view.xml
+SHA-256-Digest: +KUHs6bG/l++aX3c2cHHJhC6N9jFu2IHrP1Kzi3LU84=
+
+Name: res/layout/contact_detail_separator_entry_view.xml
+SHA-256-Digest: uLVh1x7qEO65BMSQHAkN9mN9vh0aR0zS0XGDcaPVmcY=
+
+Name: res/layout/contact_detail_tab_carousel.xml
+SHA-256-Digest: J2S0DA/GKTZMfqLUrdHharW9FLnU7dpfQjy72/veuG4=
+
+Name: res/layout/contact_detail_updates_fragment.xml
+SHA-256-Digest: MEQHo/Lc55rDLoSl8libiZ5KW5msP4b+GirVYsT416M=
+
+Name: res/layout/contact_detail_updates_fragment_container.xml
+SHA-256-Digest: /POHJe4Rm7rUO3dWBSY3vI9f10z9NM3pIu2qz2kM2q8=
+
+Name: res/layout/contact_editor_activity.xml
+SHA-256-Digest: bemqK+MOnYv0icgjh7hq+/fU+2k/3txitgJKYGRI+WA=
+
+Name: res/layout/contact_editor_fragment.xml
+SHA-256-Digest: PDXeYx/3bhLi4LQMN25GoM1PvR0OJ+o0U4t8v5FKQeg=
+
+Name: res/layout/contact_list_content.xml
+SHA-256-Digest: wPAgZwLzhOZjizA3voo/qT7kb7gUzuiwFQRXxmQX95M=
+
+Name: res/layout/contact_list_content_view.xml
+SHA-256-Digest: FvRDCJ5Ao31oGmEO+BzS66cBSO3UR+ExEXLPOXoJHRY=
+
+Name: res/layout/contact_list_filter.xml
+SHA-256-Digest: cojOOQyGN5cdjssGKqozg/77NtPqUpBTZTQpaJILr34=
+
+Name: res/layout/contact_list_filter_custom.xml
+SHA-256-Digest: AwfbV3LhYGXeNXAz/fsSeyxUlLdevNYi+Z1SzMc5En4=
+
+Name: res/layout/contact_list_filter_item.xml
+SHA-256-Digest: 8/+6egGxzvtuJU/NU/XXQ3E9qJfQG336wstiyWk8sOA=
+
+Name: res/layout/contact_list_header_sim_view.xml
+SHA-256-Digest: EOhIG5m8AgILS0LG0R5QD6YZ0ogepZNlBSjNzg6ItpU=
+
+Name: res/layout/contact_list_header_view.xml
+SHA-256-Digest: TRgbFdAS4qLj/86wapc2HRYLTvnRA1fGlO75r/UjJBw=
+
+Name: res/layout/contact_listitem_title.xml
+SHA-256-Digest: 3SWFdfCdEPKIVlGsOmHzQ24e+Ch9w/pAV13GZVlSuRc=
+
+Name: res/layout/contact_picker.xml
+SHA-256-Digest: e7VunilS/yQFleIgjdhuWje3BuR8DvC+e9fwzGN801w=
+
+Name: res/layout/content_view_list.xml
+SHA-256-Digest: x06OKh5PXxMXnonNBnzAPDQWTcKLpK0vGIhLLQCKqA8=
+
+Name: res/layout/control_panel.xml
+SHA-256-Digest: GcXCuocET16N4PPEPuXOs3UZLq6wqBoc6fpEuYWQbT4=
+
+Name: res/layout/control_panel_batch_mode.xml
+SHA-256-Digest: 2k2dY52+20MOS4PM8N+aw6RUoC6JDlukfCAyyS6sOSA=
+
+Name: res/layout/custom_action_bar.xml
+SHA-256-Digest: xlJIT2LBUbw/wD5KhiG0PNyRCb4TWOW+BQluG2nXlbU=
+
+Name: res/layout/custom_contact_list_filter_account.xml
+SHA-256-Digest: YxcPvTDujX6Jdxbbe8u46MHiutlDUfPmcLVqsTSLyaQ=
+
+Name: res/layout/custom_contact_list_filter_group.xml
+SHA-256-Digest: Sn4yQybTlgIPFngq1ywZfike6GAVbAxga+yhykMyl0Q=
+
+Name: res/layout/detail_header_contact_with_updates.xml
+SHA-256-Digest: it7Zu//EWo0LXEYDGHSoj/YTwMFSFdWj96gtqpgeGoY=
+
+Name: res/layout/detail_header_contact_without_updates.xml
+SHA-256-Digest: aMsckY68XYmZ+wU6Y8UHsXKOfDCzgJFDz3JjC3OrYjE=
+
+Name: res/layout/device_list.xml
+SHA-256-Digest: U0J/5ijf1JEx2gmxiSeKZgX2fbKaCtLTUne7mVZ7xaQ=
+
+Name: res/layout/dialpad_add_contact.xml
+SHA-256-Digest: L/8I3IphB5Ynu8JeDXSBzjUCBXarb4F+ONBHOI2272k=
+
+Name: res/layout/dialpad_bottom.xml
+SHA-256-Digest: 5tFarCDHd7wrMJb0UeIUaeWQddtFRJmgusj6A9O0xL8=
+
+Name: res/layout/dialpad_button.xml
+SHA-256-Digest: DLNhRGYPRfNCIZAjFeUzuXP5E5ix4l+VpHZzmb4ly2U=
+
+Name: res/layout/dialpad_call_buttons.xml
+SHA-256-Digest: 7k9lH/DuUGGx/xdgBn4YKKT6fS/7ZwRuYBcZhXGc4Ao=
+
+Name: res/layout/dialpad_container.xml
+SHA-256-Digest: LcYYdHP982XWl4tIU2vK6IwVlpPuU1kLBEwM91ptAY8=
+
+Name: res/layout/dialpad_query_contacts_tip.xml
+SHA-256-Digest: OD7IPLciyPVwQ8/OplTDRROcUpxn4ewhj5nWdy940DM=
+
+Name: res/layout/dialpad_speed_dial.xml
+SHA-256-Digest: ZvNLqY59Oub162NjJ3+b0Ta96FEaTsy6/qY1FDkafR0=
+
+Name: res/layout/directory_header.xml
+SHA-256-Digest: nu6GFVl6mQTHkRZ2UATjSm1/YhKcdowO5efX2ivl2ag=
+
+Name: res/layout/edit_date_picker.xml
+SHA-256-Digest: Y7fFcE/ietRPlH6Uy/+uj/Gy46J5S8vcd2SugHEKzdI=
+
+Name: res/layout/edit_delete_button.xml
+SHA-256-Digest: jwfv72BkFc3v6FZ9E1ACg8LwDMWfb/O2L7uQLdZ5h4U=
+
+Name: res/layout/edit_expansion_view.xml
+SHA-256-Digest: S1BtXjUUFXttIKfEUfSimDYaEPawkCMvyKUWDjxXKR0=
+
+Name: res/layout/edit_field_list.xml
+SHA-256-Digest: lgPkTnqIkTEu2KuHgN0I3ppvRZ5NGseEN0lPCSsjjJo=
+
+Name: res/layout/edit_field_list_2.xml
+SHA-256-Digest: wguaeWzdEDuQg1mIT/pIxXYiISu5JwENelg3w+LoY+8=
+
+Name: res/layout/edit_field_list_with_anchor_view.xml
+SHA-256-Digest: ry6HHSMBDGClD3qNiNLxaS0Dl2CsawWQZYd9ZZBo4OQ=
+
+Name: res/layout/edit_spinner.xml
+SHA-256-Digest: 7B8pAcG06d47tP53PaeACobNvXNy/FikVd/sOkgO/Xg=
+
+Name: res/layout/editor_account_header.xml
+SHA-256-Digest: Y5M7FgL7zFCYBUleFbivX5Tm0MRrpmGsHySPo16lc8s=
+
+Name: res/layout/editor_account_header_with_dropdown.xml
+SHA-256-Digest: z6eoesH+FrU6othtYBO44j/EbOyeGp59GGI1v5E1LP4=
+
+Name: res/layout/emergency_key_dialer_layout.xml
+SHA-256-Digest: qlJzFop4VBhDvkA5pMJiVESCdUUI4CosCnGynOwlet4=
+
+Name: res/layout/event_field_editor_view.xml
+SHA-256-Digest: BeCfXJQzrZskFwQehUWXuTBs+OTq9P6+emadjtxx5Qo=
+
+Name: res/layout/favorites_manager_item.xml
+SHA-256-Digest: so84sbqfBuWkLnE97l6A78c+8jBh9XwONWxjDphKgWc=
+
+Name: res/layout/group_browse_list_account_header.xml
+SHA-256-Digest: 2ewzDJoXPZVbWbhZIM8bITUyzeLl5ml2NmXqwchc6gc=
+
+Name: res/layout/group_browse_list_fragment.xml
+SHA-256-Digest: fZWBBp85lUZeQSqobATGxY87dz+EfIaPHkoTJRoXjUc=
+
+Name: res/layout/group_browse_list_item.xml
+SHA-256-Digest: wHtQVUy7uHSKOTtcZ+bnWzz0K9ldtr0+ZJ6Ap7n7w48=
+
+Name: res/layout/group_browser_activity.xml
+SHA-256-Digest: rgNA8t8UJikR2iKPIuYfQds/uB2/6Ubw273iLWoALxQ=
+
+Name: res/layout/import_export_account_select_listview_header.xml
+SHA-256-Digest: Hsafyw2YOTiW0CzwmVnW2LjIzSpfwBs73kmmYLyqBsU=
+
+Name: res/layout/item_group_membership.xml
+SHA-256-Digest: PkwiK2+2/9C45ioUyTNqaZw/RzVWA+6ejMyIUu4p5LY=
+
+Name: res/layout/item_kind_section.xml
+SHA-256-Digest: 1ToiBmdO1MH3SydnvwNGrgs0f384s0Yb8K4rdOTrv9M=
+
+Name: res/layout/item_photo_editor.xml
+SHA-256-Digest: Z0z7Y1J/V9nByFLOQt8zmEQRh1MxIaeujisiuB4Dw9I=
+
+Name: res/layout/item_read_only_field.xml
+SHA-256-Digest: L088o+cX0l+yUV6x2vDpS9WHWo+uL1rL9yjJhkMKDNQ=
+
+Name: res/layout/layout_calllog_header_tips.xml
+SHA-256-Digest: Sej4ekHVr2hWnxfHiYgYfjeO2q8JoOZ0swtKfnuUuxs=
+
+Name: res/layout/layout_dialtact_header_tips.xml
+SHA-256-Digest: dG7Y0RIMSUc47S9YdOewV/drJC0ebGGkF88fQd9gtRs=
+
+Name: res/layout/list_blank_separator.xml
+SHA-256-Digest: CrBU+ZH+w7cHIvqy+/51K4GqITBWRfFWa0CKbio2+hg=
+
+Name: res/layout/list_section.xml
+SHA-256-Digest: YYR18kRiRFZqXjwE4Gpx428Ck49ja8Ac2ln952jXQ0w=
+
+Name: res/layout/list_separator.xml
+SHA-256-Digest: L308/mjDw3oYkmK8NkenLAiQAtOXExNv1PKfuG3nVVs=
+
+Name: res/layout/mark_dialog_item.xml
+SHA-256-Digest: UCUGluSGYQ++W/I/y2Fpme16F+g3wBBqSoNwX+vUTHY=
+
+Name: res/layout/merge_attach_view.xml
+SHA-256-Digest: 1ImrnEBHgUM+vfn3PzC+Rie5wFRC3+h/ClnAk585Ibo=
+
+Name: res/layout/merge_contacts_list_item.xml
+SHA-256-Digest: TmtmthAGd5fNwgcgqZgFangWeyi65aI2TT9fn6StKG8=
+
+Name: res/layout/merge_contacts_main.xml
+SHA-256-Digest: OUtqzhdzlscc8KU0ZSrCpJetuvyirhBalkwiFXpnh78=
+
+Name: res/layout/merge_contacts_number.xml
+SHA-256-Digest: GiId0OvMTrWE5OtZcrBwLUp+av8rnYsbUNqgdKS/JZ4=
+
+Name: res/layout/oppo_account_list_for_split.xml
+SHA-256-Digest: am+G0fyOO7O6tksD8Tcm4vfptRpC8xEWfOwlFjL97/I=
+
+Name: res/layout/oppo_account_select_list_item.xml
+SHA-256-Digest: BIWfYVW8wKymZ6hEQ/6RTAC0Nlw+uyM/YbulpOXjCjI=
+
+Name: res/layout/oppo_add_speed_dial_number_dialog.xml
+SHA-256-Digest: FKmCGEOB32Z5BfqAcgtVtyj1eQvOW44eQz6R3NF5WX4=
+
+Name: res/layout/oppo_app_item.xml
+SHA-256-Digest: vfREMS9wKBu4ElWW0stsCD5yPMj2DFyTumS61xbNGWs=
+
+Name: res/layout/oppo_business_card_settings.xml
+SHA-256-Digest: K+lMyKw01trGTMhhBWLtSoANegSPTH4Y1FailTmwKC0=
+
+Name: res/layout/oppo_call_detail.xml
+SHA-256-Digest: 1q6nFMNWZ79w6Y3idp/Kk+R8HMTSDSHs40Kqh5G7ZZE=
+
+Name: res/layout/oppo_call_detail_unfamiliar_number.xml
+SHA-256-Digest: JmRXcdATqCki7CVhbd+bu31YSOam/vsf6RmKmm5BWmM=
+
+Name: res/layout/oppo_call_log_fragment.xml
+SHA-256-Digest: XwvL5/J1n1P0O6QwlxGkhWagKwWEqGs5beaJTFV8ht8=
+
+Name: res/layout/oppo_call_log_list_item.xml
+SHA-256-Digest: haomVEv34yhbxyoqtbxZ/uOjb/BkIiEQ7R9R4Izbl9I=
+
+Name: res/layout/oppo_card_template_update.xml
+SHA-256-Digest: PfGdh8Xe85UA1m+XqLEiSCfvSMmIcU5RAeC4KZoROgg=
+
+Name: res/layout/oppo_common_log_switch.xml
+SHA-256-Digest: x7FUVvGIvmTlHyc3UUbOZg96tGFMjqQZARVBjBqudcY=
+
+Name: res/layout/oppo_contact_picker.xml
+SHA-256-Digest: zpUP7v+Hgix+M5QrUJzrPZc5kzO31dVy2IOpJDWJwIk=
+
+Name: res/layout/oppo_contacts_for_sms_activity.xml
+SHA-256-Digest: o8Q40CFRspg+mdEqkIEslgyEZr0l+vN3yOW1gMc7zb8=
+
+Name: res/layout/oppo_contacts_import_export_activity.xml
+SHA-256-Digest: Q0BfpQd3cIhTMUOhgK3g8q1gh27GTvlKcL1pGgPVR1I=
+
+Name: res/layout/oppo_contacts_list_item.xml
+SHA-256-Digest: x3NsdacgbEdAgqXFnfHVWV5dsYt9K66IyFWTPVT4UXw=
+
+Name: res/layout/oppo_contacts_list_layout.xml
+SHA-256-Digest: ySVrUXh6xwDj+B4I53yX3pbJuhO7528PLGWQbfyf4oc=
+
+Name: res/layout/oppo_contacts_unavailable_view.xml
+SHA-256-Digest: 0IB2vlXWmSL8WkZ1ypv1oSXDMdZQZ65ePOzLvfg44mI=
+
+Name: res/layout/oppo_custom_dialog_view.xml
+SHA-256-Digest: rbrp+8VfEKEPmODTVD+oyh8UGyEh5HzvSgPEQYhZeVg=
+
+Name: res/layout/oppo_delete_contact_button.xml
+SHA-256-Digest: dKtw8DgnEoEwpqXitTtzDOqdasvK9zzn8ZZrCFoRgXo=
+
+Name: res/layout/oppo_detail_item_float_panel.xml
+SHA-256-Digest: SRX06gXx8e17y0zyFi9KlBQ21DaNU3n14j72S4F4Pag=
+
+Name: res/layout/oppo_digits_container.xml
+SHA-256-Digest: WCGSYCDzWnABZ/oo2wUkNcNnEu63YPRdx5zfTwiKu/Q=
+
+Name: res/layout/oppo_display_options_phones_only.xml
+SHA-256-Digest: r1SXokgE2PlCKUorJGiTeNICTd3zQv06yFChYUUkMTU=
+
+Name: res/layout/oppo_double_rows.xml
+SHA-256-Digest: rsXYrAhvGzCkhxRVS/Ns3rcnceAVk9vC3IjQly8ch58=
+
+Name: res/layout/oppo_editor_accounts.xml
+SHA-256-Digest: ZqiaRCdIGgj6ydDRjLFrdalLB/8wAAZQJ1PdYY9RS9w=
+
+Name: res/layout/oppo_editor_add_section_view.xml
+SHA-256-Digest: 5Rz2NrJpYXCUMtajiG7FMTqNJEXeBqIHE9YZD7YU+AU=
+
+Name: res/layout/oppo_editor_separator.xml
+SHA-256-Digest: x8guHQlm8VeVTYf8tGL05WlZeXLn26F6/nEj0uZDuFo=
+
+Name: res/layout/oppo_editor_type_separator.xml
+SHA-256-Digest: 2nHDNpazKa+o+xTamwBm59MDorPastexcUILxMapIs4=
+
+Name: res/layout/oppo_export_settings_2.xml
+SHA-256-Digest: +yUkkrmFRqQw694eVv+7cJX5btwlPbfwAEKqVbfa2SQ=
+
+Name: res/layout/oppo_favorites_contacts_fragment.xml
+SHA-256-Digest: bTJVMccHmUcuhNoI4PVZWQlYIlXUQKehWR/sHaZXevA=
+
+Name: res/layout/oppo_fix_contacts_item.xml
+SHA-256-Digest: CUkvL/gHjGCZVnzjfyv8RowAaiXj5pmioowXiEvSidw=
+
+Name: res/layout/oppo_fix_contacts_list.xml
+SHA-256-Digest: +mDjikEBuMtglAPWK/lIFyl1Zj0Qc7z3MLsXt31UD6k=
+
+Name: res/layout/oppo_fix_contacts_number_activity.xml
+SHA-256-Digest: vIfndkwDTPSZ6wi55GRbUWrzBmw9Aev21izyd8Fokag=
+
+Name: res/layout/oppo_fix_number_item.xml
+SHA-256-Digest: rFP8zK6Y287bioIli0vj5/+twW1Lyfor3BBUtKnmXfE=
+
+Name: res/layout/oppo_from_device_layout.xml
+SHA-256-Digest: HKZkPdmKxcSXuzV2lIxfSKTOSn69sLpEV5BY5wOnE98=
+
+Name: res/layout/oppo_functions_activity.xml
+SHA-256-Digest: ZUCTnai4Quseiyj13Zog/1Zznjl6Hf/yLTPlnfFg38w=
+
+Name: res/layout/oppo_group_list_fragment.xml
+SHA-256-Digest: XwvL5/J1n1P0O6QwlxGkhWagKwWEqGs5beaJTFV8ht8=
+
+Name: res/layout/oppo_group_list_item.xml
+SHA-256-Digest: at5h2LUfCzQliIbBXs2+/SyBb+KBAylkQdK0g++TDzM=
+
+Name: res/layout/oppo_group_select_dlg_view.xml
+SHA-256-Digest: xQA8BC9LfDWmYIowCLRhDKx34k4wbY2+uDPFCRFowcE=
+
+Name: res/layout/oppo_item_edit_contact_ringtone_view.xml
+SHA-256-Digest: rOvcdP6jWt1CNgGY6wBQrn1DppSgBS4cb3eJ9bRkoXg=
+
+Name: res/layout/oppo_item_email_generic_editor.xml
+SHA-256-Digest: 7hLtBFgHeFwf+w4z9Z9F3gVib9SGuUBBbnee8t1kBz8=
+
+Name: res/layout/oppo_item_generic_editor.xml
+SHA-256-Digest: /FxusCqvrWfSHn0rlwwtqqIE9IfFPsFJoLq03iM0G2g=
+
+Name: res/layout/oppo_item_kind_section.xml
+SHA-256-Digest: RxDU62wwLKsJ/ms/YJh8jM7Xzhm2R55W7sF5goe0xvU=
+
+Name: res/layout/oppo_item_name_generic_editor.xml
+SHA-256-Digest: uSV2hT6iAmwni7zyazMh/yphhgV9x1FIAk9kC0899gk=
+
+Name: res/layout/oppo_item_phones_area.xml
+SHA-256-Digest: Ke7hDHh5eyclAhmPcXn2Lw6Ci/umx/NwO3WHn1yVKH8=
+
+Name: res/layout/oppo_item_ringtone_layout_view.xml
+SHA-256-Digest: pmvDAuUnWKv+vuq3Jig58a50XEVndgMneEpNYbMteaA=
+
+Name: res/layout/oppo_item_sim_contact_view.xml
+SHA-256-Digest: a8s0lJbcYrlxPDLyudLAjMesAKtl9vyruC3Be1iaFFI=
+
+Name: res/layout/oppo_item_textview_insert_resolver.xml
+SHA-256-Digest: yD8/xfrtcTdKurLNKz9zrkJVI+R+kmeMWQghETRc5LE=
+
+Name: res/layout/oppo_key_dialer_layout.xml
+SHA-256-Digest: eVN3DTqUvJMY7El7vzKIP5Krom8ZZrJagevDAr5YIhY=
+
+Name: res/layout/oppo_list_separator.xml
+SHA-256-Digest: x8guHQlm8VeVTYf8tGL05WlZeXLn26F6/nEj0uZDuFo=
+
+Name: res/layout/oppo_merge_dialog.xml
+SHA-256-Digest: byLg9lzXSv6zI9eylGdHchGiE7svkwXJrBCmGYo/zZ0=
+
+Name: res/layout/oppo_more_call_log_view.xml
+SHA-256-Digest: yU4ww2Mhp1oT7IjIdvBGf/xSlbIo/q43JZR6f3QNgl4=
+
+Name: res/layout/oppo_paste_container.xml
+SHA-256-Digest: WQ5HyM9ncRzsEMVp9lK+EoPvpxvwclzdm7aFrcnChps=
+
+Name: res/layout/oppo_phone_select_listview_item.xml
+SHA-256-Digest: GHreGyKu3951IZKYhTT49phfszSm0UOteXKgQ/KW/kY=
+
+Name: res/layout/oppo_preference_separetor.xml
+SHA-256-Digest: q7gGblpSicdPxf3fZNJiIuCQakm2rv6/0ckXdcUn7E0=
+
+Name: res/layout/oppo_quick_text_view.xml
+SHA-256-Digest: F+V7y+yxJ9TBuayij9SNBBBdzoOnTF2UaaNPioGNzRM=
+
+Name: res/layout/oppo_quickcontact_list_item.xml
+SHA-256-Digest: wVhpZVOGhbZDGViR9ngqdHdXeeAG1NnqRPPcVpakC/g=
+
+Name: res/layout/oppo_quickcontact_photo_container.xml
+SHA-256-Digest: 4ddozLansPIkuXcVEUNifm7nBkq3M2hIFdFBbBTo3xw=
+
+Name: res/layout/oppo_select_device_layout.xml
+SHA-256-Digest: MrsDFu7l5AubIeSt0Tzp9F+T/yziUlPfiYFHjeUHw4s=
+
+Name: res/layout/oppo_set_group_name_view.xml
+SHA-256-Digest: rO1WMnAaSbtVErhA6CUY3bultAcCDPLJjh50rRue0b0=
+
+Name: res/layout/oppo_sim1_layout.xml
+SHA-256-Digest: 0BAXFffyExyuA2dO4VAYMGOS8LcVzNynpeB7zTEQh/M=
+
+Name: res/layout/oppo_sim2_layout.xml
+SHA-256-Digest: HOIIuypQIvBVXcnveTQmk2NO/AGGJlQ3haf/7aAN3jc=
+
+Name: res/layout/oppo_simple_spinner_dropdown_item.xml
+SHA-256-Digest: VBTxiWExJucA0GjHXfMoOAPxmmrZzUaqkjysoxzu+MI=
+
+Name: res/layout/oppo_simple_spinner_item.xml
+SHA-256-Digest: rINd3YsM0LoFYj2KAt8odGqEN3KX6W1mj792dcfMlcc=
+
+Name: res/layout/oppo_speed_dial_gridview_item.xml
+SHA-256-Digest: NUz8JhLKgolvsD6lGdnxw28fWvKtjIiNic/z/t9xrpQ=
+
+Name: res/layout/oppo_speed_dial_layout.xml
+SHA-256-Digest: OCRuBXcJ88z2PbzJTYEPPWWmQYCrUaBgvxol8lZ6B7k=
+
+Name: res/layout/oppo_split_contact_button.xml
+SHA-256-Digest: xrVhTJj7Q6CbE8MTsnnxlj63mfrCtMItgfP6ayeDvrs=
+
+Name: res/layout/oppo_tab_activity_layout.xml
+SHA-256-Digest: NytNKTwmdojaYE9/0wUIxaiGSqILTkcX1ko0Jm3KmRw=
+
+Name: res/layout/oppo_text_fields_editor_view.xml
+SHA-256-Digest: W8U9LyNFCFzD8gd8d4bQUk24H7FJIAk33Z3rleLfAFc=
+
+Name: res/layout/oppo_view_group_activity.xml
+SHA-256-Digest: crZCZSqqz89wUosoegMi+FfR/uHp2LZJIods1MISMLs=
+
+Name: res/layout/oppo_vip_group_item.xml
+SHA-256-Digest: tXFVc8BqaKFdeXJCN9AkgINfG3DowPH7UJddokAGov8=
+
+Name: res/layout/oppo_vip_group_tips.xml
+SHA-256-Digest: q++HfA8SgRGSloBiGCOikL30LVfYT4ew2gyLjdARLYE=
+
+Name: res/layout/oppo_voicemail_layout.xml
+SHA-256-Digest: 6gsWk0BoI/DIgSBHHgPkxPMlo38q7fijACkds202r2g=
+
+Name: res/layout/phonetic_name_editor_view.xml
+SHA-256-Digest: /Va7MXfjWD/RopM+hWfvHCBJNdw4NOYswf3krK+vV88=
+
+Name: res/layout/pinned_header_list_demo.xml
+SHA-256-Digest: SFczOQTh7RpGxwmpkWdml4u64zHJOPi0b2fezUHZZT0=
+
+Name: res/layout/playback_layout.xml
+SHA-256-Digest: dC7SgLgkKhA88Bx3fUDNceppK6m+RKVj64SYvUTqspo=
+
+Name: res/layout/preference_empty_list.xml
+SHA-256-Digest: LtEgwJItqhK6bX9ng8hj6s6ceb6nkGgc+rJrUtDXzkA=
+
+Name: res/layout/preference_progress_category.xml
+SHA-256-Digest: 6kyYDJl0OeETTTI+fq4MBratnt05KBZQEQ0tyn5j/Fg=
+
+Name: res/layout/quickcontact_activity.xml
+SHA-256-Digest: RlBBFf7YsNI0bTaKWaA01FJCIy0+Ixp3+LNiN/3QSyI=
+
+Name: res/layout/quickcontact_list_fragment.xml
+SHA-256-Digest: C8nLTbvie3bulAhYi1lMfClQ86FIzgKkeJLyr3ewwhg=
+
+Name: res/layout/quickcontact_list_item.xml
+SHA-256-Digest: Fa+8w3mL9kq52lcLLpnVUGw5kiEFmD1l+JlUc3M27ag=
+
+Name: res/layout/quickcontact_list_item_address.xml
+SHA-256-Digest: 9lo+WoxMD2uxZkY9w46Y2SLC0BxBsZJHB783H6d7UHc=
+
+Name: res/layout/quickcontact_list_item_base.xml
+SHA-256-Digest: 0D4ufjRXkye0FBCyNKiuZ4aKLJlwQNc8NJdRkwxBBgk=
+
+Name: res/layout/quickcontact_track.xml
+SHA-256-Digest: 1bk68q7LIiJ33I4/UcwrajyBU3dVUIStVUryOBt6yKA=
+
+Name: res/layout/raw_contact_editor_view.xml
+SHA-256-Digest: jXxOWTMeh0UF14a4KWkxldcapR0lNN9MsKAqRyVDBD0=
+
+Name: res/layout/raw_contact_readonly_editor_view.xml
+SHA-256-Digest: UNmKfYaSRaJNHwcP/vaZCn7+95efSQiQ9iTzj2nZqtU=
+
+Name: res/layout/select_dialog_item.xml
+SHA-256-Digest: oG8u8jiMSs8FKIlGbBLzeKO7bQj3Eq4jg3Gl/tOwUIs=
+
+Name: res/layout/select_dialog_multichoice.xml
+SHA-256-Digest: Bxde7cYvfcpm0Jcm379UR4TZqMIAWrS0tR20cG+sVqM=
+
+Name: res/layout/service_numer_browse.xml
+SHA-256-Digest: ObpK+c3bqaCZAeNxqoxfS9TjScsR49xw50s5Ib4NzNo=
+
+Name: res/layout/service_numer_listitem.xml
+SHA-256-Digest: YuFRuGPJ44BGIiw+iweG4P4YU70oLYOl3Q3ST6PqPVk=
+
+Name: res/layout/set_primary_checkbox.xml
+SHA-256-Digest: WjNtIBuL4wf9fVKLD6Y20P1dTJUPkcY9/i2S8fzLOIk=
+
+Name: res/layout/single_row_list_item.xml
+SHA-256-Digest: 6UNlyeymrFc36kOy+jAiyk/LiaF4ZHym/KH9q8uVIZo=
+
+Name: res/layout/smart_group_list_view.xml
+SHA-256-Digest: w3B3sbI8dKiFxz/pwXsgDdMkUNYQH+K7DtjaUMQNnH0=
+
+Name: res/layout/social_widget.xml
+SHA-256-Digest: UQDKoAp5m4mzPG5Kd9eUYq5670xpqEu+2slXDq43qYU=
+
+Name: res/layout/stream_item_container.xml
+SHA-256-Digest: YBrSknJe2qz/LO/9pQ9THFR8th1F/+4n+uYg4a/bq9Y=
+
+Name: res/layout/stream_item_photo.xml
+SHA-256-Digest: juP5qbVjCHiR/cDPWtTkzGJZxxgQFQUJ7nix7tzK/nc=
+
+Name: res/layout/stream_item_row_one_image.xml
+SHA-256-Digest: 4XtDSYyBvl+eTO7JwAiz+0AuFLWxmAQK5CDYfvpB6yY=
+
+Name: res/layout/stream_item_row_text.xml
+SHA-256-Digest: y2uCxbX3UyvUC7W3pde63kDl+WibOmBUP5lb2qb0ekQ=
+
+Name: res/layout/stream_item_row_two_images.xml
+SHA-256-Digest: 9t/UlBti3L5Y3lRTmJcDwPHBgFER9NDA5BnTfGyZFnE=
+
+Name: res/layout/structured_name_editor_view.xml
+SHA-256-Digest: Xm59NC5KdavvfoqFLBS2kwdHZ36G6sNyQK59zfmlQ5Q=
+
+Name: res/layout/ted_add_classify_dialog.xml
+SHA-256-Digest: eZQRVF6zffGCuE19eBtd+AUd64r3PDjRmes9UdM9pgI=
+
+Name: res/layout/ted_contact_menu_item.xml
+SHA-256-Digest: ONoYk1/zu25c0Hpz8TbXBj1rgKeFXmMCdXwAr4U+u9g=
+
+Name: res/layout/ted_data_surport_tag.xml
+SHA-256-Digest: MCE4BMDz1I+upt/oLU1ERyQqun7yxNSoyGzjjQm8YHA=
+
+Name: res/layout/ted_error_recovery_activity.xml
+SHA-256-Digest: RpXtyadNu1qceCJTXQAiFICkGGrFgRle7JAidJM6Sqc=
+
+Name: res/layout/ted_oppo_more_call_log_view.xml
+SHA-256-Digest: D8pLDTALOao83e4pUFiTX5COsEIb9lDRF3Ieeqc33wM=
+
+Name: res/layout/ted_oppo_unfamiliar_detail_view.xml
+SHA-256-Digest: 43SS5sUuPeSOPl+hZMXTd69o5rDXmNqEjh3kFUqA7kA=
+
+Name: res/layout/ted_recognition_detail_view.xml
+SHA-256-Digest: zZ6Uyb5LGMGnT2ELFN/yGHuCvmpbIN6qJDGljFbFU8Y=
+
+Name: res/layout/ted_subcontact_menu_item.xml
+SHA-256-Digest: nmWE7A9yBuwh1b8DJeXu1ZzPHUCGppzNBfoYGJ7p++w=
+
+Name: res/layout/ted_yellowpage_detail_items.xml
+SHA-256-Digest: bm0Wz7Y1My6M9pCjeU7N1WLuShH8ykBqigWyZ+iKSJk=
+
+Name: res/layout/ted_yellowpage_phone_number_item.xml
+SHA-256-Digest: pvjkcDJwnzULt9E0tHeFexXL692mlot4VWDcAi0C7M4=
+
+Name: res/layout/text_fields_editor_view.xml
+SHA-256-Digest: bGfVsDmiPk5/baFsx9xGV0etSRr4He/F3zZNsjpXdL4=
+
+Name: res/layout/updates_header_contact.xml
+SHA-256-Digest: Knj/CMq8jMoOYZo3TmtwHS3G9FQlifeC3T28d0X3mtQ=
+
+Name: res/layout/view_camera_menu.xml
+SHA-256-Digest: PPQQzYRacFLExR0DvzGrFr6h3N5ki5YGzh1W96Csxlk=
+
+Name: res/layout/voicemail_detail_item.xml
+SHA-256-Digest: HYNABqJx+QdsQ6z0qM2wS4/kHmpxlDbCVlVk1ZMdiQM=
+
+Name: res/layout/voicemail_list_item.xml
+SHA-256-Digest: AS9oEXNZLLvTMzxsWW20BS872/gYkL4nr/jccauSx3Y=
+
+Name: res/layout/voicemail_playback_layout.xml
+SHA-256-Digest: X7wdqlf8X5HzeT0SSqP27lyBayb+K/kMv5cnCED9UVI=
+
+Name: res/menu/action_ted_menu.xml
+SHA-256-Digest: iBReosLwqV5unVApe0YzMvAYmBnv5HYkz4ozWCzCJiQ=
+
+Name: res/menu/bt_settings_option_menu.xml
+SHA-256-Digest: xnR1DMJGwdtZTT7Vzb7vfA5mBKAjdwf8sr9yjHa41aE=
+
+Name: res/menu/color_account_menu.xml
+SHA-256-Digest: NqMZeVHjbIyV8dWYmxsvVPRlFZKIZjm9rkWftITNt6E=
+
+Name: res/menu/color_calllog_menu.xml
+SHA-256-Digest: AUUTPJf3ZLgayZKz0aMU5LaB5vPzfsSwwgP3R/L8/QE=
+
+Name: res/menu/dialog_menu_one.xml
+SHA-256-Digest: QAFkRMkfmIkwzwO3VWUacQwnEergXrrlqWWWHUeNjWY=
+
+Name: res/menu/dialog_menu_two.xml
+SHA-256-Digest: BsYJhV1OoIlQ/Nc/2fu8PhDFpja5THaoLn4z0nzdyA0=
+
+Name: res/menu/dialog_merge_menu.xml
+SHA-256-Digest: nXHpihMy/a83bkDMwjmmLmPKFHiqb0e4m6TkL25Ylg4=
+
+Name: res/menu/edit_favorites_mode.xml
+SHA-256-Digest: Nw96NBADoFTsgKFlKP75pKrL8FxsuUZSRCJSHCTsaME=
+
+Name: res/menu/edit_group.xml
+SHA-256-Digest: ySCbUXMYZoPuer185lMYYCHrVh4COZczucgrYs2deM0=
+
+Name: res/menu/favorites_and_business_action_menu.xml
+SHA-256-Digest: 45Vk+i+nAbnzQK/YImWx8/wlWpZrWqNTeJR9zJ4TWMU=
+
+Name: res/menu/group_source.xml
+SHA-256-Digest: etcGILkyVO1liyG0AQegcCXFA36vzHo5VOI4FDx1dYM=
+
+Name: res/menu/menu_one_action.xml
+SHA-256-Digest: 4m+UlC7/wpWn+SM6OKnFKuHcfBtGzkl1ZS2H+lOvfEk=
+
+Name: res/menu/oppo_actionmode_mark.xml
+SHA-256-Digest: zhLRXCRkTCz3BWrUEXC3hqCAKQ4eSsTa7LzmWZlYcm8=
+
+Name: res/menu/oppo_add_action.xml
+SHA-256-Digest: L+2N9D7ezzeUc38itvEixDDS9qQfEAKBHH8rxdT1Eus=
+
+Name: res/menu/oppo_business_card_menu.xml
+SHA-256-Digest: NrUZ/Tj4ITBJDI+9AUgXQNmUMMPFz622xl8rdmPBPrg=
+
+Name: res/menu/oppo_contact_actions.xml
+SHA-256-Digest: +MyhUX2vENPC8RgJ1GDNynvtzIjpewOiETP9FCVCGGo=
+
+Name: res/menu/oppo_contact_detail_menu.xml
+SHA-256-Digest: yjgp91G6yWq1+JxxguVzAz9Q9/6Oli/D/gRQqLEfqu4=
+
+Name: res/menu/oppo_delete_action_mode.xml
+SHA-256-Digest: S9lpJwxcJk5WOaW/fWaZpMxfx6/3dmN8FHYJTFXJKj8=
+
+Name: res/menu/oppo_fix_number_menu.xml
+SHA-256-Digest: VTHBQYFs7ZmYoGqpHk/uIYDeFUIlPovjT78Z5wtzWhQ=
+
+Name: res/menu/oppo_from_device_option_menu.xml
+SHA-256-Digest: C+kebTnj9TTn3p+dSaywKq7+pOnt2d2r/vqqJkqS2h0=
+
+Name: res/menu/oppo_group_actionmode.xml
+SHA-256-Digest: zhLRXCRkTCz3BWrUEXC3hqCAKQ4eSsTa7LzmWZlYcm8=
+
+Name: res/menu/oppo_import_export_action.xml
+SHA-256-Digest: 9wMzMXztxGqVSyISTm5YEXLA2+NvLie9Cx5WvxFq5RE=
+
+Name: res/menu/oppo_insert_edit_action.xml
+SHA-256-Digest: pV/uujJSSeUs/4NZhG2RHrr+BOoqYmYMWTU10KMODKQ=
+
+Name: res/menu/oppo_menu_done.xml
+SHA-256-Digest: m7AxUmpDJxnVgDOpKkUVt8aJ2RNgHO017z93VZikEXo=
+
+Name: res/menu/oppo_one_action.xml
+SHA-256-Digest: dWNTWGc59sDb1xSfBuOgQQ8rrselXqD5xUYTb5Ot02Q=
+
+Name: res/menu/oppo_reverse_actionmode_mark.xml
+SHA-256-Digest: UHj9fgYE/GktExu8bI0Vx3VIeS+I6k55Kx4wShWsjeQ=
+
+Name: res/menu/oppo_tab_layout.xml
+SHA-256-Digest: xW+4m7MK7JJ47rC6387OCrjhtxgaEfS7JtVHO7xRlA0=
+
+Name: res/menu/oppo_tab_layout_voicemail.xml
+SHA-256-Digest: Gesp3PsdGN7lng2D+CmsyxLZjl3Rd35M9jnBv/5ai/Q=
+
+Name: res/menu/oppo_tile_action.xml
+SHA-256-Digest: nUSkdtLeUyl2xFeB6ExzRBVKzoTFBEbV4HZ9x75i7zA=
+
+Name: res/menu/oppo_tile_action_disable.xml
+SHA-256-Digest: YOX4m2voQCuc2R3X2NcQbu1cpGJ+rg6DpUWVlLD/efo=
+
+Name: res/menu/oppo_two_actions.xml
+SHA-256-Digest: ipYsrBJhlblTbtjw2VtSnsCXikbVihzQOZZQAhnpbhg=
+
+Name: res/menu/oppo_view_group_menu.xml
+SHA-256-Digest: EsjgoHmkcF9rz7xKi12qidopEkZiZSy6dxMwkQHxbuk=
+
+Name: res/menu/oppo_voicemail_action_mode.xml
+SHA-256-Digest: gkTN93JXaKq8d+7KmiR+1CGc18ngbtvXsjPijrAEq8Q=
+
+Name: res/menu/people_list_action_menu.xml
+SHA-256-Digest: qvhxoEKGEhq5wHiBit1RGciYwDQaQ/gQ8pk09tQiHmQ=
+
+Name: res/menu/view_group.xml
+SHA-256-Digest: iVwGO5u6y0Z0LU9agQboYHBrY30k+rYVdm1PeS+Mtjc=
+
+Name: res/menu/voicemail_detail_menu.xml
+SHA-256-Digest: 36KAIjjjeV+Cav5sHSyKjVVpH48E8MDL8ipp2ULgQQg=
+
+Name: res/mipmap-hdpi-v4/ic_launcher_shortcut_contact.png
+SHA-256-Digest: Xkc5tENrd1yP6aHV0LdeknWbwunKUnuhkJIHty5II+g=
+
+Name: res/mipmap-hdpi-v4/ic_launcher_shortcut_directdial.png
+SHA-256-Digest: Qo5xYhC9kE2c6gV0rDpGJXpoQai+ikAiOCPpSi5q/v0=
+
+Name: res/mipmap-hdpi-v4/ic_launcher_shortcut_directmessage.png
+SHA-256-Digest: xzMqfnTldMTFQj3YsdJ3NTDP00Y/1DwTIPp10cnMfTk=
+
+Name: res/mipmap-mdpi-v4/ic_launcher_shortcut_contact.png
+SHA-256-Digest: vmPJlf0MbV3QP7p+oJov8QZkDiS/bAV+koXXZvSy88o=
+
+Name: res/mipmap-mdpi-v4/ic_launcher_shortcut_directdial.png
+SHA-256-Digest: zmcqp0m1bMqv1DfoxVqx7ZAoVhozI3MB9i6sc7J0bio=
+
+Name: res/mipmap-mdpi-v4/ic_launcher_shortcut_directmessage.png
+SHA-256-Digest: w+nOPgzUux/8/c2tECbUzgM+118qCKMb+GILODIPC8A=
+
+Name: res/mipmap-xhdpi-v4/ic_launcher_shortcut_contact.png
+SHA-256-Digest: Bbg7/OuzxvxhZ647O5KgWGK9g17lemgz8P7XyYXSGbY=
+
+Name: res/mipmap-xhdpi-v4/ic_launcher_shortcut_directdial.png
+SHA-256-Digest: GvLo22IXRfyREvn8nisqg5tYhJFueZPfkOR6DqY3Vyg=
+
+Name: res/mipmap-xhdpi-v4/ic_launcher_shortcut_directmessage.png
+SHA-256-Digest: flKo0j5hq6M4k4rwm/iYSQ0SGaOblYzyaYHfl+O6cHk=
+
+Name: res/raw/speed_dial_sound_1.ogg
+SHA-256-Digest: 5wfXF5o2uUgIyeNKiSttO5fFs2ClLDLOpqqJT9THLRU=
+
+Name: res/raw/speed_dial_sound_2.ogg
+SHA-256-Digest: JPNKTSYWBOmTVEHOoOBRiYNqT95S8bXKkaFIpban8hU=
+
+Name: res/raw/speed_dial_sound_3.ogg
+SHA-256-Digest: pXs/xZ1dTpn9l0L76pZCRAnXGL2VsDPmptYRUseLrqY=
+
+Name: res/raw/speed_dial_sound_4.ogg
+SHA-256-Digest: acyzs4ZE2Fd0reUrRUcscgBUpr7hh/3O17qSFEogFqc=
+
+Name: res/raw/speed_dial_sound_5.ogg
+SHA-256-Digest: mWZU76lOirZWB/AABLPefapSl63ID/sXf1QEdL4Gl1k=
+
+Name: res/xml-v22/shortcuts.xml
+SHA-256-Digest: hH1vf+wj8En7WanMuOA60B/XuA7mlem5WxUxNN68xUk=
+
+Name: res/xml/calllog_searchable.xml
+SHA-256-Digest: 15OFvSvZ1a1qthrQFAAP7tLqahKTWhHVIGN3CCVDYFk=
+
+Name: res/xml/oppo_business_card_setting_fragment.xml
+SHA-256-Digest: B+uO034CIMM4GUL2CFgYPsV5KxinGEw3Sr+vqMUSJrM=
+
+Name: res/xml/oppo_business_card_update_fragment.xml
+SHA-256-Digest: BNk8f2DOfjoFQPpLO1RnOo7ntbe+afQkp8/3LVNU6sw=
+
+Name: res/xml/oppo_comm_app_list.xml
+SHA-256-Digest: UVXo1dWlcJAmZEeSiDog2sMebinrwoXBfq0+dWaWXug=
+
+Name: res/xml/oppo_contacts_functions.xml
+SHA-256-Digest: 7GL3lPlkBZoj9o1XX98pJ6ZabeZM7Ig3rFODofvaIsU=
+
+Name: res/xml/oppo_contacts_import_export_fragment.xml
+SHA-256-Digest: mFzoO3ZqAe7l1VsGH/MISy+9w+c5jYnNRyQXgz6bj04=
+
+Name: res/xml/oppo_fix_contacts_number.xml
+SHA-256-Digest: w+shTNdPNIpd/uZka88mELaZ+h7YyzKj6K1Woj3x7gs=
+
+Name: res/xml/oppo_sim_accounts_prefs.xml
+SHA-256-Digest: lxzsDggzARbwiWvs/fbTRwVcTS3m8Yh4phffY3pSxQI=
+
+Name: res/xml/preference_display_options.xml
+SHA-256-Digest: AbjBAYNxDM/Ry/D5j1EfddoNtdeIW0YNodpTF8oPFfA=
+
+Name: res/xml/searchable.xml
+SHA-256-Digest: qBY/5TvRLVROv87KB4qnTekywvVWudBoUrOVnUHdGl8=
+
+Name: res/xml/shortcuts.xml
+SHA-256-Digest: Am4ubAD82NaICgczSZuQpThXCFJPWbG8TrhItNyg87o=
+
+Name: res/xml/vvm_config.xml
+SHA-256-Digest: r8BuuHkRsUvHGVxSHINWmSNFiisTPjKGbtM0vElJ/EU=
+
+Name: resources.arsc
+SHA-256-Digest: sM8TDQlFFbbLfI8J2yylDDAh+RA3sgeeXx2rSdAyI4g=
+

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d membros</item>
+        <item quantity="one">%1$d membros</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d membros</item>
+        <item quantity="one">%d membro</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d contatos</item>
+        <item quantity="one">1 contato</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d mensagens de voz</item>
+        <item quantity="one">Mensagem de voz</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d contatos são de %2$s</item>
+        <item quantity="one">%2$s contém %1$d contato</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">Falha na importação. %1$d contatos importados</item>
+        <item quantity="one">Falha na importação. %1$d contatos importados</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">%d contatos encontrados</item>
+        <item quantity="one">1 contacto encontrado</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">%1$d CONTATOS DO EXCHANGE ON-LINE ENCONTRADOS (%2$s)</item>
+        <item quantity="one">1 CONTATO DO EXCHANGE ON-LINE (%2$s)</item>
+    </plurals>
+</resources>

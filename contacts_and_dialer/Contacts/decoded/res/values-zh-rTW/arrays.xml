@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>選擇聯絡人</item>
+        <item>手動輸入號碼</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>英語</item>
+        <item>簡體中文</item>
+        <item>繁體中文</item>
+        <item>日語</item>
+        <item>韓語</item>
+        <item>俄語</item>
+        <item>法語</item>
+        <item>德語</item>
+        <item>丹麥語</item>
+        <item>荷蘭語</item>
+        <item>芬蘭語</item>
+        <item>匈牙利語</item>
+        <item>義大利語</item>
+        <item>挪威語</item>
+        <item>葡萄牙語</item>
+        <item>西班牙語</item>
+        <item>瑞典語</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>仍新增同名聯絡人</item>
+        <item>取代同名聯絡人</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>取消標記</item>
+        <item>廣告推銷</item>
+        <item>保險銷售</item>
+        <item>疑似詐騙</item>
+        <item>騷擾電話</item>
+        <item>房產仲介</item>
+        <item>快遞外賣</item>
+        <item>快遞外賣</item>
+        <item>計程車駕駛</item>
+        <item>人才招募</item>
+        <item>金融理財</item>
+        <item>裝修維修</item>
+        <item>頻繁撥打號碼</item>
+        <item>客服號碼</item>
+        <item>違法號碼</item>
+    </string-array>
+    <string-array name="chinese_lunar_earth_branch">
+        <item>子</item>
+        <item>丑</item>
+        <item>寅</item>
+        <item>卯</item>
+        <item>辰</item>
+        <item>巳</item>
+        <item>午</item>
+        <item>未</item>
+        <item>申</item>
+        <item>酉</item>
+        <item>戌</item>
+        <item>亥</item>
+    </string-array>
+    <string-array name="chinese_lunar_sky_branch">
+        <item>甲</item>
+        <item>乙</item>
+        <item>丙</item>
+        <item>丁</item>
+        <item>戊</item>
+        <item>己</item>
+        <item>庚</item>
+        <item>辛</item>
+        <item>壬</item>
+        <item>癸</item>
+    </string-array>
+    <string-array name="chinese_month_number">
+        <item>正</item>
+        <item>二</item>
+        <item>三</item>
+        <item>四</item>
+        <item>五</item>
+        <item>六</item>
+        <item>七</item>
+        <item>八</item>
+        <item>九</item>
+        <item>十</item>
+        <item>冬</item>
+        <item>臘</item>
+    </string-array>
+</resources>

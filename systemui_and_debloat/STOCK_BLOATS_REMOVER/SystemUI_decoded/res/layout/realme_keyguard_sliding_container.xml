@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.keyguard.sliding.SlidingChallengeLayout android:id="@id/sliding_layout" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.android.keyguard.sliding.StatusView android:gravity="center|top" android:layout_gravity="center_horizontal" android:id="@id/keyguard_status_view_face_palm" android:focusable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/realme_clock_view_margin_top">
+        <include layout="@layout/realme_abs_clock_and_date" />
+        <include android:gravity="center_horizontal" android:id="@id/keyguard_sim_plmn" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/date" layout="@layout/realme_keyguard_sim_plmn" />
+    </com.android.keyguard.sliding.StatusView>
+    <FrameLayout android:id="@id/compatible_layout" android:layout_width="fill_parent" android:layout_height="@dimen/keyguard_compatible_layout_height" android:layout_marginTop="@dimen/keyguard_compatible_layout_margin_top" />
+    <FrameLayout android:id="@id/supervooc_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <FrameLayout android:id="@id/pikachuvooc_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.android.keyguard.wallpaper.graphics.AdaptBackgroundImageView android:layout_gravity="bottom|center" android:id="@id/up_arrow" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/pictorial_message_view_height" android:src="@drawable/ic_up_arrow" android:alpha="0.0" />
+    <include android:layout_gravity="bottom" android:id="@id/pictorial_message_view" android:layout_width="fill_parent" android:layout_height="@dimen/pictorial_message_view_height" layout="@layout/keyguard_pictorial_message_view" />
+</com.android.keyguard.sliding.SlidingChallengeLayout>

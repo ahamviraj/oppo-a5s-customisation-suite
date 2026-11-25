@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <bitmap android:src="@drawable/color_searchview_text_edit_delete_pressed_raw" android:tint="?colorTintControlNormal" />
+    </item>
+    <item android:left="0.0dip" android:top="0.0dip">
+        <bitmap android:src="@drawable/color_searchview_text_edit_delete_pressed_raw_foreground" />
+    </item>
+</layer-list>

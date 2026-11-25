@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.keyguard.pictorial.online.OnlineViewContainer android:id="@id/view_pager" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="start|center|top" android:id="@id/back_to_keyguard" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/keyguard_pictorial_online_back_margin_top" android:src="@drawable/pictorial_back" android:contentDescription="@string/kg_back_label" android:layout_marginStart="0.0dip" />
+    <com.android.keyguard.pictorial.online.ScrollIndicator android:layout_gravity="bottom|center" android:id="@id/scroll_indicator" android:background="@color/pictorial_online_indicator_background" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/pictorial_online_indicator_height" />
+</com.android.keyguard.pictorial.online.OnlineViewContainer>

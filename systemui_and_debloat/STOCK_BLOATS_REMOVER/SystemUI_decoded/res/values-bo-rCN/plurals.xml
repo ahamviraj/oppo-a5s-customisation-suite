@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">སིམ་ PIN འཇུག ལྷག་འཕྲོས་འབད་རྩོལ་ %d</item>
+        <item quantity="one">སིམ་ PIN འཇུག ལྷག་འཕྲོས་འབད་རྩོལ་ %d གལ་ཏེ་དེ་ཡང་བསྐྱར་ནོར་བ་ཡིན་ན། སྒྲིག་ཆས་སྒོ་འབྱེད་བྱེད་པར་ཁྱེད་ཀྱིས་སྐྱེལ་འདྲེན་པ་ལ་འབྲེལ་གཏུག་བྱེད་དགོས་པ་ཡིན།</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">སིམ་དག་ད་ལྟ་ནུས་མེད་བཟོས་ཟིན། མུ་མཐུད་པར་ PUK གསང་རྟགས་འཇུག་རོགས་གནང་། ལྷག་འཕྲོས་འབད་རྩོལ་ %d གལ་ཏེ་ཁྱེད་ཀྱིས་ཡང་བསྐྱར་མ་ཐུབ་པ་ཡིན་ན། སིམ་དེ་གཏན་འཇགས་ངང་ནུས་མེད་ཆགས་པ་ཡིན། ཞིབ་ཕྲ་ཆ་འཕྲིན་ཆེད་སྐྱེལ་འདྲེན་པ་ལ་འབྲེལ་གཏུག་གནང་རོགས།</item>
+        <item quantity="one">སིམ་དེ་ད་ལྟ་ནུས་མེད་བཟོས་ཟིན། མུ་མཐུད་པར་ PUK གསང་རྟགས་འཇུག་རོགས་གནང་། ལྷག་འཕྲོས་འབད་རྩོལ་ %d གལ་ཏེ་ཁྱེད་ཀྱིས་ཡང་བསྐྱར་མ་ཐུབ་པ་ཡིན་ན། སིམ་དེ་གཏན་འཇགས་ངང་ནུས་མེད་ཆགས་པ་ཡིན། ཞིབ་ཕྲ་ཆ་འཕྲིན་ཆེད་སྐྱེལ་འདྲེན་པ་ལ་འབྲེལ་གཏུག་གནང་རོགས།</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">ནོར་བའི་ SIM PIN གྲངས། འཇུག་ཐེངས་ %d ལྷག་ཡོད།</item>
+        <item quantity="one">ནོར་བའི་ SIM PIN གྲངས། འཇུག་ཐེངས་ %d ལྷག་ཡོད། གལ་ཏེ་དེ་ཡང་བསྐྱར་ནོར་བ་ཡིན་ན། སྒྲིག་ཆས་སྒོ་འབྱེད་བྱེད་པར་ཁྱེད་ཀྱིས་སྐྱེལ་འདྲེན་པ་ལ་འབྲེལ་གཏུག་བྱེད་དགོས་པ་ཡིན།</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">ནོར་བའི་ SIM PUK གྲངས། འཇུག་ཐེངས་ %d ལྷག་ཡོད། གལ་ཏེ་དེ་ཡང་བསྐྱར་ནོར་བ་ཡིན་ན། སིམ་དེ་གཏན་འཇགས་ངང་ནུས་མེད་ཆགས་པ་ཡིན།</item>
+        <item quantity="one">ནོར་བའི་SIM PUK གསང་གྲངས། འཇུག་ཐེངས་ %d ལྷག་ཡོད། གལ་ཏེ་དེ་ཡང་བསྐྱར་ནོར་བ་ཡིན་ན། སིམ་དེ་གཏན་འཇགས་ངང་ནུས་མེད་ཆགས་པ་ཡིན།</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">སྒྲིག་ཆས་དེར་ཟྭ་བརྒྱབས་ནས་ཆུ་ཚོད་ %d འགོར། གསང་གྲངས་དེ་གཏན་འཁེལ་བྱེད་རོགས།</item>
+        <item quantity="one">སྒྲིག་ཆས་དེར་ཟྭ་བརྒྱབས་ནས་ཆུ་ཚོད་ %d འགོར། གསང་གྲངས་དེ་གཏན་འཁེལ་བྱེད་རོགས།</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">སྒྲིག་ཆས་དེར་ཟྭ་བརྒྱབས་ནས་ཆུ་ཚོད་ %d འགོར། ཟྭ་འབྱེད་དཔེ་རིས་དེ་གཏན་འཁེལ་བྱེད་རོགས།</item>
+        <item quantity="one">སྒྲིག་ཆས་དེར་ཟྭ་བརྒྱབས་ནས་ཆུ་ཚོད་ %d འགོར། ཟྭ་འབྱེད་དཔེ་རིས་དེ་གཏན་འཁེལ་བྱེད་རོགས།</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">སྒྲིག་ཆས་དེར་ཟྭ་བརྒྱབས་ནས་ཆུ་ཚོད་ %d འགོར། PIN གྲངས་དེ་གཏན་འཁེལ་བྱེད་རོགས།</item>
+        <item quantity="one">སྒྲིག་ཆས་དེར་ཟྭ་བརྒྱབས་ནས་ཆུ་ཚོད་ %d འགོར། PIN གྲངས་དེ་གཏན་འཁེལ་བྱེད་རོགས།</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s དང་ %3$d རྣམ་གྲངས་གཞན།</item>
+        <item quantity="one">%1$s, %2$s དང་ %3$d རྣམ་གྲངས་གཞན།</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">སྡེ་ཚན་འདི་ནང་ད་དུང་བརྡ་ཐོ་ %s དག་འདུག</item>
+        <item quantity="one">སྡེ་ཚན་འདི་ནང་ད་དུང་བརྡ་ཐོ་ %s འདུག</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">ཉེར་སྤྱོད་འདི་ཆེད་བརྡ་ཐོ་སྡེ་ཚན་ 1 དམིགས་བཀར་བྱས་པ། (ཁྱོན་བསྡོམས་ %d)</item>
+        <item quantity="one">ཉེར་སྤྱོད་འདི་ཆེད་བརྡ་ཐོ་སྡེ་ཚན་ 1 དམིགས་བཀར་བྱས་པ། (ཁྱོན་བསྡོམས་ %d)</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">སྔོན་ལྟའི་ནང་དུ་བརྙན་ཤེལ་%dཡོད་</item>
+        <item quantity="one">སྔོན་ལྟའི་ནང་དུ་བརྙན་ཤེལ་གཅིག་ཡོད་</item>
+    </plurals>
+</resources>

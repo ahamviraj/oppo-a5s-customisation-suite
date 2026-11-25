@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>সম্পৰ্কসমূহৰ পৰা বাছনি কৰক</item>
+        <item>এটা নম্বৰ মেনুৱেলভাৱে প্ৰৱেশ কৰাওক</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>ইংৰাজী</item>
+        <item>সৰলীকৃত চীন</item>
+        <item>পাৰম্পৰিক চীন</item>
+        <item>জাপানিজ</item>
+        <item>কোৰিয়ান</item>
+        <item>ৰাছিয়ান</item>
+        <item>ফ্ৰেন্স</item>
+        <item>জাৰ্মান</item>
+        <item>ডেনিচ</item>
+        <item>ডাচ্চ</item>
+        <item>ফিনিচ</item>
+        <item>হাঙ্গেৰিয়ান</item>
+        <item>ইটালিয়ান</item>
+        <item>নৰৱেজিয়ান</item>
+        <item>পৰ্টুগিজ</item>
+        <item>স্পেনিছ</item>
+        <item>ছুইডিচ</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>যিকোনো প্ৰকাৰে যোগ কৰক</item>
+        <item>মজুত সম্পৰ্ক পুনঃস্থাপন কৰক</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>অচিহ্নিত</item>
+        <item>বিজ্ঞাপন</item>
+        <item>ইন্সুৰেন্স বিক্ৰয়</item>
+        <item>সন্দেহজনক প্ৰতাৰণা</item>
+        <item>হাৰাশাস্তি কল</item>
+        <item>ৰিয়েল ইষ্টেট এজেণ্ট</item>
+        <item>কুৰিয়াৰ আৰু টেকএৱেসমূহ</item>
+        <item>কুৰিয়াৰ আৰু টেকএৱেসমূহ</item>
+        <item>টেক্সি ড্ৰাইভাৰ</item>
+        <item>হেডহাণ্টাৰ</item>
+        <item>বিত্তীয় সেৱা</item>
+        <item>ৰিনোভেশ্বন আৰু মেৰামতি</item>
+        <item>সঘনাই কল কৰা নম্বৰ</item>
+        <item>গ্ৰাহক সেৱা নম্বৰ</item>
+        <item>প্ৰতিবেদন দিয়া সন্দেহজনক নম্বৰ</item>
+    </string-array>
+</resources>

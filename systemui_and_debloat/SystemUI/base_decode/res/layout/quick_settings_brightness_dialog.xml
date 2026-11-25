@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_width="fill_parent" android:layout_height="26.0dip" android:paddingStart="31.0dip" android:paddingEnd="23.0dip" style="@style/BrightnessDialogContainer"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:systemui="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/brightness_icon" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/oppo_shortcuts_brightness_normal_icon" android:contentDescription="@null" android:layout_marginEnd="1.0dip" />
+    <com.android.systemui.settings.ToggleSliderView android:layout_gravity="center_vertical" android:id="@id/brightness_slider" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:contentDescription="@string/accessibility_brightness" android:importantForAccessibility="no" systemui:text="@string/status_bar_settings_auto_brightness_label" />
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/brightness_auto_icon" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/oppo_shortcuts_brightness_turnoff" android:contentDescription="@string/accessibility_qs_auto_brightness_switch" android:layout_marginStart="5.0dip" android:layout_marginEnd="8.0dip" />
+</LinearLayout>

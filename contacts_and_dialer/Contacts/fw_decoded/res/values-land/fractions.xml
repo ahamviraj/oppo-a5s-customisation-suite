@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <fraction name="color_password_keyboard_symbol_keyWidth">29.322899%p</fraction>
+    <fraction name="color_security_password_numeric_middle_keyWidth">20.937502%p</fraction>
+    <fraction name="color_security_password_numeric_special_horizontalGap">18.281305%p</fraction>
+    <fraction name="color_security_password_numeric_middle_horizontalGap">0.31249523%p</fraction>
+    <fraction name="color_security_password_numeric_delete_keyWidth">17.499996%p</fraction>
+    <fraction name="color_security_password_numeric_left_horizontalGap">0.46880245%p</fraction>
+    <fraction name="color_unlock_password_numeric_middle_keyWidth">20.937502%p</fraction>
+    <fraction name="color_unlock_password_numeric_special_horizontalGap">18.281305%p</fraction>
+    <fraction name="color_unlock_password_numeric_middle_horizontalGap">0.31249523%p</fraction>
+    <fraction name="color_unlock_password_numeric_delete_keyWidth">17.499996%p</fraction>
+    <fraction name="color_unlock_password_numeric_left_horizontalGap">0.46880245%p</fraction>
+    <fraction name="oppo_password_keyboard_qwerty_left_horizontalGap">0.6250024%p</fraction>
+    <fraction name="oppo_password_keyboard_qwerty_left_special_horizontalGap">0.6250024%p</fraction>
+    <fraction name="oppo_password_keyboard_qwerty_left_bottom_horizontalGap">0.6250024%p</fraction>
+    <fraction name="oppo_password_kbd_qwerty_top_keyWidth">9.687495%p</fraction>
+    <fraction name="oppo_password_keyboard_qwerty_middle_special_horizontalGap">0.20829439%p</fraction>
+    <fraction name="oppo_password_keyboard_qwerty_middle_horizontalGap">0.20829439%p</fraction>
+    <fraction name="oppo_qwerty_middle_row_left_horizontalGap">5.572903%p</fraction>
+    <fraction name="oppo_sym_keybord_shift_keyWidth">14.635396%p</fraction>
+    <fraction name="oppo_password_kbd_qwerty_space_keyWidth">39.687504%p</fraction>
+    <fraction name="oppo_password_keyboard_qwerty_symbol_special_width">13.645803%p</fraction>
+</resources>

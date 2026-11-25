@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d membros</item>
+        <item quantity="one">%1$d membro</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d membros</item>
+        <item quantity="one">%d membro</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d contactos</item>
+        <item quantity="one">1 contacto</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d correos de voz</item>
+        <item quantity="one">Correo de voz</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d contactos son de %2$s</item>
+        <item quantity="one">%2$s contén %1$d contacto</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">Erro ao importar. %1$d contactos importados</item>
+        <item quantity="one">Erro ao importar. %1$d contacto importado</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">%d CONTACTOS ATOPADOS</item>
+        <item quantity="one">1 CONTACTO ATOPADO</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">ATOPÁRONSE %1$d CONTACTOS DE EXCHANGE EN LIÑA (%2$s)</item>
+        <item quantity="one">ATOPOUSE 1 CONTACTO DE EXCHANGE EN LIÑA (%2$s)</item>
+    </plurals>
+</resources>

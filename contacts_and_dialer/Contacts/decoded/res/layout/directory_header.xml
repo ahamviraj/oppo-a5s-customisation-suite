@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:enabled="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@oppo:dimen/M10"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:gravity="bottom" android:id="@id/divider" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" style="@style/LeftPaddingDividerStyle" />
+    <TextView android:gravity="bottom" android:id="@id/count" android:layout_width="wrap_content" android:singleLine="true" android:layout_alignParentBottom="true" style="@oppo:style/OppoPreferenceCategoryStyle.Title" />
+    <TextView android:gravity="bottom" android:id="@id/display_name" android:singleLine="true" android:layout_alignBaseline="@id/count" android:layout_alignParentBottom="true" android:layout_toEndOf="@id/count" style="@oppo:style/OppoPreferenceCategoryStyle.Title" />
+</RelativeLayout>

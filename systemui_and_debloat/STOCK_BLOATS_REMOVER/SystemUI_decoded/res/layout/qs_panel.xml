@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<com.android.systemui.qs.QSContainerImpl android:id="@id/quick_settings_container" android:background="#ff080814" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/qs_footer_impl" />
+    <com.android.systemui.qs.QSPanel android:id="@id/quick_settings_panel" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="48.0dip" android:layout_marginBottom="@dimen/qs_panel_margin_bottom" android:layout_marginStart="@dimen/qs_panel_margin_start" android:layout_marginEnd="6.0dip" />
+    <include layout="@layout/quick_status_bar_expanded_header" />
+    <include layout="@layout/quick_settings_bottom" />
+    <include android:id="@id/qs_detail" layout="@layout/qs_detail" />
+    <include android:id="@id/qs_customize" android:visibility="gone" layout="@layout/qs_customize_panel" />
+</com.android.systemui.qs.QSContainerImpl>
+

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s، %2$s اور %3$d دیگر</item>
+        <item quantity="one">%1$s، %2$s اور %3$d دیگر</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">اندر %s مزید اطلاعات ہیں۔</item>
+        <item quantity="one">اندر %s مزید اطلاع ہے۔</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">اس ایپ کے %d اطلاعاتی زمروں میں سے 1</item>
+        <item quantity="one">اس ایپ کے %d اطلاعاتی زمرے میں سے 1</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">‏عمومی جائزہ میں ‎%d اسکرینز</item>
+        <item quantity="one">عمومی جائزہ میں 1 اسکرین</item>
+    </plurals>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>Neamh-mharcáilte</item>
+        <item>Fógra</item>
+        <item>Díolacháin Árachais</item>
+        <item>Caimiléireacht Féideartha</item>
+        <item>Glaonna Ciapacha</item>
+        <item>Gníomhairí Eastát Réadaigh</item>
+        <item>Cúiréir agus Beir Leat</item>
+        <item>Cúiréir agus Beir Leat</item>
+        <item>Tiománaí Tacsaí</item>
+        <item>Spriocearcaitheoir</item>
+        <item>Seirbhísí airgeadais</item>
+        <item>Athchóiriú agus Deisiú</item>
+        <item>Uimhir a nGlaoitear uirthi go minic</item>
+        <item>Uimhir gutháin Sheirbhís do Chustaiméirí</item>
+        <item>Uimhir amhrasach Tuairiscithe</item>
+    </string-array>
+</resources>

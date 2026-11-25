@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="battery_options">
+        <item>എല്ലായിപ്പോഴും ശതമാനത്തിൽ പ്രദർശിപ്പിക്കുക</item>
+        <item>ചാർജ്ജ് ചെയ്യുമ്പോൾ ബാറ്ററി പവറിന്റെ ശതമാനം പ്രദർശിപ്പിക്കുക (ഡിഫോൾട്ട്)</item>
+        <item>ഈ ഐക്കൺ പ്രദർശിപ്പിക്കരുത്</item>
+    </string-array>
+    <string-array name="clock_options">
+        <item>മണിക്കൂറുകൾ, മിനിറ്റുകൾ, സെക്കൻഡുകൾ പ്രദർശിപ്പിക്കുക</item>
+        <item>മണികൂറുകളും മിനിറ്റുകളും പ്രദർശിപ്പിക്കുക (ഡിഫോൾട്ട്)</item>
+        <item>ഈ ഐക്കൺ പ്രദർശിപ്പിക്കരുത്</item>
+    </string-array>
+    <string-array name="nav_bar_buttons">
+        <item>ക്ലിപ്പ്ബോർഡ്</item>
+        <item>കീ കോഡ്</item>
+        <item>കീബോർഡ് സ്വിച്ചർ</item>
+        <item>ഒന്നുമില്ല</item>
+    </string-array>
+    <string-array name="nav_bar_layouts">
+        <item>സാധാരണ</item>
+        <item>കോമ്പാക്റ്റ്</item>
+        <item>ഇടത് വശം പാലിക്കുക</item>
+        <item>വലത് വശം പാലിക്കുക</item>
+    </string-array>
+</resources>

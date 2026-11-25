@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d ସଦସ୍ୟଗଣ</item>
+        <item quantity="one">%1$d ସଦସ୍ୟଗଣ</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d ସଦସ୍ୟ</item>
+        <item quantity="one">%d ସଦସ୍ୟ</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%dଯୋଗାଯୋଗ ଗୁଡ଼ିକ</item>
+        <item quantity="one">1 ଯୋଗାଯୋଗ</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d ଭଏସ୍‌ମେଲ୍‌ ଗୁଡ଼ିକ</item>
+        <item quantity="one">ଭଏସ୍‌ମେଲ୍‌</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$dସମ୍ପର୍କଗୁଡ଼ିକ %2$sରୁ ଆସିଛି</item>
+        <item quantity="one">%2$s ରେ %1$d ସମ୍ପର୍କ ରହିଛି</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">ଇମ୍ପୋର୍ଟ ବିଫଳ ହେଲା, %1$d ସମ୍ପର୍କଗୁଡ଼ିକ ଇମ୍ପୋର୍ଟ ହେଲା</item>
+        <item quantity="one">ଇମ୍ପୋର୍ଟ ବିଫଳ ହେଲା, %1$d ସମ୍ପର୍କଗୁଡ଼ିକ ଇମ୍ପୋର୍ଟ ହେଲା</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">%d ସମ୍ପର୍କ ମିଳିଲା</item>
+        <item quantity="one">1 ସମ୍ପର୍କ ମିଳିଲା</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">%1$d ଅନ୍‌ଲାଇନ୍‍ ବିନିମୟ ସମ୍ପର୍କ ପ୍ରାପ୍ତ ହେଲା (%2$s)</item>
+        <item quantity="one">1 ଅନ୍‌ଲାଇନ୍‍ ବିନିମୟ ସମ୍ପର୍କ ପ୍ରାପ୍ତ ହେଲା (%2$s)</item>
+    </plurals>
+</resources>

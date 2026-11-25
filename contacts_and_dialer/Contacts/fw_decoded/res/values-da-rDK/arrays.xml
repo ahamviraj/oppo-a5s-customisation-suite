@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_select_ringtone_new">
+        <item>Livsstil</item>
+        <item>Legeplads</item>
+        <item>Passioneret dans</item>
+        <item>Legetøj</item>
+        <item>Ildflue</item>
+        <item>Stjerner</item>
+        <item>Stilhed</item>
+        <item>Minder</item>
+        <item>Erindringer</item>
+        <item>Nat</item>
+        <item>Søside</item>
+        <item>Blik</item>
+        <item>Rodet</item>
+        <item>Afslappet</item>
+        <item>Barndom</item>
+        <item>Om skole</item>
+        <item>Pendling</item>
+        <item>Forsamling</item>
+        <item>Sommer</item>
+        <item>Rejse</item>
+        <item>Vision</item>
+        <item>Drøm</item>
+        <item>Fryd</item>
+        <item>Stilhed fra dybet</item>
+        <item>Impression</item>
+        <item>Øjeblikkelig</item>
+        <item>Hjertelig</item>
+        <item>Bølge</item>
+        <item>Slagtøj</item>
+        <item>Musik</item>
+        <item>Harpe</item>
+        <item>Glæde</item>
+        <item>Modtag</item>
+        <item>Funklende</item>
+        <item>Plask</item>
+        <item>Lys</item>
+        <item>Genial</item>
+        <item>Granulater</item>
+        <item>Overtone</item>
+        <item>Sjov</item>
+        <item>Hæve</item>
+        <item>Mild</item>
+        <item>Håb</item>
+        <item>Sonisk</item>
+        <item>Morgen</item>
+        <item>Glad</item>
+        <item>Morgningønske</item>
+        <item>Ekstraordinært hjerte</item>
+    </string-array>
+    <string-array name="color_week_day_long">
+        <item>Søndag</item>
+        <item>Mandag</item>
+        <item>Tirsdag</item>
+        <item>Onsdag</item>
+        <item>Torsdag</item>
+        <item>Fredag</item>
+        <item>Lørdag</item>
+    </string-array>
+    <string-array name="color_week_day_short">
+        <item>Sø.</item>
+        <item>Ma.</item>
+        <item>Ti.</item>
+        <item>On.</item>
+        <item>Tors</item>
+        <item>Fr.</item>
+        <item>Lø.</item>
+    </string-array>
+    <string-array name="oppo_permissions_prompt">
+        <item>opkald, vil du tillade?</item>
+        <item>læse opkaldslogfiler, vil du tillade?</item>
+        <item>læse kontakter, vil du tillade?</item>
+        <item>læse SMS-logfiler, vil du tillade?</item>
+        <item>sende SMS, vil du tillade?</item>
+        <item>sende MMS, vil du tillade?</item>
+        <item>aktivere/deaktivere dataforbindelse, vil du tillade?</item>
+        <item>aktivere/deaktivere Wi-Fi, vil du tillade?</item>
+        <item>aktivere/deaktivere bluetooth, vil du tillade?</item>
+        <item>bruge GPS (app kan også hente dine placeringsoplysninger med andre midler), vil du tillade?</item>
+        <item>bruge kamera, vil du tillade?</item>
+        <item>registrere og optage opkald, vil du tillade?</item>
+        <item>aktivere/deaktivere NFC, vil du tillade?</item>
+        <item>skrive eller slette opkaldslogfiler, vil du tillade?</item>
+        <item>skrive og slette kontakter, vil du tillade?</item>
+        <item>skrive eller slette SMS-logfiler, vil du tillade?</item>
+        <item>skrive eller slette MMS-logfiler, vil du tillade?</item>
+        <item>læse MMS-logfiler, vil du tillade?</item>
+    </string-array>
+    <string-array name="oppo_data_not_enough_array">
+        <item>Ryd op på telefonen</item>
+        <item>Overfør til SD-kort</item>
+        <item>Annuller</item>
+    </string-array>
+    <string-array name="oppo_data_full_array">
+        <item>Telefon oprydning</item>
+        <item>Afinstaller apps</item>
+        <item>Annuller</item>
+    </string-array>
+    <string-array name="color_solor_mounth">
+        <item>Januar</item>
+        <item>Februar</item>
+        <item>Marts</item>
+        <item>April</item>
+        <item>Maj</item>
+        <item>Juni</item>
+        <item>Juli</item>
+        <item>August</item>
+        <item>September</item>
+        <item>Oktober</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+    <string-array name="color_resolver_target_pin">
+        <item>Fastgør øverst</item>
+        <item>Vis app-detaljer</item>
+    </string-array>
+    <string-array name="color_resolver_target_unpin">
+        <item>Frigør</item>
+        <item>Vis app-detaljer</item>
+    </string-array>
+</resources>

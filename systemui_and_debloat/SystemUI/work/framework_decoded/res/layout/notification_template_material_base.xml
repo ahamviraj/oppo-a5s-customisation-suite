@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/status_bar_latest_event_content" android:tag="base" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/notification_template_header" />
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/notification_content_margin_top" android:layout_marginBottom="@dimen/notification_content_margin_bottom">
+        <LinearLayout android:layout_gravity="top" android:orientation="vertical" android:id="@id/notification_main_column" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/notification_content_margin_start" android:layout_marginEnd="@dimen/notification_content_margin_end" android:layout_toStartOf="@id/notification_additional_divider">
+            <include layout="@layout/notification_template_part_line1" />
+            <include layout="@layout/notification_template_text" />
+        </LinearLayout>
+        <ImageView android:id="@id/notification_additional_divider" android:background="#ffd1d3d3" android:visibility="invisible" android:layout_width="0.33000004dip" android:layout_height="20.0dip" android:layout_centerVertical="true" android:layout_toStartOf="@id/notification_additional" />
+        <TextView android:textSize="14.0sp" android:textColor="#ff30c67e" android:gravity="center" android:id="@id/notification_additional" android:visibility="invisible" android:layout_width="93.0dip" android:layout_height="wrap_content" android:minHeight="32.0dip" android:text="Split-screen Reply" android:maxLines="2" android:layout_centerVertical="true" android:paddingStart="7.0dip" android:paddingEnd="7.0dip" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <FrameLayout android:layout_gravity="bottom" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip" android:layout_marginStart="@dimen/notification_content_margin_start" android:layout_marginEnd="@dimen/notification_content_margin_end">
+        <include layout="@layout/notification_template_progress" />
+    </FrameLayout>
+    <include layout="@layout/notification_template_right_icon" />
+</FrameLayout>

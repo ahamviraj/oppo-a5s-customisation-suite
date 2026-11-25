@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d membri</item>
+        <item quantity="one">%1$d membri</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d membri</item>
+        <item quantity="one">%d membru</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d (de) persoane din Agendă</item>
+        <item quantity="one">1 persoană din Agendă</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d (de) mesaje vocale</item>
+        <item quantity="one">Mesaj vocal</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d contacte sunt din %2$s</item>
+        <item quantity="one">%2$s conține %1$d contacte</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">Import eșuat. %1$d contacte importate</item>
+        <item quantity="one">Import eșuat. %1$d contacte importate</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">%d CONTACT(E) GĂSIT(E)</item>
+        <item quantity="one">1 CONTACT FOUND</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">S-AU GĂSIT %1$d CONTACTE EXCHANGE ONLINE (%2$s)</item>
+        <item quantity="one">S-A GĂSIT 1 CONTACT EXCHANGE ONLINE (%2$s)</item>
+    </plurals>
+</resources>

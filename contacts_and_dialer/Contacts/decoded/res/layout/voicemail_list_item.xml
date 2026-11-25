@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="horizontal" android:background="?android:selectableItemBackground" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingEnd="@oppo:dimen/M6"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <CheckBox android:id="@oppo:id/oppo_listview_scrollchoice_checkbox" android:focusable="false" android:visibility="gone" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="@oppo:dimen/M5" />
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/right_layout" android:paddingTop="@dimen/oppo_padding_top" android:paddingBottom="@dimen/oppo_padding_bottom" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="@oppo:dimen/M7">
+        <com.color.widget.ColorRoundImageView android:layout_gravity="center_vertical" android:id="@id/vvm_photo" android:background="@oppo:drawable/color_ic_contacts_picture" android:layout_width="@dimen/contact_browser_list_item_photo_size" android:layout_height="@dimen/contact_browser_list_item_photo_size" android:scaleType="centerCrop" android:layout_marginEnd="@oppo:dimen/M11" />
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:ellipsize="end" android:id="@id/vvm_number" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:textDirection="ltr" style="@style/color_contact_large_text" />
+            <TextView android:ellipsize="end" android:id="@id/vvm_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textDirection="ltr" style="@style/color_contact_small_text" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:gravity="center" android:id="@id/vvm_unread_counts" android:background="@drawable/number_view_background" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:textDirection="ltr" android:layout_alignParentEnd="true" style="@style/color_contact_small_text" />
+</RelativeLayout>

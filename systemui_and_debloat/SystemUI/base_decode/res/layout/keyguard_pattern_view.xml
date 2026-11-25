@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.keyguard.security.KeyguardPatternView android:id="@id/keyguard_pattern_view" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layoutDirection="ltr"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.color.widget.ColorLockPatternView android:id="@id/lockPatternView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/pattern_keyboard_margin_top" android:layout_centerHorizontal="true" android:contentDescription="@string/keyguard_accessibility_pattern_area" />
+    <Button android:textSize="@oppo:dimen/TF05" android:textColor="?oppo:C24" android:id="@id/reset_pwd_button" android:background="@android:color/transparent" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/reset_pwd_button_pattern_margin_top" android:text="@string/reset_password" android:singleLine="true" android:layout_below="@id/lockPatternView" android:layout_centerHorizontal="true" android:textAllCaps="false" style="@oppo:style/Theme.OPPO" />
+</com.android.keyguard.security.KeyguardPatternView>

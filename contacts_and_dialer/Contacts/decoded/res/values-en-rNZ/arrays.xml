@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>Select From Contacts</item>
+        <item>Enter a Number Manually</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>English</item>
+        <item>Simplified Chinese</item>
+        <item>Traditional Chinese</item>
+        <item>Japanese</item>
+        <item>Korean</item>
+        <item>Russian</item>
+        <item>French</item>
+        <item>German</item>
+        <item>Danish</item>
+        <item>Dutch</item>
+        <item>Finnish</item>
+        <item>Hungarian</item>
+        <item>Italian</item>
+        <item>Norwegian</item>
+        <item>Portuguese</item>
+        <item>Spanish</item>
+        <item>Swedish</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>Add anyway</item>
+        <item>Replace existing contact</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>Unmark</item>
+        <item>Advertisement</item>
+        <item>Insurance Sales</item>
+        <item>Suspected Fraud</item>
+        <item>Harassing Calls</item>
+        <item>Real Estate Agents</item>
+        <item>Courier and Takeaways</item>
+        <item>Courier and Takeaways</item>
+        <item>Taxi Driver</item>
+        <item>Head-hunter</item>
+        <item>Financial Services</item>
+        <item>Renovation and Repairs</item>
+        <item>Frequently Called Number</item>
+        <item>Customer Service Number</item>
+        <item>Reported suspicious number</item>
+    </string-array>
+</resources>

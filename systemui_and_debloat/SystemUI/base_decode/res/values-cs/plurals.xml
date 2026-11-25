@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">Zadejte kód k PIN SIM kartě. Zbývá pokusů: %d.</item>
+        <item quantity="one">Zadejte kód PIN k SIM kartě. Zbývá %d pokus. Pokud opět zadáte nesprávný kód, zařízení půjde odemknout pouze ve spolupráci s operátorem.</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">SIM karty jsou nyní vypnuty. Pokračovat můžete až po zadání kódů PUK. Zbývá pokusů: %d. Pokud opět zadáte nesprávný kód, SIM karta bude trvale vypnuta. Další informace vám poskytnou příslušní operátoři.</item>
+        <item quantity="one">SIM je nyní vypnuta. Pokračovat můžete až po zadání kódu PUK. Zbývá %d pokus. Pokud opět zadáte nesprávný kód, SIM karta bude trvale vypnuta. Další informace vám poskytne příslušný operátor.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">Nesprávný kód PIN SIM karty. Zbývá pokusů: %d.</item>
+        <item quantity="one">Nesprávný kód PIN SIM karty. Zbývá %d pokus. Pokud opět zadáte nesprávný kód, zařízení půjde odemknout pouze ve spolupráci s operátorem.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">Nesprávný kód PUK SIM karty. Zbývá pokusů: %d. Pokud opět zadáte nesprávný kód, SIM karty budou trvale vypnuty.</item>
+        <item quantity="one">Nesprávný kód PUK SIM karty. Zbývá %d pokus. Pokud opět zadáte nesprávný kód, SIM karta bude trvale vypnuta.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">Toto zařízení bylo na %d hod uzamčeno. Ověřte prosím kód.</item>
+        <item quantity="one">Toto zařízení bylo na %d hod uzamčeno. Ověřte prosím kód.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">Toto zařízení bylo na %d hod uzamčeno. Ověřte prosím vzor pro odemčení.</item>
+        <item quantity="one">Toto zařízení bylo na %d hod uzamčeno. Ověřte prosím vzor pro odemčení.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">Toto zařízení bylo na %d hod uzamčeno. Ověřte prosím PIN.</item>
+        <item quantity="one">Toto zařízení bylo na %d hod uzamčeno. Ověřte prosím PIN.</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s a %3$d jiných položek</item>
+        <item quantity="one">%1$s, %2$s a %3$d jiná položka</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">Stále %s oznámení v této skupině.</item>
+        <item quantity="one">V této skupině je stále %s oznámení.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">Pro tuto aplikaci byla specifikována 1 kategorie oznámení (celkem %d)</item>
+        <item quantity="one">Pro tuto aplikaci byla specifikována 1 kategorie oznámení (celkem %d)</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">Obrazovek v Přehledu: %d</item>
+        <item quantity="one">Jedna obrazovka v Přehledu</item>
+    </plurals>
+</resources>

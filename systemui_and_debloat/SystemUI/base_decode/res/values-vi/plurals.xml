@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">Nhập mã PIN của SIM. Còn lại %d lần thử.</item>
+        <item quantity="one">Nhập mã PIN của SIM. Còn lại %d lần thử. Bạn cần liên hệ với nhà mạng để giúp mở khóa thiết bị nếu không chính xác một lần nữa.</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">Các SIM hiện giờ đã bị vô hiệu hóa. Vui lòng nhập mã PUK để tiếp tục. Còn lại %d lần thử. SIM sẽ bị vô hiệu hóa vĩnh viễn nếu bạn thất bại một lần nữa. Vui lòng liên hệ với các nhà mạng để biết thêm thông tin.</item>
+        <item quantity="one">SIM hiện giờ đã bị vô hiệu hóa. Vui lòng nhập mã PUK để tiếp tục. Còn lại %d lần thử. SIM sẽ bị vô hiệu hóa vĩnh viễn nếu bạn thất bại một lần nữa. Vui lòng liên hệ với nhà mạng để biết thêm thông tin.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">PIN của SIM không chính xác. Còn lại %d lần thử.</item>
+        <item quantity="one">PIN của SIM không chính xác. Còn lại %d lần thử. Bạn cần liên hệ với nhà mạng để giúp mở khóa thiết bị nếu không chính xác một lần nữa.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">Mã PUK của SIM không chính xác. Còn lại %d lần thử. Các SIM sẽ bị vô hiệu hóa vĩnh viễn nếu không chính xác một lần nữa.</item>
+        <item quantity="one">Mã PUK của SIM không chính xác. Còn lại %d lần thử. SIM sẽ bị vô hiệu hóa vĩnh viễn nếu không chính xác một lần nữa.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">Thiết bị đã bị khóa trong %d giờ. Vui lòng xác nhận mật khẩu.</item>
+        <item quantity="one">Thiết bị đã bị khóa trong %d giờ. Vui lòng xác nhận mật khẩu.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">Thiết bị đã bị khóa trong %d giờ. Vui lòng xác nhận mẫu hình mở khóa.</item>
+        <item quantity="one">Thiết bị đã bị khóa trong %d giờ. Vui lòng xác nhận mẫu hình mở khóa.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">Thiết bị đã bị khóa trong %d giờ. Vui lòng xác nhận mã PIN.</item>
+        <item quantity="one">Thiết bị đã bị khóa trong %d giờ. Vui lòng xác nhận mã PIN.</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s và %3$d mục khác</item>
+        <item quantity="one">%1$s, %2$s và %3$d mục khác</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">Vẫn còn %s thông báo trong nhóm này.</item>
+        <item quantity="one">Vẫn còn %s thông báo trong nhóm này.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">1 nhóm thông báo được chỉ định cho ứng dụng này (trên tổng số %d)</item>
+        <item quantity="one">1 nhóm thông báo được chỉ định cho ứng dụng này (trên tổng số %d)</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">%d màn hình ở Tổng quan</item>
+        <item quantity="one">Một màn hình ở Tổng quan</item>
+    </plurals>
+</resources>

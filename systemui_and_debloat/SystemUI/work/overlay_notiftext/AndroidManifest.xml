@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.viraj.notiftext"
+    platformBuildVersionCode="27"
+    platformBuildVersionName="8.1.0">
+    <uses-sdk android:minSdkVersion="1" android:targetSdkVersion="27" />
+    <overlay android:targetPackage="android" android:priority="100" />
+    <application android:hasCode="false" android:label="Pixel Notif Text" />
+</manifest>

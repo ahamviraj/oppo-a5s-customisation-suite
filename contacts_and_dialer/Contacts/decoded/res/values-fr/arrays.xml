@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>Sélectionner à partir des contacts</item>
+        <item>Saisir manuellement un numéro</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>Anglais</item>
+        <item>Chinois simplifié</item>
+        <item>Chinois traditionnel</item>
+        <item>Japonais</item>
+        <item>Coréen</item>
+        <item>Russe</item>
+        <item>Français</item>
+        <item>Allemand</item>
+        <item>Danois</item>
+        <item>Néerlandais</item>
+        <item>Finnois</item>
+        <item>Hongrois</item>
+        <item>Italien</item>
+        <item>Norvégien</item>
+        <item>Portugais</item>
+        <item>Espagnol</item>
+        <item>Suédois</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>Ajouter dans tous les cas</item>
+        <item>Remplacer le contact existant</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>Annuler marquage</item>
+        <item>Publicité</item>
+        <item>Ventes assurances</item>
+        <item>Fraude suspectée</item>
+        <item>Harcèlement</item>
+        <item>Agents immobiliers</item>
+        <item>Coursiers et livreurs de plats à emporter</item>
+        <item>Coursiers et livreurs de plats à emporter</item>
+        <item>Chauffeur de taxi</item>
+        <item>Chasseur de têtes</item>
+        <item>Services financiers</item>
+        <item>Rénovation et réparation</item>
+        <item>Numéro fréquemment appelé</item>
+        <item>Numéro du service client</item>
+        <item>Numéro signalé comme suspect</item>
+    </string-array>
+</resources>

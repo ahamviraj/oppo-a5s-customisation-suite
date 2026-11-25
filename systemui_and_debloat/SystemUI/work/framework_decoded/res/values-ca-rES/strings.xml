@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_good_ssid">seleccioneu una altra xarxa Wi-Fi o mòbil.</string>
+    <string name="available_ssid">Qualitat de xarxa baixa</string>
+    <string name="date_and_time" formatted="false">%b %-e, %Y, %-l:%M:%S %p</string>
+    <string name="date_time">%1$s, %2$s</string>
+    <string name="face_name_template">Cara %d</string>
+    <string name="gr_abandon">Abandona</string>
+    <string name="gr_cancel">Cancel·la</string>
+    <string name="gr_do_down">Instal·la...</string>
+    <string name="gr_do_down_down">Baixa...</string>
+    <string name="gr_down_tip_content">"S'està instal·lant el Marc de serveis de Google, espereu un moment..."</string>
+    <string name="gr_down_tip_content_down">"S'està baixant el Marc de serveis de Google, s'instal·larà a més tard, espereu un moment..."</string>
+    <string name="gr_exception">"Error d'instal·lació del Marc de serveis de Google, torneu-ho a provar més tard."</string>
+    <string name="gr_exception_down">"Error de baixada i d'instal·lació del Marc de serveis de Google, torneu-ho a provar més tard."</string>
+    <string name="gr_network">"Anomalies de xarxa, comproveu l'estat de la xarxa i torneu-ho a provar."</string>
+    <string name="gr_never_remind">"No m'ho recordis mai"</string>
+    <string name="gr_no_oppo_roam_tip">"No es pot accedir als serveis de Google a causa d'una restricció de xarxa de l'operador. Utilitzeu una targeta SIM local o canvieu a una xarxa Wi-Fi i torneu-ho a provar."</string>
+    <string name="gr_not_access_tip">No es pot accedir als serveis de Google amb la xarxa actual.</string>
+    <string name="gr_ok">"D'acord"</string>
+    <string name="gr_oppo_roam">ORoaming</string>
+    <string name="gr_oppo_roam_tip">"No es pot accedir als serveis de Google a causa d'una restricció de xarxa de l'operador. Utilitzeu una targeta SIM local, canvieu a una xarxa Wi-Fi o compreu un pla de dades local a través d'\"Itinerància d'OPPO\" (OPPO Roaming) i torneu-ho a provar."</string>
+    <string name="gr_reinstall_progress_tip_content">%s necessiten reinicialitzar-se per utilitzar el Marc de serveis de Google, espereu un moment...</string>
+    <string name="gr_space">"L'espai és insuficient, allibereu-ne i torneu-ho a provar."</string>
+    <string name="gr_succ">Inicialització completa, feu clic per iniciar %s.</string>
+    <string name="gr_succ_down">"S'ha instal·lat el Marc de serveis de Google correctament, feu clic per iniciar %s."</string>
+    <string name="gr_tip_content">%s necessiten el Marc de serveis de Google, voleu instal·lar el Marc de serveis de Google immediatament?</string>
+    <string name="gr_tip_content_down">%s necessiten el Marc de serveis de Google, la baixada consumirà dades, voleu baixar i instal·lar el Marc de serveis de Google immediatament?</string>
+    <string name="gr_tip_installing_gr">"S'està instal·lant el Marc de serveis de Google i l'aplicació no està disponible temporalment. Torneu-ho a provar més tard"</string>
+    <string name="gr_tip_title">Avís</string>
+    <string name="know_unavailable_ssid">"Recorda-m'ho en cada canvi"</string>
+    <string name="month_day_year" formatted="false">%B %-e, %Y</string>
+    <string name="not_allow_running_process">"D'acord amb la política de seguretat, està prohibit iniciar l'aplicació."</string>
+    <string name="notification_hidden_text">Entreu per visualitzar el contingut del missatge</string>
+    <string name="oppo_lockscreen_carrier_default">No service</string>
+    <string name="oppo_sla_cancel">Cancel·la</string>
+    <string name="oppo_sla_go_and_set">Vés a Configuració</string>
+    <string name="oppo_sla_reminder">"S'ha detectat que la Wi-Fi actual està en males condicions. Activeu \"Acceleració de xarxes amb canal doble\" per utilitzar la Wi-Fi i les dades mòbils simultàniament i obtenir una experiència d'Internet més fluida."</string>
+    <string name="time_of_day" formatted="false">%-l:%M:%S %p</string>
+    <string name="type_wifi_connect_failed">Error de connexió de Wi-Fi</string>
+    <string name="unavailable_ssid">No hi ha connexió de dades</string>
+    <string name="wifi_assistant_allow">Permet</string>
+    <string name="wifi_assistant_deny">Rebutja</string>
+    <string name="wifi_enhance_know">Entès</string>
+    <string name="wifi_enhance_unvalid">"No s'ha pogut connectar a la xarxa"</string>
+    <string name="wlan_assistant_select">", voleu permetre que l'Assistent de Wi-Fi canviï la xarxa per una altra de millor?"</string>
+    <string name="wlan_switch_data">", l'Assistent de Wi-Fi ha canviat la xarxa a mòbil."</string>
+    <string name="wlan_switch_data_checkbox">"No m'ho tornis a preguntar"</string>
+    <string name="wlan_switch_data_message">Podeu desactivar aquesta funció a \"Configuració - Wi-Fi - Assistent de Wi-Fi\".</string>
+    <string name="zzz_engineeringmode_warning_message">Hi ha risc de mal funcionament o de bloqueig del sistema, toqueu per tancar</string>
+    <string name="zzz_engineeringmode_warning_title">"S'ha habilitat el \"Mode d'enginyeria\""</string>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/oppo_preference" android:clickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@oppo:dimen/TD05" android:textColor="?oppo:C18" android:paddingTop="34.0dip" android:paddingBottom="33.0dip" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/oppo_sa_ne_setting_description" android:drawableBottom="@drawable/oppo_sa_ne_setting_discreption" android:drawablePadding="30.0dip" android:paddingStart="16.0dip" android:paddingEnd="16.0dip" />
+</LinearLayout>

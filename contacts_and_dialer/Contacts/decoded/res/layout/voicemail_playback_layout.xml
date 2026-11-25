@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingTop="17.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="@oppo:dimen/M5" android:layout_marginEnd="@oppo:dimen/M6"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/is_read" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_voicemail_unread" />
+        <ImageView android:id="@id/slot_id" android:padding="@oppo:dimen/M2" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="@oppo:dimen/TD09" android:textColor="?oppo:C20" android:id="@id/date" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <ImageView android:id="@id/delete_voicemail" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/dr_voicemail_delete" android:layout_marginEnd="@oppo:dimen/M6" />
+        <ImageView android:id="@id/playback_speakerphone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/dr_voicemail_volume_on" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/voicemail_seek_background" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginTop="17.0dip" android:layout_marginBottom="9.0dip" android:paddingStart="@oppo:dimen/M5" android:paddingEnd="@oppo:dimen/M5">
+        <ImageView android:id="@id/playback_start_stop" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/dr_voicemail_resume" android:layout_marginEnd="@oppo:dimen/M5" />
+        <SeekBar android:id="@id/playback_seek" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxHeight="3.0dip" android:max="0" android:progress="0" android:progressDrawable="@drawable/playback_seekbar_progress" android:thumb="@drawable/ic_voicemail_seekbar_thumb" android:layout_weight="1.0" />
+        <TextView android:textSize="@oppo:dimen/TD05" android:textColor="?oppo:C17" android:id="@id/total_duration_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@oppo:dimen/M5" />
+    </LinearLayout>
+</LinearLayout>

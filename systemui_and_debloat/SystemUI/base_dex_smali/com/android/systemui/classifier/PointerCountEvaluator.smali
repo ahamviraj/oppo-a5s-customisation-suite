@@ -1,0 +1,28 @@
+.class public Lcom/android/systemui/classifier/PointerCountEvaluator;
+.super Ljava/lang/Object;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    #disallowed odex opcode
+    #return-void-no-barrier
+    nop
+.end method
+
+.method public static evaluate(I)F
+    .registers 3
+
+    add-int/lit8 v0, p0, -0x1
+
+    add-int/lit8 v1, p0, -0x1
+
+    mul-int/2addr v0, v1
+
+    int-to-float v0, v0
+
+    return v0
+.end method

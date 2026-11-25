@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/envelope_settings_assit_name"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:key="detect_category">
+        <com.coloros.EnvelopeAssistant.view.EnvelopeDetectPreference android:persistent="false" android:enabled="false" android:key="envelope_detect_preference" />
+    </PreferenceCategory>
+    <PreferenceCategory android:key="envelop_assist_category">
+        <SwitchPreference android:persistent="false" android:title="@string/envelope_settings_assit_name" android:key="envelope_assistant" />
+        <SwitchPreference android:persistent="false" android:title="@string/envelope_settings_sound_text" android:key="envelope_notice_sound" android:dependency="envelope_assistant" />
+        <SwitchPreference android:persistent="false" android:title="@string/envelope_settings_auto_open_text" android:key="envelope_auto_open" android:dependency="envelope_assistant" />
+    </PreferenceCategory>
+</PreferenceScreen>

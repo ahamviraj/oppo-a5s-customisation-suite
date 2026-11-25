@@ -1,0 +1,28 @@
+.class Landroid/support/v4/view/a/k$b;
+.super Landroid/support/v4/view/a/k$a;
+.source "AccessibilityRecordCompat.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Landroid/support/v4/view/a/k;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x8
+    name = "b"
+.end annotation
+
+
+# direct methods
+.method constructor <init>()V
+    .registers 1
+
+    .prologue
+    .line 476
+    invoke-direct {p0}, Landroid/support/v4/view/a/k$a;-><init>()V
+
+    #disallowed odex opcode
+    #return-void-no-barrier
+    nop
+.end method

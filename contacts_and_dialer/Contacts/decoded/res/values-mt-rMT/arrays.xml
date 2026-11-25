@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>Agħżel mill-Kuntatti</item>
+        <item>Daħħal Numru Manwalment</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>Ingliż</item>
+        <item>Ċiniż Simplifikat</item>
+        <item>Ċiniż Tradizzjonali</item>
+        <item>Ġappuniż</item>
+        <item>Korean</item>
+        <item>Russu</item>
+        <item>Franċiż</item>
+        <item>Ġermaniż</item>
+        <item>Daniż</item>
+        <item>Olandiż</item>
+        <item>Finlandiż</item>
+        <item>Ungeriż</item>
+        <item>Taljan</item>
+        <item>Norveġiż</item>
+        <item>Portugiż</item>
+        <item>Spanjol</item>
+        <item>Żvediż</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>Żid xorta</item>
+        <item>Issostitwixxi kuntatt eżistenti</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>Neħħi l-Marka</item>
+        <item>Reklam</item>
+        <item>"Bejgħ ta' Assigurazzjoni"</item>
+        <item>"Suspett ta' Frodi"</item>
+        <item>"Telefonati ta' Fastidju"</item>
+        <item>Aġenti tal-Proprjetà Immobbli</item>
+        <item>Kurrier u Takeaways</item>
+        <item>Kurrier u Takeaways</item>
+        <item>Xufier tat-Taxi</item>
+        <item>Headhunter</item>
+        <item>Servizzi Finanzjarji</item>
+        <item>Rinnovazzjoni u Tiswija</item>
+        <item>"Numru li Jiċċempel ta' Spiss"</item>
+        <item>Numru tas-Servizz tal-Konsumatur</item>
+        <item>Numru Suspettuż Rappurtat</item>
+    </string-array>
+</resources>

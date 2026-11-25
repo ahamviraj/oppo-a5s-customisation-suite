@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oppo.contacts.widget.OppoCheckedRelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <CheckBox android:layout_gravity="start|center" android:id="@oppo:id/oppo_listview_scrollchoice_checkbox" android:focusable="false" android:visibility="visible" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:paddingStart="0.0dip" android:paddingEnd="0.0dip" android:layout_marginStart="@oppo:dimen/M5" android:layout_marginEnd="@oppo:dimen/M5" android:layout_alignParentStart="true" />
+    <LinearLayout android:orientation="vertical" android:id="@id/primary_content_view" android:paddingTop="@dimen/oppo_padding_top" android:paddingBottom="@dimen/oppo_padding_bottom" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_toEndOf="@oppo:id/oppo_listview_scrollchoice_checkbox">
+        <TextView android:textAppearance="?android:textAppearanceLarge" android:ellipsize="end" android:layout_gravity="start|center" android:id="@id/item_textview" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:textAlignment="viewStart" android:layout_marginEnd="@oppo:dimen/M7" />
+    </LinearLayout>
+    <View android:id="@id/mark_item_divider" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_alignStart="@id/primary_content_view" style="@style/NoPaddingDividerStyle" />
+</com.oppo.contacts.widget.OppoCheckedRelativeLayout>

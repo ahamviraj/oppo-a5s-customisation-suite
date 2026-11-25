@@ -1,0 +1,22 @@
+version: 2.11.1
+apkFileName: oppo-framework-res.apk
+isFrameworkApk: true
+usesFramework:
+  ids:
+  - 1
+  tag: null
+sdkInfo:
+  minSdkVersion: 27
+  targetSdkVersion: 27
+packageInfo:
+  forcedPackageId: 12
+  renameManifestPackage: null
+versionInfo:
+  versionCode: 30
+  versionName: 3.0
+sharedLibrary: false
+sparseResources: false
+compactEntries: false
+doNotCompress:
+- arsc
+- png

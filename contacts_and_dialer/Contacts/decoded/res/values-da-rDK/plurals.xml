@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d medlemmer</item>
+        <item quantity="one">%1$d medlem</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d medlemmer</item>
+        <item quantity="one">%d medlem</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d kontakter</item>
+        <item quantity="one">1 kontakt</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d talebeskeder</item>
+        <item quantity="one">Telefonsvarer</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d kontakter er fra %2$s</item>
+        <item quantity="one">%2$s har %1$d kontakt</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">Import mislykkedes. %1$d kontakter importeret</item>
+        <item quantity="one">Import mislykkedes. %1$d kontakt importeret</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">%d KONTAKTER FUNDET</item>
+        <item quantity="one">1 KONTAKTFUNDET</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">FUNDET %1$d ONLINE EXCHANGEKONTAKTER (%2$s)</item>
+        <item quantity="one">FUNDET 1 ONLINE EXCHANGEKONTAKT (%2$s)</item>
+    </plurals>
+</resources>

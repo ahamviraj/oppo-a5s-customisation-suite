@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>ଅଣଚିହ୍ନିତ</item>
+        <item>ବିଜ୍ଞାପନ</item>
+        <item>ବୀମା ବିକ୍ରୟ</item>
+        <item>ସନ୍ଦେହଜନକ ପ୍ରତାରଣା</item>
+        <item>ହ‌ଇରାଣକାରୀ କଲ୍‌ଗୁଡ଼ିକ</item>
+        <item>ରିୟଲ୍‌ ଇଷ୍ଟେଟ୍‌ ଏଜେଣ୍ଟ୍</item>
+        <item>କୋରିଅର୍ ଏବଂ ଟେକ୍ଅୱେ</item>
+        <item>କୋରିଅର୍ ଏବଂ ଟେକ୍ଅୱେ</item>
+        <item>ଟ୍ୟାକ୍ସି ଚାଳକ</item>
+        <item>ହେଡ୍‌ହଣ୍ଟର୍‌</item>
+        <item>ଆର୍ଥିକ ସେବାସମୂହ</item>
+        <item>ନବୀକରଣ ଏବଂ ମରାମତି</item>
+        <item>ବାରମ୍ବାର କଲ୍‍ କରାଯାଉଥିବା ନମ୍ବର୍</item>
+        <item>ଗ୍ରାହକ ସେବା ନମ୍ବର୍</item>
+        <item>ରିପୋର୍ଟ୍ ହୋଇଥିବା ସନ୍ଦେହଜନକ ନମ୍ବର୍</item>
+    </string-array>
+</resources>

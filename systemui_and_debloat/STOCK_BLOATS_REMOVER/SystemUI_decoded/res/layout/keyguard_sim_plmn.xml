@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/keyguard_sim_plmn" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:keyguard="http://schemas.android.com/apk/res/com.android.systemui">
+    <com.android.keyguard.wallpaper.graphics.AdaptableTextView android:textSize="@oppo:dimen/TF08" android:textColor="@color/oppo_color_c12" android:id="@id/sim1_plmn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sim_plmn_text_margin_top" keyguard:textColorChangeEnabled="true" style="@style/telephony_plmn" />
+    <com.android.keyguard.wallpaper.graphics.AdaptableTextView android:textSize="@oppo:dimen/TF08" android:textColor="@color/oppo_color_c12" android:id="@id/halving_line" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/halving_line" android:layout_toEndOf="@id/sim1_plmn" keyguard:textColorChangeEnabled="true" style="@style/telephony_plmn" />
+    <com.android.keyguard.wallpaper.graphics.AdaptableTextView android:textSize="@oppo:dimen/TF08" android:textColor="@color/oppo_color_c12" android:id="@id/sim2_plmn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sim_plmn_text_margin_top" android:layout_toEndOf="@id/halving_line" keyguard:textColorChangeEnabled="true" style="@style/telephony_plmn" />
+</RelativeLayout>

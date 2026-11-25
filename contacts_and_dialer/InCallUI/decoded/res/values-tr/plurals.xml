@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="duration_hours">
+        <item quantity="other">%d sa.</item>
+        <item quantity="one">1 sa</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d dk.</item>
+        <item quantity="one">1 dk.</item>
+    </plurals>
+    <plurals name="duration_seconds">
+        <item quantity="other">%dSaniye</item>
+        <item quantity="one">1 saniye</item>
+    </plurals>
+</resources>

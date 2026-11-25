@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:paddingLeft="@dimen/M10" android:paddingTop="@dimen/color_option_dialog_listview_padding_top" android:paddingRight="@dimen/M10" android:paddingBottom="@dimen/color_option_dialog_listview_padding_bottom" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/color_option_dialog_listview_min_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/color_delete_alert_dialog_button_text_size" android:textColor="@color/oppo_dialog_button_text_color" android:gravity="center" android:id="@android:id/text1" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <TextView android:textSize="@dimen/color_font_size_15" android:textColor="?C17" android:gravity="center" android:id="@id/summary_text2" android:paddingTop="@dimen/color_option_dialog_listview_text2_padding_top" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

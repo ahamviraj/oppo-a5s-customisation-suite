@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingTop="@dimen/color_alert_dialog_content_panel_padding_top" android:paddingBottom="@dimen/color_alert_dialog_content_panel_padding_bottom" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:layout_width="wrap_content" android:layout_height="0.0dip" android:layout_weight="1.0" android:fadeScrollbars="false">
+        <TextView android:id="@id/oppo_security_content" android:paddingLeft="@dimen/M10" android:paddingRight="@dimen/M10" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/OppoAlertDialogTextAppearance.Large" />
+    </ScrollView>
+    <TextView android:textSize="@dimen/TD05" android:textColor="?C17" android:id="@id/oppo_security_statement" android:paddingLeft="@dimen/M10" android:paddingRight="@dimen/M10" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/M5" />
+    <CheckBox android:id="@id/oppo_security_remember" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/color_alert_dialog_checkbox_margin_top" android:text="@string/oppo_permission_choice_label" android:layout_marginStart="@dimen/M9" android:layout_marginEnd="@dimen/M10" style="@style/OppoAlertDialogTextAppearance.Small" />
+</LinearLayout>

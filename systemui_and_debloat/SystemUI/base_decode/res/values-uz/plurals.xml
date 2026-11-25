@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s va yana %3$d ta</item>
+        <item quantity="one">%1$s, %2$s va yana %3$d ta</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">Guruhda yana %s ta bildirishnoma.</item>
+        <item quantity="one">Guruhda yana %s ta bildirishnoma.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">Bu ilovadagi %d ta bildirishnomalar turkumidan 1 tasi</item>
+        <item quantity="one">Bu ilovadagi %d ta bildirishnomalar turkumidan 1 tasi</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">Umumiy ma’lumot bo‘limida %d ta ekran bor</item>
+        <item quantity="one">Umumiy ma’lumot bo‘limida 1 ta ekran bor</item>
+    </plurals>
+</resources>

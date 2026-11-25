@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d ahli</item>
+        <item quantity="one">%1$d ahli</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d ahli</item>
+        <item quantity="one">%d ahli</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d kenalan</item>
+        <item quantity="one">1 kenalan</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d Mel suara</item>
+        <item quantity="one">Mel suara</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d kenalan adalah daripada %2$s</item>
+        <item quantity="one">%2$s mengandungi %1$d kenalan</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">Import gagal. %1$d kenalan yang diimport</item>
+        <item quantity="one">Import gagal. %1$d kenalan yang diimport</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">%d KENALAN DITEMUI</item>
+        <item quantity="one">1 KENALAN DITEMUI</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">%1$d KENALAN EXCHANGE DALAM TALIAN (%2$s) DITEMUI</item>
+        <item quantity="one">1 KENALAN EXCHANGE DALAM TALIAN (%2$s) DITEMUI</item>
+    </plurals>
+</resources>

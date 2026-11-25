@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d ਸਦੱਸ</item>
+        <item quantity="one">%1$d ਸਦੱਸ</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d ਮੈਂਬਰ</item>
+        <item quantity="one">%d ਮੈਂਬਰ</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%dਸੰਪਰਕ</item>
+        <item quantity="one">1 ਸੰਪਰਕ</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$dਵੌਇਸਮੇਲਾਂ</item>
+        <item quantity="one">ਵੌਇਸਮੇਲ</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d ਸੰਪਰਕ %2$s ਵਿੱਚੋਂ ਹਨ</item>
+        <item quantity="one">%2$s ਵਿੱਚ %1$d ਸੰਪਰਕ ਮੌਜੂਦ ਹੈ</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">ਅਯਾਤ ਅਸਫਲ। %1$d ਸੰਪਰਕ ਆਯਾਤ ਕੀਤੇ ਗਏ</item>
+        <item quantity="one">ਅਯਾਤ ਅਸਫਲ। %1$d ਸੰਪਰਕ ਆਯਾਤ ਕੀਤੇ ਗਏ</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">%d ਸੰਪਰਕ ਮਿਲੇ</item>
+        <item quantity="one">1 ਸੰਪਰਕ ਮਿਲਿਆ</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">%1$d ਆਨਲਾਈਨ ਐਕਸਚੇਜ਼ ਸੰਪਰਕ ਲੱਭੇ (%2$s)</item>
+        <item quantity="one">1 ਆਨਲਾਈਨ ਐਕਸਚੇਜ਼ ਸੰਪਰਕ ਲੱਭਿਆ (%2$s)</item>
+    </plurals>
+</resources>

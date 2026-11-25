@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="emergency_cancel">Retour</string>
+    <string name="emergency_enable_radio_dialog_title">"Appels d'urgence uniquement"</string>
+    <string name="from_android_title">Import. depuis Android</string>
+    <string name="import_contacts_in_sdcard">Import de vCard du stockage</string>
+    <string name="import_from_clone_phone">"Utilisation du « Clonage de téléphone » pour l'import de contacts"</string>
+    <string name="import_from_other_handset">"Import contacts d'un autre téléphone"</string>
+    <string name="oppo_add_contacts_to_vip_tips_for_drive_mode">Les appels des contacts VIP ne sont pas concernés par les fonctions Mode silencieux, Ne pas déranger, Ne pas déranger pendant le jeu, Ne pas déranger au volant ni Anti-harcèlement. Le téléphone sonnera et vibrera normalement.</string>
+    <string name="oppo_anniversary">Anniversaire</string>
+    <string name="oppo_block">Bloqués</string>
+    <string name="oppo_cmcc_network_sms_group_chat">China Mobile RCS Group Chat</string>
+    <string name="oppo_combine_same_number">No. déjà parmi les contacts</string>
+    <string name="oppo_configure_delete_single_member">Supprimer le membre</string>
+    <string name="oppo_export_from_sdcard">Exporter vers le périph. de stockage</string>
+    <string name="oppo_import_from_sdcard">Import. du périph. stockage</string>
+    <string name="oppo_intercept_contact_tips">"Vous ne recevrez plus d'appels ni de messages de ce contact une fois celui-ci ajouté à la liste noire. L'historique des appels et les messages précédemment échangés seront déplacés vers les « appels bloqués » et les « messages bloqués »."</string>
+    <string name="oppo_option_cancellall">Annuler</string>
+    <string name="oppo_send_email">E-mail</string>
+    <string name="oppo_share_visibile_contacts">Envoyer des contacts</string>
+    <string name="oppo_title_import_phonebook_title">IMPORTER DES CONTACTS</string>
+    <string name="oppo_vip_contacts_tips_for_drive_mode">Les appels des contacts VIP ne seront pas affectés par les modes Silencieux, Ne pas déranger, Ne pas déranger jeux, Ne pas déranger conduite ou Anti-harcèlement. Le téléphone sonnera et vibrera normalement.</string>
+    <string name="ted_cmcc_brand">Les données sont fournies par China Mobile Internet.</string>
+</resources>

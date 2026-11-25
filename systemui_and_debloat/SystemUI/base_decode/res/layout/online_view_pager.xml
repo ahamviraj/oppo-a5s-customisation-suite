@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/online_view_pager" android:background="@android:color/black" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/online_view_wallpaper" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    <include android:layout_gravity="bottom" android:id="@id/online_view_message" android:layout_width="fill_parent" android:layout_height="@dimen/pictorial_message_view_height" layout="@layout/keyguard_pictorial_message_view" />
+</FrameLayout>

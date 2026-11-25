@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>चिन्हांकित न केलेले</item>
+        <item>जाहिरात</item>
+        <item>विमा विक्री</item>
+        <item>संशयास्पद धोका</item>
+        <item>उत्पीडन करणारे कॉल्स</item>
+        <item>रिअल इस्टेट एजंट्स</item>
+        <item>कुरिअर आणि टेकवेज</item>
+        <item>कुरिअर आणि टेकवेज</item>
+        <item>टॅक्सी ड्राइव्हर</item>
+        <item>हेडहंटर</item>
+        <item>वित्तीय सेवा</item>
+        <item>नूतनीकरण आणि दुरूस्ती</item>
+        <item>वारंवार कॉल केलेले नंबर</item>
+        <item>ग्राहक सेवा नंबर</item>
+        <item>नोंदविलेला संशयास्पद नंबर</item>
+    </string-array>
+</resources>

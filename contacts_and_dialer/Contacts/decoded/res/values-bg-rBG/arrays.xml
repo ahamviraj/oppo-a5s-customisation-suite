@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>Избери от контакти</item>
+        <item>Въведете номер ръчно</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>Английски</item>
+        <item>Опростен китайски</item>
+        <item>Традиционен китайски</item>
+        <item>Японски</item>
+        <item>Корейски</item>
+        <item>Руски</item>
+        <item>Френски</item>
+        <item>Немски</item>
+        <item>Датски</item>
+        <item>Нидерландски</item>
+        <item>Финландски</item>
+        <item>Унгарски</item>
+        <item>Италиански</item>
+        <item>Норвежки</item>
+        <item>Португалски</item>
+        <item>Испански</item>
+        <item>Шведски</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>Добави така или иначе</item>
+        <item>Замени съществуващ контакт</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>Отмяна на маркирането</item>
+        <item>Реклама</item>
+        <item>Продажба на застраховки</item>
+        <item>Подозрение за измама</item>
+        <item>Телефонен тормоз</item>
+        <item>Агенти на недвижими имоти</item>
+        <item>Куриерски услуги и доставки</item>
+        <item>Куриерски услуги и доставки</item>
+        <item>Шофьор на такси</item>
+        <item>Агент за подбор на персонал</item>
+        <item>Финансови услуги</item>
+        <item>Ремонт и поправки</item>
+        <item>Често набиран телефонен номер</item>
+        <item>Телефонен номер за клиентски услуги</item>
+        <item>Докладван подозрителен номер</item>
+    </string-array>
+</resources>

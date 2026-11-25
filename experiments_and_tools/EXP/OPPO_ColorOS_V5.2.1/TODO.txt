@@ -1,0 +1,4 @@
+- Unlock Bootloader
+- Install TWRP
+- Root for SU via Magisk
+- Debloat Device

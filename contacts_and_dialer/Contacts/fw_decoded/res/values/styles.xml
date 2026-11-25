@@ -1,0 +1,2089 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="OppoDialogTextAppearance.Title" parent="@style/OppoDialogTextAppearance">
+        <item name="android:textSize">@dimen/oppo_dialog_title_text_size</item>
+        <item name="android:textColor">?C20</item>
+    </style>
+    <style name="OppoDialogTextAppearance.Content" parent="@style/OppoDialogTextAppearance">
+        <item name="android:textSize">@dimen/oppo_dialog_content_text_size</item>
+        <item name="android:textColor">?C20</item>
+    </style>
+    <style name="Theme.OPPO" parent="@android:style/Theme">
+        <item name="android:colorBackground">?C12</item>
+        <item name="android:backgroundDimAmount">0.5</item>
+        <item name="android:textAppearance">@style/TextAppearance.OPPO</item>
+        <item name="android:textAppearanceInverse">@style/TextAppearance.OPPO.Inverse</item>
+        <item name="android:textColorPrimary">@color/oppo_primary_text_dark</item>
+        <item name="android:textColorPrimaryDisableOnly">@color/oppo_primary_text_dark</item>
+        <item name="android:textAppearanceLarge">@style/OppoListViewTextAppearance.Large</item>
+        <item name="android:textAppearanceMedium">@style/OppoListViewTextAppearance.Large</item>
+        <item name="android:textAppearanceSmall">@style/OppoListViewTextAppearance.Small</item>
+        <item name="android:buttonStyle">@style/Widget.OPPO.Button</item>
+        <item name="android:buttonStyleSmall">@style/Widget.OPPO.Button.Small</item>
+        <item name="android:buttonStyleInset">@style/Widget.OPPO.Button.Inset</item>
+        <item name="android:listPreferredItemHeight">@dimen/oppo_list_item_normal_height</item>
+        <item name="android:expandableListPreferredItemPaddingLeft">40.0dip</item>
+        <item name="android:expandableListPreferredChildPaddingLeft">?android:expandableListPreferredItemPaddingLeft</item>
+        <item name="android:expandableListPreferredItemIndicatorLeft">16.0dip</item>
+        <item name="android:expandableListPreferredItemIndicatorRight">0.0dip</item>
+        <item name="android:expandableListPreferredChildIndicatorLeft">?android:expandableListPreferredItemIndicatorLeft</item>
+        <item name="android:expandableListPreferredChildIndicatorRight">?android:expandableListPreferredItemIndicatorRight</item>
+        <item name="android:windowBackground">@color/oppo_window_background_color</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowTitleSize">@dimen/oppo_title_bar_height</item>
+        <item name="android:windowTitleStyle">@style/WindowTitle.OPPO</item>
+        <item name="android:windowTitleBackgroundStyle">@style/WindowTitleBackground.OPPO</item>
+        <item name="android:alertDialogStyle">@style/AlertDialog.OPPO</item>
+        <item name="android:panelBackground">@drawable/oppo_menu_background</item>
+        <item name="android:panelFullBackground">@drawable/oppo_menu_background</item>
+        <item name="android:scrollbarThumbHorizontal">@drawable/oppo_scrollbar_handle_horizontal</item>
+        <item name="android:scrollbarThumbVertical">@drawable/oppo_scrollbar_handle_vertical</item>
+        <item name="android:autoCompleteTextViewStyle">@style/Widget.OPPO.AutoCompleteTextView</item>
+        <item name="android:checkboxStyle">@style/Widget.OPPO.CompoundButton.CheckBox</item>
+        <item name="android:dropDownListViewStyle">@style/Widget.OPPO.ListView.DropDown</item>
+        <item name="android:editTextStyle">@style/Widget.OPPO.EditText</item>
+        <item name="android:expandableListViewStyle">@style/Widget.OPPO.ExpandableListView</item>
+        <item name="android:gridViewStyle">@style/Widget.OPPO.GridView</item>
+        <item name="android:imageButtonStyle">@style/Widget.OPPO.ImageButton</item>
+        <item name="android:imageWellStyle">@style/Widget.OPPO.ImageWell</item>
+        <item name="android:listViewStyle">@style/Widget.OPPO.ListView</item>
+        <item name="android:listViewWhiteStyle">@style/Widget.OPPO.ListView.White</item>
+        <item name="android:popupWindowStyle">@style/Widget.OPPO.PopupWindow</item>
+        <item name="android:progressBarStyle">@style/Widget.OPPO.ProgressBar</item>
+        <item name="android:progressBarStyleHorizontal">@style/Widget.OPPO.ProgressBar.Horizontal</item>
+        <item name="android:progressBarStyleSmall">@style/Widget.OPPO.ProgressBar.Small</item>
+        <item name="android:progressBarStyleLarge">@style/Widget.OPPO.ProgressBar.Large</item>
+        <item name="android:seekBarStyle">@style/Widget.OPPO.SeekBar</item>
+        <item name="android:radioButtonStyle">@style/Widget.OPPO.CompoundButton.RadioButton</item>
+        <item name="android:spinnerStyle">@style/Widget.OPPO.Spinner</item>
+        <item name="android:tabWidgetStyle">@style/Widget.OPPO.TabWidget</item>
+        <item name="android:spinnerDropDownItemStyle">@style/Widget.OPPO.DropDownItem.Spinner</item>
+        <item name="android:spinnerItemStyle">@style/Widget.OPPO.TextView.SpinnerItem</item>
+        <item name="android:preferenceScreenStyle">@style/Preference.OPPO.PreferenceScreen</item>
+        <item name="android:preferenceCategoryStyle">@style/Preference.OPPO.Category</item>
+        <item name="android:preferenceStyle">@style/Preference.OPPO</item>
+        <item name="android:checkBoxPreferenceStyle">@style/Preference.OPPO.CheckBoxPreference</item>
+        <item name="android:yesNoPreferenceStyle">@style/Preference.OPPO.DialogPreference.YesNoPreference</item>
+        <item name="android:dialogPreferenceStyle">@style/Preference.OPPO.DialogPreference</item>
+        <item name="android:editTextPreferenceStyle">@style/Preference.OPPO.DialogPreference.EditTextPreference</item>
+        <item name="android:ringtonePreferenceStyle">@style/Preference.OPPO.RingtonePreference</item>
+        <item name="android:preferenceLayoutChild">@layout/oppo_preference_child</item>
+        <item name="android:textColorHighlight">@color/color_edittext_default_highlighted</item>
+        <item name="android:textColorHint">?C15</item>
+        <item name="android:textColorLink">@color/color_edittext_color_link</item>
+        <item name="android:windowAnimationStyle">@style/Animation.OPPO.Activity</item>
+        <item name="android:listSeparatorTextViewStyle">@style/Widget.OPPO.TextView.ListSeparator</item>
+        <item name="android:progressBarStyleSmallTitle">@style/Widget.OPPO.ProgressBar.Small.Title</item>
+        <item name="android:listDivider">@drawable/android_list_divider_holo_light</item>
+        <item name="android:listChoiceIndicatorSingle">@drawable/oppo_btn_radio</item>
+        <item name="android:listChoiceIndicatorMultiple">@drawable/oppo_btn_check</item>
+        <item name="android:progressBarStyleInverse">@style/Widget.OPPO.ProgressBar.Inverse</item>
+        <item name="android:progressBarStyleSmallInverse">@style/Widget.OPPO.ProgressBar.Small.Inverse</item>
+        <item name="android:progressBarStyleLargeInverse">@style/Widget.OPPO.ProgressBar.Large.Inverse</item>
+        <item name="android:expandableListViewWhiteStyle">@style/Widget.OPPO.ExpandableListView.White</item>
+        <item name="android:webTextViewStyle">@style/Widget.OPPO.WebTextView</item>
+        <item name="android:textSelectHandleLeft">@drawable/oppo_text_select_left_m</item>
+        <item name="android:textSelectHandleRight">@drawable/oppo_text_select_right_m</item>
+        <item name="android:textSelectHandle">@drawable/oppo_text_select_middle_m</item>
+        <item name="android:windowActionBar">true</item>
+        <item name="android:actionBarStyle">@style/Widget.OPPO.ActionBar</item>
+        <item name="android:dropDownSpinnerStyle">@style/Widget.OPPO.Spinner.DropDown</item>
+        <item name="android:actionDropDownStyle">@style/Widget.OPPO.Spinner.DropDown.ActionBar</item>
+        <item name="android:actionButtonStyle">@style/Widget.OPPO.ActionButton</item>
+        <item name="android:actionModeBackground">@null</item>
+        <item name="android:actionModeCloseDrawable">@drawable/color_back_arrow_selector</item>
+        <item name="android:actionBarSize">@dimen/oppo_action_bar_default_height</item>
+        <item name="android:listChoiceBackgroundIndicator">@drawable/oppo_list_selector_background</item>
+        <item name="android:actionBarTabStyle">@style/Widget.OPPO.ActionBar.TabView</item>
+        <item name="android:actionBarTabBarStyle">@style/Widget.OPPO.ActionBar.TabBar</item>
+        <item name="android:actionBarTabTextStyle">@style/Widget.OPPO.ActionBar.TabText</item>
+        <item name="android:actionOverflowButtonStyle">@style/Widget.OPPO.ActionButton.Overflow</item>
+        <item name="android:actionModeCloseButtonStyle">@style/Widget.OPPO.ActionButton.CloseMode</item>
+        <item name="android:activatedBackgroundIndicator">@drawable/android_activated_background_holo_dark</item>
+        <item name="android:listPopupWindowStyle">@style/Widget.OPPO.ListPopupWindow</item>
+        <item name="android:popupMenuStyle">@style/Widget.OPPO.PopupMenu</item>
+        <item name="android:textAppearanceLargePopupMenu">@style/TextAppearance.OPPO.Widget.PopupMenu.Large</item>
+        <item name="android:textAppearanceSmallPopupMenu">@style/TextAppearance.OPPO.Widget.PopupMenu.Small</item>
+        <item name="android:listDividerAlertDialog">@drawable/color_divider_horizontal_without_padding</item>
+        <item name="android:textColorAlertDialogListItem">@color/oppo_dialog_content_text_color_large</item>
+        <item name="android:dialogTheme">@style/Theme.OPPO.Dialog</item>
+        <item name="android:alertDialogTheme">@style/Theme.OPPO.Dialog.Alert</item>
+        <item name="android:dividerVertical">?android:listDivider</item>
+        <item name="android:homeAsUpIndicator">@drawable/color_back_arrow_selector</item>
+        <item name="android:selectableItemBackground">@drawable/oppo_list_selector_background</item>
+        <item name="android:actionModeCutDrawable">@drawable/color_ic_menu_cut</item>
+        <item name="android:actionModeCopyDrawable">@drawable/color_ic_menu_copy</item>
+        <item name="android:actionModePasteDrawable">@drawable/color_ic_menu_paste</item>
+        <item name="android:borderlessButtonStyle">@style/Widget.OPPO.Button.Borderless</item>
+        <item name="android:dividerHorizontal">?android:listDivider</item>
+        <item name="android:buttonBarStyle">@style/ButtonBar.OPPO</item>
+        <item name="android:buttonBarButtonStyle">?android:borderlessButtonStyle</item>
+        <item name="android:segmentedButtonStyle">@style/SegmentedButton.OPPO</item>
+        <item name="android:fastScrollThumbDrawable">@drawable/color_fastscroll_thumb</item>
+        <item name="android:fastScrollOverlayPosition">atThumb</item>
+        <item name="android:textColorHighlightInverse">@color/android_highlighted_text_holo_light</item>
+        <item name="android:textColorLinkInverse">@android:color/holo_blue_light</item>
+        <item name="android:editTextColor">@color/oppo_edit_text_color</item>
+        <item name="android:editTextBackground">@drawable/oppo_edittext_background</item>
+        <item name="android:alertDialogIcon">@drawable/android_ic_dialog_alert_holo_dark</item>
+        <item name="android:calendarViewStyle">@style/Widget.OPPO.CalendarView</item>
+        <item name="android:actionMenuTextAppearance">@style/TextAppearance.OPPO.Widget.ActionBar.Menu</item>
+        <item name="android:actionMenuTextColor">@color/oppo_actionbar_menu_text_color_selector</item>
+        <item name="android:textCursorDrawable">@drawable/color_text_cursor_default</item>
+        <item name="android:switchPreferenceStyle">@style/Preference.OPPO.SwitchPreference</item>
+        <item name="android:textEditSuggestionItemLayout">@android:layout/preference_material</item>
+        <item name="android:actionModeSelectAllDrawable">@drawable/color_ic_menu_selectall</item>
+        <item name="android:listPreferredItemHeightLarge">72.0dip</item>
+        <item name="android:listPreferredItemHeightSmall">50.0dip</item>
+        <item name="android:colorPressedHighlight">@android:color/holo_blue_light</item>
+        <item name="android:colorLongPressedHighlight">@android:color/holo_blue_bright</item>
+        <item name="android:colorFocusedHighlight">@android:color/holo_blue_dark</item>
+        <item name="android:colorActivatedHighlight">@android:color/holo_blue_dark</item>
+        <item name="android:colorMultiSelectHighlight">@android:color/holo_green_light</item>
+        <item name="android:actionModeStyle">@style/Widget.OPPO.ActionMode</item>
+        <item name="android:actionBarWidgetTheme">@null</item>
+        <item name="android:actionBarItemBackground">@null</item>
+        <item name="android:textAppearanceListItemSmall">?android:textAppearanceMedium</item>
+        <item name="android:listPreferredItemPaddingLeft">20.0dip</item>
+        <item name="android:listPreferredItemPaddingRight">20.0dip</item>
+        <item name="android:fastScrollStyle">@style/Widget.OPPO.FastScroll</item>
+        <item name="android:colorAccent">@android:color/system_neutral2_300</item>
+        <item name="android:stackViewStyle">@style/Widget.OPPO.StackView</item>
+        <item name="android:switchStyle">@style/Widget.OPPO.CompoundButton.Switch</item>
+        <item name="android:statusBarColor">@color/color_status_bar_color</item>
+        <item name="android:actionModeShareDrawable">@drawable/color_ic_menu_share</item>
+        <item name="android:actionModeFindDrawable">@drawable/color_ic_menu_find</item>
+        <item name="android:actionModeWebSearchDrawable">@drawable/color_ic_menu_search</item>
+        <item name="android:searchViewStyle">@style/Widget.OPPO.SearchView</item>
+        <item name="android:preferenceFragmentStyle">@style/PreferenceFragment.OPPO</item>
+        <item name="@android:bool/config_assistantOnTopOfDream">@style/Widget.OPPO.PopupWindow.ActionMode</item>
+        <item name="@android:bool/config_remoteInsetsControllerControlsSystemBars">@style/Widget.OPPO.ActivityChooserView</item>
+        <item name="@android:bool/config_enableDefaultNotes">false</item>
+        <item name="@android:bool/config_allowTheaterModeWakeFromGesture">@layout/android_dialog_custom_title_holo</item>
+        <item name="@android:bool/config_allowTheaterModeWakeFromLidSwitch">@layout/android_dialog_title_holo</item>
+        <item name="@android:bool/config_allowTheaterModeWakeFromMotion">@layout/android_dialog_title_icons_holo</item>
+        <item name="@android:bool/config_allowTheaterModeWakeFromWindowLayout">?android:listPreferredItemHeightSmall</item>
+        <item name="@android:bool/config_alwaysScaleWallpaper">@drawable/android_popup_inline_error_above_holo_dark</item>
+        <item name="@android:bool/config_alwaysUseCdmaRssi">@drawable/android_popup_inline_error_holo_dark</item>
+        <item name="@android:bool/config_assistTouchGestureEnabledDefault">@color/oppo_textview_floatpanel_dark_button_text_color</item>
+        <item name="@android:bool/config_audio_ringer_mode_affects_alarm_stream">@drawable/oppo_floating_popup_item_background</item>
+        <item name="@android:bool/config_autoPowerModePreferWristTilt">@drawable/oppo_textview_toolbar_dark_bg_m</item>
+        <item name="@android:bool/config_batterySaver_full_forceBackgroundCheck">@style/Widget.OPPO.KeyboardView</item>
+        <item name="@android:bool/config_cecHdmiCecVersion_userConfigurable">true</item>
+        <item name="@android:bool/config_cecPowerControlModeBroadcast_allowed">@style/Theme.OPPO.CompactMenu</item>
+        <item name="@android:bool/config_cecPowerControlModeBroadcast_default">360.0dip</item>
+        <item name="@android:bool/config_cecQuerySadDdpEnabled_allowed">@style/PreferenceFragmentList.OPPO</item>
+        <item name="@android:bool/config_cecQuerySadDdp_userConfigurable">@style/Widget.OPPO.PreferenceFrameLayout</item>
+        <item name="@android:bool/config_cecQuerySadDtsEnabled_allowed">@drawable/oppo_quickcontact_badge_overlay</item>
+        <item name="@android:bool/config_cecQuerySadLpcmEnabled_default">@style/Theme.OPPO.SearchBar</item>
+        <item name="@android:bool/config_cecQuerySadLpcm_userConfigurable">58.0dip</item>
+        <item name="@android:bool/config_cecQuerySadMaxDisabled_default">@style/Preference.OPPO.DialogPreference.SeekBarPreference</item>
+        <item name="@android:bool/config_cecQuerySadOnebitaudio_userConfigurable">@android:layout/preference_list_fragment</item>
+        <item name="@android:bool/config_cecQuerySadWmaproDisabled_default">@drawable/color_toast_frame</item>
+        <item name="@android:bool/config_cecRcProfileSourceMediaContextSensitiveMenuHandled_allowed">?colorWindowActionBarFullscreenDecorLayout</item>
+        <item name="oppoDialogTitleTextAppearance">@style/OppoDialogTextAppearance.Title</item>
+        <item name="oppoDialogContentTextAppearance">@style/OppoDialogTextAppearance.Content</item>
+        <item name="textAppearanceSubSmall">@style/OppoListViewTextAppearance.Small</item>
+        <item name="textAppearanceDialogLarge">@style/OppoAlertDialogTextAppearance.Large</item>
+        <item name="textAppearanceDialogSmall">@style/OppoAlertDialogTextAppearance.Small</item>
+        <item name="oppoSwitchPreferenceStyle">@style/Preference.OPPO.OppoSwitchPreference</item>
+        <item name="oppoScrollingTabContainerViewStyle">@style/Widget.OPPO.ColorScrollingTabContainerView</item>
+        <item name="oppoAddMaskView">false</item>
+        <item name="oppoEmptyHint">@drawable/color_empty_page</item>
+        <item name="oppoWindowContentOverlay">@drawable/oppo_activity_content_foreground</item>
+        <item name="oppoCheckBoxInverseStyle">@style/Widget.OPPO.OppoCheckBox.WhiteBackground</item>
+        <item name="oppoLockPatternViewLauncherStyle">@style/Widget.OPPO.OppoLockPatternView.Launcher</item>
+        <item name="colorUploadProgressStyle">@style/Widget.OPPO.ColorLoadProgress.Upload</item>
+        <item name="colorLoadingViewMediumStyle">@style/Widget.OPPO.ColorLoadingView.Medium</item>
+        <item name="colorLoadingViewLargeStyle">@style/Widget.OPPO.ColorLoadingView.Large</item>
+        <item name="colorEditTextDefaultBackground">@drawable/color_edittext_default_background</item>
+        <item name="colorEditTextWarningBackground">@drawable/color_edittext_warning_background</item>
+        <item name="colorButtonDeleteStyle">@drawable/color_btn_delete</item>
+        <item name="colorButtonNextStyle">@drawable/color_btn_next</item>
+        <item name="colorButtonDetailStyle">@drawable/color_btn_detail</item>
+        <item name="colorLoadingViewRefreshStyle">@style/Widget.OPPO.ColorLoadingView.Refresh</item>
+        <item name="colorBackArrowInverseStyle">@drawable/color_back_arrow_inverse_selector</item>
+        <item name="colorNoNetworkStyle">@style/Widget.OPPO.ColorEmptyPage.NoNetwork</item>
+        <item name="colorInstallLoadProgressLargeStyle">@style/Widget.OPPO.ColorLoadProgress.InstallDownloadLarge</item>
+        <item name="colorKeyboardLauncherStyle">@style/Widget.OPPO.ColorNumericKeyboard.Launcher</item>
+        <item name="colorWithoutNetStyle">@style/Widget.OPPO.ColorBlankPage.WithoutNet</item>
+        <item name="colorActionBarHintTextStyle">@style/TextAppearance.OPPO.Widget.ActionBar.HintText</item>
+        <item name="colorActionBarSubTitleTextStyle">@style/TextAppearance.OPPO.Widget.ActionBar.Subtitle</item>
+        <item name="colorActionBarBackTitleTextStyle">@style/TextAppearance.OPPO.Widget.ActionBar.BackTitle</item>
+        <item name="colorWindowActionBarFullscreenDecorLayout">@layout/oppo_screen_action_bar</item>
+        <item name="colorActionBarHintTextLayout">@layout/color_screen_action_bar_with_hint_text</item>
+        <item name="colorActionBarSubTitleLayout">@layout/oppo_screen_action_bar</item>
+        <item name="C01">@color/primary_color_lightest_default</item>
+        <item name="C02">@color/primary_color_lighter_default</item>
+        <item name="C03">@color/primary_color_light_default</item>
+        <item name="C04">@color/primary_color_standard_default</item>
+        <item name="C05">@color/primary_color_dark_default</item>
+        <item name="C06">@color/primary_color_darker_default</item>
+        <item name="C07">@color/secondary_color_lighter_default</item>
+        <item name="C08">@color/secondary_color_light_default</item>
+        <item name="C09">@color/secondary_color_standard_default</item>
+        <item name="C10">@color/secondary_color_dark_default</item>
+        <item name="C11">@color/secondary_color_darker_default</item>
+        <item name="C12">@color/monochrome_color_white_default</item>
+        <item name="C13">@color/monochrome_color_lightest_default</item>
+        <item name="C14">@color/monochrome_color_lighter_default</item>
+        <item name="C15">@color/monochrome_color_light_default</item>
+        <item name="C16">@color/monochrome_color_standard_default</item>
+        <item name="C17">@color/monochrome_color_dark_default</item>
+        <item name="C18">@color/monochrome_color_darker_default</item>
+        <item name="C19">@color/monochrome_color_darkest_default</item>
+        <item name="C20">@color/monochrome_color_grey_black_default</item>
+        <item name="C21">@color/monochrome_color_black_default</item>
+        <item name="C22">@color/hyperlink_color_default</item>
+        <item name="C23">@color/warning_color_light_default</item>
+        <item name="C24">@color/warning_color_standard_default</item>
+        <item name="C25">@color/brand_color_default</item>
+        <item name="colorTintControlDisabled">@color/tint_disabled_default</item>
+        <item name="colorTintControlPressed">@color/tint_pressed_default</item>
+        <item name="colorTranslucentDecorBackground">@drawable/oppo_activity_title_bar</item>
+        <item name="colorAddTranslucentDecorBgView">false</item>
+        <item name="colorTintControlNormal">@color/tint_normal_default</item>
+        <item name="colorSmallButtonColorStyle">@style/Widget.OPPO.Button.Small.Color</item>
+        <item name="colorBottomWindowContentOverlay">@drawable/color_bottom_window_content_overlay</item>
+        <item name="colorBottomMenuViewSize">@dimen/oppo_actionbar_tab_background_height</item>
+        <item name="colorPressedAlpha">@dimen/color_alpha_pressed</item>
+        <item name="colorBottomMenuViewBackground">@drawable/color_split_menu_view_bg</item>
+        <item name="colorScrollingTabViewFocusLine">@drawable/color_scrolling_tab_selected</item>
+        <item name="colorStepLesslargeStyle">@style/Widget.OPPO.ColorScaleProgressBar.StepLess</item>
+        <item name="colorStepLessSmallStyle">@style/Widget.OPPO.ColorScaleProgressBar.StepLess.Small</item>
+        <item name="colorUnlockStyle">@style/Widget.OPPO.ColorKeyBoardView.UnLock</item>
+        <item name="colorActionBarSizeWithSubtitle">@dimen/color_actionbar_title_with_subtitle_height</item>
+        <item name="colorButtonColorfulDefaultStyle">@style/Widget.OPPO.Button.Colorful.Default</item>
+        <item name="C26">@color/background_color_light_default</item>
+        <item name="C27">@color/background_color_standard_default</item>
+        <item name="C28">@color/background_color_dark_default</item>
+        <item name="colorButtonBigStyle">@style/Widget.OPPO.Button.Big</item>
+        <item name="colorKeyboardDarkStyle">@style/Widget.OPPO.ColorNumericKeyboard.Dark</item>
+        <item name="oppoListViewStyle">@style/Widget.OPPO.OppoListView</item>
+        <item name="oppoNumberPickerStyle">@style/Widget.OPPO.OppoNumberPicker</item>
+        <item name="oppoTimePickerStyle">@style/Widget.OPPO.OppoTimePicker</item>
+        <item name="oppoSearchViewSearchIcon">@drawable/oppo_ic_search</item>
+        <item name="oppoTextColorSearchUrl">@color/android_search_url_text</item>
+        <item name="oppoDatePickerStyle">@style/Widget.OPPO.OppoDatePicker</item>
+        <item name="oppoQuickContactBadgeOverlay">@drawable/oppo_quickcontact_badge_overlay</item>
+        <item name="oppoCheckBoxStyle">@style/Widget.OPPO.OppoCheckBox</item>
+        <item name="oppoLockPatternViewStyle">@style/Widget.OPPO.OppoLockPatternView</item>
+        <item name="isOppoTheme">true</item>
+        <item name="colorToastLayout">@layout/android_transient_notification</item>
+        <item name="colorBottomMenuViewStyle">@style/Widget.OPPO.ColorBottomMenuView</item>
+        <item name="colorJumpPreferenceStyle">@style/Preference.OPPO.ColorJumpPreference</item>
+        <item name="colorLoadProgressStyle">@style/Widget.OPPO.ColorLoadProgress</item>
+        <item name="colorInstallLoadProgressStyle">@style/Widget.OPPO.ColorLoadProgress.InstallDownload</item>
+        <item name="colorLoadingViewStyle">@style/Widget.OPPO.ColorLoadingView</item>
+        <item name="colorMarkPreferenceStyle">@style/Preference.OPPO.ColorMarkPreference</item>
+        <item name="colorScaleProgressBarStyle">@style/Widget.OPPO.ColorScaleProgressBar</item>
+        <item name="oppoTouchSearchViewStyle">@style/Widget.OPPO.OppoTouchSearchView</item>
+        <item name="colorEmptyPageStyle">@style/Widget.OPPO.ColorEmptyPage</item>
+        <item name="colorCloudServiceViewStyle">@style/Widget.OPPO.ColorEmptyPage.CloudService</item>
+        <item name="colorKeyBoardViewStyle">@style/Widget.OPPO.ColorKeyBoardView</item>
+        <item name="colorCardViewStyle">@style/Widget.OPPO.ColorCardView</item>
+        <item name="colorGlobalActionViewStyle">@style/Widget.OPPO.ColorGlobalActionView</item>
+        <item name="colorSimpleLockStyle">@style/Widget.OPPO.ColorSimpleLock</item>
+        <item name="colorNumericKeyboardStyle">@style/Widget.OPPO.ColorNumericKeyboard</item>
+        <item name="oppoSpinnerActivityDialog">@style/Widget.OPPO.Spinner.ActivityDialog</item>
+        <item name="colorBlankPageStyle">@style/Widget.OPPO.ColorBlankPage</item>
+        <item name="colorScrollingTabViewStyle">@style/Widget.OPPO.ColorScrollingTabViewStyle</item>
+        <item name="colorScrollingTabViewTextStyle">?android:actionBarTabTextStyle</item>
+        <item name="colorSwitchLoadPreferenceStyle">@style/Preference.OPPO.SwitchPreference.Load</item>
+        <item name="colorInputPreferenceStyle">@style/Preference.OPPO.ColorInputPreference</item>
+        <item name="colorHintRedDotStyle">@style/Widget.OPPO.ColorHintRedDot</item>
+        <item name="colorShutdownViewStyle">@style/Widget.OPPO.ShutdownView</item>
+        <item name="oppoSearchAnimTextField">@drawable/oppo_searchview_textfield_anim_default</item>
+        <item name="oppoThemeType">white</item>
+        <item name="oppoSearchViewEditQuery">@drawable/android_ic_commit_search_api_holo_dark</item>
+        <item name="oppoSearchViewEditQueryBackground">?android:selectableItemBackground</item>
+        <item name="oppoSearchResultListItemHeight">58.0dip</item>
+        <item name="oppoTextAppearanceBootMessage">@style/TextAppearance.OPPO.BootMessage.Message</item>
+        <item name="oppoTextAppearanceBootPercent">@style/TextAppearance.OPPO.BootMessage.Percent</item>
+        <item name="colorFloatingToolDownStyle">@style/OppoFloationgToolBarIndicator.DarkDownStyle</item>
+        <item name="colorFloatingToolUpStyle">@style/OppoFloationgToolBarIndicator.DarkUpStyle</item>
+        <item name="colorFloatItemPressedTintColor">#ff000000</item>
+        <item name="colorFloatItemNormalTintColor">?C20</item>
+    </style>
+    <style name="Theme.OPPO.NoDisplay" parent="@style/Theme.OPPO">
+        <item name="android:windowBackground">@null</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:windowNoDisplay">true</item>
+        <item name="android:windowDisablePreview">true</item>
+    </style>
+    <style name="Theme.OPPO.Black" parent="@style/Theme.OPPO" />
+    <style name="Theme.OPPO.SearchBar" parent="@style/Theme.OPPO.Panel">
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:actionModeBackground">@drawable/android_cab_background_top_holo_dark</item>
+    </style>
+    <style name="Theme.OPPO.Dialog" parent="@style/Theme.OPPO">
+        <item name="android:textAppearance">@style/TextAppearance.OPPO</item>
+        <item name="android:textAppearanceInverse">@style/TextAppearance.OPPO.Inverse</item>
+        <item name="android:windowBackground">@drawable/oppo_alertdialog_content_full_background</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowTitleStyle">@style/DialogWindowTitle.OPPO</item>
+        <item name="android:windowAnimationStyle">@style/Animation.OPPO.Dialog</item>
+        <item name="android:windowSoftInputMode">adjustPan</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:borderlessButtonStyle">@style/Widget.OPPO.Button.Borderless.Small</item>
+        <item name="android:buttonBarStyle">@style/ButtonBar.OPPO</item>
+        <item name="android:windowCloseOnTouchOutside">@bool/android_config_closeDialogWhenTouchOutside</item>
+        <item name="android:listPreferredItemPaddingLeft">16.0dip</item>
+        <item name="android:listPreferredItemPaddingRight">16.0dip</item>
+    </style>
+    <style name="Theme.OPPO.Dialog.Alert" parent="@style/Theme.OPPO.Dialog">
+        <item name="android:textColorPrimaryDisableOnly">@color/oppo_primary_text_disable_only</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowTitleStyle">@style/DialogWindowTitle.OPPO</item>
+        <item name="android:windowMinWidthMajor">56.000008%</item>
+        <item name="android:windowMinWidthMinor">100.0%</item>
+    </style>
+    <style name="Theme.OPPO.NoTitleBar" parent="@style/Theme.OPPO">
+        <item name="android:windowNoTitle">true</item>
+    </style>
+    <style name="Theme.OPPO.Translucent" parent="@style/Theme.OPPO">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+    </style>
+    <style name="Theme.OPPO.Translucent.NoTitleBar" parent="@style/Theme.OPPO.Translucent">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+    <style name="Theme.OPPO.Wallpaper" parent="@style/Theme.OPPO">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowShowWallpaper">true</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+    </style>
+    <style name="Theme.OPPO.Wallpaper.NoTitleBar" parent="@style/Theme.OPPO.Wallpaper">
+        <item name="android:windowNoTitle">true</item>
+    </style>
+    <style name="TextAppearance.OPPO.WindowTitle" parent="@style/TextAppearance.OPPO">
+        <item name="android:textSize">@dimen/oppo_title_text_size</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/oppo_title_text_color_large</item>
+    </style>
+    <style name="OppoListViewTextAppearance.Large" parent="@style/OppoListViewTextAppearance">
+        <item name="android:textSize">@dimen/oppo_list_text_size_large</item>
+        <item name="android:textColor">@color/oppo_list_text_color_large</item>
+    </style>
+    <style name="OppoListViewTextAppearance.Small" parent="@style/OppoListViewTextAppearance">
+        <item name="android:textSize">@dimen/oppo_list_text_size_small</item>
+        <item name="android:textColor">@color/oppo_list_text_color_small</item>
+    </style>
+    <style name="Theme.OPPO.DialogWhenLarge" parent="@style/Theme.OPPO" />
+    <style name="Widget.OPPO.ActionBar" parent="@android:style/Widget.ActionBar">
+        <item name="android:progressBarStyle">@style/Widget.OPPO.ProgressBar.Horizontal</item>
+        <item name="android:background">@drawable/oppo_activity_title_bar</item>
+        <item name="android:divider">?android:dividerVertical</item>
+        <item name="android:height">?android:actionBarSize</item>
+        <item name="android:displayOptions">showTitle</item>
+        <item name="android:titleTextStyle">@style/TextAppearance.OPPO.Widget.ActionBar.Title</item>
+        <item name="android:subtitleTextStyle">@style/TextAppearance.OPPO.Widget.ActionBar.Subtitle</item>
+        <item name="android:indeterminateProgressStyle">@style/Widget.OPPO.ColorLoadingView.Actionbar</item>
+        <item name="android:progressBarPadding">32.0dip</item>
+        <item name="android:homeLayout">@layout/oppo_action_bar_home</item>
+        <item name="android:itemPadding">8.0dip</item>
+        <item name="android:backgroundStacked">@drawable/oppo_activity_title_bar</item>
+    </style>
+    <style name="TextAppearance.OPPO.Medium" parent="@android:style/TextAppearance.Medium" />
+    <style name="TextAppearance.OPPO.Small" parent="@android:style/TextAppearance.Small">
+        <item name="android:textColor">@color/oppo_primary_text_dark</item>
+    </style>
+    <style name="Widget.OPPO.ActionBar.Solid.Inverse" parent="@style/Widget.OPPO.ActionBar.Solid">
+        <item name="android:progressBarStyle">@android:style/Widget.Holo.ProgressBar.Horizontal</item>
+        <item name="android:background">@android:drawable/$loading_spinner__1</item>
+        <item name="android:divider">@android:drawable/ic_more_items</item>
+        <item name="android:titleTextStyle">@android:style/TextAppearance.Holo.Widget.ActionBar.Title.Inverse</item>
+        <item name="android:subtitleTextStyle">@android:style/TextAppearance.Holo.Widget.ActionBar.Subtitle.Inverse</item>
+        <item name="android:indeterminateProgressStyle">@android:style/Widget.Holo.ProgressBar</item>
+        <item name="android:progressBarPadding">32.0dip</item>
+        <item name="android:itemPadding">8.0dip</item>
+        <item name="android:backgroundStacked">@android:drawable/$progress_indeterminate_horizontal_material__11</item>
+        <item name="android:backgroundSplit">@android:drawable/$$chooser_direct_share_icon_placeholder__1__0</item>
+    </style>
+    <style name="Theme.OPPO.Dialog.MinWidth" parent="@style/Theme.OPPO.Dialog">
+        <item name="android:windowMinWidthMajor">@android:dimen/dialog_min_width_major</item>
+        <item name="android:windowMinWidthMinor">@android:dimen/dialog_min_width_minor</item>
+    </style>
+    <style name="Theme.OPPO.Dialog.NoActionBar.MinWidth" parent="@style/Theme.OPPO.Dialog.NoActionBar">
+        <item name="android:windowMinWidthMajor">@android:dimen/dialog_min_width_major</item>
+        <item name="android:windowMinWidthMinor">@android:dimen/dialog_min_width_minor</item>
+    </style>
+    <style name="Widget.OPPO.ListView" parent="@android:style/Widget.AbsListView">
+        <item name="android:background">?C12</item>
+        <item name="android:listSelector">@drawable/oppo_list_selector_background</item>
+        <item name="android:cacheColorHint">@null</item>
+        <item name="android:divider">@drawable/color_divider_horizontal_default</item>
+        <item name="android:overScrollMode">always</item>
+        <item name="android:overScrollHeader">@color/oppo_transparence</item>
+    </style>
+    <style name="Theme.OPPO.NoActionBar" parent="@style/Theme.OPPO">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+    </style>
+    <style name="WindowTitle.OPPO" parent="@android:style/Widget.Holo.QuickContactBadge.WindowMedium">
+        <item name="android:textAppearance">@style/TextAppearance.OPPO.WindowTitle</item>
+        <item name="android:gravity">center</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:shadowColor">#bb000000</item>
+        <item name="android:shadowRadius">0.1</item>
+    </style>
+    <style name="Widget.OPPO.Button.Borderless" parent="@style/Widget.OPPO.Button">
+        <item name="android:textSize">@dimen/oppo_dialog_button_text_size</item>
+        <item name="android:textColor">@color/oppo_dialog_button_text_color</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:paddingLeft">@dimen/M8</item>
+        <item name="android:paddingRight">@dimen/M8</item>
+        <item name="android:layout_height">@dimen/oppo_dialog_button_height</item>
+    </style>
+    <style name="Widget.OPPO.Button.Transparent" parent="@style/Widget.OPPO.Button">
+        <item name="android:textAppearance">?android:textAppearanceSmall</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:background">@color/oppo_transparence</item>
+    </style>
+    <style name="Animation.OPPO.RecentApplications" parent="@android:style/AlertDialogWithEmergencyButton" />
+    <style name="Animation.OPPO.ZoomButtons" parent="@android:style/Animation.LockScreen" />
+    <style name="TextAppearance.OPPO.StatusBar.EventContent.Line2" parent="@android:style/TextAppearance.Holo.Light.Large.Inverse" />
+    <style name="TextAppearance.OPPO.StatusBar.EventContent.Info" parent="@android:style/TextAppearance.Holo.Light.Large" />
+    <style name="TextAppearance.OPPO.StatusBar.EventContent.Time" parent="@android:style/TextAppearance.Holo.Light.Medium" />
+    <style name="OppoPreferenceCategoryStyle.Title" parent="@style/OppoPreferenceCategoryStyle">
+        <item name="android:textSize">@dimen/TD05</item>
+        <item name="android:textColor">?C18</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:id">@android:id/title</item>
+        <item name="android:paddingTop">@dimen/M5</item>
+        <item name="android:paddingBottom">@dimen/M2</item>
+        <item name="android:minHeight">@dimen/oppo_preference_category_text_height</item>
+    </style>
+    <style name="Theme.OPPO.ColorQuickToast" parent="@style/Theme.OPPO">
+        <item name="colorToastStyle">@style/Widget.OPPO.ColorQuickToast</item>
+    </style>
+    <style name="OppoPreferenceCategoryStyle.Divider" parent="@style/OppoPreferenceCategoryStyle">
+        <item name="android:background">@drawable/oppo_catgory_title_bg</item>
+        <item name="android:visibility">visible</item>
+    </style>
+    <style name="Theme.OPPO.ActionBar.MarkMode" parent="@style/Theme.OPPO.ActionBar">
+        <item name="android:actionBarStyle">@style/Widget.OPPO.ActionBar.MarkMode</item>
+        <item name="android:homeAsUpIndicator">@drawable/color_back_arrow_inverse_selector</item>
+        <item name="android:actionMenuTextColor">@color/oppo_actionbar_menu_text_color_selector_inverse</item>
+        <item name="android:actionBarItemBackground">@null</item>
+    </style>
+    <style name="Preference.OPPO" parent="@android:style/AutofillHalfSheetDivider">
+        <item name="android:layout">@layout/oppo_preference</item>
+    </style>
+    <style name="PreferenceFragment.OPPO" parent="@android:style/Preference.DeviceDefault.DialogPreference">
+        <item name="android:paddingLeft">@dimen/oppo_preference_fragment_padding_side</item>
+        <item name="android:paddingRight">@dimen/oppo_preference_fragment_padding_side</item>
+    </style>
+    <style name="Theme.OPPO.Black.NoTitleBar" parent="@style/Theme.OPPO.Black">
+        <item name="android:windowNoTitle">true</item>
+    </style>
+    <style name="Animation.OPPO.OppoOptionMenuBar.CurrentActivity" parent="@style/Animation.OPPO.OppoOptionMenuBar">
+        <item name="android:activityCloseEnterAnimation">@anim/oppo_zoom_fade_enter</item>
+        <item name="android:activityCloseExitAnimation">@anim/oppo_push_down_exit</item>
+    </style>
+    <style name="Animation.OPPO.OppoOptionMenuBar.NewActivity" parent="@style/Animation.OPPO.OppoOptionMenuBar" />
+    <style name="Theme.OPPO.NoActionBarShadow" parent="@style/Theme.OPPO">
+        <item name="oppoWindowContentOverlay">@drawable/oppo_activity_content_foreground_transparent</item>
+    </style>
+    <style name="Theme.OPPO.Layer" parent="@style/Theme.OPPO">
+        <item name="android:windowAnimationStyle">@style/Animation.OPPO.Layer</item>
+    </style>
+    <style name="Theme.OPPO.NoTitleBar.Layer" parent="@style/Theme.OPPO.NoTitleBar">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowAnimationStyle">@style/Animation.OPPO.Layer</item>
+    </style>
+    <style name="Theme.OPPO.NoActionBarShadow.Layer" parent="@style/Theme.OPPO.NoActionBarShadow">
+        <item name="android:windowAnimationStyle">@style/Animation.OPPO.Layer</item>
+    </style>
+    <style name="Theme.OPPO.Task" parent="@style/Theme.OPPO">
+        <item name="android:windowAnimationStyle">@style/Animation.OPPO.Task</item>
+    </style>
+    <style name="Theme.OPPO.NoTitleBar.Task" parent="@style/Theme.OPPO.NoTitleBar">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowAnimationStyle">@style/Animation.OPPO.Task</item>
+    </style>
+    <style name="Theme.OPPO.NoActionBarShadow.Task" parent="@style/Theme.OPPO.NoActionBarShadow">
+        <item name="android:windowAnimationStyle">@style/Animation.OPPO.Task</item>
+    </style>
+    <style name="Animation.OPPO.Activity" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@anim/oppo_open_slide_enter</item>
+        <item name="android:activityOpenExitAnimation">@anim/oppo_open_slide_exit</item>
+        <item name="android:activityCloseEnterAnimation">@anim/oppo_close_slide_enter</item>
+        <item name="android:activityCloseExitAnimation">@anim/oppo_close_slide_exit</item>
+        <item name="android:taskOpenEnterAnimation">@anim/oppo_task_open_slide_enter</item>
+        <item name="android:taskOpenExitAnimation">@anim/oppo_task_open_slide_exit</item>
+        <item name="android:taskCloseEnterAnimation">@anim/oppo_task_close_slide_enter</item>
+        <item name="android:taskCloseExitAnimation">@anim/oppo_task_close_slide_exit</item>
+        <item name="android:taskToFrontEnterAnimation">@anim/oppo_task_open_slide_enter</item>
+        <item name="android:taskToFrontExitAnimation">@anim/oppo_task_open_slide_exit</item>
+        <item name="android:taskToBackEnterAnimation">@anim/oppo_task_close_slide_enter</item>
+        <item name="android:taskToBackExitAnimation">@anim/oppo_task_close_slide_exit</item>
+        <item name="android:wallpaperOpenEnterAnimation">@anim/oppo_wallpaper_open_enter</item>
+        <item name="android:wallpaperOpenExitAnimation">@anim/oppo_wallpaper_open_exit</item>
+        <item name="android:wallpaperCloseEnterAnimation">@anim/oppo_wallpaper_close_enter</item>
+        <item name="android:wallpaperCloseExitAnimation">@anim/oppo_wallpaper_close_exit</item>
+    </style>
+    <style name="AlertDialog.OPPO.BootMessage" parent="@style/AlertDialog.OPPO">
+        <item name="android:fullDark">?android:windowBackground</item>
+        <item name="android:topDark">?android:windowBackground</item>
+        <item name="android:centerDark">?android:windowBackground</item>
+        <item name="android:bottomDark">?android:windowBackground</item>
+        <item name="android:fullBright">?android:windowBackground</item>
+        <item name="android:topBright">?android:windowBackground</item>
+        <item name="android:centerBright">?android:windowBackground</item>
+        <item name="android:bottomBright">?android:windowBackground</item>
+        <item name="android:bottomMedium">?android:windowBackground</item>
+        <item name="android:centerMedium">?android:windowBackground</item>
+        <item name="android:layout">@layout/oppo_boot_message_dialog</item>
+        <item name="@android:bool/config_batterySaver_full_deferFullBackup">@layout/oppo_boot_message_progress</item>
+    </style>
+    <style name="AlertDialog.OPPO.Transparent" parent="@style/AlertDialog.OPPO">
+        <item name="android:fullDark">@color/oppo_transparent</item>
+        <item name="android:fullBright">@color/oppo_transparent</item>
+    </style>
+    <style name="Animation.OPPO" parent="@android:style/Animation" />
+    <style name="Animation.OPPO.ActivityDialog" parent="@style/Animation.OPPO">
+        <item name="android:windowEnterAnimation">@anim/oppo_open_slide_enter</item>
+        <item name="android:windowExitAnimation">@anim/oppo_close_slide_exit</item>
+    </style>
+    <style name="Animation.OPPO.ActivityDialog.UpDown" parent="@style/Animation.OPPO.ActivityDialog">
+        <item name="android:windowEnterAnimation">@anim/oppo_push_up_enter_activitydialog</item>
+        <item name="android:windowExitAnimation">@anim/oppo_push_down_exit_activitydialog</item>
+    </style>
+    <style name="Animation.OPPO.Layer" parent="@style/Animation.OPPO.Activity" />
+    <style name="Animation.OPPO.OppoOptionMenuBar" parent="@style/Animation.OPPO.Activity" />
+    <style name="Animation.OPPO.OppoTouchSearchView" parent="@style/Animation.OPPO" />
+    <style name="Animation.OPPO.Task" parent="@style/Animation.OPPO.Activity">
+        <item name="android:taskOpenEnterAnimation">@anim/oppo_task_open_slide_enter</item>
+        <item name="android:taskOpenExitAnimation">@anim/oppo_task_open_slide_exit</item>
+        <item name="android:taskCloseEnterAnimation">@anim/oppo_task_close_slide_enter</item>
+        <item name="android:taskCloseExitAnimation">@anim/oppo_task_close_slide_exit</item>
+        <item name="android:taskToFrontEnterAnimation">@anim/oppo_task_open_slide_enter</item>
+        <item name="android:taskToFrontExitAnimation">@anim/oppo_task_open_slide_exit</item>
+        <item name="android:taskToBackEnterAnimation">@anim/oppo_task_close_slide_enter</item>
+        <item name="android:taskToBackExitAnimation">@anim/oppo_task_close_slide_exit</item>
+    </style>
+    <style name="ButtonBar.OPPO" parent="@android:style/ButtonBar">
+        <item name="android:background">@null</item>
+        <item name="android:paddingLeft">0.0dip</item>
+        <item name="android:paddingTop">0.0dip</item>
+        <item name="android:paddingRight">0.0dip</item>
+        <item name="android:paddingBottom">0.0dip</item>
+        <item name="android:showDividers">middle</item>
+        <item name="android:dividerPadding">0.0dip</item>
+        <item name="android:paddingStart">18.0dip</item>
+        <item name="android:paddingEnd">18.0dip</item>
+    </style>
+    <style name="DialogWindowTitle.OPPO" parent="@android:style/Animation.OptionsPanel">
+        <item name="android:textAppearance">@style/TextAppearance.OPPO.DialogWindowTitle</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:scrollHorizontally">true</item>
+    </style>
+    <style name="Preference.OPPO.Category" parent="@style/Preference.OPPO">
+        <item name="android:layout">@layout/oppo_preference_category_layout</item>
+        <item name="android:selectable">false</item>
+        <item name="android:shouldDisableView">false</item>
+    </style>
+    <style name="Preference.OPPO.CheckBoxPreference" parent="@style/Preference.OPPO">
+        <item name="android:widgetLayout">@layout/oppo_preference_widget_checkbox</item>
+    </style>
+    <style name="Preference.OPPO.ColorJumpPreference" parent="@style/Preference.OPPO">
+        <item name="android:widgetLayout">@layout/color_preference_widget_jump</item>
+        <item name="color_jump_mark">@drawable/color_btn_next</item>
+    </style>
+    <style name="Preference.OPPO.ColorMarkPreference" parent="@style/Preference.OPPO">
+        <item name="android:layout">@layout/color_preference_mark</item>
+        <item name="android:widgetLayout">@layout/color_preference_widget_mark</item>
+    </style>
+    <style name="Preference.OPPO.DialogPreference" parent="@style/Preference.OPPO">
+        <item name="android:widgetLayout">@layout/color_preference_widget_jump</item>
+        <item name="android:positiveButtonText">@android:string/ok</item>
+        <item name="android:negativeButtonText">@android:string/cancel</item>
+        <item name="color_jump_mark">@drawable/color_btn_next</item>
+    </style>
+    <style name="Preference.OPPO.DialogPreference.EditTextPreference" parent="@style/Preference.OPPO.DialogPreference">
+        <item name="android:dialogLayout">@layout/oppo_preference_dialog_edittext</item>
+    </style>
+    <style name="Preference.OPPO.DialogPreference.YesNoPreference" parent="@style/Preference.OPPO.DialogPreference">
+        <item name="android:positiveButtonText">@android:string/yes</item>
+        <item name="android:negativeButtonText">@android:string/no</item>
+    </style>
+    <style name="Preference.OPPO.DialogPreference.SeekBarPreference" parent="@style/Preference.OPPO.DialogPreference">
+        <item name="android:dialogLayout">@layout/color_preference_dialog_seekbar</item>
+    </style>
+    <style name="Animation.OPPO.LockScreen" parent="@android:style/AlertDialog.DeviceDefault.Light">
+        <item name="android:windowEnterAnimation">@null</item>
+        <item name="android:windowExitAnimation">@anim/oppo_lock_screen_exit</item>
+    </style>
+    <style name="Preference.OPPO.SwitchPreference" parent="@style/Preference.OPPO">
+        <item name="android:widgetLayout">@layout/oppo_preference_widget_switch</item>
+        <item name="android:switchTextOn"></item>
+        <item name="android:switchTextOff"></item>
+    </style>
+    <style name="Widget.OPPO.ColorSimpleLock.Transparent" parent="@style/Widget.OPPO.ColorSimpleLock">
+        <item name="colorCircleIconDrawable">@drawable/color_simple_lock_transparent_circle_icon</item>
+        <item name="colorLineIconDrawable">@drawable/color_simple_lock_transparent_line_icon</item>
+    </style>
+    <style name="Widget.OPPO.ListView.InsertDivider" parent="@style/Widget.OPPO.ListView">
+        <item name="android:divider">@drawable/oppo_divider_horizontal_unread</item>
+    </style>
+    <style name="Widget.OPPO.ProgressBar.Horizontal.Small" parent="@style/Widget.OPPO.ProgressBar.Horizontal">
+        <item name="android:maxWidth">48.0dip</item>
+        <item name="android:maxHeight">20.0dip</item>
+        <item name="android:indeterminateOnly">true</item>
+        <item name="android:indeterminateDrawable">@drawable/oppo_progress_indeterminate_horizontal_small</item>
+        <item name="android:progressDrawable">@null</item>
+        <item name="android:minWidth">15.0dip</item>
+        <item name="android:minHeight">4.0dip</item>
+    </style>
+    <style name="ColorSubTitleStyle.WithShadow" parent="@style/ColorSubTitleStyle">
+        <item name="android:background">@drawable/color_detail_bg_shadow</item>
+    </style>
+    <style name="ColorSubTitleStyle.WithoutShadow" parent="@style/ColorSubTitleStyle">
+        <item name="android:background">@drawable/color_detail_bg</item>
+    </style>
+    <style name="Theme.OPPO.FloatToolbar" parent="@style/Theme.OPPO">
+        <item name="@android:bool/config_assistTouchGestureEnabledDefault">@color/oppo_textview_floatpanel_light_button_text_color</item>
+        <item name="@android:bool/config_autoPowerModePreferWristTilt">@drawable/oppo_textview_toolbar_light_bg_m</item>
+        <item name="colorFloatingToolDownStyle">@style/OppoFloationgToolBarIndicator.LightDownStyle</item>
+        <item name="colorFloatingToolUpStyle">@style/OppoFloationgToolBarIndicator.LightUpStyle</item>
+        <item name="colorFloatItemPressedTintColor">#ffd6d6d6</item>
+        <item name="colorFloatItemNormalTintColor">#ffeeeeee</item>
+    </style>
+    <style name="TextAppearance.OPPO.Widget.TextView.Content" parent="@style/TextAppearance.OPPO.Widget.TextView">
+        <item name="android:textSize">@dimen/TD07</item>
+        <item name="android:textColor">?C20</item>
+        <item name="android:lineSpacingExtra">6.0dip</item>
+    </style>
+    <style name="TextAppearance.OPPO.Widget.TextView.Title" parent="@style/TextAppearance.OPPO.Widget.TextView">
+        <item name="android:textSize">@dimen/TD07</item>
+        <item name="android:textColor">?C20</item>
+    </style>
+    <style name="Widget.OPPO.ColorNoContentStyle" parent="@style/Widget.OPPO">
+        <item name="android:textSize">@dimen/TD11</item>
+        <item name="android:textColor">?C17</item>
+        <item name="android:gravity">center_horizontal</item>
+        <item name="android:paddingLeft">@dimen/M8</item>
+        <item name="android:paddingRight">@dimen/M8</item>
+    </style>
+    <style name="Widget.OPPO.ColorNoContentStyle.NotesMessage" parent="@style/Widget.OPPO.ColorNoContentStyle">
+        <item name="android:textSize">@dimen/TD06</item>
+    </style>
+    <style name="Widget.OPPO.ColorNoContentStyle.NoNetwork" parent="@style/Widget.OPPO.ColorNoContentStyle">
+        <item name="android:textSize">@dimen/TD10</item>
+    </style>
+    <style name="TextAppearance.OPPO.FocusTitle" parent="@style/TextAppearance.OPPO">
+        <item name="android:textSize">@dimen/oppo_list_text_size_large</item>
+        <item name="android:textColor">@color/color_focus_text_color</item>
+    </style>
+    <style name="Widget.OPPO.ColorNoNetworkSmallStyle" parent="@style/Widget.OPPO">
+        <item name="android:textSize">@dimen/TD06</item>
+        <item name="android:textColor">?C17</item>
+    </style>
+    <style name="TextAppearance.OPPO.Warning" parent="@style/TextAppearance.OPPO">
+        <item name="android:textSize">@dimen/oppo_list_text_size_large</item>
+        <item name="android:textColor">@color/color_list_warning_text_color</item>
+    </style>
+    <style name="Theme.OPPO.ColorTheme1" parent="@style/Theme.OPPO">
+        <item name="C01">@color/primary_color_lightest1</item>
+        <item name="C02">@color/primary_color_lighter1</item>
+        <item name="C03">@color/primary_color_light1</item>
+        <item name="C04">@color/primary_color_standard1</item>
+        <item name="C05">@color/primary_color_dark1</item>
+        <item name="C06">@color/primary_color_darker1</item>
+        <item name="C07">@color/secondary_color_lighter1</item>
+        <item name="C08">@color/secondary_color_light1</item>
+        <item name="C09">@color/secondary_color_standard1</item>
+        <item name="C10">@color/secondary_color_dark1</item>
+        <item name="C11">@color/secondary_color_darker1</item>
+        <item name="C12">@color/monochrome_color_white1</item>
+        <item name="C13">@color/monochrome_color_lightest1</item>
+        <item name="C14">@color/monochrome_color_lighter1</item>
+        <item name="C15">@color/monochrome_color_light1</item>
+        <item name="C16">@color/monochrome_color_standard1</item>
+        <item name="C17">@color/monochrome_color_dark1</item>
+        <item name="C18">@color/monochrome_color_darker1</item>
+        <item name="C19">@color/monochrome_color_darkest1</item>
+        <item name="C20">@color/monochrome_color_grey_black1</item>
+        <item name="C21">@color/monochrome_color_black1</item>
+        <item name="C22">@color/hyperlink_color1</item>
+        <item name="C23">@color/warning_color_light1</item>
+        <item name="C24">@color/warning_color_standard1</item>
+        <item name="C25">@color/brand_color1</item>
+        <item name="colorTintControlDisabled">@color/tint_disabled_1</item>
+        <item name="colorTintControlPressed">@color/tint_pressed_1</item>
+        <item name="colorTintControlNormal">@color/tint_normal_1</item>
+        <item name="colorButtonColorfulDefaultStyle">@style/Widget.OPPO.Button.Colorful.Default</item>
+        <item name="C26">@color/background_color_light_1</item>
+        <item name="C27">@color/background_color_standard_1</item>
+        <item name="C28">@color/background_color_dark_1</item>
+    </style>
+    <style name="Theme.OPPO.ColorTheme2" parent="@style/Theme.OPPO">
+        <item name="android:backgroundDimAmount">0.5</item>
+        <item name="android:alertDialogTheme">@style/Theme.OPPO.ColorTheme2.Alert</item>
+        <item name="C01">@color/primary_color_lightest2</item>
+        <item name="C02">@color/primary_color_lighter2</item>
+        <item name="C03">@color/primary_color_light2</item>
+        <item name="C04">@color/primary_color_standard2</item>
+        <item name="C05">@color/primary_color_dark2</item>
+        <item name="C06">@color/primary_color_darker2</item>
+        <item name="C07">@color/secondary_color_lighter2</item>
+        <item name="C08">@color/secondary_color_light2</item>
+        <item name="C09">@color/secondary_color_standard2</item>
+        <item name="C10">@color/secondary_color_dark2</item>
+        <item name="C11">@color/secondary_color_darker2</item>
+        <item name="C12">@color/monochrome_color_white2</item>
+        <item name="C13">@color/monochrome_color_lightest2</item>
+        <item name="C14">@color/monochrome_color_lighter2</item>
+        <item name="C15">@color/monochrome_color_light2</item>
+        <item name="C16">@color/monochrome_color_standard2</item>
+        <item name="C17">@color/monochrome_color_dark2</item>
+        <item name="C18">@color/monochrome_color_darker2</item>
+        <item name="C19">@color/monochrome_color_darkest2</item>
+        <item name="C20">@color/monochrome_color_grey_black2</item>
+        <item name="C21">@color/monochrome_color_black2</item>
+        <item name="C22">@color/hyperlink_color2</item>
+        <item name="C23">@color/warning_color_light2</item>
+        <item name="C24">@color/warning_color_standard2</item>
+        <item name="C25">@color/brand_color2</item>
+        <item name="colorTintControlDisabled">@color/tint_disabled_2</item>
+        <item name="colorTintControlPressed">@color/tint_pressed_2</item>
+        <item name="colorTintControlNormal">@color/tint_normal_2</item>
+        <item name="colorButtonColorfulDefaultStyle">@style/Widget.OPPO.Button.Colorful.Default.theme2</item>
+        <item name="C26">@color/background_color_light_2</item>
+        <item name="C27">@color/background_color_standard_2</item>
+        <item name="C28">@color/background_color_dark_2</item>
+    </style>
+    <style name="Theme.OPPO.ColorTheme3" parent="@style/Theme.OPPO">
+        <item name="android:backgroundDimAmount">0.5</item>
+        <item name="android:alertDialogTheme">@style/Theme.OPPO.ColorTheme3.Alert</item>
+        <item name="C01">@color/primary_color_lightest3</item>
+        <item name="C02">@color/primary_color_lighter3</item>
+        <item name="C03">@color/primary_color_light3</item>
+        <item name="C04">@color/primary_color_standard3</item>
+        <item name="C05">@color/primary_color_dark3</item>
+        <item name="C06">@color/primary_color_darker3</item>
+        <item name="C07">@color/secondary_color_lighter3</item>
+        <item name="C08">@color/secondary_color_light3</item>
+        <item name="C09">@color/secondary_color_standard3</item>
+        <item name="C10">@color/secondary_color_dark3</item>
+        <item name="C11">@color/secondary_color_darker3</item>
+        <item name="C12">@color/monochrome_color_white3</item>
+        <item name="C13">@color/monochrome_color_lightest3</item>
+        <item name="C14">@color/monochrome_color_lighter3</item>
+        <item name="C15">@color/monochrome_color_light3</item>
+        <item name="C16">@color/monochrome_color_standard3</item>
+        <item name="C17">@color/monochrome_color_dark3</item>
+        <item name="C18">@color/monochrome_color_darker3</item>
+        <item name="C19">@color/monochrome_color_darkest3</item>
+        <item name="C20">@color/monochrome_color_grey_black3</item>
+        <item name="C21">@color/monochrome_color_black3</item>
+        <item name="C22">@color/hyperlink_color3</item>
+        <item name="C23">@color/warning_color_light3</item>
+        <item name="C24">@color/warning_color_standard3</item>
+        <item name="C25">@color/brand_color3</item>
+        <item name="colorTintControlDisabled">@color/tint_disabled_3</item>
+        <item name="colorTintControlPressed">@color/tint_pressed_3</item>
+        <item name="colorTintControlNormal">@color/tint_normal_3</item>
+        <item name="colorButtonColorfulDefaultStyle">@style/Widget.OPPO.Button.Colorful.Default.theme3</item>
+        <item name="C26">@color/background_color_light_3</item>
+        <item name="C27">@color/background_color_standard_3</item>
+        <item name="C28">@color/background_color_dark_3</item>
+    </style>
+    <style name="Theme.OPPO.ColorTheme4" parent="@style/Theme.OPPO">
+        <item name="android:backgroundDimAmount">0.5</item>
+        <item name="android:alertDialogTheme">@style/Theme.OPPO.ColorTheme4.Alert</item>
+        <item name="C01">@color/primary_color_lightest4</item>
+        <item name="C02">@color/primary_color_lighter4</item>
+        <item name="C03">@color/primary_color_light4</item>
+        <item name="C04">@color/primary_color_standard4</item>
+        <item name="C05">@color/primary_color_dark4</item>
+        <item name="C06">@color/primary_color_darker4</item>
+        <item name="C07">@color/secondary_color_lighter4</item>
+        <item name="C08">@color/secondary_color_light4</item>
+        <item name="C09">@color/secondary_color_standard4</item>
+        <item name="C10">@color/secondary_color_dark4</item>
+        <item name="C11">@color/secondary_color_darker4</item>
+        <item name="C12">@color/monochrome_color_white4</item>
+        <item name="C13">@color/monochrome_color_lightest4</item>
+        <item name="C14">@color/monochrome_color_lighter4</item>
+        <item name="C15">@color/monochrome_color_light4</item>
+        <item name="C16">@color/monochrome_color_standard4</item>
+        <item name="C17">@color/monochrome_color_dark4</item>
+        <item name="C18">@color/monochrome_color_darker4</item>
+        <item name="C19">@color/monochrome_color_darkest4</item>
+        <item name="C20">@color/monochrome_color_grey_black4</item>
+        <item name="C21">@color/monochrome_color_black4</item>
+        <item name="C22">@color/hyperlink_color4</item>
+        <item name="C23">@color/warning_color_light4</item>
+        <item name="C24">@color/warning_color_standard4</item>
+        <item name="C25">@color/brand_color4</item>
+        <item name="colorTintControlDisabled">@color/tint_disabled_4</item>
+        <item name="colorTintControlPressed">@color/tint_pressed_4</item>
+        <item name="colorTintControlNormal">@color/tint_normal_4</item>
+        <item name="colorButtonColorfulDefaultStyle">@style/Widget.OPPO.Button.Colorful.Default.theme4</item>
+        <item name="C26">@color/background_color_light_4</item>
+        <item name="C27">@color/background_color_standard_4</item>
+        <item name="C28">@color/background_color_dark_4</item>
+    </style>
+    <style name="Widget.OPPO.ListView.Group" parent="@style/Widget.OPPO.ListView">
+        <item name="android:background">@color/color_list_overscroll_background_color</item>
+        <item name="android:clipToPadding">false</item>
+        <item name="android:listSelector">@android:color/transparent</item>
+        <item name="android:divider">@null</item>
+    </style>
+    <style name="Theme.OPPO.TranslucentDecor" parent="@style/Theme.OPPO">
+        <item name="android:actionBarStyle">@style/Widget.OPPO.ActionBar.TranslucentDecor</item>
+        <item name="android:windowTranslucentStatus">true</item>
+        <item name="colorAddTranslucentDecorBgView">true</item>
+    </style>
+    <style name="Theme.OPPO.ColorTheme5" parent="@style/Theme.OPPO">
+        <item name="android:backgroundDimAmount">0.5</item>
+        <item name="android:alertDialogTheme">@style/Theme.OPPO.ColorTheme5.Alert</item>
+        <item name="C01">@color/primary_color_lightest5</item>
+        <item name="C02">@color/primary_color_lighter5</item>
+        <item name="C03">@color/primary_color_light5</item>
+        <item name="C04">@color/primary_color_standard5</item>
+        <item name="C05">@color/primary_color_dark5</item>
+        <item name="C06">@color/primary_color_darker5</item>
+        <item name="C07">@color/secondary_color_lighter5</item>
+        <item name="C08">@color/secondary_color_light5</item>
+        <item name="C09">@color/secondary_color_standard5</item>
+        <item name="C10">@color/secondary_color_dark5</item>
+        <item name="C11">@color/secondary_color_darker5</item>
+        <item name="C12">@color/monochrome_color_white5</item>
+        <item name="C13">@color/monochrome_color_lightest5</item>
+        <item name="C14">@color/monochrome_color_lighter5</item>
+        <item name="C15">@color/monochrome_color_light5</item>
+        <item name="C16">@color/monochrome_color_standard5</item>
+        <item name="C17">@color/monochrome_color_dark5</item>
+        <item name="C18">@color/monochrome_color_darker5</item>
+        <item name="C19">@color/monochrome_color_darkest5</item>
+        <item name="C20">@color/monochrome_color_grey_black5</item>
+        <item name="C21">@color/monochrome_color_black5</item>
+        <item name="C22">@color/hyperlink_color5</item>
+        <item name="C23">@color/warning_color_light5</item>
+        <item name="C24">@color/warning_color_standard5</item>
+        <item name="C25">@color/brand_color5</item>
+        <item name="colorTintControlDisabled">@color/tint_disabled_5</item>
+        <item name="colorTintControlPressed">@color/tint_pressed_5</item>
+        <item name="colorTintControlNormal">@color/tint_normal_5</item>
+        <item name="colorButtonColorfulDefaultStyle">@style/Widget.OPPO.Button.Colorful.Default.theme5</item>
+        <item name="C26">@color/background_color_light_5</item>
+        <item name="C27">@color/background_color_standard_5</item>
+        <item name="C28">@color/background_color_dark_5</item>
+    </style>
+    <style name="Theme.OPPO.ColorTheme2.Alert" parent="@style/Theme.OPPO.ColorTheme2">
+        <item name="android:textAppearance">@style/TextAppearance.OPPO</item>
+        <item name="android:textAppearanceInverse">@style/TextAppearance.OPPO.Inverse</item>
+        <item name="android:textColorPrimaryDisableOnly">@color/oppo_primary_text_disable_only</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowTitleStyle">@style/DialogWindowTitle.OPPO</item>
+        <item name="android:windowAnimationStyle">@style/Animation.OPPO.Dialog</item>
+        <item name="android:windowSoftInputMode">adjustPan</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:borderlessButtonStyle">@style/Widget.OPPO.Button.Borderless.Small</item>
+        <item name="android:buttonBarStyle">@style/ButtonBar.OPPO</item>
+        <item name="android:windowMinWidthMajor">56.000008%</item>
+        <item name="android:windowMinWidthMinor">100.0%</item>
+        <item name="android:windowCloseOnTouchOutside">@bool/android_config_closeDialogWhenTouchOutside</item>
+        <item name="android:listPreferredItemPaddingLeft">16.0dip</item>
+        <item name="android:listPreferredItemPaddingRight">16.0dip</item>
+    </style>
+    <style name="Theme.OPPO.ColorTheme3.Alert" parent="@style/Theme.OPPO.ColorTheme3">
+        <item name="android:textAppearance">@style/TextAppearance.OPPO</item>
+        <item name="android:textAppearanceInverse">@style/TextAppearance.OPPO.Inverse</item>
+        <item name="android:textColorPrimaryDisableOnly">@color/oppo_primary_text_disable_only</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowTitleStyle">@style/DialogWindowTitle.OPPO</item>
+        <item name="android:windowAnimationStyle">@style/Animation.OPPO.Dialog</item>
+        <item name="android:windowSoftInputMode">adjustPan</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:borderlessButtonStyle">@style/Widget.OPPO.Button.Borderless.Small</item>
+        <item name="android:buttonBarStyle">@style/ButtonBar.OPPO</item>
+        <item name="android:windowMinWidthMajor">56.000008%</item>
+        <item name="android:windowMinWidthMinor">100.0%</item>
+        <item name="android:windowCloseOnTouchOutside">@bool/android_config_closeDialogWhenTouchOutside</item>
+        <item name="android:listPreferredItemPaddingLeft">16.0dip</item>
+        <item name="android:listPreferredItemPaddingRight">16.0dip</item>
+    </style>
+    <style name="Theme.OPPO.ColorTheme4.Alert" parent="@style/Theme.OPPO.ColorTheme4">
+        <item name="android:textAppearance">@style/TextAppearance.OPPO</item>
+        <item name="android:textAppearanceInverse">@style/TextAppearance.OPPO.Inverse</item>
+        <item name="android:textColorPrimaryDisableOnly">@color/oppo_primary_text_disable_only</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowTitleStyle">@style/DialogWindowTitle.OPPO</item>
+        <item name="android:windowAnimationStyle">@style/Animation.OPPO.Dialog</item>
+        <item name="android:windowSoftInputMode">adjustPan</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:borderlessButtonStyle">@style/Widget.OPPO.Button.Borderless.Small</item>
+        <item name="android:buttonBarStyle">@style/ButtonBar.OPPO</item>
+        <item name="android:windowMinWidthMajor">56.000008%</item>
+        <item name="android:windowMinWidthMinor">100.0%</item>
+        <item name="android:windowCloseOnTouchOutside">@bool/android_config_closeDialogWhenTouchOutside</item>
+        <item name="android:listPreferredItemPaddingLeft">16.0dip</item>
+        <item name="android:listPreferredItemPaddingRight">16.0dip</item>
+    </style>
+    <style name="Theme.OPPO.ColorTheme5.Alert" parent="@style/Theme.OPPO.ColorTheme5">
+        <item name="android:textAppearance">@style/TextAppearance.OPPO</item>
+        <item name="android:textAppearanceInverse">@style/TextAppearance.OPPO.Inverse</item>
+        <item name="android:textColorPrimaryDisableOnly">@color/oppo_primary_text_disable_only</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowTitleStyle">@style/DialogWindowTitle.OPPO</item>
+        <item name="android:windowAnimationStyle">@style/Animation.OPPO.Dialog</item>
+        <item name="android:windowSoftInputMode">adjustPan</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:borderlessButtonStyle">@style/Widget.OPPO.Button.Borderless.Small</item>
+        <item name="android:buttonBarStyle">@style/ButtonBar.OPPO</item>
+        <item name="android:windowMinWidthMajor">56.000008%</item>
+        <item name="android:windowMinWidthMinor">100.0%</item>
+        <item name="android:windowCloseOnTouchOutside">@bool/android_config_closeDialogWhenTouchOutside</item>
+        <item name="android:listPreferredItemPaddingLeft">16.0dip</item>
+        <item name="android:listPreferredItemPaddingRight">16.0dip</item>
+    </style>
+    <style name="Theme.OPPO.ColorTheme6" parent="@style/Theme.OPPO">
+        <item name="android:backgroundDimAmount">0.5</item>
+        <item name="android:alertDialogTheme">@style/Theme.OPPO.ColorTheme6.Alert</item>
+        <item name="C01">@color/primary_color_lightest6</item>
+        <item name="C02">@color/primary_color_lighter6</item>
+        <item name="C03">@color/primary_color_light6</item>
+        <item name="C04">@color/primary_color_standard6</item>
+        <item name="C05">@color/primary_color_dark6</item>
+        <item name="C06">@color/primary_color_darker6</item>
+        <item name="C07">@color/secondary_color_lighter6</item>
+        <item name="C08">@color/secondary_color_light6</item>
+        <item name="C09">@color/secondary_color_standard6</item>
+        <item name="C10">@color/secondary_color_dark6</item>
+        <item name="C11">@color/secondary_color_darker6</item>
+        <item name="C12">@color/monochrome_color_white6</item>
+        <item name="C13">@color/monochrome_color_lightest6</item>
+        <item name="C14">@color/monochrome_color_lighter6</item>
+        <item name="C15">@color/monochrome_color_light6</item>
+        <item name="C16">@color/monochrome_color_standard6</item>
+        <item name="C17">@color/monochrome_color_dark6</item>
+        <item name="C18">@color/monochrome_color_darker6</item>
+        <item name="C19">@color/monochrome_color_darkest6</item>
+        <item name="C20">@color/monochrome_color_grey_black6</item>
+        <item name="C21">@color/monochrome_color_black6</item>
+        <item name="C22">@color/hyperlink_color6</item>
+        <item name="C23">@color/warning_color_light6</item>
+        <item name="C24">@color/warning_color_standard6</item>
+        <item name="C25">@color/brand_color6</item>
+        <item name="colorTintControlDisabled">@color/tint_disabled_6</item>
+        <item name="colorTintControlPressed">@color/tint_pressed_6</item>
+        <item name="colorTintControlNormal">@color/tint_normal_6</item>
+        <item name="colorButtonColorfulDefaultStyle">@style/Widget.OPPO.Button.Colorful.Default.theme6</item>
+        <item name="C26">@color/background_color_light_6</item>
+        <item name="C27">@color/background_color_standard_6</item>
+        <item name="C28">@color/background_color_dark_6</item>
+    </style>
+    <style name="Theme.OPPO.ColorTheme6.Alert" parent="@style/Theme.OPPO.ColorTheme6">
+        <item name="android:textAppearance">@style/TextAppearance.OPPO</item>
+        <item name="android:textAppearanceInverse">@style/TextAppearance.OPPO.Inverse</item>
+        <item name="android:textColorPrimaryDisableOnly">@color/oppo_primary_text_disable_only</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowTitleStyle">@style/DialogWindowTitle.OPPO</item>
+        <item name="android:windowAnimationStyle">@style/Animation.OPPO.Dialog</item>
+        <item name="android:windowSoftInputMode">adjustPan</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:borderlessButtonStyle">@style/Widget.OPPO.Button.Borderless.Small</item>
+        <item name="android:buttonBarStyle">@style/ButtonBar.OPPO</item>
+        <item name="android:windowMinWidthMajor">56.000008%</item>
+        <item name="android:windowMinWidthMinor">100.0%</item>
+        <item name="android:windowCloseOnTouchOutside">@bool/android_config_closeDialogWhenTouchOutside</item>
+        <item name="android:listPreferredItemPaddingLeft">16.0dip</item>
+        <item name="android:listPreferredItemPaddingRight">16.0dip</item>
+    </style>
+    <style name="Theme.OPPO.ColorTheme7" parent="@style/Theme.OPPO">
+        <item name="android:alertDialogTheme">@style/Theme.OPPO.ColorTheme7.Alert</item>
+        <item name="C01">@color/primary_color_lightest7</item>
+        <item name="C02">@color/primary_color_lighter7</item>
+        <item name="C03">@color/primary_color_light7</item>
+        <item name="C04">@color/primary_color_standard7</item>
+        <item name="C05">@color/primary_color_dark7</item>
+        <item name="C06">@color/primary_color_darker7</item>
+        <item name="C07">@color/secondary_color_lighter7</item>
+        <item name="C08">@color/secondary_color_light7</item>
+        <item name="C09">@color/secondary_color_standard7</item>
+        <item name="C10">@color/secondary_color_dark7</item>
+        <item name="C11">@color/secondary_color_darker7</item>
+        <item name="C12">@color/monochrome_color_white7</item>
+        <item name="C13">@color/monochrome_color_lightest7</item>
+        <item name="C14">@color/monochrome_color_lighter7</item>
+        <item name="C15">@color/monochrome_color_light7</item>
+        <item name="C16">@color/monochrome_color_standard7</item>
+        <item name="C17">@color/monochrome_color_dark7</item>
+        <item name="C18">@color/monochrome_color_darker7</item>
+        <item name="C19">@color/monochrome_color_darkest7</item>
+        <item name="C20">@color/monochrome_color_grey_black7</item>
+        <item name="C21">@color/monochrome_color_black7</item>
+        <item name="C22">@color/hyperlink_color7</item>
+        <item name="C23">@color/warning_color_light7</item>
+        <item name="C24">@color/warning_color_standard6</item>
+        <item name="C25">@color/brand_color7</item>
+        <item name="colorTintControlDisabled">@color/tint_disabled_7</item>
+        <item name="colorTintControlPressed">@color/tint_pressed_7</item>
+        <item name="colorTintControlNormal">@color/tint_normal_7</item>
+        <item name="colorButtonColorfulDefaultStyle">@style/Widget.OPPO.Button.Colorful.Default.theme7</item>
+        <item name="C26">@color/background_color_light_7</item>
+        <item name="C27">@color/background_color_standard_7</item>
+        <item name="C28">@color/background_color_dark_7</item>
+    </style>
+    <style name="Theme.OPPO.ColorTheme7.Alert" parent="@style/Theme.OPPO.ColorTheme7">
+        <item name="android:textAppearance">@style/TextAppearance.OPPO</item>
+        <item name="android:textAppearanceInverse">@style/TextAppearance.OPPO.Inverse</item>
+        <item name="android:textColorPrimaryDisableOnly">@color/oppo_primary_text_disable_only</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowTitleStyle">@style/DialogWindowTitle.OPPO</item>
+        <item name="android:windowAnimationStyle">@style/Animation.OPPO.Dialog</item>
+        <item name="android:windowSoftInputMode">adjustPan</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:borderlessButtonStyle">@style/Widget.OPPO.Button.Borderless.Small</item>
+        <item name="android:buttonBarStyle">@style/ButtonBar.OPPO</item>
+        <item name="android:windowMinWidthMajor">56.000008%</item>
+        <item name="android:windowMinWidthMinor">100.0%</item>
+        <item name="android:windowCloseOnTouchOutside">@bool/android_config_closeDialogWhenTouchOutside</item>
+        <item name="android:listPreferredItemPaddingLeft">16.0dip</item>
+        <item name="android:listPreferredItemPaddingRight">16.0dip</item>
+    </style>
+    <style name="Preference.OPPO.OppoSwitchPreference" parent="@style/Preference.OPPO">
+        <item name="android:widgetLayout">@layout/oppo_preference_widget_opposwitch</item>
+        <item name="android:switchTextOn"></item>
+        <item name="android:switchTextOff"></item>
+        <item name="titleColor">@color/oppo_list_nosel_large_text_color</item>
+        <item name="summaryColor">@color/oppo_list_nosel_small_text_color</item>
+    </style>
+    <style name="Preference.OPPO.PreferenceScreen" parent="@style/Preference.OPPO">
+        <item name="android:widgetLayout">@layout/color_preference_widget_jump</item>
+    </style>
+    <style name="Preference.OPPO.RingtonePreference" parent="@style/Preference.OPPO">
+        <item name="android:widgetLayout">@layout/color_preference_widget_jump</item>
+        <item name="android:ringtoneType">ringtone</item>
+        <item name="android:showDefault">true</item>
+        <item name="android:showSilent">true</item>
+    </style>
+    <style name="Preference.OPPO.SwitchPreference.Load" parent="@style/Preference.OPPO.SwitchPreference">
+        <item name="android:widgetLayout">@layout/color_preference_widget_switchload</item>
+    </style>
+    <style name="Preference.OPPO.ColorInputPreference" parent="@style/Preference.OPPO">
+        <item name="android:layout">@layout/color_input_preference</item>
+    </style>
+    <style name="PreferenceFragmentList.OPPO" parent="@android:style/Preference.DeviceDefault.Information">
+        <item name="android:paddingStart">@dimen/oppo_preference_fragment_padding_side</item>
+        <item name="android:paddingEnd">@dimen/oppo_preference_fragment_padding_side</item>
+    </style>
+    <style name="SegmentedButton.OPPO" parent="@android:style/Preference.Holo.CheckBoxPreference">
+        <item name="android:background">@android:drawable/btn_check_off_pressed_holo_dark</item>
+    </style>
+    <style name="TextAppearance.OPPO" parent="@android:style/TextAppearance">
+        <item name="android:textSize">@dimen/oppo_textview_text_size</item>
+    </style>
+    <style name="TextAppearance.OPPO.BootMessage" parent="@style/TextAppearance.OPPO" />
+    <style name="TextAppearance.OPPO.BootMessage.Message" parent="@style/TextAppearance.OPPO.BootMessage">
+        <item name="android:textSize">@dimen/oppo_bootmessage_message_text_size</item>
+        <item name="android:textColor">@color/oppo_bootmessage_message_text_color</item>
+    </style>
+    <style name="TextAppearance.OPPO.BootMessage.Percent" parent="@style/TextAppearance.OPPO.BootMessage">
+        <item name="android:textSize">@dimen/oppo_bootmessage_percent_text_size</item>
+        <item name="android:textColor">@color/oppo_bootmessage_percent_text_color</item>
+    </style>
+    <style name="TextAppearance.OPPO.DialogWindowTitle" parent="@style/TextAppearance.OPPO">
+        <item name="android:textSize">@dimen/oppo_dialog_title_text_size</item>
+        <item name="android:textColor">@color/oppo_dialog_title_text_color</item>
+    </style>
+    <style name="TextAppearance.OPPO.Inverse" parent="@android:style/TextAppearance.Inverse">
+        <item name="android:textSize">@dimen/oppo_textview_text_size</item>
+        <item name="android:textColor">?android:textColorPrimaryInverse</item>
+        <item name="android:textColorHighlight">?android:textColorHighlightInverse</item>
+        <item name="android:textColorHint">?android:textColorHintInverse</item>
+        <item name="android:textColorLink">?android:textColorLinkInverse</item>
+    </style>
+    <style name="TextAppearance.OPPO.Medium.Inverse" parent="@style/TextAppearance.OPPO.Medium">
+        <item name="android:textColor">?android:textColorPrimaryInverse</item>
+        <item name="android:textColorHighlight">?android:textColorHighlightInverse</item>
+        <item name="android:textColorHint">?android:textColorHintInverse</item>
+        <item name="android:textColorLink">?android:textColorLinkInverse</item>
+    </style>
+    <style name="TextAppearance.OPPO.OppoLoading" parent="@style/TextAppearance.OPPO">
+        <item name="android:textSize">@dimen/oppo_loading_text_size</item>
+        <item name="android:textColor">@color/oppo_loading_text_color</item>
+        <item name="android:shadowColor">@android:color/white</item>
+        <item name="android:shadowDx">0.0</item>
+        <item name="android:shadowDy">1.0</item>
+        <item name="android:shadowRadius">1.0</item>
+    </style>
+    <style name="TextAppearance.OPPO.Small.Inverse" parent="@style/TextAppearance.OPPO.Small">
+        <item name="android:textColor">?android:textColorPrimaryInverse</item>
+        <item name="android:textColorHighlight">?android:textColorHighlightInverse</item>
+        <item name="android:textColorHint">?android:textColorHintInverse</item>
+        <item name="android:textColorLink">?android:textColorLinkInverse</item>
+    </style>
+    <style name="TextAppearance.OPPO.Widget" parent="@android:style/TextAppearance.Widget" />
+    <style name="TextAppearance.OPPO.Widget.ActionBar.Menu" parent="@android:style/TextAppearance.Holo.Widget.ActionBar.Menu">
+        <item name="android:textSize">@dimen/TD08</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">?android:actionMenuTextColor</item>
+        <item name="android:textAllCaps">@bool/color_config_actionMenuItemAllCaps</item>
+    </style>
+    <style name="TextAppearance.OPPO.Widget.ActionBar.Subtitle" parent="@style/TextAppearance.OPPO.Small">
+        <item name="android:textSize">@dimen/oppo_action_bar_subtitle_text_size</item>
+        <item name="android:textColor">?C20</item>
+    </style>
+    <style name="TextAppearance.OPPO.Widget.ActionBar.Subtitle.Inverse" parent="@style/TextAppearance.OPPO.Small.Inverse">
+        <item name="android:textSize">@dimen/oppo_action_bar_subtitle_text_size</item>
+        <item name="android:textColor">@color/oppo_title_text_color_inverse</item>
+    </style>
+    <style name="TextAppearance.OPPO.Widget.ActionBar.Title" parent="@style/TextAppearance.OPPO.Medium">
+        <item name="android:textSize">@dimen/oppo_action_bar_title_text_size</item>
+        <item name="android:textColor">?C20</item>
+    </style>
+    <style name="TextAppearance.OPPO.Widget.ActionBar.Title.Inverse" parent="@style/TextAppearance.OPPO.Medium.Inverse">
+        <item name="android:textSize">@dimen/oppo_action_bar_title_text_size</item>
+        <item name="android:textColor">@color/oppo_title_text_color_inverse</item>
+    </style>
+    <style name="TextAppearance.OPPO.Widget.ActionMode.Subtitle" parent="@style/TextAppearance.OPPO.Small">
+        <item name="android:textSize">@dimen/oppo_action_bar_subtitle_text_size</item>
+        <item name="android:textColor">?C20</item>
+    </style>
+    <style name="TextAppearance.OPPO.Widget.ActionMode.Subtitle.Inverse" parent="@style/TextAppearance.OPPO.Small.Inverse">
+        <item name="android:textSize">@android:dimen/action_bar_default_height</item>
+    </style>
+    <style name="TextAppearance.OPPO.Widget.ActionMode.Title" parent="@style/TextAppearance.OPPO.Medium">
+        <item name="android:textSize">@dimen/oppo_action_bar_action_mode_title_text_size</item>
+        <item name="android:textColor">?C20</item>
+    </style>
+    <style name="TextAppearance.OPPO.Widget.ActionMode.Title.Inverse" parent="@style/TextAppearance.OPPO.Medium.Inverse">
+        <item name="android:textSize">@android:dimen/action_bar_default_padding_start_material</item>
+    </style>
+    <style name="TextAppearance.OPPO.Widget.ActionBar.BackTitle" parent="@style/TextAppearance.OPPO.Medium">
+        <item name="android:textSize">@dimen/color_actionbar_back_title_text_size</item>
+        <item name="android:textColor">@color/color_actionbar_back_title_text_color</item>
+    </style>
+    <style name="TextAppearance.OPPO.Widget.ActionBar.HintText" parent="@style/TextAppearance.OPPO.Small">
+        <item name="android:textSize">@dimen/color_actionbar_hint_text_size</item>
+        <item name="android:textColor">?C20</item>
+    </style>
+    <style name="TextAppearance.OPPO.Widget.DropDownHint" parent="@style/TextAppearance.OPPO.Widget">
+        <item name="android:textSize">14.0sp</item>
+        <item name="android:textColor">?android:textColorPrimary</item>
+    </style>
+    <style name="TextAppearance.OPPO.Widget.DropDownItem" parent="@style/TextAppearance.OPPO.Widget">
+        <item name="android:textColor">#ff333333</item>
+    </style>
+    <style name="TextAppearance.OPPO.Widget.PopupMenu" parent="@android:style/TextAppearance.Holo.Light.Widget.ActionMode.Title">
+        <item name="android:textColor">?android:textColorPrimary</item>
+    </style>
+    <style name="TextAppearance.OPPO.Widget.PopupMenu.Large" parent="@style/TextAppearance.OPPO.Widget.PopupMenu">
+        <item name="android:textSize">18.0sp</item>
+        <item name="android:textColor">@color/oppo_list_text_color_large</item>
+    </style>
+    <style name="TextAppearance.OPPO.Widget.PopupMenu.Small" parent="@style/TextAppearance.OPPO.Widget.PopupMenu">
+        <item name="android:textSize">14.0sp</item>
+        <item name="android:textColor">@color/oppo_list_text_color_small</item>
+    </style>
+    <style name="TextAppearance.OPPO.Widget.TabWidget" parent="@android:style/TextAppearance.Widget">
+        <item name="android:textSize">@dimen/oppo_tabwidget_textsize</item>
+        <item name="android:textColor">@color/oppo_tab_indicator_holo_text</item>
+    </style>
+    <style name="TextAppearance.OPPO.Widget.TextView" parent="@style/TextAppearance.OPPO.Widget" />
+    <style name="Widget.OPPO" parent="@android:style/Widget" />
+    <style name="Widget.OPPO.ActionBar.MarkMode" parent="@style/Widget.OPPO.ActionBar">
+        <item name="android:background">@drawable/oppo_activity_title_bar</item>
+        <item name="android:titleTextStyle">@style/TextAppearance.OPPO.Widget.ActionBar.Title.Inverse</item>
+        <item name="android:subtitleTextStyle">@style/TextAppearance.OPPO.Widget.ActionBar.Subtitle.Inverse</item>
+        <item name="android:backgroundStacked">@drawable/oppo_activity_title_bar</item>
+    </style>
+    <style name="Widget.OPPO.ActionBar.Solid" parent="@style/Widget.OPPO.ActionBar">
+        <item name="android:progressBarStyle">@android:style/Widget.Holo.ProgressBar.Horizontal</item>
+        <item name="android:background">@android:drawable/$loading_spinner__1</item>
+        <item name="android:divider">?android:dividerVertical</item>
+        <item name="android:titleTextStyle">@android:style/TextAppearance.Holo.Widget.ActionBar.Title</item>
+        <item name="android:subtitleTextStyle">@android:style/TextAppearance.Holo.Widget.ActionBar.Subtitle</item>
+        <item name="android:indeterminateProgressStyle">@android:style/Widget.Holo.ProgressBar</item>
+        <item name="android:progressBarPadding">32.0dip</item>
+        <item name="android:itemPadding">8.0dip</item>
+        <item name="android:backgroundStacked">@android:drawable/$progress_indeterminate_horizontal_material__11</item>
+        <item name="android:backgroundSplit">@android:drawable/$$chooser_direct_share_icon_placeholder__0__0</item>
+    </style>
+    <style name="Widget.OPPO.ActionBar.TabBar" parent="@android:style/Widget.ActionBar.TabBar">
+        <item name="android:background">@null</item>
+        <item name="android:divider">@null</item>
+        <item name="android:showDividers">middle</item>
+        <item name="android:dividerPadding">2.0dip</item>
+    </style>
+    <style name="Widget.OPPO.ActionBar.TabText" parent="@android:style/Widget.ActionBar.TabText">
+        <item name="android:textSize">@dimen/oppo_actionbar_tab_textsize</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/oppo_actionbar_tab_text_color</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:marqueeRepeatLimit">3</item>
+    </style>
+    <style name="Widget.OPPO.ActionBar.TabView" parent="@android:style/Widget.ActionBar.TabView">
+        <item name="android:background">@drawable/oppo_tab_indicator</item>
+        <item name="android:minWidth">@dimen/oppo_actionbar_tab_view_min_width</item>
+        <item name="android:paddingStart">@dimen/M3</item>
+        <item name="android:paddingEnd">@dimen/M3</item>
+    </style>
+    <style name="Widget.OPPO.ActionBar.TranslucentDecor" parent="@style/Widget.OPPO.ActionBar">
+        <item name="android:background">@null</item>
+        <item name="android:backgroundStacked">@null</item>
+    </style>
+    <style name="Widget.OPPO.ActionButton" parent="@android:style/Widget.ActionButton">
+        <item name="android:ellipsize">end</item>
+        <item name="android:gravity">center</item>
+        <item name="android:background">@null</item>
+        <item name="android:paddingLeft">0.0dip</item>
+        <item name="android:paddingRight">0.0dip</item>
+        <item name="android:scaleType">center</item>
+        <item name="android:maxWidth">@dimen/oppo_action_bar_menu_max_width</item>
+        <item name="android:minWidth">28.0dip</item>
+        <item name="android:minHeight">28.0dip</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:paddingStart">0.0dip</item>
+        <item name="android:paddingEnd">0.0dip</item>
+    </style>
+    <style name="Widget.OPPO.ActionButton.CloseMode" parent="@style/Widget.OPPO.ActionButton">
+        <item name="android:gravity">center|left</item>
+        <item name="android:background">@null</item>
+        <item name="android:paddingLeft">0.0dip</item>
+        <item name="android:paddingRight">0.0dip</item>
+        <item name="android:minWidth">24.0dip</item>
+    </style>
+    <style name="Widget.OPPO.ActionButton.Overflow" parent="@style/Widget.OPPO.ActionButton">
+        <item name="android:background">?android:actionBarItemBackground</item>
+        <item name="android:contentDescription">@android:string/CnipMmi</item>
+    </style>
+    <style name="Widget.OPPO.ActionMode" parent="@android:style/Theme.DeviceDefault.Settings.BaseDialog">
+        <item name="android:background">?android:actionModeBackground</item>
+        <item name="android:height">?android:actionBarSize</item>
+        <item name="android:titleTextStyle">@style/TextAppearance.OPPO.Widget.ActionMode.Title</item>
+        <item name="android:subtitleTextStyle">@style/TextAppearance.OPPO.Widget.ActionMode.Subtitle</item>
+        <item name="android:backgroundSplit">?android:actionModeSplitBackground</item>
+        <item name="@android:bool/config_allowPriorityVibrationsInLowPowerMode">@layout/oppo_action_mode_close_item</item>
+    </style>
+    <style name="Widget.OPPO.ActivityChooserView" parent="@android:style/Theme.DeviceDefault.Settings.CompactMenu" />
+    <style name="Widget.OPPO.AutoCompleteTextView" parent="@style/Widget.OPPO.EditText">
+        <item name="android:textSize">@dimen/oppo_autocomplete_text_size</item>
+        <item name="android:textColor">@color/oppo_autocomplete_text_color</item>
+        <item name="android:completionHintView">@android:layout/preference_category_holo</item>
+        <item name="android:completionThreshold">2</item>
+        <item name="android:dropDownSelector">@drawable/oppo_list_selector_background</item>
+        <item name="android:popupBackground">@drawable/oppo_spinner_dropdown_background</item>
+        <item name="android:dropDownWidth">wrap_content</item>
+        <item name="android:dropDownHorizontalOffset">0.0dip</item>
+        <item name="android:dropDownVerticalOffset">5.0dip</item>
+    </style>
+    <style name="Widget.OPPO.Button" parent="@style/Widget.OPPO">
+        <item name="android:textAppearance">?android:textAppearanceSmallInverse</item>
+        <item name="android:textSize">@dimen/oppo_btn_text_size</item>
+        <item name="android:textColor">@color/color_btn_default_text_color</item>
+        <item name="android:gravity">center</item>
+        <item name="android:background">@drawable/oppo_btn_default</item>
+        <item name="android:focusable">true</item>
+        <item name="android:clickable">true</item>
+        <item name="android:minWidth">@dimen/oppo_btn_width_min</item>
+        <item name="android:minHeight">@dimen/oppo_btn_height_min</item>
+    </style>
+    <style name="Widget.OPPO.Button.Big" parent="@style/Widget.OPPO.Button">
+        <item name="android:textSize">@dimen/TD10</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/color_btn_big_text_color</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:background">@drawable/oppo_btn_big</item>
+        <item name="android:minWidth">@dimen/oppo_btn_width_min_big</item>
+        <item name="android:singleLine">true</item>
+    </style>
+    <style name="Widget.OPPO.Button.Borderless.Positive" parent="@style/Widget.OPPO.Button.Borderless">
+        <item name="android:textSize">@dimen/oppo_dialog_button_text_size</item>
+        <item name="android:textColor">@color/oppo_dialog_button_text_color</item>
+        <item name="android:background">@drawable/color_button_bottom_single</item>
+        <item name="android:layout_height">@dimen/oppo_dialog_button_height</item>
+    </style>
+    <style name="Widget.OPPO.Button.Borderless.Small" parent="@style/Widget.OPPO.Button.Borderless" />
+    <style name="Widget.OPPO.Button.Colorful" parent="@style/Widget.OPPO.Button">
+        <item name="android:textSize">@dimen/color_btn_colorful_text_size</item>
+        <item name="android:minHeight">@dimen/color_btn_colorful_min_height</item>
+    </style>
+    <style name="Widget.OPPO.Button.Colorful.Default" parent="@style/Widget.OPPO.Button.Colorful">
+        <item name="android:textSize">@dimen/TD10</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/color_btn_colorful_default_text_color</item>
+        <item name="android:background">@drawable/color_btn_colorful</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minWidth">@dimen/oppo_btn_width_min_big</item>
+    </style>
+    <style name="Widget.OPPO.Button.Colorful.Default.theme1" parent="@style/Widget.OPPO.Button.Colorful.Default">
+        <item name="android:background">@drawable/color_btn_colorful</item>
+    </style>
+    <style name="Widget.OPPO.Button.Colorful.Default.theme2" parent="@style/Widget.OPPO.Button.Colorful.Default">
+        <item name="android:background">@drawable/color_btn_colorful_theme2</item>
+    </style>
+    <style name="Widget.OPPO.Button.Colorful.Default.theme3" parent="@style/Widget.OPPO.Button.Colorful.Default">
+        <item name="android:background">@drawable/color_btn_colorful_theme3</item>
+    </style>
+    <style name="Widget.OPPO.Button.Colorful.Default.theme4" parent="@style/Widget.OPPO.Button.Colorful.Default">
+        <item name="android:background">@drawable/color_btn_colorful_theme4</item>
+    </style>
+    <style name="Widget.OPPO.Button.Colorful.Default.theme5" parent="@style/Widget.OPPO.Button.Colorful.Default">
+        <item name="android:background">@drawable/color_btn_colorful_theme5</item>
+    </style>
+    <style name="Widget.OPPO.Button.Colorful.Default.theme6" parent="@style/Widget.OPPO.Button.Colorful.Default">
+        <item name="android:background">@drawable/color_btn_colorful_theme6</item>
+    </style>
+    <style name="Widget.OPPO.Button.Colorful.Default.theme7" parent="@style/Widget.OPPO.Button.Colorful.Default">
+        <item name="android:background">@drawable/color_btn_colorful_theme7</item>
+    </style>
+    <style name="Widget.OPPO.Button.Inset" parent="@style/Widget.OPPO.Button">
+        <item name="android:background">@android:drawable/btn_star_label_background</item>
+    </style>
+    <style name="Widget.OPPO.Button.Small" parent="@style/Widget.OPPO.Button">
+        <item name="android:textSize">@dimen/TD06</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/color_btn_default_small_text_color</item>
+        <item name="android:background">@drawable/oppo_btn_default_small</item>
+        <item name="android:minWidth">@dimen/oppo_btn_width_min_small</item>
+        <item name="android:minHeight">@dimen/M10</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:paddingStart">@dimen/M3</item>
+        <item name="android:paddingEnd">@dimen/M3</item>
+    </style>
+    <style name="Widget.OPPO.Button.Small.Color" parent="@style/Widget.OPPO.Button.Small">
+        <item name="android:textColor">@color/color_btn_default_small_colorfull_text_color</item>
+        <item name="android:background">@drawable/color_btn_default_small_colorfull</item>
+    </style>
+    <style name="Widget.OPPO.CalendarView" parent="@style/Widget.OPPO">
+        <item name="android:firstDayOfWeek">1</item>
+        <item name="android:showWeekNumber">true</item>
+        <item name="android:minDate">01/01/1900</item>
+        <item name="android:maxDate">12/31/2100</item>
+        <item name="android:shownWeekCount">6</item>
+        <item name="android:selectedWeekBackgroundColor">#330099ff</item>
+        <item name="android:focusedMonthDateColor">#ffffffff</item>
+        <item name="android:unfocusedMonthDateColor">#66ffffff</item>
+        <item name="android:weekNumberColor">#33ffffff</item>
+        <item name="android:weekSeparatorLineColor">#19ffffff</item>
+        <item name="android:selectedDateVerticalBar">@android:drawable/btn_switch_to_off_mtrl_00010</item>
+        <item name="android:weekDayTextAppearance">@android:style/TextAppearance.Holo.Light.CalendarViewWeekDayView</item>
+        <item name="android:dateTextAppearance">?android:textAppearanceSmall</item>
+    </style>
+    <style name="Widget.OPPO.ColorBottomMenuView" parent="@style/Widget.OPPO">
+        <item name="colorItemTextColor">@color/oppo_actionbar_bottom_tab_text_color</item>
+        <item name="colorActionBarTabBackground">?colorBottomMenuViewBackground</item>
+        <item name="colorToolTabTextColor">@color/color_actionbar_bottom_tool_tab_color</item>
+        <item name="colorTabButtonTextColor">@color/color_actionbar_bottom_tool_tab_button_text_color</item>
+    </style>
+    <style name="Widget.OPPO.ColorCardView" parent="@style/Widget.OPPO">
+        <item name="cardBackgroundColor">@color/cardview_light_background</item>
+        <item name="cardCornerRadius">@dimen/cardview_default_radius</item>
+        <item name="cardElevation">@dimen/cardview_default_elevation</item>
+        <item name="cardMaxElevation">@dimen/cardview_default_elevation</item>
+        <item name="cardUseCompatPadding">false</item>
+        <item name="cardPreventCornerOverlap">true</item>
+    </style>
+    <style name="Widget.OPPO.ColorCardView.Light" parent="@style/Widget.OPPO.ColorCardView">
+        <item name="cardBackgroundColor">@color/cardview_light_background</item>
+    </style>
+    <style name="Widget.OPPO.ColorEmptyPage" parent="@style/Widget.OPPO">
+        <item name="colorEmptyDrawable">@drawable/color_empty_page</item>
+        <item name="colorEmptyTextSize">@dimen/color_empty_text_size</item>
+        <item name="colorEmptyTextColor">@color/color_empty_text_color</item>
+        <item name="colorTextMarginTop">@dimen/color_empty_text_margin_top</item>
+        <item name="colorEmptyTextView">@string/color_empty_page_textview</item>
+        <item name="colorViewMarginTop">@dimen/color_empty_bottle_padding_top</item>
+    </style>
+    <style name="Widget.OPPO.ColorEmptyPage.CloudService" parent="@style/Widget.OPPO.ColorEmptyPage">
+        <item name="colorEmptyDrawable">@drawable/color_cloud_service</item>
+        <item name="colorEmptyTextSize">@dimen/color_cloud_service_text_size</item>
+        <item name="colorEmptyTextColor">@color/color_cloud_service_text_color</item>
+        <item name="colorTextMarginTop">@dimen/color_cloud_service_margin_top</item>
+        <item name="colorEmptyTextView">@string/color_cloud_service_textview</item>
+        <item name="colorViewMarginTop">@dimen/color_cloud_service_padding_top</item>
+    </style>
+    <style name="Widget.OPPO.ColorEmptyPage.NoNetwork" parent="@style/Widget.OPPO.ColorEmptyPage">
+        <item name="colorEmptyDrawable">@drawable/color_no_network</item>
+        <item name="colorEmptyTextView">@string/color_no_network_textview</item>
+    </style>
+    <style name="Widget.OPPO.ColorBlankPage" parent="@style/Widget.OPPO">
+        <item name="colorBlankDrawable">@drawable/color_empty_page</item>
+        <item name="colorBlankTextSize">@dimen/color_empty_text_size</item>
+        <item name="colorBlankTextColor">@color/color_empty_text_color</item>
+        <item name="colorBlankTextTop">@dimen/color_empty_text_margin_top</item>
+        <item name="colorBlankTextView">@string/color_empty_page_textview</item>
+        <item name="colorHorizontalPadding">@dimen/color_blank_page_horizontal_padding</item>
+        <item name="colorBlankPageHeight">@dimen/color_blank_page_height</item>
+    </style>
+    <style name="Widget.OPPO.ColorBlankPage.WithoutNet" parent="@style/Widget.OPPO.ColorBlankPage">
+        <item name="colorBlankDrawable">@drawable/color_no_network</item>
+        <item name="colorBlankTextView">@string/color_no_network_textview</item>
+    </style>
+    <style name="Widget.OPPO.ColorSimpleLock" parent="@style/Widget.OPPO">
+        <item name="colorCirclePadding">@dimen/color_simple_lock_circle_padding</item>
+        <item name="colorCircleIconDrawable">@drawable/color_simple_lock_circle_icon</item>
+        <item name="colorLineIconDrawable">@drawable/color_simple_lock_line_icon</item>
+    </style>
+    <style name="Widget.OPPO.ColorScaleProgressBar" parent="@style/Widget.OPPO">
+        <item name="colorDefaultProgress">@drawable/color_font_size_progress_selector</item>
+        <item name="colorCutDrawable">@drawable/color_font_size_cut_selector</item>
+        <item name="colorThumbDrawable">@drawable/oppo_seek_thumb</item>
+        <item name="colorViewHeight">@dimen/color_font_size_progress_height</item>
+    </style>
+    <style name="Widget.OPPO.ColorScaleProgressBar.StepLess" parent="@style/Widget.OPPO.ColorScaleProgressBar">
+        <item name="colorDefaultProgress">@drawable/color_font_size_progress_selector</item>
+        <item name="colorCutDrawable">@drawable/color_font_size_cut_selector</item>
+        <item name="colorThumbDrawable">@drawable/oppo_seek_thumb</item>
+        <item name="colorProgressType">stepLess</item>
+    </style>
+    <style name="Widget.OPPO.ColorScaleProgressBar.StepLess.Small" parent="@style/Widget.OPPO.ColorScaleProgressBar.StepLess">
+        <item name="colorDefaultProgress">@drawable/color_stepless_progress_default</item>
+        <item name="colorCutDrawable">@drawable/color_stepless_progress_cut</item>
+        <item name="colorThumbDrawable">@drawable/color_stepless_progress_thumb</item>
+        <item name="colorProgressType">stepLess</item>
+    </style>
+    <style name="Widget.OPPO.ColorLoadProgress" parent="@style/Widget.OPPO">
+        <item name="android:clickable">true</item>
+        <item name="colorDefaultDrawable">@drawable/color_upload_or_dowload_default</item>
+    </style>
+    <style name="Widget.OPPO.ColorLoadProgress.Upload" parent="@style/Widget.OPPO.ColorLoadProgress">
+        <item name="colorDefaultDrawable">@drawable/color_upload_progress_default_state</item>
+    </style>
+    <style name="Widget.OPPO.ColorLoadProgress.InstallDownload" parent="@style/Widget.OPPO.ColorLoadProgress">
+        <item name="colorDefaultDrawable">@drawable/color_install_download_progress_default_state</item>
+        <item name="colorState">defualtUpOrDown</item>
+        <item name="colorInstallTextview">@string/color_install_download_progress_textview</item>
+        <item name="colorInstallTextsize">@dimen/color_install_download_progress_textsize</item>
+        <item name="colorInstallViewWidth">@dimen/color_install_download_progress_width</item>
+        <item name="colorInstallLoadBg">@drawable/color_install_download_default</item>
+        <item name="colorInstallLoadProgress">@drawable/color_install_download_progress</item>
+        <item name="colorInstallLoadPressed">@null</item>
+        <item name="colorInstallFailBg">@drawable/color_install_download_fail</item>
+        <item name="colorInstallFailPressed">@drawable/color_install_download_fail_pressed</item>
+        <item name="colorInstallViewHeight">@dimen/color_install_download_progress_height</item>
+        <item name="colorInstallDefaultColor">@color/color_install_default_color</item>
+        <item name="colorInstallProgressColor">@color/color_install_progress_color</item>
+        <item name="colorInstallFailedColor">@color/color_install_fail_color</item>
+    </style>
+    <style name="Widget.OPPO.ColorLoadProgress.InstallDownloadLarge" parent="@style/Widget.OPPO.ColorLoadProgress">
+        <item name="colorDefaultDrawable">@drawable/color_install_download_progress_default_state_large</item>
+        <item name="colorState">defualtUpOrDown</item>
+        <item name="colorInstallTextview">@string/color_install_download_progress_textview</item>
+        <item name="colorInstallTextsize">@dimen/color_install_download_progress_textsize_large</item>
+        <item name="colorInstallViewWidth">@dimen/color_install_download_progress_width_large</item>
+        <item name="colorInstallLoadBg">@drawable/color_install_download_default_large</item>
+        <item name="colorInstallLoadProgress">@drawable/color_install_download_progress_large</item>
+        <item name="colorInstallLoadPressed">@drawable/color_install_download_pressed_large</item>
+        <item name="colorInstallFailBg">@drawable/color_install_download_fail_large</item>
+        <item name="colorInstallFailPressed">@drawable/color_install_download_fail_pressed_large</item>
+        <item name="colorInstallViewHeight">@dimen/color_install_download_progress_height_large</item>
+        <item name="colorInstallDefaultColor">?C05</item>
+    </style>
+    <style name="Widget.OPPO.ColorLoadingView" parent="@style/Widget.OPPO">
+        <item name="colorLoadingViewColor">?C15</item>
+        <item name="colorLoadingViewWidth">@dimen/color_loading_view_default_width</item>
+        <item name="colorLoadingViewHeight">@dimen/color_loading_view_default_height</item>
+        <item name="colorLoadingViewType">small</item>
+    </style>
+    <style name="Widget.OPPO.ColorLoadingView.Actionbar" parent="@style/Widget.OPPO.ColorLoadingView">
+        <item name="colorLoadingViewWidth">@dimen/color_loading_view_in_actionbar_width</item>
+        <item name="colorLoadingViewHeight">@dimen/color_loading_view_in_actionbar_height</item>
+    </style>
+    <style name="Widget.OPPO.ColorLoadingView.Medium" parent="@style/Widget.OPPO.ColorLoadingView">
+        <item name="colorLoadingViewColor">?C15</item>
+        <item name="colorLoadingViewWidth">@dimen/color_loading_view_medium_width</item>
+        <item name="colorLoadingViewHeight">@dimen/color_loading_view_medium_height</item>
+        <item name="colorLoadingViewType">medium</item>
+    </style>
+    <style name="Widget.OPPO.ColorLoadingView.Large" parent="@style/Widget.OPPO.ColorLoadingView">
+        <item name="colorLoadingViewColor">?C04</item>
+        <item name="colorLoadingViewWidth">@dimen/color_loading_view_large_width</item>
+        <item name="colorLoadingViewHeight">@dimen/color_loading_view_large_height</item>
+        <item name="colorLoadingViewType">large</item>
+    </style>
+    <style name="Widget.OPPO.ColorLoadingView.Refresh" parent="@style/Widget.OPPO.ColorLoadingView">
+        <item name="colorLoadingViewWidth">@dimen/color_loading_view_refresh_width</item>
+        <item name="colorLoadingViewHeight">@dimen/color_loading_view_refresh_height</item>
+    </style>
+    <style name="Widget.OPPO.ColorQuickToast" parent="@style/Widget.OPPO">
+        <item name="android:gravity">@integer/android_config_toastDefaultGravity</item>
+        <item name="android:layout">?colorToastLayout</item>
+        <item name="colorToastOffsetY">@dimen/android_toast_y_offset</item>
+    </style>
+    <style name="Widget.OPPO.CompoundButton" parent="@style/Widget.OPPO">
+        <item name="android:textAppearance">?android:textAppearance</item>
+        <item name="android:textSize">@dimen/oppo_compoundbutton_text_size</item>
+        <item name="android:textColor">@color/oppo_compoundbutton_text_color</item>
+        <item name="android:gravity">center|left</item>
+        <item name="android:focusable">true</item>
+        <item name="android:clickable">true</item>
+    </style>
+    <style name="Widget.OPPO.CompoundButton.CheckBox" parent="@style/Widget.OPPO.CompoundButton">
+        <item name="android:button">?android:listChoiceIndicatorMultiple</item>
+        <item name="android:textAlignment">viewStart</item>
+        <item name="android:paddingStart">@dimen/M3</item>
+    </style>
+    <style name="Widget.OPPO.CompoundButton.RadioButton" parent="@style/Widget.OPPO.CompoundButton">
+        <item name="android:button">?android:listChoiceIndicatorSingle</item>
+    </style>
+    <style name="Widget.OPPO.DropDownItem" parent="@android:style/Widget.DropDownItem">
+        <item name="android:textAppearance">@style/TextAppearance.OPPO.Widget.DropDownItem</item>
+        <item name="android:paddingLeft">8.0dip</item>
+        <item name="android:paddingRight">8.0dip</item>
+    </style>
+    <style name="Widget.OPPO.DropDownItem.Spinner" parent="@style/Widget.OPPO.DropDownItem">
+        <item name="android:textAppearance">?textAppearanceDialogLarge</item>
+        <item name="android:paddingLeft">@dimen/oppo_list_item_divider_left_margin</item>
+        <item name="android:paddingRight">@dimen/oppo_list_item_divider_right_margin</item>
+        <item name="android:checkMark">?android:listChoiceIndicatorSingle</item>
+        <item name="android:paddingStart">@dimen/oppo_list_item_divider_left_margin</item>
+        <item name="android:paddingEnd">@dimen/oppo_list_item_divider_right_margin</item>
+    </style>
+    <style name="Widget.OPPO.EditText" parent="@android:style/Widget.EditText">
+        <item name="android:textSize">@dimen/oppo_edittext_text_size</item>
+        <item name="android:minHeight">@dimen/oppo_edit_text_height_min</item>
+        <item name="android:paddingStart">@dimen/oppo_edit_text_paddingleft</item>
+    </style>
+    <style name="Widget.OPPO.ExpandableListView" parent="@style/Widget.OPPO.ListView">
+        <item name="android:groupIndicator">@drawable/oppo_expander_group</item>
+        <item name="android:childDivider">@drawable/color_divider_horizontal_default</item>
+        <item name="android:indicatorStart">?android:expandableListPreferredItemIndicatorLeft</item>
+        <item name="android:indicatorEnd">?android:expandableListPreferredItemIndicatorRight</item>
+    </style>
+    <style name="Widget.OPPO.ExpandableListView.White" parent="@style/Widget.OPPO.ExpandableListView" />
+    <style name="Widget.OPPO.GridView" parent="@android:style/Widget.AbsListView">
+        <item name="android:listSelector">@drawable/oppo_grid_selector_background</item>
+        <item name="android:overScrollMode">always</item>
+    </style>
+    <style name="Widget.OPPO.ImageButton" parent="@style/Widget.OPPO">
+        <item name="android:background">@drawable/oppo_btn_default</item>
+        <item name="android:focusable">true</item>
+        <item name="android:clickable">true</item>
+        <item name="android:scaleType">center</item>
+    </style>
+    <style name="Widget.OPPO.ImageWell" parent="@style/Widget.OPPO" />
+    <style name="Widget.OPPO.KeyboardView" parent="@android:style/Widget.KeyboardView">
+        <item name="android:background">@null</item>
+        <item name="android:keyBackground">@null</item>
+    </style>
+    <style name="Widget.OPPO.ListPopupWindow" parent="@android:style/Widget.ListPopupWindow">
+        <item name="android:dropDownSelector">@android:drawable/ic_private_profile_icon_badge</item>
+        <item name="android:popupBackground">@drawable/oppo_menu_dropdown_panel</item>
+        <item name="android:dropDownWidth">wrap_content</item>
+        <item name="android:dropDownHorizontalOffset">@dimen/oppo_list_popupwindow_horizontal_off</item>
+        <item name="android:dropDownVerticalOffset">@dimen/oppo_list_popupwindow_vertical_off</item>
+    </style>
+    <style name="Widget.OPPO.ListView.DropDown" parent="@style/Widget.OPPO.ListView">
+        <item name="android:cacheColorHint">@null</item>
+        <item name="android:divider">@drawable/color_divider_horizontal_default</item>
+        <item name="android:overScrollMode">ifContentScrolls</item>
+    </style>
+    <style name="Widget.OPPO.ListView.Menu" parent="@style/Widget.OPPO.ListView">
+        <item name="android:background">#00000000</item>
+    </style>
+    <style name="Widget.OPPO.ListView.White" parent="@android:style/Widget.AbsListView">
+        <item name="android:listSelector">@drawable/oppo_list_selector_background</item>
+        <item name="android:cacheColorHint">?android:colorBackgroundCacheHint</item>
+    </style>
+    <style name="Widget.OPPO.NotificationSeekBar" parent="@style/Widget.OPPO">
+        <item name="android:focusable">true</item>
+        <item name="android:maxHeight">50.0dip</item>
+        <item name="android:indeterminateOnly">false</item>
+        <item name="android:indeterminateDrawable">@drawable/oppo_progress_horizontal</item>
+        <item name="android:progressDrawable">@drawable/oppo_progress_horizontal</item>
+        <item name="android:minHeight">50.0dip</item>
+        <item name="android:thumb">@drawable/oppo_seek_thumb</item>
+        <item name="android:thumbOffset">8.0dip</item>
+    </style>
+    <style name="Widget.OPPO.OppoCheckBox" parent="@style/Widget.OPPO">
+        <item name="oppoButton">@drawable/oppo_checkbox_state</item>
+    </style>
+    <style name="Widget.OPPO.OppoCheckBox.WhiteBackground" parent="@style/Widget.OPPO.OppoCheckBox">
+        <item name="oppoButton">@drawable/oppo_checkbox_state_white_bg</item>
+    </style>
+    <style name="Widget.OPPO.OppoDatePicker" parent="@android:style/Widget.DatePicker">
+        <item name="android:layout">@layout/oppo_date_picker</item>
+        <item name="android:calendarViewShown">false</item>
+    </style>
+    <style name="Widget.OPPO.OppoListView" parent="@style/Widget.OPPO.ListView">
+        <item name="android:background">?C12</item>
+        <item name="android:listSelector">@drawable/oppo_list_selector_background</item>
+        <item name="android:cacheColorHint">@null</item>
+        <item name="android:divider">@drawable/color_divider_horizontal_default</item>
+        <item name="springEnabled">true</item>
+    </style>
+    <style name="Widget.OPPO.OppoLockPatternView" parent="@style/Widget.OPPO">
+        <item name="oppoDefCircleColor">?C13</item>
+        <item name="oppoDiameterFactor">0.2</item>
+        <item name="oppoPathTrueColor">@color/oppo_lock_pattern_view_path_ture_color</item>
+        <item name="oppoPathWrongColor">@color/oppo_lock_pattern_view_path_wrong_color</item>
+        <item name="colorLineEndWidth">@fraction/color_lock_pattern_view_line_end_width</item>
+    </style>
+    <style name="Widget.OPPO.OppoLockPatternView.Launcher" parent="@style/Widget.OPPO.OppoLockPatternView">
+        <item name="oppoDefCircleColor">@color/oppo_lock_pattern_view_default_color_launcher</item>
+        <item name="oppoDiameterFactor">0.2</item>
+        <item name="oppoPathTrueColor">@color/oppo_lock_pattern_view_path_ture_color_launcher</item>
+        <item name="oppoPathWrongColor">@color/oppo_lock_pattern_view_path_wrong_color_launcher</item>
+        <item name="colorLineEndWidth">@fraction/color_lock_pattern_view_line_end_width</item>
+    </style>
+    <style name="Widget.OPPO.OppoNumberPicker" parent="@android:style/Widget.Holo.Light.QuickContactBadge.WindowSmall">
+        <item name="android:background">@null</item>
+        <item name="android:layout_width">@dimen/oppo_numberpicker_width_small</item>
+        <item name="android:solidColor">@android:color/transparent</item>
+        <item name="startTextSize">@dimen/oppo_numberpicker_textSize_small</item>
+        <item name="endTextSize">@dimen/oppo_numberpicker_textSize_middle</item>
+        <item name="focusTextSize">@dimen/oppo_numberpicker_textSize_big</item>
+        <item name="colorNormalTextColor">?C15</item>
+        <item name="colorFocusTextColor">?C05</item>
+        <item name="colorPickerRowNumber">3</item>
+        <item name="selectionDivider">@android:drawable/ic_volume</item>
+        <item name="selectionDividerHeight">2.0dip</item>
+        <item name="internalMinHeight">120.0dip</item>
+        <item name="internalMaxHeight">@dimen/oppo_numberpicker_height</item>
+        <item name="internalMinWidth">80.0dip</item>
+        <item name="internalMaxWidth">120.0dip</item>
+        <item name="numberTextSize">@dimen/oppo_numberpicker_textSize_big</item>
+        <item name="isBold">true</item>
+    </style>
+    <style name="Widget.OPPO.ColorHintRedDot" parent="@style/Widget.OPPO">
+        <item name="colorHintRedDotColor">#ffff4951</item>
+        <item name="colorHintRedDotTextColor">?C12</item>
+        <item name="colorHintTextSize">@dimen/TF03</item>
+    </style>
+    <style name="Widget.OPPO.OppoOptionMenuBar" parent="@style/Widget.OPPO">
+        <item name="fillLayoutSpace">true</item>
+        <item name="itemDefaultBackground">@drawable/oppo_optionmenubar_major_btn</item>
+        <item name="itemLeftBackground">@drawable/oppo_optionmenubar_major_btn_left</item>
+        <item name="itemMiddleBackground">@drawable/oppo_optionmenubar_major_btn_middle</item>
+        <item name="itemRightBackground">@drawable/oppo_optionmenubar_major_btn_right</item>
+        <item name="itemMajorTextColor">@color/oppo_optionmenubar_text_color_selector</item>
+        <item name="majorOperationBackground">@drawable/oppo_optionmenubar_major_operation_background</item>
+    </style>
+    <style name="Widget.OPPO.ColorScrollingTabContainerView" parent="@style/Widget.OPPO">
+        <item name="moveTab">?colorScrollingTabViewFocusLine</item>
+        <item name="headSelected">?colorScrollingTabViewFocusLine</item>
+        <item name="middleSelected">?colorScrollingTabViewFocusLine</item>
+        <item name="tailSelected">?colorScrollingTabViewFocusLine</item>
+        <item name="afterSelected">@null</item>
+        <item name="beforeSelected">@null</item>
+        <item name="nomalUnselected">@null</item>
+        <item name="oppoAnimateTabOutLength">@dimen/oppo_actionbar_animatetab_out_length</item>
+        <item name="oppoAnimateTabOffset">@dimen/oppo_actionbar_animatetab_offset</item>
+        <item name="oppoAnimateTabTextSize">@dimen/oppo_actionbar_tab_textsize_selected</item>
+        <item name="oppoAnimateTabTextColor">?C05</item>
+        <item name="oppoScrollingTabBackground">@null</item>
+        <item name="oppoAnimateTabTextTransparent">@bool/oppo_actionbar_animatetab_transparent</item>
+    </style>
+    <style name="Widget.OPPO.OppoTimePicker" parent="@android:style/Widget.Holo.ProgressBar.Large.Inverse">
+        <item name="android:layout">@layout/oppo_time_picker</item>
+    </style>
+    <style name="OppoFloationgToolBarIndicator" />
+    <style name="OppoFloationgToolBarIndicator.LightDownStyle" parent="@style/OppoFloationgToolBarIndicator">
+        <item name="android:src">@drawable/oppo_text_toolbar_position_light_arrow_down</item>
+    </style>
+    <style name="OppoFloationgToolBarIndicator.LightUpStyle" parent="@style/OppoFloationgToolBarIndicator">
+        <item name="android:src">@drawable/oppo_text_toolbar_position_light_arrow_up</item>
+    </style>
+    <style name="OppoFloationgToolBarIndicator.DarkDownStyle" parent="@style/OppoFloationgToolBarIndicator">
+        <item name="android:src">@drawable/oppo_text_toolbar_position_dark_arrow_down</item>
+    </style>
+    <style name="OppoFloationgToolBarIndicator.DarkUpStyle" parent="@style/OppoFloationgToolBarIndicator">
+        <item name="android:src">@drawable/oppo_text_toolbar_position_dark_arrow_up</item>
+    </style>
+    <style name="Widget.OPPO.OppoTouchSearchView" parent="@style/Widget.OPPO">
+        <item name="oppoFirstIsCharacter">false</item>
+        <item name="oppoKeyCollect">@drawable/color_touchsearch_collect</item>
+        <item name="oppoTouchWell">@drawable/color_touchsearch_well</item>
+        <item name="oppoKeyTextColor">@color/oppo_touchsearchview_text_color</item>
+    </style>
+    <style name="Widget.OPPO.PopupMenu" parent="@style/Widget.OPPO.ListPopupWindow" />
+    <style name="Widget.OPPO.PopupWindow" parent="@style/Widget.OPPO.ListPopupWindow" />
+    <style name="Widget.OPPO.PopupWindow.ActionMode" parent="@style/Widget.OPPO.PopupWindow">
+        <item name="android:popupBackground">@android:color/black</item>
+        <item name="android:popupAnimationStyle">@android:style/AlertDialogEmergencyButtonStyle</item>
+    </style>
+    <style name="Widget.OPPO.PreferenceFrameLayout" parent="@style/Widget.OPPO">
+        <item name="@android:bool/config_actionMenuItemAllCaps">@dimen/oppo_preference_framelayout_border_bottom</item>
+        <item name="@android:bool/config_adaptive_sleep_available">@dimen/oppo_preference_framelayout_border_left</item>
+        <item name="@android:bool/config_allow3rdPartyAppOnInternal">@dimen/oppo_preference_framelayout_border_right</item>
+        <item name="@android:bool/config_allowAllRotations">@dimen/oppo_preference_framelayout_border_top</item>
+    </style>
+    <style name="Widget.OPPO.ProgressBar" parent="@style/Widget.OPPO">
+        <item name="android:maxWidth">48.0dip</item>
+        <item name="android:maxHeight">48.0dip</item>
+        <item name="android:indeterminateOnly">true</item>
+        <item name="android:indeterminateDuration">3500</item>
+        <item name="android:indeterminateBehavior">repeat</item>
+        <item name="android:minWidth">48.0dip</item>
+        <item name="android:minHeight">48.0dip</item>
+    </style>
+    <style name="Widget.OPPO.ProgressBar.Horizontal.BootMessage" parent="@style/Widget.OPPO.ProgressBar.Horizontal">
+        <item name="android:progressDrawable">@drawable/oppo_progress_horizontal_boot</item>
+    </style>
+    <style name="Widget.OPPO.ProgressBar.Inverse" parent="@style/Widget.OPPO.ProgressBar" />
+    <style name="Widget.OPPO.ProgressBar.Large" parent="@style/Widget.OPPO.ProgressBar">
+        <item name="android:maxWidth">76.0dip</item>
+        <item name="android:maxHeight">76.0dip</item>
+        <item name="android:minWidth">76.0dip</item>
+        <item name="android:minHeight">76.0dip</item>
+    </style>
+    <style name="Widget.OPPO.ProgressBar.Large.Inverse" parent="@style/Widget.OPPO.ProgressBar.Large" />
+    <style name="Widget.OPPO.ProgressBar.Small" parent="@style/Widget.OPPO.ProgressBar">
+        <item name="android:maxWidth">16.0dip</item>
+        <item name="android:maxHeight">16.0dip</item>
+        <item name="android:minWidth">16.0dip</item>
+        <item name="android:minHeight">16.0dip</item>
+    </style>
+    <style name="Widget.OPPO.ProgressBar.Small.Inverse" parent="@style/Widget.OPPO.ProgressBar.Small" />
+    <style name="Widget.OPPO.ProgressBar.Small.Title" parent="@style/Widget.OPPO.ProgressBar.Small" />
+    <style name="Widget.OPPO.SearchView" parent="@android:style/Widget.Material.SearchView">
+        <item name="android:closeIcon">@drawable/oppo_search_clear_selector</item>
+        <item name="android:searchIcon">@drawable/oppo_ic_search</item>
+        <item name="android:voiceIcon">@drawable/oppo_searchview_voice</item>
+        <item name="android:queryBackground">@drawable/oppo_searchview_edit_background</item>
+        <item name="android:submitBackground">@drawable/oppo_searchview_edit_background</item>
+    </style>
+    <style name="Widget.OPPO.SeekBar" parent="@style/Widget.OPPO">
+        <item name="android:paddingLeft">8.0dip</item>
+        <item name="android:paddingRight">8.0dip</item>
+        <item name="android:focusable">true</item>
+        <item name="android:maxHeight">50.0dip</item>
+        <item name="android:indeterminateOnly">false</item>
+        <item name="android:indeterminateDrawable">@drawable/oppo_progress_horizontal</item>
+        <item name="android:progressDrawable">@drawable/oppo_progress_horizontal</item>
+        <item name="android:minHeight">50.0dip</item>
+        <item name="android:thumb">@drawable/oppo_seek_thumb</item>
+        <item name="android:thumbOffset">8.0dip</item>
+        <item name="android:mirrorForRtl">true</item>
+    </style>
+    <style name="Widget.OPPO.Spinner" parent="@style/Widget.OPPO">
+        <item name="android:gravity">center</item>
+        <item name="android:background">@drawable/oppo_btn_dropdown</item>
+        <item name="android:clickable">true</item>
+        <item name="android:dropDownSelector">@drawable/oppo_list_selector_background</item>
+        <item name="android:popupBackground">@drawable/oppo_spinner_dropdown_background</item>
+        <item name="android:dropDownWidth">39.0dip</item>
+        <item name="android:dropDownHorizontalOffset">0.0dip</item>
+        <item name="android:dropDownVerticalOffset">-10.0dip</item>
+        <item name="android:spinnerMode">dialog</item>
+        <item name="@android:bool/config_cecQuerySadDd_userConfigurable">@android:layout/preference_category_holo</item>
+    </style>
+    <style name="Widget.OPPO.Spinner.ActivityDialog" parent="@style/Widget.OPPO.Spinner">
+        <item name="android:background">@null</item>
+    </style>
+    <style name="Widget.OPPO.Spinner.DropDown" parent="@style/Widget.OPPO.Spinner">
+        <item name="android:spinnerMode">dropdown</item>
+    </style>
+    <style name="Widget.OPPO.Spinner.DropDown.ActionBar" parent="@style/Widget.OPPO.Spinner.DropDown">
+        <item name="android:gravity">start|center</item>
+        <item name="android:background">@null</item>
+        <item name="android:dropDownWidth">fill_parent</item>
+        <item name="android:dropDownHeight">fill_parent</item>
+        <item name="android:dropDownVerticalOffset">0.0dip</item>
+        <item name="colorExpandIcon">@drawable/color_rotate_expander</item>
+        <item name="colorExpandIconMargin">@dimen/color_actionbar_spinner_expandicon_margin</item>
+    </style>
+    <style name="Widget.OPPO.StackView" parent="@style/Widget.OPPO">
+        <item name="@android:bool/config_allowFloatingWindowsFillScreen">@android:color/holo_blue_light</item>
+        <item name="@android:bool/config_cecQuerySadDtshdEnabled_default">@android:color/holo_blue_light</item>
+    </style>
+    <style name="Widget.OPPO.TabWidget" parent="@android:style/Widget.Holo.TabWidget">
+        <item name="android:textAppearance">@style/TextAppearance.OPPO.Widget.TabWidget</item>
+        <item name="android:ellipsize">marquee</item>
+        <item name="android:gravity">center_horizontal</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:divider">@drawable/oppo_tabwiget_divider</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:tabStripEnabled">false</item>
+        <item name="@android:bool/config_cecQuerySadMpeg2Enabled_allowed">@layout/oppo_tab_indicator_holo</item>
+    </style>
+    <style name="Widget.OPPO.TextView" parent="@android:style/Widget.TextView" />
+    <style name="Widget.OPPO.TextView.ListSeparator" parent="@style/Widget.OPPO.TextView">
+        <item name="android:textSize">14.0sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/oppo_list_separator_text_color</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="Widget.OPPO.TextView.SpinnerItem" parent="@style/Widget.OPPO.TextView">
+        <item name="android:textColor">@color/oppo_SpinnerItem_text_color</item>
+    </style>
+    <style name="Widget.OPPO.WebTextView" parent="@style/Widget.OPPO">
+        <item name="android:textAppearance">?android:textAppearanceLargeInverse</item>
+        <item name="android:focusable">true</item>
+        <item name="android:focusableInTouchMode">true</item>
+        <item name="android:clickable">true</item>
+        <item name="android:completionHintView">@android:layout/simple_dropdown_item_1line</item>
+        <item name="android:completionThreshold">2</item>
+        <item name="android:dropDownSelector">@drawable/oppo_list_selector_background</item>
+        <item name="android:popupBackground">@drawable/oppo_spinner_dropdown_background</item>
+        <item name="android:textCursorDrawable">@android:drawable/pointer_wait_vector_69</item>
+    </style>
+    <style name="Widget.OPPO.ColorGlobalActionView" parent="@style/Widget.OPPO">
+        <item name="colorBootStaticBg">@drawable/color_global_action_static_white_bg</item>
+        <item name="colorCancelNormalBg">@drawable/color_global_action_cancel_normal</item>
+        <item name="colorCancelTextSize">@dimen/color_global_action_cancel_text_size</item>
+        <item name="colorCancelTextView">@string/oppo_power_cancel_text</item>
+        <item name="colorBootTextView">@string/color_global_action_shutdown_text</item>
+        <item name="colorCancelPressBg">@drawable/color_global_action_cancel_pressed</item>
+        <item name="colorEmergencyNormalBg">@drawable/color_global_action_emergency_normal</item>
+        <item name="colorEmergencyPressBg">@drawable/color_global_action_emergency_pressed</item>
+        <item name="colorEmergencyTextView">@android:string/db_default_journal_mode</item>
+    </style>
+    <style name="Widget.OPPO.ColorNumericKeyboard" parent="@style/Widget.OPPO">
+        <item name="colorNumPressColor">?C12</item>
+        <item name="colorDiameter">@dimen/color_numeric_keyboard_circle_diametor</item>
+        <item name="colorLevelSpace">@dimen/color_numeric_keyboard_level_space</item>
+        <item name="colorVerticalSpace">@dimen/color_numeric_keyboard_vertical_space</item>
+        <item name="colorLineWidth">@fraction/color_numeric_keyboard_line_height</item>
+        <item name="colorLineColor">@color/color_numeric_keyboard_default_line_color</item>
+        <item name="colorNumberColor">@color/color_keyboard_number_text_color</item>
+        <item name="colorLetterColor">@color/color_numeric_keyboard_default_letter_color</item>
+        <item name="colorWordTextPressColor">@color/color_numeric_keyboard_word_text_color</item>
+        <item name="colorWordTextNormalColor">?C12</item>
+    </style>
+    <style name="Widget.OPPO.ColorNumericKeyboard.Launcher" parent="@style/Widget.OPPO.ColorNumericKeyboard" />
+    <style name="Widget.OPPO.ColorNumericKeyboard.Dark" parent="@style/Widget.OPPO.ColorNumericKeyboard">
+        <item name="colorNumPressColor">@color/color_numeric_keyboard_word_text_press_color</item>
+        <item name="colorLineColor">@color/color_numeric_keyboard_line_color</item>
+        <item name="colorNumberColor">@color/color_numeric_keyboard_number_color</item>
+        <item name="colorLetterColor">@color/color_numeric_keyboard_letter_color</item>
+        <item name="colorWordTextPressColor">@color/color_numeric_word_text_press_color</item>
+        <item name="colorWordTextNormalColor">@color/color_numeric_word_text_normal_color</item>
+    </style>
+    <style name="WindowTitleBackground.OPPO" parent="@android:style/Widget.Holo.QuickContactBadgeSmall.WindowSmall">
+        <item name="android:background">@drawable/oppo_activity_title_bar</item>
+    </style>
+    <style name="OppoAlertDialogTextAppearance" />
+    <style name="OppoAlertDialogTextAppearance.Large" parent="@style/OppoAlertDialogTextAppearance">
+        <item name="android:textSize">@dimen/oppo_dialog_content_text_size_large</item>
+        <item name="android:textColor">@color/oppo_dialog_content_text_color_large</item>
+    </style>
+    <style name="OppoAlertDialogTextAppearance.Small" parent="@style/OppoAlertDialogTextAppearance">
+        <item name="android:textSize">@dimen/oppo_dialog_content_text_size_small</item>
+        <item name="android:textColor">@color/oppo_dialog_content_text_color_small</item>
+    </style>
+    <style name="OppoDialogTextAppearance">
+        <item name="android:textStyle">normal</item>
+    </style>
+    <style name="OppoFloatPanelButtonStyle">
+        <item name="android:ellipsize">end</item>
+    </style>
+    <style name="OppoListViewTextAppearance" />
+    <style name="OppoOptionMenuBarTextAppearance">
+        <item name="android:textSize">@dimen/oppo_optionmenubar_major_text_size</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/oppo_optionmenubar_text_color_selector</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:gravity">center</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:singleLine">true</item>
+    </style>
+    <style name="OppoOptionMenuBarTextAppearance.More" parent="@style/OppoOptionMenuBarTextAppearance">
+        <item name="android:textSize">@dimen/oppo_optionmenubar_more_text_size</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/oppo_optionmenubar_more_text_color_selector</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:gravity">center</item>
+        <item name="android:maxLines">2</item>
+        <item name="android:singleLine">false</item>
+    </style>
+    <style name="OppoPreferenceCategoryStyle">
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginStart">@dimen/M7</item>
+        <item name="android:layout_marginEnd">@dimen/M7</item>
+    </style>
+    <style name="ColorSubTitleStyle">
+        <item name="android:paddingLeft">@dimen/oppo_preference_fragment_item_padding_side</item>
+        <item name="android:paddingRight">@dimen/oppo_preference_fragment_item_padding_side</item>
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="OppoTouchSearchPopTextViewStyle">
+        <item name="android:textSize">@dimen/oppo_touchsearch_popupwin_default_textsize</item>
+        <item name="android:textColor">@color/oppo_touchsearch_popupwin_sub_text_color</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">@dimen/oppo_touchsearch_popupwin_sub_height</item>
+    </style>
+    <style name="Widget.OPPO.ColorScrollingTabViewStyle" parent="@style/Widget.OPPO">
+        <item name="colorScrollingTabViewBackground">@drawable/color_scrolling_tabview_bg</item>
+        <item name="colorScrollingTabViewHeight">@dimen/color_actionbar_stacked_tab_bar_height</item>
+        <item name="colorScrollingTabViewFocusLineHeight">2.0dip</item>
+        <item name="colorScrollingTabViewFocusLineColor">?C05</item>
+    </style>
+    <style name="Widget.OPPO.ColorKeyBoardView" parent="@style/Widget.OPPO">
+        <item name="colorKeyboardViewType">true</item>
+    </style>
+    <style name="Widget.OPPO.ColorKeyBoardView.UnLock" parent="@style/Widget.OPPO.ColorKeyBoardView">
+        <item name="colorKeyboardViewType">false</item>
+    </style>
+    <style name="Widget.OPPO.FastScroll" parent="@android:style/Widget.FastScroll">
+        <item name="@android:bool/config_cecQuerySadTruehd_userConfigurable">60.0dip</item>
+        <item name="@android:bool/config_cecQuerySadWmaproDisabled_allowed">34.0dip</item>
+    </style>
+    <style name="Widget.OPPO.ShutdownView" parent="@style/Widget.OPPO">
+        <item name="colorCancelNormalDrawable">@drawable/color_global_action_cancel_normal</item>
+        <item name="colorCancelPressedDrawable">@drawable/color_global_action_cancel_pressed</item>
+        <item name="colorEmergencyNormalDrawable">@drawable/color_global_action_emergency_normal</item>
+        <item name="colorEmergencyPressedDrawable">@drawable/color_global_action_emergency_pressed</item>
+        <item name="colorCancelText">@string/oppo_power_cancel_text</item>
+        <item name="colorEmergencyText">@android:string/db_default_journal_mode</item>
+        <item name="colorShutdownHint">@string/color_global_action_shutdown_text</item>
+        <item name="colorRebootHint">@string/color_global_action_reboot_text</item>
+    </style>
+    <style name="Theme.OPPO.ActionBar" parent="@style/Theme.OPPO" />
+    <style name="Theme.OPPO.CompactMenu" parent="@style/Theme.OPPO">
+        <item name="android:listViewStyle">@style/Widget.OPPO.ListView.Menu</item>
+        <item name="android:windowAnimationStyle">@style/Animation.OPPO.DropDownUp</item>
+        <item name="android:background">@null</item>
+        <item name="android:itemTextAppearance">?android:textAppearanceMedium</item>
+    </style>
+    <style name="Theme.OPPO.Dialog.NoActionBar" parent="@style/Theme.OPPO.Dialog">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+    </style>
+    <style name="Theme.OPPO.Panel" parent="@style/Theme.OPPO">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+    </style>
+    <style name="Animation.OPPO.DropDownDown" parent="@android:style/AccessibilityDialogPermissionDescription" />
+    <style name="Animation.OPPO.DropDownUp" parent="@style/Animation.OPPO">
+        <item name="android:windowEnterAnimation">@anim/oppo_grow_fade_in_from_bottom</item>
+        <item name="android:windowExitAnimation">@anim/oppo_shrink_fade_out_from_bottom</item>
+    </style>
+    <style name="Theme.OPPO.Dialog.Alert.BootMessage" parent="@style/Theme.OPPO.Dialog.Alert">
+        <item name="android:windowBackground">@color/oppo_bootmessage_background_color</item>
+        <item name="android:alertDialogStyle">@style/AlertDialog.OPPO.BootMessage</item>
+        <item name="android:progressBarStyleHorizontal">@style/Widget.OPPO.ProgressBar.Horizontal.BootMessage</item>
+    </style>
+    <style name="Animation.OPPO.OppoTouchSearchView.PopupWindow" parent="@style/Animation.OPPO.OppoTouchSearchView">
+        <item name="android:windowEnterAnimation">@anim/oppo_fade_in_fast</item>
+        <item name="android:windowExitAnimation">@anim/oppo_fade_out_fast</item>
+    </style>
+    <style name="AlertDialog.OPPO" parent="@android:style/Widget.DeviceDefault.Button.Borderless.Colored">
+        <item name="android:fullDark">@null</item>
+        <item name="android:topDark">@null</item>
+        <item name="android:centerDark">@null</item>
+        <item name="android:bottomDark">@null</item>
+        <item name="android:fullBright">@null</item>
+        <item name="android:topBright">@null</item>
+        <item name="android:centerBright">@null</item>
+        <item name="android:bottomBright">@null</item>
+        <item name="android:bottomMedium">@null</item>
+        <item name="android:centerMedium">@null</item>
+        <item name="android:layout">@layout/oppo_alert_dialog</item>
+        <item name="@android:bool/config_batterySaver_full_deferFullBackup">@layout/oppo_alert_dialog_progress</item>
+        <item name="@android:bool/config_biometricFrrNotificationEnabled">@layout/oppo_select_dialog_item</item>
+        <item name="@android:bool/config_bluetooth_address_validation">@layout/oppo_select_dialog</item>
+        <item name="@android:bool/config_carrier_volte_available">@layout/oppo_select_dialog_multichoice</item>
+        <item name="@android:bool/config_cecQuerySadDtsDisabled_default">@layout/oppo_progress_dialog</item>
+        <item name="@android:bool/config_cecQuerySadMpeg1Disabled_allowed">@layout/oppo_select_dialog_singlechoice</item>
+        <item name="colorProgressLayout">@layout/oppo_progress_dialog</item>
+        <item name="colorWindowGravity">center</item>
+        <item name="colorWindowLayoutHeight">wrap_content</item>
+    </style>
+    <style name="Theme.OPPO.Dialog.Alert.Transparent" parent="@style/Theme.OPPO.Dialog.Alert">
+        <item name="android:alertDialogStyle">@style/AlertDialog.OPPO.Transparent</item>
+    </style>
+    <style name="Theme.OPPO.Panel.Volume" parent="@style/Theme.OPPO.Panel">
+        <item name="android:windowAnimationStyle">@style/Animation.OPPO.VolumePanel</item>
+        <item name="android:windowCloseOnTouchOutside">true</item>
+        <item name="oppoAddMaskView">false</item>
+    </style>
+    <style name="Animation.OPPO.GlobalActions" parent="@style/Animation.OPPO">
+        <item name="android:windowEnterAnimation">@anim/oppo_global_actions_enter</item>
+        <item name="android:windowExitAnimation">@anim/oppo_global_actions_exit</item>
+    </style>
+    <style name="Animation.OPPO.VolumePanel" parent="@android:style/Animation.ImmersiveModeConfirmation" />
+    <style name="Widget.OPPO.CompoundButton.Switch" parent="@android:style/Theme.Material.Dialog.NoFrame">
+        <item name="android:textOn"></item>
+        <item name="android:textOff"></item>
+        <item name="android:thumb">@drawable/color_switch_inner</item>
+        <item name="android:track">@drawable/color_switch_track</item>
+        <item name="android:switchMinWidth">@dimen/color_switch_min_width</item>
+        <item name="android:showText">@bool/color_switch_show_text</item>
+    </style>
+    <style name="Animation.OPPO.Dialog" parent="@style/Animation.OPPO">
+        <item name="android:windowEnterAnimation">@anim/oppo_dialog_enter</item>
+        <item name="android:windowExitAnimation">@anim/oppo_dialog_exit</item>
+    </style>
+    <style name="Animation.OPPO.Dialog.Alpha" parent="@style/Animation.OPPO.Dialog">
+        <item name="android:windowEnterAnimation">@anim/oppo_dialog_enter_alpha</item>
+        <item name="android:windowExitAnimation">@anim/oppo_dialog_exit_alpha</item>
+    </style>
+    <style name="Theme.OPPO.Dialog.Alert.Share" parent="@style/Theme.OPPO.Dialog.Alert" />
+    <style name="Theme.OPPO.ActivityDialog" parent="@style/Theme.OPPO">
+        <item name="android:backgroundDimAmount">0.5</item>
+        <item name="android:windowAnimationStyle">@style/Animation.OPPO.ActivityDialog</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="colorCustomLayoutWidth">true</item>
+    </style>
+    <style name="Theme.OPPO.ActivityDialog.UpDown" parent="@style/Theme.OPPO.ActivityDialog">
+        <item name="android:windowAnimationStyle">@style/Animation.OPPO.ActivityDialog.UpDown</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="colorCustomLayoutWidth">true</item>
+    </style>
+    <style name="Theme.OPPO.AlertDialog.PositiveButton.NotBold" parent="@style/Theme.OPPO">
+        <item name="android:textStyle">normal</item>
+    </style>
+    <style name="Widget.OPPO.ProgressBar.Horizontal" parent="@style/Widget.OPPO.ProgressBar">
+        <item name="android:maxHeight">20.0dip</item>
+        <item name="android:indeterminateOnly">false</item>
+        <item name="android:indeterminateDrawable">@drawable/oppo_progress_indeterminate_horizontal</item>
+        <item name="android:progressDrawable">@drawable/oppo_progress_horizontal</item>
+        <item name="android:minHeight">14.0dip</item>
+        <item name="android:mirrorForRtl">true</item>
+    </style>
+    <style name="Theme.OPPO.Dialog.Alert.SecuritySoftInput" parent="@style/Theme.OPPO.Dialog.Alert">
+        <item name="android:backgroundDimEnabled">true</item>
+    </style>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list android:oneshot="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element2_0000" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element2_0001" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element2_0002" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element2_0003" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element2_0004" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element2_0005" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element2_0006" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element2_0007" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element2_0008" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element2_0009" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element2_0010" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element2_0011" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element2_0012" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element2_0013" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element2_0014" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element2_0015" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_element2_0016" />
+</animation-list>

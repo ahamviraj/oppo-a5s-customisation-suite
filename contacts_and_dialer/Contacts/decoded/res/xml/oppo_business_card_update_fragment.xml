@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/oppo_card_template_update"
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:contacts="http://schemas.android.com/apk/res/com.android.contacts">
+    <PreferenceCategory android:key="pref_key_card_update">
+        <com.color.preference.ColorMarkPreference android:persistent="false" android:layout="@oppo:layout/oppo_preference_divider" android:title="@string/non_phone_close" android:key="card_not_update" android:disableDependentsState="true" />
+        <com.color.preference.ColorMarkPreference android:persistent="false" android:layout="@oppo:layout/oppo_preference_divider" android:title="@string/oppo_only_wifi" android:key="only_wifi" android:disableDependentsState="true" />
+        <com.color.preference.ColorMarkPreference android:persistent="false" android:layout="@oppo:layout/color_preference" android:title="@string/oppo_wifi_and_mobile" android:key="wifi_and_mobile" android:disableDependentsState="true" />
+    </PreferenceCategory>
+</PreferenceScreen>

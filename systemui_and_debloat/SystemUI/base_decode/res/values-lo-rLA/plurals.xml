@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">ປ້ອນລະຫັດ PIN ຂອງ SIM. ເຫຼືອການລອງອີກ %d ຄັ້ງ.</item>
+        <item quantity="one">ປ້ອນລະຫັດ PIN ຂອງ SIM. ເຫຼືອການລອງອີກ %d ຄັ້ງ. ທ່ານຈະຕ້ອງຕິດຕໍ່ຜູ້ໃຫ້ບໍລິການເພື່ອໃຫ້ຊ່ວຍປົດລັອກອຸປະກອນຖ້າວ່າບໍ່ຖືກຕ້ອງອີກ.</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">SIM ຕອນນີ້ຖືກປິດໃຊ້ງານ. ກະລຸນາປ້ອນລະຫັດ PUK ເພື່ອສືບຕໍ່.ເຫຼືອການລອງອີກ%d ຄັ້ງ. SIM ຈະຖືກປິດໃຊ້ງານຢ່າງຖາວອນຖ້າທ່ານເຮັດບໍ່ສໍາເລັດອີກ. ກະລຸນາຕິດຕໍ່ຜູ້ໃຫ້ບໍລິການສໍາລັບຂໍ້ມູນເພີ່ມເຕີມ.</item>
+        <item quantity="one">SIM ຕອນນີ້ຖືກປິດໃຊ້ງານ. ກະລຸນາປ້ອນລະຫັດ PUK ເພື່ອສືບຕໍ່.ເຫຼືອການລອງອີກ%d ຄັ້ງ. SIM ຈະຖືກປິດໃຊ້ງານຢ່າງຖາວອນຖ້າທ່ານເຮັດບໍ່ສໍາເລັດອີກ. ກະລຸນາຕິດຕໍ່ຜູ້ໃຫ້ບໍລິການສໍາລັບຂໍ້ມູນເພີ່ມເຕີມ.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">ລະຫັດ PIN ຂອງ SIM ບໍ່ຖືກຕ້ອງ. ເຫຼືອການລອງອີກ %d ຄັ້ງ.</item>
+        <item quantity="one">ລະຫັດ PIN ຂອງ SIM ບໍ່ຖືກຕ້ອງ. ເຫຼືອການລອງອີກ %d ຄັ້ງ. ທ່ານຈະຕ້ອງຕິດຕໍ່ຜູ້ໃຫ້ບໍລິການເພື່ອໃຫ້ຊ່ວຍປົດລັອກອຸປະກອນຖ້າວ່າບໍ່ຖືກຕ້ອງອີກ.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">ລະຫັດ PUK ຂອງ SIM ບໍ່ຖືກຕ້ອງ. ເຫຼືອການລອງອີກ %d ຄັ້ງ. SIM ຈະຖືກປິດໃຊ້ງານຢ່າງຖາວອນຖ້າວ່າບໍ່ຖືກຕ້ອງອີກ.</item>
+        <item quantity="one">ລະຫັດ PUK ຂອງ SIM ບໍ່ຖືກຕ້ອງ. ເຫຼືອການລອງອີກ %d ຄັ້ງ. SIM ຈະຖືກປິດໃຊ້ງານຢ່າງຖາວອນຖ້າວ່າບໍ່ຖືກຕ້ອງອີກ.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">ອຸປະກອນໄດ້ຖືກລັອກເປັນເວລາ %d ຊົ່ວໂມງ.ກະລຸນາຢືນຢັນລະຫັດຜ່ານ.</item>
+        <item quantity="one">ອຸປະກອນໄດ້ຖືກລັອກເປັນເວລາ %d ຊົ່ວໂມງ.ກະລຸນາຢືນຢັນລະຫັດຜ່ານ.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">ອຸປະກອນໄດ້ຖືກລັອກເປັນເວລາ %d ຊົ່ວໂມງ.ກະລຸນາຢືນຢັນຮູບແບບການປົດລັອກ.</item>
+        <item quantity="one">ອຸປະກອນໄດ້ຖືກລັອກເປັນເວລາ %d ຊົ່ວໂມງ.ກະລຸນາຢືນຢັນຮູບແບບການປົດລັອກ.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">ອຸປະກອນໄດ້ຖືກລັອກເປັນເວລາ %d ຊົ່ວໂມງ.ກະລຸນາຢືນຢັນລະຫັດ PIN.</item>
+        <item quantity="one">ອຸປະກອນໄດ້ຖືກລັອກເປັນເວລາ %d ຊົ່ວໂມງ.ກະລຸນາຢືນຢັນລະຫັດ PIN.</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s ແລະ ອີກ %3$d ລາຍການອື່ນ</item>
+        <item quantity="one">%1$s, %2$s ແລະ ອີກ %3$d ລາຍການອື່ນ</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">ຍັງມີ %s ການແຈ້ງເຕືອນໃນກຸ່ມນີ້.</item>
+        <item quantity="one">ຍັງມີ %s ການແຈ້ງເຕືອນໃນກຸ່ມນີ້.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">ລະບຸ 1 ປະເພດການແຈ້ງເຕືອນສໍາລັບແອັບນີ້ແລ້ວ (ທັງໝົດ %d)</item>
+        <item quantity="one">ລະບຸ 1 ປະເພດການແຈ້ງເຕືອນສໍາລັບແອັບນີ້ແລ້ວ (ທັງໝົດ %d)</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">%d ໜ້າຈໍໃນ ສະພາບລວມ</item>
+        <item quantity="one">ໜຶ່ງໜ້າຈໍໃນພາບລວມ</item>
+    </plurals>
+</resources>

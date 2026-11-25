@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oppo.contacts.widget.OppoFloatPanelView android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@oppo:dimen/M8" android:paddingEnd="@oppo:dimen/M8"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <HorizontalScrollView android:id="@id/oppo_panel_scroll_view" android:background="@drawable/float_panel_background" android:scrollbars="none" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="13.0dip" android:paddingStart="3.0dip" android:paddingEnd="3.0dip">
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/oppo_panel" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:id="@id/copy_text" android:text="@string/copy_text" style="@style/OppoFloatPanelButtonStyle" />
+            <ImageView android:id="@id/oppo_separator" android:background="@drawable/float_panel_separator" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginTop="@oppo:dimen/M3" android:layout_marginBottom="@oppo:dimen/M3" />
+            <TextView android:id="@id/set_default_number_or_email" android:text="@string/context_menu_make_default_phone" style="@style/OppoFloatPanelButtonStyle" />
+        </LinearLayout>
+    </HorizontalScrollView>
+    <ImageView android:id="@id/oppo_arrow_up" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/float_panel_arrow_up" />
+    <ImageView android:id="@id/oppo_arrow_down" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/float_panel_arrow_down" />
+</com.oppo.contacts.widget.OppoFloatPanelView>

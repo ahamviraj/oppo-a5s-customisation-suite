@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:systemui="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory>
+        <com.oppo.systemui.gesture.CurvedScreenGestureItemPreference android:key="curved_screen_gesture_item_app_switch" systemui:csgs_title="@string/oppo_curved_screen_settings_switch_title" systemui:csgs_image_on="@drawable/oppo_curved_screen_settings_switch_on" systemui:csgs_image_off="@drawable/oppo_curved_screen_settings_switch_off" />
+    </PreferenceCategory>
+    <Preference android:layout="@oppo:layout/color_detail_preference_without_shadow" android:summary="@string/oppo_curved_screen_settings_switch_desc" />
+    <PreferenceCategory>
+        <com.oppo.systemui.gesture.CurvedScreenGestureItemPreference android:key="curved_screen_gesture_item_app_split" systemui:csgs_title="@string/oppo_curved_screen_settings_split_title" systemui:csgs_image_on="@drawable/oppo_curved_screen_settings_split_on" systemui:csgs_image_off="@drawable/oppo_curved_screen_settings_split_off" />
+    </PreferenceCategory>
+    <Preference android:layout="@oppo:layout/color_detail_preference_without_shadow" android:summary="@string/oppo_curved_screen_settings_split_desc" />
+</PreferenceScreen>

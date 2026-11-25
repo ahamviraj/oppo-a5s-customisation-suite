@@ -1,0 +1,25 @@
+.class public interface abstract Lcom/android/contacts/calllog/a$b;
+.super Ljava/lang/Object;
+.source "CallLogAdapter.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/android/contacts/calllog/a;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "b"
+.end annotation
+
+
+# virtual methods
+.method public abstract fC()I
+.end method
+
+.method public abstract fo()V
+.end method
+
+.method public abstract fp()V
+.end method

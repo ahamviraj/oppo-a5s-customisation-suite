@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d tag</item>
+        <item quantity="one">%1$d tag</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d tag</item>
+        <item quantity="one">%d tag</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d névjegy</item>
+        <item quantity="one">1 névjegy</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d hangüzenet</item>
+        <item quantity="one">Hangposta</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d kontakt %2$s fiókból származik</item>
+        <item quantity="one">A(z) %2$s fiók %1$d kontaktot tartalmaz</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">Importálás sikertelen. %1$d névjegy importálva</item>
+        <item quantity="one">Importálás sikertelen. %1$d névjegy importálva</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">%d találat</item>
+        <item quantity="one">1 találat</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">%1$d ONLINE EXCHANGE KONTAKTOT TALÁLTAM (%2$s)</item>
+        <item quantity="one">1 ONLINE EXCHANGE KONTAKTOT TALÁLTAM (%2$s)</item>
+    </plurals>
+</resources>

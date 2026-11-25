@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <fraction name="oppo_passwork_kbd_numeric_left_keywidth">33.148098%p</fraction>
+    <fraction name="oppo_passwork_kbd_numeric_right_keywidth">33.148098%p</fraction>
+    <fraction name="oppo_passwork_kbd_numeric_middle_keywidth">33.518505%p</fraction>
+    <fraction name="oppo_passwork_kbd_numeric_horizontalGap">0.09249449%p</fraction>
+    <fraction name="oppo_passwork_kbd_numeric_verticalGap">0.05208254%p</fraction>
+    <fraction name="color_numeric_keyboard_circle_diametor">17.036999%p</fraction>
+    <fraction name="color_numeric_keyboard_level_space">8.703697%p</fraction>
+    <fraction name="color_numeric_keyboard_vertical_space">4.0740967%p</fraction>
+</resources>

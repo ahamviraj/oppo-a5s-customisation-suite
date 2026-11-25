@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/add_contact" android:background="#ff0a1024" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/video_call_layout" android:background="#ff0e172f" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@oppo:dimen/M7">
+        <TextView android:textSize="@oppo:dimen/TD09" android:textColor="#ff6ecdff" android:layout_gravity="center_vertical" android:id="@id/video_call" android:paddingTop="@dimen/oppo_padding_top" android:paddingBottom="@dimen/oppo_padding_bottom" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/oppo_video_call" android:paddingEnd="@oppo:dimen/M7" />
+        <ImageView android:layout_gravity="bottom" android:background="#ff1b294b" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/add_new_contact_layout" android:background="#ff0e172f" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@oppo:dimen/M7">
+        <TextView android:textSize="@oppo:dimen/TD09" android:textColor="#ff5affaa" android:layout_gravity="center_vertical" android:id="@id/add_new_contact" android:paddingTop="@dimen/oppo_padding_top" android:paddingBottom="@dimen/oppo_padding_bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/InserContacts" android:paddingEnd="@oppo:dimen/M7" />
+        <ImageView android:layout_gravity="bottom" android:background="#ff1b294b" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/add_old_contact_layout" android:background="#ff0e172f" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@oppo:dimen/M7">
+        <TextView android:textSize="@oppo:dimen/TD09" android:textColor="#ff8ce1ff" android:layout_gravity="center_vertical" android:id="@id/add_old_contact" android:paddingTop="@dimen/oppo_padding_top" android:paddingBottom="@dimen/oppo_padding_bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/add_to_saved_contacts" android:paddingEnd="@oppo:dimen/M7" />
+        <ImageView android:layout_gravity="bottom" android:background="#ff1b294b" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    </LinearLayout>
+    <TextView android:textSize="@oppo:dimen/TD09" android:textColor="#ff6ecdff" android:id="@id/place_holder" android:paddingTop="@dimen/oppo_padding_top" android:paddingBottom="@dimen/oppo_padding_bottom" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/oppo_video_call" />
+    <TextView android:textSize="@oppo:dimen/TD09" android:textColor="#ff96a2c4" android:gravity="center" android:layout_gravity="start" android:id="@id/new_contact_location" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/oppo_calllog_location_margin_top" android:paddingStart="@oppo:dimen/M7" android:paddingEnd="@oppo:dimen/M7" />
+</LinearLayout>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="android_upgrading_apk">%1$d| %2$d| підготовка нової системи, зачекайте …</string>
+    <string name="android_upgrading_complete">Завершення завантаження</string>
+    <string name="android_upgrading_starting_apps">Завершення завантаження</string>
+    <string name="android_upgrading_title">Відбувається оновлення ColorOS</string>
+    <string name="available_good_ssid">оберіть інший Wi-Fi або мобільну мережу.</string>
+    <string name="available_ssid">Низька якість мережі</string>
+    <string name="date_and_time" formatted="false">%-e %b %Y р., %H:%M:%S</string>
+    <string name="date_time">%1$s, %2$s</string>
+    <string name="ime_action_next">Далі</string>
+    <string name="know_unavailable_ssid">Нагадувати при кожному перемиканні</string>
+    <string name="lock_to_app_toast">Щоб відкріпити цей екран, натисніть і утримуйте клавішу швидкого доступу до багатозадачності.</string>
+    <string name="lockscreen_carrier_default">Немає обслуговування</string>
+    <string name="month_day_year" formatted="false">%-e %B %Y р.</string>
+    <string name="notification_hidden_text">Увійдіть, щоб переглянути вміст повідомлення</string>
+    <string name="oppo_sla_cancel">Скасувати</string>
+    <string name="oppo_sla_go_and_set">Відкрити параметри</string>
+    <string name="oppo_sla_reminder">Було визначено, що поточна мережа Wi-Fi знаходиться в поганому стані. Увімкніть \"Двоканальне прискорення мережі\", щоб використовувати Wi-Fi і стільникові дані одночасно для більш плавною роботи в Інтернеті.</string>
+    <string name="perms_new_perm_prefix">НОВЕ:</string>
+    <string name="tethered_notification_message">Натисніть, щоб налаштувати</string>
+    <string name="time_of_day" formatted="false">%H:%M:%S</string>
+    <string name="type_wifi_connect_failed">Не вдалося підключитися до мережі Wi-Fi</string>
+    <string name="unavailable_ssid">Немає підключення до Інтернету</string>
+    <string name="vpn_text_long">Підключено до %s, торкніть, щоб керувати мережею</string>
+    <string name="wifi_assistant_allow">Дозволити</string>
+    <string name="wifi_assistant_deny">Відхилити</string>
+    <string name="wifi_enhance_know">OK</string>
+    <string name="wifi_enhance_unvalid">Не вдається підключитися до мережі</string>
+    <string name="wifi_p2p_connect">"Встановити з'єднання"</string>
+    <string name="wifi_p2p_dialog_default_title">Підключитися до \"%1$s\"?</string>
+    <string name="wifi_p2p_failed_dialog_title">Не вдалося активувати Wi-Fi Direct</string>
+    <string name="wifi_p2p_frequency_conflict_message">Wi-Fi буде вімкнено під час підключення.</string>
+    <string name="wifi_p2p_message">Прийняти запрошення, щоб підключитися до \"%1$s\"?</string>
+    <string name="wifi_p2p_ok">OK</string>
+    <string name="wlan_assistant_select">, дозволити помічнику Wi-Fi перемикатися на кращу мережу?</string>
+    <string name="wlan_switch_data">, помічник Wi-Fi перемкнув мережу на стільникову.</string>
+    <string name="wlan_switch_data_checkbox">Більше не запитувати</string>
+    <string name="wlan_switch_data_message">Ви можете вимкнути цю функцію в \"Параметри - Wi-Fi - Помічник Wi-Fi\".</string>
+</resources>

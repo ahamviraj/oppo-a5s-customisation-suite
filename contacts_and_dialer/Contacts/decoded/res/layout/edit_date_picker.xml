@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EditText android:textSize="@oppo:dimen/TD08" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/date_view" android:background="@null" android:paddingTop="@dimen/oppo_padding_top" android:paddingBottom="@dimen/oppo_padding_bottom" android:layout_width="0.0dip" android:layout_height="wrap_content" android:editable="false" android:layout_weight="1.0" android:paddingStart="@oppo:dimen/M5" android:layout_marginEnd="@oppo:dimen/M2" style="@style/oppo_contact_large_text"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

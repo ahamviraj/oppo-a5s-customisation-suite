@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>അടയാളപ്പെടുത്താത്തത്</item>
+        <item>പരസ്യം</item>
+        <item>ഇൻഷുറൻസ് സെയിൽസ്</item>
+        <item>വഞ്ചന സംശയിക്കപ്പെടുന്നു</item>
+        <item>ശല്യപ്പെടുത്തുന്ന കോളുകൾ</item>
+        <item>റിയൽ എസ്റ്റേറ്റ് ഏജന്റുകൾ</item>
+        <item>കുറിയറും, ടേക്ക്എവേകളും</item>
+        <item>കുറിയറും, ടേക്ക്എവേകളും</item>
+        <item>ടാക്‌സി ഡ്രൈവർ</item>
+        <item>ഹെഡ്‌ഹണ്ടർ</item>
+        <item>ധനകാര്യ സേവനങ്ങൾ</item>
+        <item>നവീകരണവും അറ്റകുറ്റപ്പണിയും</item>
+        <item>പതിവായി വിളിച്ച നമ്പർ</item>
+        <item>കസ്റ്റമർ സേവന നമ്പർ</item>
+        <item>റിപ്പോർട്ട് ചെയ്തിട്ടുള്ള സംശയകരമായ നമ്പർ</item>
+    </string-array>
+</resources>

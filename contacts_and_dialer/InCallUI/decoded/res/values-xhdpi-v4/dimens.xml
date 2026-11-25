@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="oppo_call_card_icon_padding_top">6.5dip</dimen>
+    <dimen name="oppo_above_video_button_padding_right">8.0dip</dimen>
+    <dimen name="oppo_call_bottom_width">315.0dip</dimen>
+</resources>

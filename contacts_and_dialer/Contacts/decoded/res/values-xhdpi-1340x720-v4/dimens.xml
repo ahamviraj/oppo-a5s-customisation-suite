@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="camera_control_button_height">110.0dip</dimen>
+    <dimen name="camera_control_panel_height">148.0dip</dimen>
+    <dimen name="oppo_calllog_location_margin_top">40.0dip</dimen>
+    <dimen name="take_photo_tips_margin_bottom">12.0dip</dimen>
+    <dimen name="take_photo_tips_margin_top">29.0dip</dimen>
+    <dimen name="take_picture_guide_view_height">440.0dip</dimen>
+</resources>

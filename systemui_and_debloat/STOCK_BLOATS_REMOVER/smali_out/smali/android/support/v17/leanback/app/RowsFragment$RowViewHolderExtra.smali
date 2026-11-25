@@ -1,0 +1,335 @@
+.class final Landroid/support/v17/leanback/app/RowsFragment$RowViewHolderExtra;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Landroid/animation/TimeAnimator$TimeListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Landroid/support/v17/leanback/app/RowsFragment;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x10
+    name = "RowViewHolderExtra"
+.end annotation
+
+
+# instance fields
+.field final mRowPresenter:Landroid/support/v17/leanback/widget/RowPresenter;
+
+.field final mRowViewHolder:Landroid/support/v17/leanback/widget/Presenter$ViewHolder;
+
+.field final mSelectAnimator:Landroid/animation/TimeAnimator;
+
+.field mSelectAnimatorDurationInUse:I
+
+.field mSelectAnimatorInterpolatorInUse:Landroid/view/animation/Interpolator;
+
+.field mSelectLevelAnimDelta:F
+
+.field mSelectLevelAnimStart:F
+
+.field final synthetic this$0:Landroid/support/v17/leanback/app/RowsFragment;
+
+
+# direct methods
+.method constructor <init>(Landroid/support/v17/leanback/app/RowsFragment;Landroid/support/v17/leanback/widget/ItemBridgeAdapter$ViewHolder;)V
+    .locals 1
+
+    #disallowed odex opcode
+    #iput-object-quick p1, p0, field@0x18
+    nop
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Landroid/animation/TimeAnimator;
+
+    invoke-direct {v0}, Landroid/animation/TimeAnimator;-><init>()V
+
+    #disallowed odex opcode
+    #iput-object-quick v0, p0, field@0x10
+    nop
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {p2}, vtable@48
+    nop
+
+    move-result-object v0
+
+    check-cast v0, Landroid/support/v17/leanback/widget/RowPresenter;
+
+    #disallowed odex opcode
+    #iput-object-quick v0, p0, field@0x8
+    nop
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {p2}, vtable@49
+    nop
+
+    move-result-object v0
+
+    #disallowed odex opcode
+    #iput-object-quick v0, p0, field@0xc
+    nop
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x10
+    nop
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, p0}, vtable@76
+    nop
+
+    return-void
+.end method
+
+
+# virtual methods
+.method animateSelect(ZZ)V
+    .locals 3
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x10
+    nop
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0}, vtable@19
+    nop
+
+    if-nez p1, :cond_1
+
+    const/4 v0, 0x0
+
+    :goto_0
+    if-nez p2, :cond_2
+
+    #disallowed odex opcode
+    #iget-object-quick v1, p0, field@0x8
+    nop
+
+    #disallowed odex opcode
+    #iget-object-quick v2, p0, field@0xc
+    nop
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v1, v2}, vtable@25
+    nop
+
+    move-result v1
+
+    cmpl-float v1, v1, v0
+
+    if-eqz v1, :cond_0
+
+    #disallowed odex opcode
+    #iget-object-quick v1, p0, field@0x18
+    nop
+
+    #disallowed odex opcode
+    #iget-quick v1, v1, field@0xc4
+    nop
+
+    #disallowed odex opcode
+    #iput-quick v1, p0, field@0x1c
+    nop
+
+    #disallowed odex opcode
+    #iget-object-quick v1, p0, field@0x18
+    nop
+
+    #disallowed odex opcode
+    #iget-object-quick v1, v1, field@0xb8
+    nop
+
+    #disallowed odex opcode
+    #iput-object-quick v1, p0, field@0x14
+    nop
+
+    #disallowed odex opcode
+    #iget-object-quick v1, p0, field@0x8
+    nop
+
+    #disallowed odex opcode
+    #iget-object-quick v2, p0, field@0xc
+    nop
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v1, v2}, vtable@25
+    nop
+
+    move-result v1
+
+    #disallowed odex opcode
+    #iput-quick v1, p0, field@0x24
+    nop
+
+    #disallowed odex opcode
+    #iget-quick v1, p0, field@0x24
+    nop
+
+    sub-float/2addr v0, v1
+
+    #disallowed odex opcode
+    #iput-quick v0, p0, field@0x20
+    nop
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x10
+    nop
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0}, vtable@46
+    nop
+
+    :cond_0
+    :goto_1
+    #disallowed odex opcode
+    #return-void-no-barrier
+    nop
+
+    :cond_1
+    const/high16 v0, 0x3f800000    # 1.0f
+
+    goto :goto_0
+
+    :cond_2
+    #disallowed odex opcode
+    #iget-object-quick v1, p0, field@0x8
+    nop
+
+    #disallowed odex opcode
+    #iget-object-quick v2, p0, field@0xc
+    nop
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v1, v2, v0}, vtable@44
+    nop
+
+    goto :goto_1
+.end method
+
+.method public onTimeUpdate(Landroid/animation/TimeAnimator;JJ)V
+    .locals 2
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x10
+    nop
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0}, vtable@28
+    nop
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    :goto_0
+    #disallowed odex opcode
+    #return-void-no-barrier
+    nop
+
+    :cond_0
+    #disallowed odex opcode
+    #invoke-virtual-quick {p0, p2, p3, p4, p5}, vtable@13
+    nop
+
+    goto :goto_0
+.end method
+
+.method updateSelect(JJ)V
+    .locals 5
+
+    #disallowed odex opcode
+    #iget-quick v0, p0, field@0x1c
+    nop
+
+    int-to-long v0, v0
+
+    cmp-long v0, p1, v0
+
+    if-gez v0, :cond_0
+
+    const/4 v0, 0x1
+
+    :goto_0
+    if-nez v0, :cond_1
+
+    const/high16 v0, 0x3f800000    # 1.0f
+
+    #disallowed odex opcode
+    #iget-object-quick v1, p0, field@0x10
+    nop
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v1}, vtable@19
+    nop
+
+    :goto_1
+    #disallowed odex opcode
+    #iget-object-quick v1, p0, field@0x14
+    nop
+
+    if-nez v1, :cond_2
+
+    :goto_2
+    #disallowed odex opcode
+    #iget-quick v1, p0, field@0x24
+    nop
+
+    #disallowed odex opcode
+    #iget-quick v2, p0, field@0x20
+    nop
+
+    mul-float/2addr v0, v2
+
+    add-float/2addr v0, v1
+
+    #disallowed odex opcode
+    #iget-object-quick v1, p0, field@0x8
+    nop
+
+    #disallowed odex opcode
+    #iget-object-quick v2, p0, field@0xc
+    nop
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v1, v2, v0}, vtable@44
+    nop
+
+    #disallowed odex opcode
+    #return-void-no-barrier
+    nop
+
+    :cond_0
+    const/4 v0, 0x0
+
+    goto :goto_0
+
+    :cond_1
+    long-to-double v0, p1
+
+    #disallowed odex opcode
+    #iget-quick v2, p0, field@0x1c
+    nop
+
+    int-to-double v2, v2
+
+    div-double/2addr v0, v2
+
+    double-to-float v0, v0
+
+    goto :goto_1
+
+    :cond_2
+    #disallowed odex opcode
+    #iget-object-quick v1, p0, field@0x14
+    nop
+
+    invoke-interface {v1, v0}, Landroid/view/animation/Interpolator;->getInterpolation(F)F
+
+    move-result v0
+
+    goto :goto_2
+.end method

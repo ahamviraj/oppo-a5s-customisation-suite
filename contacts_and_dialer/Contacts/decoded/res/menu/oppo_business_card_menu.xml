@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@oppo:drawable/color_menu_ic_comment" android:id="@id/oppo_send_message" android:title="@string/oppo_send_group_message" />
+    <item android:icon="@drawable/color_menu_email_icon" android:id="@id/oppo_send_email" android:title="@string/oppo_send_email" />
+</menu>

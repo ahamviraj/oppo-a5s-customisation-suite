@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/favorites_item_layout" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/click_layout" android:background="?android:selectableItemBackground" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <CheckBox android:id="@id/delete_row" android:visibility="gone" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="11.0dip" android:layout_marginEnd="@oppo:dimen/M4" android:layout_alignParentStart="true" />
+        <com.oppo.contacts.widget.OppoAnimationRelativeLayout android:id="@id/favorites_delete" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginStart="@dimen/oppo_list_padding_right" android:layout_marginEnd="@oppo:dimen/M7" android:layout_toStartOf="@id/drag_image" android:layout_alignParentStart="true">
+            <com.color.widget.ColorRoundImageView android:id="@id/locate_favorites_icon" android:background="@oppo:drawable/color_ic_contacts_picture" android:layout_width="@dimen/contact_browser_list_item_photo_size" android:layout_height="@dimen/contact_browser_list_item_photo_size" android:scaleType="centerCrop" android:layout_centerVertical="true" android:layout_marginStart="@oppo:dimen/M9" android:layout_marginEnd="@oppo:dimen/M11" />
+            <RelativeLayout android:paddingTop="@dimen/oppo_padding_top" android:paddingBottom="@dimen/oppo_padding_bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_toEndOf="@id/locate_favorites_icon">
+                <TextView android:ellipsize="end" android:id="@id/name_text" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/color_contact_large_text" />"
+<com.oppo.contacts.widget.AutoWrapLinearLayout android:orientation="horizontal" android:id="@id/number_and_location_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/name_text">
+                    <TextView android:ellipsize="end" android:id="@id/number_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textDirection="ltr" style="@style/color_contact_small_text" />
+                    <TextView android:ellipsize="end" android:id="@id/number_location" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textDirection="ltr" android:paddingStart="@oppo:dimen/M2" style="@style/color_contact_small_text" />
+                </com.oppo.contacts.widget.AutoWrapLinearLayout>
+            </RelativeLayout>
+        </com.oppo.contacts.widget.OppoAnimationRelativeLayout>
+        <ImageView android:id="@id/detail_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="?oppo:colorButtonDetailStyle" android:layout_centerVertical="true" android:layout_marginEnd="@oppo:dimen/M5" android:layout_alignParentEnd="true" />
+        <ImageView android:id="@id/drag_image" android:tag="drag_view" android:background="@oppo:drawable/oppo_listview_dragsort_move" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginEnd="@oppo:dimen/M5" android:layout_alignParentEnd="true" />
+        <ImageView android:id="@id/divider" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_marginStart="@dimen/favorites_list_divider_margin_left" android:layout_alignParentEnd="true" style="@style/NoPaddingDividerStyle" />
+    </RelativeLayout>
+</FrameLayout>

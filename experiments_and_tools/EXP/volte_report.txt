@@ -1,0 +1,438 @@
+
+=================== ANDROID / VENDOR VERSIONS
+ro.build.version.release = 10
+ro.build.version.sdk = 29
+ro.build.fingerprint = OPPO/unknown/CPH1909:10/QQ3A.200805.001/1616154628:userdebug/test-keys
+ro.vendor.build.fingerprint = 
+ro.vendor.build.version.release = 
+ro.vendor.build.version.sdk = 
+ro.product.first_api_level = 27
+ro.product.vendor.model = 
+ro.board.platform = mt6765
+ro.hardware = mt6765
+ro.vendor.build.date = Fri Mar 19 19:45:31 CST 2021
+ro.boot.slot_suffix = 
+ro.treble.enabled = true
+
+=================== SIM / NETWORK
+gsm.sim.operator.alpha = Vi India
+gsm.sim.operator.numeric = 40415
+gsm.operator.alpha = Vodafone IN,Vodafone IN
+gsm.operator.numeric = 40415,40415
+gsm.network.type = LTE,Unknown
+gsm.current.phone-type = 1,1
+gsm.version.ril-impl = android reference-ril 1.0
+gsm.version.baseband = MOLY.LR12A.R2.TC16.SP.V50.5.P97,MOLY.LR12A.R2.TC16.SP.V50.5.P97
+ro.telephony.default_network = 9,9
+telephony.lteOnCdmaDevice = 
+persist.radio.multisim.config = dsds
+
+=================== IMS / VOLTE PROPERTIES
+[dalvik.vm.mtk-stack-trace-file]: [/data/anr/mtk_traces.txt]
+[init.svc.ccci3_fsd]: [stopped]
+[init.svc.ccci3_mdinit]: [stopped]
+[init.svc.ccci_fsd]: [running]
+[init.svc.ccci_mdinit]: [running]
+[init.svc.ccci_rpcd]: [running]
+[init.svc.epdg_wod]: [running]
+[init.svc.phh_on_boot]: [stopped]
+[init.svc.volte_imcb]: [running]
+[init.svc.volte_imsm_93]: [running]
+[init.svc.volte_stack]: [running]
+[init.svc.volte_ua]: [running]
+[init.svc.wfca]: [running]
+[mtk.eccci.c2k]: [enabled]
+[net.ims.ipsec.version]: [2.0]
+[persist.log.tag.IMSRILRequest]: [I]
+[persist.log.tag.IMS_RILA]: [I]
+[persist.log.tag.ImsApp]: [I]
+[persist.log.tag.ImsBaseCommands]: [I]
+[persist.log.tag.ImsCall]: [I]
+[persist.log.tag.ImsCallProfile]: [I]
+[persist.log.tag.ImsCallSession]: [I]
+[persist.log.tag.ImsEcbm]: [I]
+[persist.log.tag.ImsEcbmProxy]: [I]
+[persist.log.tag.ImsManager]: [I]
+[persist.log.tag.ImsPhone]: [I]
+[persist.log.tag.ImsPhoneBase]: [I]
+[persist.log.tag.ImsPhoneCall]: [I]
+[persist.log.tag.ImsService]: [I]
+[persist.log.tag.ImsUt]: [I]
+[persist.log.tag.ImsUtService]: [I]
+[persist.log.tag.ImsVTProvider]: [I]
+[persist.log.tag.MSimSmsIStatus]: [I]
+[persist.log.tag.MtkImsManager]: [I]
+[persist.log.tag.MtkImsService]: [I]
+[persist.log.tag.Mtk_RIL_ImsSms]: [I]
+[persist.log.tag.RP_IMS]: [I]
+[persist.log.tag.RmcImsCtlReqHdl]: [I]
+[persist.log.tag.RmcImsCtlUrcHdl]: [I]
+[persist.log.tag.RtcIms]: [I]
+[persist.log.tag.SimSwitchOP01]: [I]
+[persist.log.tag.SimSwitchOP02]: [I]
+[persist.log.tag.SimSwitchOP18]: [I]
+[persist.log.tag.SimservType]: [I]
+[persist.log.tag.SimservsTest]: [I]
+[persist.mtk.volte.enable]: [1]
+[persist.mtk_ct_volte_support]: [1]
+[persist.mtk_dynamic_ims_switch]: [1]
+[persist.mtk_epdg_support]: [1]
+[persist.mtk_ims_support]: [1]
+[persist.mtk_mims_support]: [2]
+[persist.mtk_ussi_support]: [1]
+[persist.mtk_vilte_support]: [1]
+[persist.mtk_viwifi_support]: [1]
+[persist.mtk_volte_support]: [1]
+[persist.mtk_wfc_support]: [1]
+[persist.radio.mtk_dsbp_support]: [1]
+[persist.radio.mtk_ps2_rat]: [L/W/G]
+[persist.radio.mtk_ps3_rat]: [G]
+[persist.radio.simswitch]: [1]
+[persist.sys.phh.camera.force_timestampsource]: [-1]
+[persist.sys.phh.fod.bbk]: [true]
+[persist.sys.phh.has_fod]: [false]
+[persist.sys.phh.ims.caf]: [false]
+[persist.sys.phh.ims.sec]: [false]
+[persist.sys.phh.mainkeys]: [0]
+[persist.sys.phh.radio.force_cognitive]: [true]
+[persist.sys.phh.system_hostapd]: [true]
+[ril.data.gsm_imsi0]: [404156859613726]
+[ril.epdg.interface.ctrl]: [1]
+[ril.read.imsi]: [1]
+[ril.simswitch.no_reset_support]: [1]
+[ril.simswitch.tpluswsupport]: [1]
+[ro.boot.opt_eccci_c2k]: [1]
+[ro.boottime.ccci3_fsd]: [27975807847]
+[ro.boottime.ccci3_mdinit]: [27979378385]
+[ro.boottime.ccci_fsd]: [27974014847]
+[ro.boottime.ccci_mdinit]: [27977937616]
+[ro.boottime.ccci_rpcd]: [27981694770]
+[ro.boottime.epdg_wod]: [34035289155]
+[ro.boottime.phh_on_boot]: [83182587158]
+[ro.boottime.volte_imcb]: [33021553155]
+[ro.boottime.volte_imsm_93]: [33012126463]
+[ro.boottime.volte_stack]: [33015198770]
+[ro.boottime.volte_ua]: [33018112616]
+[ro.boottime.wfca]: [27983843539]
+[ro.md_apps.support]: [1]
+[ro.md_auto_setup_ims]: [1]
+[ro.mtk_aal_support]: [1]
+[ro.mtk_afw_support]: [1]
+[ro.mtk_agps_app]: [1]
+[ro.mtk_audio_alac_support]: [1]
+[ro.mtk_audio_ape_support]: [1]
+[ro.mtk_audio_tuning_tool_ver]: [V2.2]
+[ro.mtk_bg_power_saving_support]: [1]
+[ro.mtk_bg_power_saving_ui]: [1]
+[ro.mtk_bip_scws]: [1]
+[ro.mtk_blulight_def_support]: [1]
+[ro.mtk_bsp_package]: [1]
+[ro.mtk_bt_support]: [1]
+[ro.mtk_cam_mfb_support]: [3]
+[ro.mtk_cam_stereo_camera_support]: [1]
+[ro.mtk_camera_app_version]: [3]
+[ro.mtk_config_max_dram_size]: [0x800000000]
+[ro.mtk_cta_drm_support]: [1]
+[ro.mtk_cta_set]: [1]
+[ro.mtk_data_config]: [1]
+[ro.mtk_deinterlace_support]: [1]
+[ro.mtk_dhcpv6c_wifi]: [1]
+[ro.mtk_dual_mic_support]: [0]
+[ro.mtk_eap_sim_aka]: [1]
+[ro.mtk_embms_support]: [1]
+[ro.mtk_emmc_support]: [1]
+[ro.mtk_enable_md1]: [1]
+[ro.mtk_external_sim_only_slots]: [0]
+[ro.mtk_external_sim_support]: [1]
+[ro.mtk_f2fs_enable]: [0]
+[ro.mtk_fd_support]: [1]
+[ro.mtk_flv_playback_support]: [1]
+[ro.mtk_fm_50khz_support]: [1]
+[ro.mtk_gps_support]: [1]
+[ro.mtk_is_tablet]: [0]
+[ro.mtk_log_hide_gps]: [0]
+[ro.mtk_lte_support]: [1]
+[ro.mtk_md_mims_support]: [2]
+[ro.mtk_md_world_mode_support]: [1]
+[ro.mtk_modem_monitor_support]: [1]
+[ro.mtk_oma_drm_support]: [1]
+[ro.mtk_omacp_support]: [1]
+[ro.mtk_pow_perf_support]: [1]
+[ro.mtk_pq_color_mode]: [1]
+[ro.mtk_pq_support]: [2]
+[ro.mtk_protocol1_rat_config]: [Lf/Lt/W/T/G]
+[ro.mtk_rebootmeta_support]: [0]
+[ro.mtk_ril_mode]: [c6m_1rild]
+[ro.mtk_rild_read_imsi]: [1]
+[ro.mtk_search_db_support]: [1]
+[ro.mtk_send_rr_support]: [1]
+[ro.mtk_shared_sdcard]: [1]
+[ro.mtk_sim_hot_swap]: [1]
+[ro.mtk_sim_hot_swap_common_slot]: [1]
+[ro.mtk_single_bin_modem_support]: [1]
+[ro.mtk_slow_motion_support]: [1]
+[ro.mtk_tee_gp_support]: [1]
+[ro.mtk_trustonic_tee_support]: [1]
+[ro.mtk_wapi_support]: [1]
+[ro.mtk_wappush_support]: [1]
+[ro.mtk_wfd_support]: [1]
+[ro.mtk_widevine_drm_l3_support]: [1]
+[ro.mtk_wlan_support]: [1]
+[ro.mtk_wmv_playback_support]: [1]
+[ro.mtk_world_phone_policy]: [0]
+[ro.mtk_zsdhdr_support]: [1]
+[ro.num_md_protocol]: [2]
+[ro.product.system.device]: [phhgsi_arm64_a]
+[ro.product.system.model]: [Phh-Treble vanilla]
+[ro.system.build.fingerprint]: [Android/treble_arm64_avS/phhgsi_arm64_a:10/QQ3A.200805.001/200805:userdebug/test-keys]
+[sys.phh.xx.brand]: []
+[sys.phh.xx.manufacturer]: []
+[sys.phh.xx.model]: []
+
+=================== RUNNING SERVICES (init.svc)
+[init.svc.ccci3_fsd]: [stopped]
+[init.svc.ccci3_mdinit]: [stopped]
+[init.svc.ccci_fsd]: [running]
+[init.svc.ccci_mdinit]: [running]
+[init.svc.ccci_rpcd]: [running]
+[init.svc.epdg_wod]: [running]
+[init.svc.gsm0710muxd]: [running]
+[init.svc.mtkcodecservice-1-1]: [running]
+[init.svc.ril-daemon-mtk]: [running]
+[init.svc.volte_imcb]: [running]
+[init.svc.volte_imsm_93]: [running]
+[init.svc.volte_stack]: [running]
+[init.svc.volte_ua]: [running]
+[init.svc.wfca]: [running]
+
+=================== PROCESSES
+root           161     2       0      0 rescuer_thread      0 S [mtk_vibrator]
+root           189     2       0      0 fsm_main_thread     0 D [ccci_fsm1]
+root           190     2       0      0 msleep              0 D [ccci_poll1]
+root           191     2       0      0 port_kthread_handler 0 S [ccci_rpc_k]
+root           192     2       0      0 port_ipc_kernel_thread 0 S [ccci_ipc_3]
+root           193     2       0      0 port_ipc_kernel_thread 0 S [ccci_ipc_6]
+root           194     2       0      0 port_ipc_kernel_thread 0 S [ccci_ipc_7]
+root           195     2       0      0 port_ipc_kernel_thread 0 S [ccci_ipc_8]
+root           196     2       0      0 port_kthread_handler 0 S [ccci_sys]
+root           197     2       0      0 port_kthread_handler 0 S [ccci_ctrl]
+root           285     2       0      0 rescuer_thread      0 S [mtk-tpd]
+system         829     1   11452   4468 binder_thread_read  0 S vendor.mediatek.hardware.mtkcodecservice@1.1-service
+radio          842     1    9300   2732 port_dev_read       0 S ccci_fsd
+system         844     1   12664   3520 dev_char_read       0 S ccci_mdinit
+radio          846     1    8728   3172 port_dev_read       0 S ccci_rpcd
+root           847     1   11896   3200 poll_schedule_timeout 0 S wfca
+root           871     2       0      0 osal_wait_for_event 0 S [mtk_stp_psm]
+root           873     2       0      0 osal_wait_for_event 0 S [mtk_stp_btm]
+root           926     2       0      0 osal_thread_wait_for_event 0 S [mtk_wmtd]
+root           927     2       0      0 osal_thread_wait_for_event 0 S [mtk_wmtd_worker]
+gps           1030     1   59296   5272 futex_wait_queue_me 0 S mtk_agpsd
+root          1259     1   17984   2496 hrtimer_nanosleep   0 S volte_imsm_93
+system        1260     1   25208   6808 hrtimer_nanosleep   0 S volte_stack
+root          1262     1   21724   3608 hrtimer_nanosleep   0 S volte_ua
+system        1263     1   26588  10516 futex_wait_queue_me 0 S volte_imcb
+root          1341     1   13232   3284 poll_schedule_timeout 0 S epdg_wod
+radio         1375     1 1174452  23484 binder_thread_read  0 S mtkfusionrild
+radio         2678  1001 5401996  90024 SyS_epoll_wait      0 S com.android.ims.rcsservice
+
+=================== INSTALLED PACKAGES (ims / mediatek / telephony)
+package:/system/priv-app/TelephonyProvider/TelephonyProvider.apk=com.android.providers.telephony
+package:/system/app/treble-overlay-Telephony-LTE/treble-overlay-Telephony-LTE.apk=me.phh.treble.overlay.telephony.lte
+package:/system/app/RcsService/RcsService.apk=com.android.service.ims
+package:/system/app/PresencePolling/PresencePolling.apk=com.android.service.ims.presence
+package:/vendor/app/LocationEM2/LocationEM2.apk=com.mediatek.lbs.em2.ui
+package:/vendor/app/MTKLoggerProxy/MTKLoggerProxy.apk=com.mediatek.mtklogger.proxy
+
+=================== IMS FILES ON DISK (depth 4)
+/system/overlay/treble-overlay-caf-ims.apk
+/system/overlay/treble-overlay-hw-ims.apk
+/system/overlay/treble-overlay-mtk-ims.apk
+/system/overlay/treble-overlay-sec-ims.apk
+/system/overlay/treble-overlay-sprd-ims.apk
+/system/etc/permissions/android.hardware.telephony.ims.xml
+/system/framework/arm/apex-ims-common.oat
+/system/framework/arm/boot-ims-common.oat
+/system/framework/arm/boot-ims-common.art
+/system/framework/arm/apex-ims-common.vdex
+/system/framework/arm/apex-ims-common.art
+/system/framework/arm/boot-ims-common.vdex
+/system/framework/arm64/apex-ims-common.oat
+/system/framework/arm64/boot-ims-common.oat
+/system/framework/arm64/boot-ims-common.art
+/system/framework/arm64/apex-ims-common.vdex
+/system/framework/arm64/apex-ims-common.art
+/system/framework/arm64/boot-ims-common.vdex
+/system/framework/apex-ims-common.vdex
+/system/framework/ims-common.jar
+/system/framework/boot-ims-common.vdex
+/vendor/bin/epdg_wod
+/vendor/bin/volte_imcb
+/vendor/bin/volte_imsm_93
+/vendor/bin/volte_stack
+/vendor/bin/volte_ua
+/vendor/etc/init/init.volte_imcb.rc
+/vendor/etc/init/init.volte_imsm_93.rc
+/vendor/etc/init/init.volte_stack.rc
+/vendor/etc/init/init.volte_ua.rc
+/vendor/etc/virtual-spn-conf-by-imsi.xml
+/vendor/lib/libipsec_ims_shr.so
+/vendor/lib/libvolte_core_shr.so
+/vendor/lib/libvolte_xdmc_shr.so
+/vendor/lib64/libipsec_ims_shr.so
+
+=================== VENDOR HAL / INIT FILES (ims, ril, ccci)
+ccci_fsd
+ccci_mdinit
+ccci_rpcd
+epdg_wod
+md_ctrl
+volte_imcb
+volte_imsm_93
+volte_stack
+volte_ua
+wfca
+mtkfusionrild
+init.cccifsd.rc
+init.cccimdinit.rc
+init.cccirpcd.rc
+init.md_apps.rc
+init.volte_imcb.rc
+init.volte_imsm_93.rc
+init.volte_stack.rc
+init.volte_ua.rc
+init.wfca.rc
+md_ctrl.rc
+rild.rc
+
+=================== VENDOR LIBS (ims)
+libipsec_ims_shr.so
+libvolte_core_shr.so
+libvolte_xdmc_shr.so
+libipsec_ims_shr.so
+
+=================== SYSTEM SERVICES (ims)
+1	rcs: [com.android.ims.internal.IRcsService]
+3	ions: [com.android.internal.telephony.IOns]
+4	carrier_config: [com.android.internal.telephony.ICarrierConfigLoader]
+5	phone: [com.android.internal.telephony.ITelephony]
+6	isms: [com.android.internal.telephony.ISms]
+7	iphonesubinfo: [com.android.internal.telephony.IPhoneSubInfo]
+8	simphonebook: [com.android.internal.telephony.IIccPhoneBook]
+9	ircs: [android.telephony.ims.aidl.IRcs]
+12	isub: [com.android.internal.telephony.ISub]
+20	imms: [com.android.internal.telephony.IMms]
+107	telephony.registry: [com.android.internal.telephony.ITelephonyRegistry]
+
+=================== TELEPHONY REGISTRY (ims lines)
+    mServiceState={mVoiceRegState=0(IN_SERVICE), mDataRegState=0(IN_SERVICE), mChannelNumber=2147483647, duplexMode()=0, mCellBandwidths=[], mVoiceOperatorAlphaLong=Vodafone IN, mVoiceOperatorAlphaShort=Vodafone IN, mDataOperatorAlphaLong=Vodafone IN, mDataOperatorAlphaShort=Vodafone IN, isManualNetworkSelection=false(automatic), getRilVoiceRadioTechnology=14(LTE), getRilDataRadioTechnology=14(LTE), mCssIndicator=unsupported, mNetworkId=-1, mSystemId=-1, mCdmaRoamingIndicator=-1, mCdmaDefaultRoamingIndicator=-1, mIsEmergencyOnly=false, isUsingCarrierAggregation=false, mLteEarfcnRsrpBoost=0, mNetworkRegistrationInfos=[NetworkRegistrationInfo{ domain=CS transportType=WWAN registrationState=HOME roamingType=NOT_ROAMING accessNetworkTechnology=LTE rejectCause=0 emergencyEnabled=false availableServices=[VOICE,SMS,VIDEO] cellIdentity=CellIdentityLte:{ mCi=210891049 mPci=2147483647 mTac=51860 mEarfcn=2147483647 mBandwidth=2147483647 mMcc=null mMnc=null mAlphaLong= mAlphaShort=} voiceSpecificInfo=VoiceSpecificRegistrationInfo { mCssSupported=false mRoamingIndicator=0 mSystemIsInPrl=0 mDefaultRoamingIndicator=0} dataSpecificInfo=null nrState=NONE}, NetworkRegistrationInfo{ domain=PS transportType=WWAN registrationState=HOME roamingType=NOT_ROAMING accessNetworkTechnology=LTE rejectCause=0 emergencyEnabled=false availableServices=[DATA] cellIdentity=CellIdentityLte:{ mCi=210891049 mPci=2147483647 mTac=51860 mEarfcn=2147483647 mBandwidth=2147483647 mMcc=null mMnc=null mAlphaLong= mAlphaShort=} voiceSpecificInfo=null dataSpecificInfo=android.telephony.DataSpecificRegistrationInfo :{ maxDataCalls = 1 isDcNrRestricted = false isNrAvailable = false isEnDcAvailable = false LteVopsSupportInfo :  mVopsSupport = 1 mEmcBearerSupport = 1 mIsUsingCarrierAggregation = false } nrState=NONE}], mNrFrequencyRange=-1, mOperatorAlphaLongRaw=Vodafone IN, mOperatorAlphaShortRaw=Vodafone IN, mIsIwlanPreferred=false}
+    mImsCallDisconnectCause=null
+    mCallAttributes=mPreciseCallState=Ringing call state: 0, Foreground call state: 0, Background call state: 0, Disconnect cause: -1, Precise disconnect cause: -1 mNetworkType=0 mCallQuality=CallQuality: {downlinkCallQualityLevel=0 uplinkCallQualityLevel=0 callDuration=0 numRtpPacketsTransmitted=0 numRtpPacketsReceived=0 numRtpPacketsTransmittedLost=0 numRtpPacketsNotReceived=0 averageRelativeJitter=0 maxRelativeJitter=0 averageRoundTripTime=0 codecType=0}
+    mCallNetworkType=0
+    mServiceState={mVoiceRegState=1(OUT_OF_SERVICE), mDataRegState=1(OUT_OF_SERVICE), mChannelNumber=0, duplexMode()=0, mCellBandwidths=[], mVoiceOperatorAlphaLong=null, mVoiceOperatorAlphaShort=null, mDataOperatorAlphaLong=null, mDataOperatorAlphaShort=null, isManualNetworkSelection=false(automatic), getRilVoiceRadioTechnology=0(Unknown), getRilDataRadioTechnology=0(Unknown), mCssIndicator=unsupported, mNetworkId=0, mSystemId=0, mCdmaRoamingIndicator=0, mCdmaDefaultRoamingIndicator=0, mIsEmergencyOnly=false, isUsingCarrierAggregation=false, mLteEarfcnRsrpBoost=0, mNetworkRegistrationInfos=[], mNrFrequencyRange=0, mOperatorAlphaLongRaw=null, mOperatorAlphaShortRaw=null, mIsIwlanPreferred=false}
+    mImsCallDisconnectCause=null
+    mCallAttributes=mPreciseCallState=Ringing call state: -1, Foreground call state: -1, Background call state: -1, Disconnect cause: -1, Precise disconnect cause: -1 mNetworkType=0 mCallQuality=CallQuality: {downlinkCallQualityLevel=0 uplinkCallQualityLevel=0 callDuration=0 numRtpPacketsTransmitted=0 numRtpPacketsReceived=0 numRtpPacketsTransmittedLost=0 numRtpPacketsNotReceived=0 averageRelativeJitter=0 maxRelativeJitter=0 averageRoundTripTime=0 codecType=0}
+    mCallNetworkType=0
+    mPreciseDataConnectionState=Data Connection state: 0, Network type: 0, APN types: ims, APN: null, Link properties: null, Fail cause: NONE
+  mPhoneCapability=maxActiveVoiceCalls=1 maxActiveData=1 max5G=0logicalModemList:[modemId=0 rat=0 isVoiceSupported:true isDataSupported:true, modemId=1 rat=0 isVoiceSupported:true isDataSupported:true]
+  2021-03-19T17:21:10.625 - notifyServiceStateForSubscriber: subId=-1 phoneId=0 state={mVoiceRegState=3(POWER_OFF), mDataRegState=1(OUT_OF_SERVICE), mChannelNumber=-1, duplexMode()=0, mCellBandwidths=[], mVoiceOperatorAlphaLong=, mVoiceOperatorAlphaShort=, mDataOperatorAlphaLong=, mDataOperatorAlphaShort=, isManualNetworkSelection=false(automatic), getRilVoiceRadioTechnology=0(Unknown), getRilDataRadioTechnology=0(Unknown), mCssIndicator=unsupported, mNetworkId=-1, mSystemId=-1, mCdmaRoamingIndicator=-1, mCdmaDefaultRoamingIndicator=-1, mIsEmergencyOnly=false, isUsingCarrierAggregation=false, mLteEarfcnRsrpBoost=0, mNetworkRegistrationInfos=[NetworkRegistrationInfo{ domain=CS transportType=WWAN registrationState=UNKNOWN roamingType=NOT_ROAMING accessNetworkTechnology=UNKNOWN rejectCause=0 emergencyEnabled=false availableServices=[] cellIdentity=null voiceSpecificInfo=null dataSpecificInfo=null nrState=NONE}, NetworkRegistrationInfo{ domain=PS transportType=WWAN registrationState=UNKNOWN roamingType=NOT_ROAMING accessNetworkTechnology=UNKNOWN rejectCause=0 emergencyEnabled=false availableServices=[] cellIdentity=null voiceSpecificInfo=null dataSpecificInfo=null nrState=NONE}], mNrFrequencyRange=-1, mOperatorAlphaLongRaw=, mOperatorAlphaShortRaw=, mIsIwlanPreferred=false}
+  2021-03-19T17:21:10.679 - notifyServiceStateForSubscriber: subId=-1 phoneId=1 state={mVoiceRegState=3(POWER_OFF), mDataRegState=1(OUT_OF_SERVICE), mChannelNumber=-1, duplexMode()=0, mCellBandwidths=[], mVoiceOperatorAlphaLong=, mVoiceOperatorAlphaShort=, mDataOperatorAlphaLong=, mDataOperatorAlphaShort=, isManualNetworkSelection=false(automatic), getRilVoiceRadioTechnology=0(Unknown), getRilDataRadioTechnology=0(Unknown), mCssIndicator=unsupported, mNetworkId=-1, mSystemId=-1, mCdmaRoamingIndicator=-1, mCdmaDefaultRoamingIndicator=-1, mIsEmergencyOnly=false, isUsingCarrierAggregation=false, mLteEarfcnRsrpBoost=0, mNetworkRegistrationInfos=[NetworkRegistrationInfo{ domain=CS transportType=WWAN registrationState=UNKNOWN roamingType=NOT_ROAMING accessNetworkTechnology=UNKNOWN rejectCause=0 emergencyEnabled=false availableServices=[] cellIdentity=null voiceSpecificInfo=null dataSpecificInfo=null nrState=NONE}, NetworkRegistrationInfo{ domain=PS transportType=WWAN registrationState=UNKNOWN roamingType=NOT_ROAMING accessNetworkTechnology=UNKNOWN rejectCause=0 emergencyEnabled=false availableServices=[] cellIdentity=null voiceSpecificInfo=null dataSpecificInfo=null nrState=NONE}], mNrFrequencyRange=-1, mOperatorAlphaLongRaw=, mOperatorAlphaShortRaw=, mIsIwlanPreferred=false}
+  2021-03-19T17:21:10.863 - notifyServiceStateForSubscriber: subId=-1 phoneId=0 state={mVoiceRegState=1(OUT_OF_SERVICE), mDataRegState=1(OUT_OF_SERVICE), mChannelNumber=-1, duplexMode()=0, mCellBandwidths=[], mVoiceOperatorAlphaLong=, mVoiceOperatorAlphaShort=, mDataOperatorAlphaLong=, mDataOperatorAlphaShort=, isManualNetworkSelection=false(automatic), getRilVoiceRadioTechnology=0(Unknown), getRilDataRadioTechnology=0(Unknown), mCssIndicator=unsupported, mNetworkId=-1, mSystemId=-1, mCdmaRoamingIndicator=-1, mCdmaDefaultRoamingIndicator=-1, mIsEmergencyOnly=false, isUsingCarrierAggregation=false, mLteEarfcnRsrpBoost=0, mNetworkRegistrationInfos=[NetworkRegistrationInfo{ domain=CS transportType=WWAN registrationState=UNKNOWN roamingType=NOT_ROAMING accessNetworkTechnology=UNKNOWN rejectCause=0 emergencyEnabled=false availableServices=[] cellIdentity=null voiceSpecificInfo=null dataSpecificInfo=null nrState=NONE}, NetworkRegistrationInfo{ domain=PS transportType=WWAN registrationState=UNKNOWN roamingType=NOT_ROAMING accessNetworkTechnology=UNKNOWN rejectCause=0 emergencyEnabled=false availableServices=[] cellIdentity=null voiceSpecificInfo=null dataSpecificInfo=null nrState=NONE}], mNrFrequencyRange=-1, mOperatorAlphaLongRaw=, mOperatorAlphaShortRaw=, mIsIwlanPreferred=false}
+  2021-03-19T17:21:10.926 - notifyServiceStateForSubscriber: subId=-1 phoneId=1 state={mVoiceRegState=1(OUT_OF_SERVICE), mDataRegState=1(OUT_OF_SERVICE), mChannelNumber=-1, duplexMode()=0, mCellBandwidths=[], mVoiceOperatorAlphaLong=, mVoiceOperatorAlphaShort=, mDataOperatorAlphaLong=, mDataOperatorAlphaShort=, isManualNetworkSelection=false(automatic), getRilVoiceRadioTechnology=0(Unknown), getRilDataRadioTechnology=0(Unknown), mCssIndicator=unsupported, mNetworkId=-1, mSystemId=-1, mCdmaRoamingIndicator=-1, mCdmaDefaultRoamingIndicator=-1, mIsEmergencyOnly=false, isUsingCarrierAggregation=false, mLteEarfcnRsrpBoost=0, mNetworkRegistrationInfos=[NetworkRegistrationInfo{ domain=CS transportType=WWAN registrationState=UNKNOWN roamingType=NOT_ROAMING accessNetworkTechnology=UNKNOWN rejectCause=0 emergencyEnabled=false availableServices=[] cellIdentity=null voiceSpecificInfo=null dataSpecificInfo=null nrState=NONE}, NetworkRegistrationInfo{ domain=PS transportType=WWAN registrationState=UNKNOWN roamingType=NOT_ROAMING accessNetworkTechnology=UNKNOWN rejectCause=0 emergencyEnabled=false availableServices=[] cellIdentity=null voiceSpecificInfo=null dataSpecificInfo=null nrState=NONE}], mNrFrequencyRange=-1, mOperatorAlphaLongRaw=, mOperatorAlphaShortRaw=, mIsIwlanPreferred=false}
+  2021-03-19T17:21:11.090 - notifyServiceStateForSubscriber: subId=-1 phoneId=0 state={mVoiceRegState=1(OUT_OF_SERVICE), mDataRegState=1(OUT_OF_SERVICE), mChannelNumber=-1, duplexMode()=0, mCellBandwidths=[], mVoiceOperatorAlphaLong=, mVoiceOperatorAlphaShort=, mDataOperatorAlphaLong=, mDataOperatorAlphaShort=, isManualNetworkSelection=false(automatic), getRilVoiceRadioTechnology=0(Unknown), getRilDataRadioTechnology=0(Unknown), mCssIndicator=unsupported, mNetworkId=-1, mSystemId=-1, mCdmaRoamingIndicator=-1, mCdmaDefaultRoamingIndicator=-1, mIsEmergencyOnly=false, isUsingCarrierAggregation=false, mLteEarfcnRsrpBoost=0, mNetworkRegistrationInfos=[NetworkRegistrationInfo{ domain=CS transportType=WWAN registrationState=NOT_REG_SEARCHING roamingType=NOT_ROAMING accessNetworkTechnology=UNKNOWN rejectCause=0 emergencyEnabled=false availableServices=[] cellIdentity=null voiceSpecificInfo=VoiceSpecificRegistrationInfo { mCssSupported=false mRoamingIndicator=0 mSystemIsInPrl=0 mDefaultRoamingIndicator=0} dataSpecificInfo=null nrState=NONE}, NetworkRegistrationInfo{ domain=PS transportType=WWAN registrationState=NOT_REG_SEARCHING roamingType=NOT_ROAMING accessNetworkTechnology=UNKNOWN rejectCause=0 emergencyEnabled=false availableServices=[] cellIdentity=null voiceSpecificInfo=null dataSpecificInfo=android.telephony.DataSpecificRegistrationInfo :{ maxDataCalls = 1 isDcNrRestricted = false isNrAvailable = false isEnDcAvailable = false LteVopsSupportInfo :  mVopsSupport = 1 mEmcBearerSupport = 1 mIsUsingCarrierAggregation = false } nrState=NONE}], mNrFrequencyRange=-1, mOperatorAlphaLongRaw=, mOperatorAlphaShortRaw=, mIsIwlanPreferred=false}
+  2021-03-19T17:21:11.207 - notifyServiceStateForSubscriber: subId=-1 phoneId=1 state={mVoiceRegState=1(OUT_OF_SERVICE), mDataRegState=1(OUT_OF_SERVICE), mChannelNumber=-1, duplexMode()=0, mCellBandwidths=[], mVoiceOperatorAlphaLong=, mVoiceOperatorAlphaShort=, mDataOperatorAlphaLong=, mDataOperatorAlphaShort=, isManualNetworkSelection=false(automatic), getRilVoiceRadioTechnology=0(Unknown), getRilDataRadioTechnology=0(Unknown), mCssIndicator=unsupported, mNetworkId=-1, mSystemId=-1, mCdmaRoamingIndicator=-1, mCdmaDefaultRoamingIndicator=-1, mIsEmergencyOnly=false, isUsingCarrierAggregation=false, mLteEarfcnRsrpBoost=0, mNetworkRegistrationInfos=[NetworkRegistrationInfo{ domain=CS transportType=WWAN registrationState=NOT_REG_SEARCHING roamingType=NOT_ROAMING accessNetworkTechnology=UNKNOWN rejectCause=0 emergencyEnabled=false availableServices=[] cellIdentity=null voiceSpecificInfo=VoiceSpecificRegistrationInfo { mCssSupported=false mRoamingIndicator=0 mSystemIsInPrl=0 mDefaultRoamingIndicator=0} dataSpecificInfo=null nrState=NONE}, NetworkRegistrationInfo{ domain=PS transportType=WWAN registrationState=NOT_REG_OR_SEARCHING roamingType=NOT_ROAMING accessNetworkTechnology=UNKNOWN rejectCause=0 emergencyEnabled=false availableServices=[] cellIdentity=null voiceSpecificInfo=null dataSpecificInfo=android.telephony.DataSpecificRegistrationInfo :{ maxDataCalls = 1 isDcNrRestricted = false isNrAvailable = false isEnDcAvailable = false LteVopsSupportInfo :  mVopsSupport = 1 mEmcBearerSupport = 1 mIsUsingCarrierAggregation = false } nrState=NONE}], mNrFrequencyRange=-1, mOperatorAlphaLongRaw=, mOperatorAlphaShortRaw=, mIsIwlanPreferred=false}
+  2026-10-29T14:23:17.137 - notifyServiceStateForSubscriber: subId=-1 phoneId=0 state={mVoiceRegState=0(IN_SERVICE), mDataRegState=0(IN_SERVICE), mChannelNumber=2147483647, duplexMode()=0, mCellBandwidths=[], mVoiceOperatorAlphaLong=Vodafone IN, mVoiceOperatorAlphaShort=Vodafone IN, mDataOperatorAlphaLong=Vodafone IN, mDataOperatorAlphaShort=Vodafone IN, isManualNetworkSelection=false(automatic), getRilVoiceRadioTechnology=14(LTE), getRilDataRadioTechnology=14(LTE), mCssIndicator=unsupported, mNetworkId=-1, mSystemId=-1, mCdmaRoamingIndicator=-1, mCdmaDefaultRoamingIndicator=-1, mIsEmergencyOnly=false, isUsingCarrierAggregation=false, mLteEarfcnRsrpBoost=0, mNetworkRegistrationInfos=[NetworkRegistrationInfo{ domain=CS transportType=WWAN registrationState=HOME roamingType=NOT_ROAMING accessNetworkTechnology=LTE rejectCause=0 emergencyEnabled=false availableServices=[VOICE,SMS,VIDEO] cellIdentity=CellIdentityLte:{ mCi=210891049 mPci=2147483647 mTac=51860 mEarfcn=2147483647 mBandwidth=2147483647 mMcc=null mMnc=null mAlphaLong= mAlphaShort=} voiceSpecificInfo=VoiceSpecificRegistrationInfo { mCssSupported=false mRoamingIndicator=0 mSystemIsInPrl=0 mDefaultRoamingIndicator=0} dataSpecificInfo=null nrState=NONE}, NetworkRegistrationInfo{ domain=PS transportType=WWAN registrationState=HOME roamingType=NOT_ROAMING accessNetworkTechnology=LTE rejectCause=0 emergencyEnabled=false availableServices=[DATA] cellIdentity=CellIdentityLte:{ mCi=210891049 mPci=2147483647 mTac=51860 mEarfcn=2147483647 mBandwidth=2147483647 mMcc=null mMnc=null mAlphaLong= mAlphaShort=} voiceSpecificInfo=null dataSpecificInfo=android.telephony.DataSpecificRegistrationInfo :{ maxDataCalls = 1 isDcNrRestricted = false isNrAvailable = false isEnDcAvailable = false LteVopsSupportInfo :  mVopsSupport = 1 mEmcBearerSupport = 1 mIsUsingCarrierAggregation = false } nrState=NONE}], mNrFrequencyRange=-1, mOperatorAlphaLongRaw=Vodafone IN, mOperatorAlphaShortRaw=Vodafone IN, mIsIwlanPreferred=false}
+  2026-10-29T14:23:17.834 - notifyServiceStateForSubscriber: subId=1 phoneId=0 state={mVoiceRegState=0(IN_SERVICE), mDataRegState=0(IN_SERVICE), mChannelNumber=2147483647, duplexMode()=0, mCellBandwidths=[], mVoiceOperatorAlphaLong=Vodafone IN, mVoiceOperatorAlphaShort=Vodafone IN, mDataOperatorAlphaLong=Vodafone IN, mDataOperatorAlphaShort=Vodafone IN, isManualNetworkSelection=false(automatic), getRilVoiceRadioTechnology=14(LTE), getRilDataRadioTechnology=14(LTE), mCssIndicator=unsupported, mNetworkId=-1, mSystemId=-1, mCdmaRoamingIndicator=-1, mCdmaDefaultRoamingIndicator=-1, mIsEmergencyOnly=false, isUsingCarrierAggregation=false, mLteEarfcnRsrpBoost=0, mNetworkRegistrationInfos=[NetworkRegistrationInfo{ domain=CS transportType=WWAN registrationState=HOME roamingType=NOT_ROAMING accessNetworkTechnology=LTE rejectCause=0 emergencyEnabled=false availableServices=[VOICE,SMS,VIDEO] cellIdentity=CellIdentityLte:{ mCi=210891049 mPci=2147483647 mTac=51860 mEarfcn=2147483647 mBandwidth=2147483647 mMcc=null mMnc=null mAlphaLong= mAlphaShort=} voiceSpecificInfo=VoiceSpecificRegistrationInfo { mCssSupported=false mRoamingIndicator=0 mSystemIsInPrl=0 mDefaultRoamingIndicator=0} dataSpecificInfo=null nrState=NONE}, NetworkRegistrationInfo{ domain=PS transportType=WWAN registrationState=HOME roamingType=NOT_ROAMING accessNetworkTechnology=LTE rejectCause=0 emergencyEnabled=false availableServices=[DATA] cellIdentity=CellIdentityLte:{ mCi=210891049 mPci=2147483647 mTac=51860 mEarfcn=2147483647 mBandwidth=2147483647 mMcc=null mMnc=null mAlphaLong= mAlphaShort=} voiceSpecificInfo=null dataSpecificInfo=android.telephony.DataSpecificRegistrationInfo :{ maxDataCalls = 1 isDcNrRestricted = false isNrAvailable = false isEnDcAvailable = false LteVopsSupportInfo :  mVopsSupport = 1 mEmcBearerSupport = 1 mIsUsingCarrierAggregation = false } nrState=NONE}], mNrFrequencyRange=-1, mOperatorAlphaLongRaw=Vodafone IN, mOperatorAlphaShortRaw=Vodafone IN, mIsIwlanPreferred=false}
+  2026-10-29T14:23:43.411 - notifyServiceStateForSubscriber: subId=1 phoneId=0 state={mVoiceRegState=0(IN_SERVICE), mDataRegState=0(IN_SERVICE), mChannelNumber=2147483647, duplexMode()=0, mCellBandwidths=[], mVoiceOperatorAlphaLong=Vodafone IN, mVoiceOperatorAlphaShort=Vodafone IN, mDataOperatorAlphaLong=Vodafone IN, mDataOperatorAlphaShort=Vodafone IN, isManualNetworkSelection=false(automatic), getRilVoiceRadioTechnology=14(LTE), getRilDataRadioTechnology=14(LTE), mCssIndicator=unsupported, mNetworkId=-1, mSystemId=-1, mCdmaRoamingIndicator=-1, mCdmaDefaultRoamingIndicator=-1, mIsEmergencyOnly=false, isUsingCarrierAggregation=false, mLteEarfcnRsrpBoost=0, mNetworkRegistrationInfos=[NetworkRegistrationInfo{ domain=CS transportType=WWAN registrationState=HOME roamingType=NOT_ROAMING accessNetworkTechnology=LTE rejectCause=0 emergencyEnabled=false availableServices=[VOICE,SMS,VIDEO] cellIdentity=CellIdentityLte:{ mCi=210891052 mPci=2147483647 mTac=51860 mEarfcn=2147483647 mBandwidth=2147483647 mMcc=null mMnc=null mAlphaLong= mAlphaShort=} voiceSpecificInfo=VoiceSpecificRegistrationInfo { mCssSupported=false mRoamingIndicator=0 mSystemIsInPrl=0 mDefaultRoamingIndicator=0} dataSpecificInfo=null nrState=NONE}, NetworkRegistrationInfo{ domain=PS transportType=WWAN registrationState=HOME roamingType=NOT_ROAMING accessNetworkTechnology=LTE rejectCause=0 emergencyEnabled=false availableServices=[DATA] cellIdentity=CellIdentityLte:{ mCi=210891052 mPci=2147483647 mTac=51860 mEarfcn=2147483647 mBandwidth=2147483647 mMcc=null mMnc=null mAlphaLong= mAlphaShort=} voiceSpecificInfo=null dataSpecificInfo=android.telephony.DataSpecificRegistrationInfo :{ maxDataCalls = 1 isDcNrRestricted = false isNrAvailable = false isEnDcAvailable = false LteVopsSupportInfo :  mVopsSupport = 1 mEmcBearerSupport = 1 mIsUsingCarrierAggregation = false } nrState=NONE}], mNrFrequencyRange=-1, mOperatorAlphaLongRaw=Vodafone IN, mOperatorAlphaShortRaw=Vodafone IN, mIsIwlanPreferred=false}
+  2026-10-29T14:23:47.208 - notifyServiceStateForSubscriber: subId=-1 phoneId=1 state={mVoiceRegState=1(OUT_OF_SERVICE), mDataRegState=1(OUT_OF_SERVICE), mChannelNumber=-1, duplexMode()=0, mCellBandwidths=[], mVoiceOperatorAlphaLong=IND airtel, mVoiceOperatorAlphaShort=IND airtel, mDataOperatorAlphaLong=IND airtel, mDataOperatorAlphaShort=IND airtel, isManualNetworkSelection=false(automatic), getRilVoiceRadioTechnology=0(Unknown), getRilDataRadioTechnology=0(Unknown), mCssIndicator=unsupported, mNetworkId=-1, mSystemId=-1, mCdmaRoamingIndicator=-1, mCdmaDefaultRoamingIndicator=-1, mIsEmergencyOnly=true, isUsingCarrierAggregation=false, mLteEarfcnRsrpBoost=0, mNetworkRegistrationInfos=[NetworkRegistrationInfo{ domain=CS transportType=WWAN registrationState=NOT_REG_OR_SEARCHING roamingType=NOT_ROAMING accessNetworkTechnology=UNKNOWN rejectCause=0 emergencyEnabled=true availableServices=[EMERGENCY] cellIdentity=null voiceSpecificInfo=VoiceSpecificRegistrationInfo { mCssSupported=false mRoamingIndicator=0 mSystemIsInPrl=0 mDefaultRoamingIndicator=0} dataSpecificInfo=null nrState=NONE}, NetworkRegistrationInfo{ domain=PS transportType=WWAN registrationState=UNKNOWN roamingType=NOT_ROAMING accessNetworkTechnology=UNKNOWN rejectCause=0 emergencyEnabled=false availableServices=[] cellIdentity=null voiceSpecificInfo=null dataSpecificInfo=android.telephony.DataSpecificRegistrationInfo :{ maxDataCalls = 1 isDcNrRestricted = false isNrAvailable = false isEnDcAvailable = false LteVopsSupportInfo :  mVopsSupport = 1 mEmcBearerSupport = 1 mIsUsingCarrierAggregation = false } nrState=NONE}], mNrFrequencyRange=-1, mOperatorAlphaLongRaw=IND airtel, mOperatorAlphaShortRaw=IND airtel, mIsIwlanPreferred=false}
+  2026-10-29T14:23:59.596 - notifyServiceStateForSubscriber: subId=1 phoneId=0 state={mVoiceRegState=0(IN_SERVICE), mDataRegState=0(IN_SERVICE), mChannelNumber=2147483647, duplexMode()=0, mCellBandwidths=[], mVoiceOperatorAlphaLong=Vodafone IN, mVoiceOperatorAlphaShort=Vodafone IN, mDataOperatorAlphaLong=Vodafone IN, mDataOperatorAlphaShort=Vodafone IN, isManualNetworkSelection=false(automatic), getRilVoiceRadioTechnology=14(LTE), getRilDataRadioTechnology=14(LTE), mCssIndicator=unsupported, mNetworkId=-1, mSystemId=-1, mCdmaRoamingIndicator=-1, mCdmaDefaultRoamingIndicator=-1, mIsEmergencyOnly=false, isUsingCarrierAggregation=false, mLteEarfcnRsrpBoost=0, mNetworkRegistrationInfos=[NetworkRegistrationInfo{ domain=CS transportType=WWAN registrationState=HOME roamingType=NOT_ROAMING accessNetworkTechnology=LTE rejectCause=0 emergencyEnabled=false availableServices=[VOICE,SMS,VIDEO] cellIdentity=CellIdentityLte:{ mCi=210891053 mPci=2147483647 mTac=51860 mEarfcn=2147483647 mBandwidth=2147483647 mMcc=null mMnc=null mAlphaLong= mAlphaShort=} voiceSpecificInfo=VoiceSpecificRegistrationInfo { mCssSupported=false mRoamingIndicator=0 mSystemIsInPrl=0 mDefaultRoamingIndicator=0} dataSpecificInfo=null nrState=NONE}, NetworkRegistrationInfo{ domain=PS transportType=WWAN registrationState=HOME roamingType=NOT_ROAMING accessNetworkTechnology=LTE rejectCause=0 emergencyEnabled=false availableServices=[DATA] cellIdentity=CellIdentityLte:{ mCi=210891053 mPci=2147483647 mTac=51860 mEarfcn=2147483647 mBandwidth=2147483647 mMcc=null mMnc=null mAlphaLong= mAlphaShort=} voiceSpecificInfo=null dataSpecificInfo=android.telephony.DataSpecificRegistrationInfo :{ maxDataCalls = 1 isDcNrRestricted = false isNrAvailable = false isEnDcAvailable = false LteVopsSupportInfo :  mVopsSupport = 1 mEmcBearerSupport = 1 mIsUsingCarrierAggregation = false } nrState=NONE}], mNrFrequencyRange=-1, mOperatorAlphaLongRaw=Vodafone IN, mOperatorAlphaShortRaw=Vodafone IN, mIsIwlanPreferred=false}
+  2026-10-29T14:24:41.864 - notifyServiceStateForSubscriber: subId=1 phoneId=0 state={mVoiceRegState=0(IN_SERVICE), mDataRegState=0(IN_SERVICE), mChannelNumber=2147483647, duplexMode()=0, mCellBandwidths=[], mVoiceOperatorAlphaLong=Vodafone IN, mVoiceOperatorAlphaShort=Vodafone IN, mDataOperatorAlphaLong=Vodafone IN, mDataOperatorAlphaShort=Vodafone IN, isManualNetworkSelection=false(automatic), getRilVoiceRadioTechnology=14(LTE), getRilDataRadioTechnology=14(LTE), mCssIndicator=unsupported, mNetworkId=-1, mSystemId=-1, mCdmaRoamingIndicator=-1, mCdmaDefaultRoamingIndicator=-1, mIsEmergencyOnly=false, isUsingCarrierAggregation=false, mLteEarfcnRsrpBoost=0, mNetworkRegistrationInfos=[NetworkRegistrationInfo{ domain=CS transportType=WWAN registrationState=HOME roamingType=NOT_ROAMING accessNetworkTechnology=LTE rejectCause=0 emergencyEnabled=false availableServices=[VOICE,SMS,VIDEO] cellIdentity=CellIdentityLte:{ mCi=210891054 mPci=2147483647 mTac=51860 mEarfcn=2147483647 mBandwidth=2147483647 mMcc=null mMnc=null mAlphaLong= mAlphaShort=} voiceSpecificInfo=VoiceSpecificRegistrationInfo { mCssSupported=false mRoamingIndicator=0 mSystemIsInPrl=0 mDefaultRoamingIndicator=0} dataSpecificInfo=null nrState=NONE}, NetworkRegistrationInfo{ domain=PS transportType=WWAN registrationState=HOME roamingType=NOT_ROAMING accessNetworkTechnology=LTE rejectCause=0 emergencyEnabled=false availableServices=[DATA] cellIdentity=CellIdentityLte:{ mCi=210891054 mPci=2147483647 mTac=51860 mEarfcn=2147483647 mBandwidth=2147483647 mMcc=null mMnc=null mAlphaLong= mAlphaShort=} voiceSpecificInfo=null dataSpecificInfo=android.telephony.DataSpecificRegistrationInfo :{ maxDataCalls = 1 isDcNrRestricted = false isNrAvailable = false isEnDcAvailable = false LteVopsSupportInfo :  mVopsSupport = 1 mEmcBearerSupport = 1 mIsUsingCarrierAggregation = false } nrState=NONE}], mNrFrequencyRange=-1, mOperatorAlphaLongRaw=Vodafone IN, mOperatorAlphaShortRaw=Vodafone IN, mIsIwlanPreferred=false}
+  2026-10-29T14:25:06.219 - notifyServiceStateForSubscriber: subId=1 phoneId=0 state={mVoiceRegState=0(IN_SERVICE), mDataRegState=0(IN_SERVICE), mChannelNumber=2147483647, duplexMode()=0, mCellBandwidths=[], mVoiceOperatorAlphaLong=Vodafone IN, mVoiceOperatorAlphaShort=Vodafone IN, mDataOperatorAlphaLong=Vodafone IN, mDataOperatorAlphaShort=Vodafone IN, isManualNetworkSelection=false(automatic), getRilVoiceRadioTechnology=14(LTE), getRilDataRadioTechnology=14(LTE), mCssIndicator=unsupported, mNetworkId=-1, mSystemId=-1, mCdmaRoamingIndicator=-1, mCdmaDefaultRoamingIndicator=-1, mIsEmergencyOnly=false, isUsingCarrierAggregation=false, mLteEarfcnRsrpBoost=0, mNetworkRegistrationInfos=[NetworkRegistrationInfo{ domain=CS transportType=WWAN registrationState=HOME roamingType=NOT_ROAMING accessNetworkTechnology=LTE rejectCause=0 emergencyEnabled=false availableServices=[VOICE,SMS,VIDEO] cellIdentity=CellIdentityLte:{ mCi=210891052 mPci=2147483647 mTac=51860 mEarfcn=2147483647 mBandwidth=2147483647 mMcc=null mMnc=null mAlphaLong= mAlphaShort=} voiceSpecificInfo=VoiceSpecificRegistrationInfo { mCssSupported=false mRoamingIndicator=0 mSystemIsInPrl=0 mDefaultRoamingIndicator=0} dataSpecificInfo=null nrState=NONE}, NetworkRegistrationInfo{ domain=PS transportType=WWAN registrationState=HOME roamingType=NOT_ROAMING accessNetworkTechnology=LTE rejectCause=0 emergencyEnabled=false availableServices=[DATA] cellIdentity=CellIdentityLte:{ mCi=210891052 mPci=2147483647 mTac=51860 mEarfcn=2147483647 mBandwidth=2147483647 mMcc=null mMnc=null mAlphaLong= mAlphaShort=} voiceSpecificInfo=null dataSpecificInfo=android.telephony.DataSpecificRegistrationInfo :{ maxDataCalls = 1 isDcNrRestricted = false isNrAvailable = false isEnDcAvailable = false LteVopsSupportInfo :  mVopsSupport = 1 mEmcBearerSupport = 1 mIsUsingCarrierAggregation = false } nrState=NONE}], mNrFrequencyRange=-1, mOperatorAlphaLongRaw=Vodafone IN, mOperatorAlphaShortRaw=Vodafone IN, mIsIwlanPreferred=false}
+  2026-10-29T14:25:11.370 - notifyServiceStateForSubscriber: subId=1 phoneId=0 state={mVoiceRegState=0(IN_SERVICE), mDataRegState=0(IN_SERVICE), mChannelNumber=2147483647, duplexMode()=0, mCellBandwidths=[], mVoiceOperatorAlphaLong=Vodafone IN, mVoiceOperatorAlphaShort=Vodafone IN, mDataOperatorAlphaLong=Vodafone IN, mDataOperatorAlphaShort=Vodafone IN, isManualNetworkSelection=false(automatic), getRilVoiceRadioTechnology=14(LTE), getRilDataRadioTechnology=14(LTE), mCssIndicator=unsupported, mNetworkId=-1, mSystemId=-1, mCdmaRoamingIndicator=-1, mCdmaDefaultRoamingIndicator=-1, mIsEmergencyOnly=false, isUsingCarrierAggregation=false, mLteEarfcnRsrpBoost=0, mNetworkRegistrationInfos=[NetworkRegistrationInfo{ domain=CS transportType=WWAN registrationState=HOME roamingType=NOT_ROAMING accessNetworkTechnology=LTE rejectCause=0 emergencyEnabled=false availableServices=[VOICE,SMS,VIDEO] cellIdentity=CellIdentityLte:{ mCi=210891054 mPci=2147483647 mTac=51860 mEarfcn=2147483647 mBandwidth=2147483647 mMcc=null mMnc=null mAlphaLong= mAlphaShort=} voiceSpecificInfo=VoiceSpecificRegistrationInfo { mCssSupported=false mRoamingIndicator=0 mSystemIsInPrl=0 mDefaultRoamingIndicator=0} dataSpecificInfo=null nrState=NONE}, NetworkRegistrationInfo{ domain=PS transportType=WWAN registrationState=HOME roamingType=NOT_ROAMING accessNetworkTechnology=LTE rejectCause=0 emergencyEnabled=false availableServices=[DATA] cellIdentity=CellIdentityLte:{ mCi=210891054 mPci=2147483647 mTac=51860 mEarfcn=2147483647 mBandwidth=2147483647 mMcc=null mMnc=null mAlphaLong= mAlphaShort=} voiceSpecificInfo=null dataSpecificInfo=android.telephony.DataSpecificRegistrationInfo :{ maxDataCalls = 1 isDcNrRestricted = false isNrAvailable = false isEnDcAvailable = false LteVopsSupportInfo :  mVopsSupport = 1 mEmcBearerSupport = 1 mIsUsingCarrierAggregation = false } nrState=NONE}], mNrFrequencyRange=-1, mOperatorAlphaLongRaw=Vodafone IN, mOperatorAlphaShortRaw=Vodafone IN, mIsIwlanPreferred=false}
+  2026-10-29T14:26:56.955 - notifyServiceStateForSubscriber: subId=1 phoneId=0 state={mVoiceRegState=0(IN_SERVICE), mDataRegState=0(IN_SERVICE), mChannelNumber=2147483647, duplexMode()=0, mCellBandwidths=[], mVoiceOperatorAlphaLong=Vodafone IN, mVoiceOperatorAlphaShort=Vodafone IN, mDataOperatorAlphaLong=Vodafone IN, mDataOperatorAlphaShort=Vodafone IN, isManualNetworkSelection=false(automatic), getRilVoiceRadioTechnology=14(LTE), getRilDataRadioTechnology=14(LTE), mCssIndicator=unsupported, mNetworkId=-1, mSystemId=-1, mCdmaRoamingIndicator=-1, mCdmaDefaultRoamingIndicator=-1, mIsEmergencyOnly=false, isUsingCarrierAggregation=false, mLteEarfcnRsrpBoost=0, mNetworkRegistrationInfos=[NetworkRegistrationInfo{ domain=CS transportType=WWAN registrationState=HOME roamingType=NOT_ROAMING accessNetworkTechnology=LTE rejectCause=0 emergencyEnabled=false availableServices=[VOICE,SMS,VIDEO] cellIdentity=CellIdentityLte:{ mCi=210891052 mPci=2147483647 mTac=51860 mEarfcn=2147483647 mBandwidth=2147483647 mMcc=null mMnc=null mAlphaLong= mAlphaShort=} voiceSpecificInfo=VoiceSpecificRegistrationInfo { mCssSupported=false mRoamingIndicator=0 mSystemIsInPrl=0 mDefaultRoamingIndicator=0} dataSpecificInfo=null nrState=NONE}, NetworkRegistrationInfo{ domain=PS transportType=WWAN registrationState=HOME roamingType=NOT_ROAMING accessNetworkTechnology=LTE rejectCause=0 emergencyEnabled=false availableServices=[DATA] cellIdentity=CellIdentityLte:{ mCi=210891052 mPci=2147483647 mTac=51860 mEarfcn=2147483647 mBandwidth=2147483647 mMcc=null mMnc=null mAlphaLong= mAlphaShort=} voiceSpecificInfo=null dataSpecificInfo=android.telephony.DataSpecificRegistrationInfo :{ maxDataCalls = 1 isDcNrRestricted = false isNrAvailable = false isEnDcAvailable = false LteVopsSupportInfo :  mVopsSupport = 1 mEmcBearerSupport = 1 mIsUsingCarrierAggregation = false } nrState=NONE}], mNrFrequencyRange=-1, mOperatorAlphaLongRaw=Vodafone IN, mOperatorAlphaShortRaw=Vodafone IN, mIsIwlanPreferred=false}
+  2026-10-29T14:27:02.553 - notifyServiceStateForSubscriber: subId=1 phoneId=0 state={mVoiceRegState=0(IN_SERVICE), mDataRegState=0(IN_SERVICE), mChannelNumber=2147483647, duplexMode()=0, mCellBandwidths=[], mVoiceOperatorAlphaLong=Vodafone IN, mVoiceOperatorAlphaShort=Vodafone IN, mDataOperatorAlphaLong=Vodafone IN, mDataOperatorAlphaShort=Vodafone IN, isManualNetworkSelection=false(automatic), getRilVoiceRadioTechnology=14(LTE), getRilDataRadioTechnology=14(LTE), mCssIndicator=unsupported, mNetworkId=-1, mSystemId=-1, mCdmaRoamingIndicator=-1, mCdmaDefaultRoamingIndicator=-1, mIsEmergencyOnly=false, isUsingCarrierAggregation=false, mLteEarfcnRsrpBoost=0, mNetworkRegistrationInfos=[NetworkRegistrationInfo{ domain=CS transportType=WWAN registrationState=HOME roamingType=NOT_ROAMING accessNetworkTechnology=LTE rejectCause=0 emergencyEnabled=false availableServices=[VOICE,SMS,VIDEO] cellIdentity=CellIdentityLte:{ mCi=210891054 mPci=2147483647 mTac=51860 mEarfcn=2147483647 mBandwidth=2147483647 mMcc=null mMnc=null mAlphaLong= mAlphaShort=} voiceSpecificInfo=VoiceSpecificRegistrationInfo { mCssSupported=false mRoamingIndicator=0 mSystemIsInPrl=0 mDefaultRoamingIndicator=0} dataSpecificInfo=null nrState=NONE}, NetworkRegistrationInfo{ domain=PS transportType=WWAN registrationState=HOME roamingType=NOT_ROAMING accessNetworkTechnology=LTE rejectCause=0 emergencyEnabled=false availableServices=[DATA] cellIdentity=CellIdentityLte:{ mCi=210891054 mPci=2147483647 mTac=51860 mEarfcn=2147483647 mBandwidth=2147483647 mMcc=null mMnc=null mAlphaLong= mAlphaShort=} voiceSpecificInfo=null dataSpecificInfo=android.telephony.DataSpecificRegistrationInfo :{ maxDataCalls = 1 isDcNrRestricted = false isNrAvailable = false isEnDcAvailable = false LteVopsSupportInfo :  mVopsSupport = 1 mEmcBearerSupport = 1 mIsUsingCarrierAggregation = false } nrState=NONE}], mNrFrequencyRange=-1, mOperatorAlphaLongRaw=Vodafone IN, mOperatorAlphaShortRaw=Vodafone IN, mIsIwlanPreferred=false}
+  2026-10-29T14:27:26.815 - notifyServiceStateForSubscriber: subId=1 phoneId=0 state={mVoiceRegState=0(IN_SERVICE), mDataRegState=0(IN_SERVICE), mChannelNumber=2147483647, duplexMode()=0, mCellBandwidths=[], mVoiceOperatorAlphaLong=Vodafone IN, mVoiceOperatorAlphaShort=Vodafone IN, mDataOperatorAlphaLong=Vodafone IN, mDataOperatorAlphaShort=Vodafone IN, isManualNetworkSelection=false(automatic), getRilVoiceRadioTechnology=14(LTE), getRilDataRadioTechnology=14(LTE), mCssIndicator=unsupported, mNetworkId=-1, mSystemId=-1, mCdmaRoamingIndicator=-1, mCdmaDefaultRoamingIndicator=-1, mIsEmergencyOnly=false, isUsingCarrierAggregation=false, mLteEarfcnRsrpBoost=0, mNetworkRegistrationInfos=[NetworkRegistrationInfo{ domain=CS transportType=WWAN registrationState=HOME roamingType=NOT_ROAMING accessNetworkTechnology=LTE rejectCause=0 emergencyEnabled=false availableServices=[VOICE,SMS,VIDEO] cellIdentity=CellIdentityLte:{ mCi=210891052 mPci=2147483647 mTac=51860 mEarfcn=2147483647 mBandwidth=2147483647 mMcc=null mMnc=null mAlphaLong= mAlphaShort=} voiceSpecificInfo=VoiceSpecificRegistrationInfo { mCssSupported=false mRoamingIndicator=0 mSystemIsInPrl=0 mDefaultRoamingIndicator=0} dataSpecificInfo=null nrState=NONE}, NetworkRegistrationInfo{ domain=PS transportType=WWAN registrationState=HOME roamingType=NOT_ROAMING accessNetworkTechnology=LTE rejectCause=0 emergencyEnabled=false availableServices=[DATA] cellIdentity=CellIdentityLte:{ mCi=210891052 mPci=2147483647 mTac=51860 mEarfcn=2147483647 mBandwidth=2147483647 mMcc=null mMnc=null mAlphaLong= mAlphaShort=} voiceSpecificInfo=null dataSpecificInfo=android.telephony.DataSpecificRegistrationInfo :{ maxDataCalls = 1 isDcNrRestricted = false isNrAvailable = false isEnDcAvailable = false LteVopsSupportInfo :  mVopsSupport = 1 mEmcBearerSupport = 1 mIsUsingCarrierAggregation = false } nrState=NONE}], mNrFrequencyRange=-1, mOperatorAlphaLongRaw=Vodafone IN, mOperatorAlphaShortRaw=Vodafone IN, mIsIwlanPreferred=false}
+  2026-10-29T14:27:32.065 - notifyServiceStateForSubscriber: subId=1 phoneId=0 state={mVoiceRegState=0(IN_SERVICE), mDataRegState=0(IN_SERVICE), mChannelNumber=2147483647, duplexMode()=0, mCellBandwidths=[], mVoiceOperatorAlphaLong=Vodafone IN, mVoiceOperatorAlphaShort=Vodafone IN, mDataOperatorAlphaLong=Vodafone IN, mDataOperatorAlphaShort=Vodafone IN, isManualNetworkSelection=false(automatic), getRilVoiceRadioTechnology=14(LTE), getRilDataRadioTechnology=14(LTE), mCssIndicator=unsupported, mNetworkId=-1, mSystemId=-1, mCdmaRoamingIndicator=-1, mCdmaDefaultRoamingIndicator=-1, mIsEmergencyOnly=false, isUsingCarrierAggregation=false, mLteEarfcnRsrpBoost=0, mNetworkRegistrationInfos=[NetworkRegistrationInfo{ domain=CS transportType=WWAN registrationState=HOME roamingType=NOT_ROAMING accessNetworkTechnology=LTE rejectCause=0 emergencyEnabled=false availableServices=[VOICE,SMS,VIDEO] cellIdentity=CellIdentityLte:{ mCi=210891049 mPci=2147483647 mTac=51860 mEarfcn=2147483647 mBandwidth=2147483647 mMcc=null mMnc=null mAlphaLong= mAlphaShort=} voiceSpecificInfo=VoiceSpecificRegistrationInfo { mCssSupported=false mRoamingIndicator=0 mSystemIsInPrl=0 mDefaultRoamingIndicator=0} dataSpecificInfo=null nrState=NONE}, NetworkRegistrationInfo{ domain=PS transportType=WWAN registrationState=HOME roamingType=NOT_ROAMING accessNetworkTechnology=LTE rejectCause=0 emergencyEnabled=false availableServices=[DATA] cellIdentity=CellIdentityLte:{ mCi=210891049 mPci=2147483647 mTac=51860 mEarfcn=2147483647 mBandwidth=2147483647 mMcc=null mMnc=null mAlphaLong= mAlphaShort=} voiceSpecificInfo=null dataSpecificInfo=android.telephony.DataSpecificRegistrationInfo :{ maxDataCalls = 1 isDcNrRestricted = false isNrAvailable = false isEnDcAvailable = false LteVopsSupportInfo :  mVopsSupport = 1 mEmcBearerSupport = 1 mIsUsingCarrierAggregation = false } nrState=NONE}], mNrFrequencyRange=-1, mOperatorAlphaLongRaw=Vodafone IN, mOperatorAlphaShortRaw=Vodafone IN, mIsIwlanPreferred=false}
+  2026-10-29T14:28:42.332 - notifyServiceStateForSubscriber: subId=1 phoneId=0 state={mVoiceRegState=0(IN_SERVICE), mDataRegState=0(IN_SERVICE), mChannelNumber=2147483647, duplexMode()=0, mCellBandwidths=[], mVoiceOperatorAlphaLong=Vodafone IN, mVoiceOperatorAlphaShort=Vodafone IN, mDataOperatorAlphaLong=Vodafone IN, mDataOperatorAlphaShort=Vodafone IN, isManualNetworkSelection=false(automatic), getRilVoiceRadioTechnology=14(LTE), getRilDataRadioTechnology=14(LTE), mCssIndicator=unsupported, mNetworkId=-1, mSystemId=-1, mCdmaRoamingIndicator=-1, mCdmaDefaultRoamingIndicator=-1, mIsEmergencyOnly=false, isUsingCarrierAggregation=false, mLteEarfcnRsrpBoost=0, mNetworkRegistrationInfos=[NetworkRegistrationInfo{ domain=CS transportType=WWAN registrationState=HOME roamingType=NOT_ROAMING accessNetworkTechnology=LTE rejectCause=0 emergencyEnabled=false availableServices=[VOICE,SMS,VIDEO] cellIdentity=CellIdentityLte:{ mCi=210891052 mPci=2147483647 mTac=51860 mEarfcn=2147483647 mBandwidth=2147483647 mMcc=null mMnc=null mAlphaLong= mAlphaShort=} voiceSpecificInfo=VoiceSpecificRegistrationInfo { mCssSupported=false mRoamingIndicator=0 mSystemIsInPrl=0 mDefaultRoamingIndicator=0} dataSpecificInfo=null nrState=NONE}, NetworkRegistrationInfo{ domain=PS transportType=WWAN registrationState=HOME roamingType=NOT_ROAMING accessNetworkTechnology=LTE rejectCause=0 emergencyEnabled=false availableServices=[DATA] cellIdentity=CellIdentityLte:{ mCi=210891052 mPci=2147483647 mTac=51860 mEarfcn=2147483647 mBandwidth=2147483647 mMcc=null mMnc=null mAlphaLong= mAlphaShort=} voiceSpecificInfo=null dataSpecificInfo=android.telephony.DataSpecificRegistrationInfo :{ maxDataCalls = 1 isDcNrRestricted = false isNrAvailable = false isEnDcAvailable = false LteVopsSupportInfo :  mVopsSupport = 1 mEmcBearerSupport = 1 mIsUsingCarrierAggregation = false } nrState=NONE}], mNrFrequencyRange=-1, mOperatorAlphaLongRaw=Vodafone IN, mOperatorAlphaShortRaw=Vodafone IN, mIsIwlanPreferred=false}
+  2026-10-29T14:29:47.626 - notifyServiceStateForSubscriber: subId=1 phoneId=0 state={mVoiceRegState=0(IN_SERVICE), mDataRegState=0(IN_SERVICE), mChannelNumber=2147483647, duplexMode()=0, mCellBandwidths=[], mVoiceOperatorAlphaLong=Vodafone IN, mVoiceOperatorAlphaShort=Vodafone IN, mDataOperatorAlphaLong=Vodafone IN, mDataOperatorAlphaShort=Vodafone IN, isManualNetworkSelection=false(automatic), getRilVoiceRadioTechnology=14(LTE), getRilDataRadioTechnology=14(LTE), mCssIndicator=unsupported, mNetworkId=-1, mSystemId=-1, mCdmaRoamingIndicator=-1, mCdmaDefaultRoamingIndicator=-1, mIsEmergencyOnly=false, isUsingCarrierAggregation=false, mLteEarfcnRsrpBoost=0, mNetworkRegistrationInfos=[NetworkRegistrationInfo{ domain=CS transportType=WWAN registrationState=HOME roamingType=NOT_ROAMING accessNetworkTechnology=LTE rejectCause=0 emergencyEnabled=false availableServices=[VOICE,SMS,VIDEO] cellIdentity=CellIdentityLte:{ mCi=210891049 mPci=2147483647 mTac=51860 mEarfcn=2147483647 mBandwidth=2147483647 mMcc=null mMnc=null mAlphaLong= mAlphaShort=} voiceSpecificInfo=VoiceSpecificRegistrationInfo { mCssSupported=false mRoamingIndicator=0 mSystemIsInPrl=0 mDefaultRoamingIndicator=0} dataSpecificInfo=null nrState=NONE}, NetworkRegistrationInfo{ domain=PS transportType=WWAN registrationState=HOME roamingType=NOT_ROAMING accessNetworkTechnology=LTE rejectCause=0 emergencyEnabled=false availableServices=[DATA] cellIdentity=CellIdentityLte:{ mCi=210891049 mPci=2147483647 mTac=51860 mEarfcn=2147483647 mBandwidth=2147483647 mMcc=null mMnc=null mAlphaLong= mAlphaShort=} voiceSpecificInfo=null dataSpecificInfo=android.telephony.DataSpecificRegistrationInfo :{ maxDataCalls = 1 isDcNrRestricted = false isNrAvailable = false isEnDcAvailable = false LteVopsSupportInfo :  mVopsSupport = 1 mEmcBearerSupport = 1 mIsUsingCarrierAggregation = false } nrState=NONE}], mNrFrequencyRange=-1, mOperatorAlphaLongRaw=Vodafone IN, mOperatorAlphaShortRaw=Vodafone IN, mIsIwlanPreferred=false}
+
+=================== PERMISSION / FEATURE FILES
+android.hardware.telephony.gsm.xml
+android.hardware.telephony.ims.xml
+feature:android.hardware.telephony
+feature:android.hardware.telephony.gsm
+feature:android.hardware.telephony.ims
+
+=================== CARRIER CONFIG (volte keys)
+            allow_hold_in_ims_call = true
+            carrier_allow_deflect_ims_call_bool = false
+            carrier_allow_turnoff_ims_bool = true
+            carrier_default_wfc_ims_enabled_bool = false
+            carrier_default_wfc_ims_mode_int = 2
+            carrier_default_wfc_ims_roaming_enabled_bool = false
+            carrier_default_wfc_ims_roaming_mode_int = 2
+            carrier_ims_gba_required_bool = false
+            carrier_promote_wfc_on_call_fail_bool = false
+            carrier_use_ims_first_for_emergency_bool = true
+            carrier_volte_available_bool = false
+            carrier_volte_override_wfc_provisioning_bool = false
+            carrier_volte_provisioned_bool = false
+            carrier_volte_provisioning_required_bool = false
+            carrier_volte_tty_supported_bool = true
+            carrier_vt_available_bool = false
+            carrier_wfc_ims_available_bool = false
+            carrier_wfc_supports_wifi_only_bool = false
+            config_ims_package_override_string = null
+            editable_wfc_mode_bool = true
+            editable_wfc_roaming_mode_bool = false
+            hide_enhanced_4g_lte_bool = false
+            hide_ims_apn_bool = false
+            ims_conference_size_limit_int = 5
+            ims_dtmf_tone_delay_int = 0
+            ims_reasoninfo_mapping_string_array = null
+            imsi_key_availability_int = 0
+            imsi_key_download_url_string = null
+            is_ims_conference_size_enforced_bool = false
+            notify_international_call_on_wfc_bool = false
+
+=================== LOGCAT (ims/volte, last lines)
+10-29 14:23:18.612  2142  2142 W TelecomFramework: AccountEntry: registerMmTelCapabilityCallback: registration failed, no ImsService available. Exception: CapabilityCallbackManager - MmTelFeature binder is dead. (code: 1)
+10-29 14:23:18.933  2142  2142 W TelecomFramework: AccountEntry: registerMmTelCapabilityCallback: registration failed, no ImsService available. Exception: CapabilityCallbackManager - MmTelFeature binder is dead. (code: 1)
+10-29 14:23:20.313  2142  2142 W TelecomFramework: AccountEntry: registerMmTelCapabilityCallback: registration failed, no ImsService available. Exception: CapabilityCallbackManager - MmTelFeature binder is dead. (code: 1)
+10-29 14:23:43.443  2142  2142 W TelecomFramework: AccountEntry: registerMmTelCapabilityCallback: registration failed, no ImsService available. Exception: CapabilityCallbackManager - MmTelFeature binder is dead. (code: 1)
+10-29 14:23:59.620  2142  2142 W TelecomFramework: AccountEntry: registerMmTelCapabilityCallback: registration failed, no ImsService available. Exception: CapabilityCallbackManager - MmTelFeature binder is dead. (code: 1)
+10-29 14:24:41.890  2142  2142 W TelecomFramework: AccountEntry: registerMmTelCapabilityCallback: registration failed, no ImsService available. Exception: CapabilityCallbackManager - MmTelFeature binder is dead. (code: 1)
+10-29 14:25:06.256  2142  2142 W TelecomFramework: AccountEntry: registerMmTelCapabilityCallback: registration failed, no ImsService available. Exception: CapabilityCallbackManager - MmTelFeature binder is dead. (code: 1)
+10-29 14:25:11.411  2142  2142 W TelecomFramework: AccountEntry: registerMmTelCapabilityCallback: registration failed, no ImsService available. Exception: CapabilityCallbackManager - MmTelFeature binder is dead. (code: 1)
+10-29 14:26:56.981  2142  2142 W TelecomFramework: AccountEntry: registerMmTelCapabilityCallback: registration failed, no ImsService available. Exception: CapabilityCallbackManager - MmTelFeature binder is dead. (code: 1)
+10-29 14:27:02.578  2142  2142 W TelecomFramework: AccountEntry: registerMmTelCapabilityCallback: registration failed, no ImsService available. Exception: CapabilityCallbackManager - MmTelFeature binder is dead. (code: 1)
+10-29 14:27:26.839  2142  2142 W TelecomFramework: AccountEntry: registerMmTelCapabilityCallback: registration failed, no ImsService available. Exception: CapabilityCallbackManager - MmTelFeature binder is dead. (code: 1)
+10-29 14:27:32.085  2142  2142 W TelecomFramework: AccountEntry: registerMmTelCapabilityCallback: registration failed, no ImsService available. Exception: CapabilityCallbackManager - MmTelFeature binder is dead. (code: 1)
+10-29 14:28:42.359  2142  2142 W TelecomFramework: AccountEntry: registerMmTelCapabilityCallback: registration failed, no ImsService available. Exception: CapabilityCallbackManager - MmTelFeature binder is dead. (code: 1)
+10-29 14:29:47.654  2142  2142 W TelecomFramework: AccountEntry: registerMmTelCapabilityCallback: registration failed, no ImsService available. Exception: CapabilityCallbackManager - MmTelFeature binder is dead. (code: 1)
+10-29 14:30:38.946  2142  2142 W TelecomFramework: AccountEntry: registerMmTelCapabilityCallback: registration failed, no ImsService available. Exception: CapabilityCallbackManager - MmTelFeature binder is dead. (code: 1)
+10-29 14:42:19.265  2142  2142 W TelecomFramework: AccountEntry: registerMmTelCapabilityCallback: registration failed, no ImsService available. Exception: CapabilityCallbackManager - MmTelFeature binder is dead. (code: 1)
+10-29 14:42:39.522  2142  2142 W TelecomFramework: AccountEntry: registerMmTelCapabilityCallback: registration failed, no ImsService available. Exception: CapabilityCallbackManager - MmTelFeature binder is dead. (code: 1)
+10-29 14:51:39.808  2142  2142 W TelecomFramework: AccountEntry: registerMmTelCapabilityCallback: registration failed, no ImsService available. Exception: CapabilityCallbackManager - MmTelFeature binder is dead. (code: 1)
+10-29 14:55:36.317  2142  2142 W TelecomFramework: AccountEntry: registerMmTelCapabilityCallback: registration failed, no ImsService available. Exception: CapabilityCallbackManager - MmTelFeature binder is dead. (code: 1)
+10-29 14:55:53.755  2142  2142 W Telephony: AccountEntry: registerMmTelCapabilityCallback: registration failed, no ImsService available. Exception: CapabilityCallbackManager - MmTelFeature binder is dead. (code: 1)
+10-29 14:56:32.313  2142  2142 W Telephony: AccountEntry: registerMmTelCapabilityCallback: registration failed, no ImsService available. Exception: CapabilityCallbackManager - MmTelFeature binder is dead. (code: 1)
+10-29 14:56:42.112  2142  2142 W Telephony: AccountEntry: registerMmTelCapabilityCallback: registration failed, no ImsService available. Exception: CapabilityCallbackManager - MmTelFeature binder is dead. (code: 1)
+10-29 14:58:35.670  2142  2421 I ImsServiceController: Granting Runtime permissions to:ComponentInfo{com.android.phone/com.android.internal.telephony.ims.ImsResolver}
+10-29 14:58:35.671  1479  2309 I DefaultPermGrantPolicy: Granting permissions to enabled ImsServices for user:0
+10-29 14:58:35.673  2142  2421 I ImsServiceController: Binding ImsService:ComponentInfo{com.android.phone/com.android.internal.telephony.ims.ImsResolver}
+10-29 14:58:39.303  2142  2142 W Telephony: AccountEntry: registerMmTelCapabilityCallback: registration failed, no ImsService available. Exception: CapabilityCallbackManager - MmTelFeature binder is dead. (code: 1)
+10-29 14:59:15.850  2142  2421 I ImsServiceController: Granting Runtime permissions to:ComponentInfo{com.android.phone/com.android.internal.telephony.ims.ImsResolver}
+10-29 14:59:15.851  1479  4806 I DefaultPermGrantPolicy: Granting permissions to enabled ImsServices for user:0
+10-29 14:59:15.853  2142  2421 I ImsServiceController: Binding ImsService:ComponentInfo{com.android.phone/com.android.internal.telephony.ims.ImsResolver}
+10-29 15:00:07.378  2142  2421 I ImsServiceController: Granting Runtime permissions to:ComponentInfo{com.android.phone/com.android.internal.telephony.ims.ImsResolver}
+10-29 15:00:07.379  1479  7588 I DefaultPermGrantPolicy: Granting permissions to enabled ImsServices for user:0
+10-29 15:00:07.379  2142  2421 I ImsServiceController: Binding ImsService:ComponentInfo{com.android.phone/com.android.internal.telephony.ims.ImsResolver}
+10-29 15:00:42.775  2142  2421 I ImsServiceController: Granting Runtime permissions to:ComponentInfo{com.android.phone/com.android.internal.telephony.ims.ImsResolver}
+10-29 15:00:42.776  1479  7588 I DefaultPermGrantPolicy: Granting permissions to enabled ImsServices for user:0
+10-29 15:00:42.777  2142  2421 I ImsServiceController: Binding ImsService:ComponentInfo{com.android.phone/com.android.internal.telephony.ims.ImsResolver}
+10-29 15:01:15.025  2142  2142 W Telephony: AccountEntry: registerMmTelCapabilityCallback: registration failed, no ImsService available. Exception: CapabilityCallbackManager - MmTelFeature binder is dead. (code: 1)
+10-29 15:01:27.094  2142  2421 I ImsServiceController: Granting Runtime permissions to:ComponentInfo{com.android.phone/com.android.internal.telephony.ims.ImsResolver}
+10-29 15:01:27.095  1479  7588 I DefaultPermGrantPolicy: Granting permissions to enabled ImsServices for user:0
+10-29 15:01:27.097  2142  2421 I ImsServiceController: Binding ImsService:ComponentInfo{com.android.phone/com.android.internal.telephony.ims.ImsResolver}
+
+DONE

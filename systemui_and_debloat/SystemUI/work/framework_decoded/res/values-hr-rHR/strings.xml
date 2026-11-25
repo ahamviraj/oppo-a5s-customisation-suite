@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_good_ssid">Odaberite drugu Wi-Fi ili mobilnu mrežu.</string>
+    <string name="available_ssid">Slaba kvaliteta mreže</string>
+    <string name="date_and_time" formatted="false">%b %-e, %Y, %-l:%M:%S %p</string>
+    <string name="date_time">%1$s, %2$s</string>
+    <string name="face_name_template">Lice %d</string>
+    <string name="gr_abandon">Napusti</string>
+    <string name="gr_cancel">Otkaži</string>
+    <string name="gr_do_down">Instaliranje...</string>
+    <string name="gr_do_down_down">Preuzimanje...</string>
+    <string name="gr_down_tip_content">Instaliranje aplikacije Google Services Framework je u tijeku, pričekajte trenutak...</string>
+    <string name="gr_down_tip_content_down">Preuzimanje aplikacije Google Services Framework je u tijeku, zatim slijedi instalacija, pričekajte trenutak...</string>
+    <string name="gr_exception">Pogreška pri instalaciji aplikacije Google Services Framework, pokušajte ponovno kasnije.</string>
+    <string name="gr_exception_down">Pogreška pri preuzimanju i instalaciji aplikacije Google Services Framework, pokušajte ponovno kasnije.</string>
+    <string name="gr_network">Nepravilnosti u mreži, provjerite stanje mreže i pokušajte ponovno.</string>
+    <string name="gr_never_remind">Nikada ne podsjećaj</string>
+    <string name="gr_no_oppo_roam_tip">Nije moguće pristupiti Google uslugama zbog mrežnih ograničenja mobilnog operatera. Koristite lokalnu SIM karticu ili prijeđite na Wi-Fi mrežu i pokušajte ponovno.</string>
+    <string name="gr_not_access_tip">Nije moguće pristupiti Google uslugama na trenutnoj mreži.</string>
+    <string name="gr_ok">U redu</string>
+    <string name="gr_oppo_roam">ORoaming</string>
+    <string name="gr_oppo_roam_tip">Nije moguće pristupiti Google uslugama zbog mrežnih ograničenja mobilnog operatera. Koristite lokalnu SIM karticu, promijenite na Wi-Fi mrežu ili kupite lokalni podatkovni plan pomoću „OPPO Roaming“ i pokušajte ponovno.</string>
+    <string name="gr_reinstall_progress_tip_content">%s treba ponovno pokrenuti za Google Services Framework, pričekajte trenutak...</string>
+    <string name="gr_space">Nedovoljno prostora, očistite i pokušajte ponovno.</string>
+    <string name="gr_succ">Inicijalizacija je dovršena, kliknite U redu za pokretanje %s.</string>
+    <string name="gr_succ_down">Google Services Framework je uspješno instaliran, kliknite U redu za pokretanje %s.</string>
+    <string name="gr_tip_content">%s treba Google Services Framework, želite li odmah instalirati Google Services Framework?</string>
+    <string name="gr_tip_content_down">%s treba Google Services Framework, preuzimanje će uzrokovati potrošnju podataka, želite li odmah preuzeti i instalirati Google Services Framework?</string>
+    <string name="gr_tip_installing_gr">Instalira se Google Services Framework i aplikacija je privremeno nedostupna. Pokušajte opet kasnije</string>
+    <string name="gr_tip_title">Upozorenje</string>
+    <string name="know_unavailable_ssid">Podsjeti pri svakoj promjeni</string>
+    <string name="month_day_year" formatted="false">%B %-e, %Y</string>
+    <string name="not_allow_running_process">Prema pravilima sigurnosti, zabranjeno je pokretanje aplikacije.</string>
+    <string name="notification_hidden_text">Unesi za pregled sadržaja poruke</string>
+    <string name="oppo_lockscreen_carrier_default">No service</string>
+    <string name="oppo_sla_cancel">Otkaži</string>
+    <string name="oppo_sla_go_and_set">Idite u Postavke</string>
+    <string name="oppo_sla_reminder">Trenutačna Wi-Fi mreža je u lošem stanju. Uključite \"Dvokanalno ubrzavanje mreže\" za istovremeno korištenje Wi-Fi i mobilnih podataka za brži rad interneta.</string>
+    <string name="time_of_day" formatted="false">%-l:%M:%S %p</string>
+    <string name="type_wifi_connect_failed">Povezivanje s Wi-Fi mrežom nije uspjelo</string>
+    <string name="unavailable_ssid">Nema podatkovne veze</string>
+    <string name="wifi_assistant_allow">Omogući</string>
+    <string name="wifi_assistant_deny">Odbij</string>
+    <string name="wifi_enhance_know">Primljeno</string>
+    <string name="wifi_enhance_unvalid">Nije moguće povezivanje s mrežom</string>
+    <string name="wlan_assistant_select">, omogućiti Wi-Fi pomoćniku da promijeni na bolju mrežu?</string>
+    <string name="wlan_switch_data">, Wi-Fi pomoćnik je promijenio na mobilnu mrežu.</string>
+    <string name="wlan_switch_data_checkbox">Ne pitaj opet</string>
+    <string name="wlan_switch_data_message">Ovu značajku možete isključiti u „Postavke - Wi-Fi - Wi-Fi pomoćnik“.</string>
+    <string name="zzz_engineeringmode_warning_message">Rizik od neispravnosti sustava/rušenja softvera uređaja, dodirnite za zatvaranje</string>
+    <string name="zzz_engineeringmode_warning_title">Omogućen je „inženjerski način rada“.</string>
+</resources>

@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_select_ringtone_new">
+        <item>カラフルライフ</item>
+        <item>遊び場</item>
+        <item>即興ダンス</item>
+        <item>おもちゃ</item>
+        <item>蛍</item>
+        <item>星</item>
+        <item>静穏</item>
+        <item>メモリ</item>
+        <item>ノスタルジック</item>
+        <item>夜</item>
+        <item>湖畔</item>
+        <item>凝視</item>
+        <item>乱雑</item>
+        <item>リラックス</item>
+        <item>子供時代の話</item>
+        <item>学校の話</item>
+        <item>通勤</item>
+        <item>集会</item>
+        <item>夏</item>
+        <item>旅行</item>
+        <item>景色</item>
+        <item>夢</item>
+        <item>至福</item>
+        <item>遠くの静けさ</item>
+        <item>印象</item>
+        <item>瞬間</item>
+        <item>健康</item>
+        <item>さざ波</item>
+        <item>パーカッション</item>
+        <item>音楽</item>
+        <item>ハープ</item>
+        <item>嬉しい</item>
+        <item>受信</item>
+        <item>きらめき</item>
+        <item>しぶき</item>
+        <item>明るい</item>
+        <item>巧妙</item>
+        <item>顆粒</item>
+        <item>オーバートーン</item>
+        <item>楽しい</item>
+        <item>サンライズ</item>
+        <item>なめらか</item>
+        <item>希望</item>
+        <item>音のウェーブ</item>
+        <item>おはよう</item>
+        <item>喜び</item>
+        <item>朝の願い</item>
+        <item>たぐいまれな心</item>
+    </string-array>
+    <string-array name="color_week_day_long">
+        <item>日曜日</item>
+        <item>月曜日</item>
+        <item>火曜日</item>
+        <item>水曜日</item>
+        <item>木曜日</item>
+        <item>金曜日</item>
+        <item>土曜日</item>
+    </string-array>
+    <string-array name="color_week_day_short">
+        <item>日</item>
+        <item>月</item>
+        <item>火</item>
+        <item>水</item>
+        <item>木</item>
+        <item>金</item>
+        <item>土</item>
+    </string-array>
+    <string-array name="oppo_permissions_prompt">
+        <item>通話を許可しますか?</item>
+        <item>通話履歴の読み取りを許可しますか?</item>
+        <item>連絡先の読み取りを許可しますか?</item>
+        <item>SMSログの読み取りを許可しますか?</item>
+        <item>SMSの送信を許可しますか?</item>
+        <item>MMSの送信を許可しますか?</item>
+        <item>データ接続のオン/オフを許可しますか?</item>
+        <item>Wi-Fiのオン/オフを許可しますか?</item>
+        <item>Bluetoothのオン/オフを許可しますか?</item>
+        <item>GPS(アプリは他の方法でロケーション情報を取得することもできます)の使用を許可しますか?</item>
+        <item>カメラの使用を許可しますか?</item>
+        <item>録音・録画および通話の録音を許可しますか?</item>
+        <item>NFCのオン/オフを許可しますか?</item>
+        <item>通話履歴の書き込みまたは削除を許可しますか?</item>
+        <item>連絡先の書き込みおよび削除を許可しますか?</item>
+        <item>SMSログの書き込みおよび削除を許可しますか?</item>
+        <item>MMSログの書き込みまたは削除を許可しますか?</item>
+        <item>MMSログの読み取りを許可しますか?</item>
+    </string-array>
+    <string-array name="oppo_time_picker_ampm">
+        <item>午前</item>
+        <item>午後</item>
+    </string-array>
+    <string-array name="oppo_data_not_enough_array">
+        <item>クリーンアップする</item>
+        <item>SDカードに転送する</item>
+        <item>キャンセル</item>
+    </string-array>
+    <string-array name="oppo_data_full_array">
+        <item>電話のクリーンアップ</item>
+        <item>アプリをアンインストール</item>
+        <item>キャンセル</item>
+    </string-array>
+    <string-array name="color_solor_mounth">
+        <item>1月</item>
+        <item>2月</item>
+        <item>3月</item>
+        <item>4月</item>
+        <item>5月</item>
+        <item>6月</item>
+        <item>7月</item>
+        <item>8月</item>
+        <item>9月</item>
+        <item>10月</item>
+        <item>11月</item>
+        <item>12月</item>
+    </string-array>
+    <string-array name="color_resolver_target_pin">
+        <item>スタート画面にピン留めする</item>
+        <item>アプリの詳細を表示</item>
+    </string-array>
+    <string-array name="color_resolver_target_unpin">
+        <item>ピンを外す</item>
+        <item>アプリの詳細を表示</item>
+    </string-array>
+    <string-array name="mmcmnc45500">
+        <item>GSM/WCDMA 自動</item>
+        <item>WCDMAのみ</item>
+        <item>GSMのみ</item>
+        <item>GSM/WCDMA 優先</item>
+    </string-array>
+    <string-array name="mmcmnc45501">
+        <item>3</item>
+        <item>2</item>
+        <item>1</item>
+        <item>0</item>
+    </string-array>
+</resources>

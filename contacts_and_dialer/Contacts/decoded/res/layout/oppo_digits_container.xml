@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oppo.contacts.widget.DigitsContainer android:orientation="horizontal" android:id="@id/digits_container" android:background="#ff0a1024" android:layout_width="fill_parent" android:layout_height="@dimen/oppo_dialpad_digits_height" android:layout_above="@id/dialpad_upper"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.android.contacts.dialpad.DialEditText android:textSize="@dimen/dialpad_digits_text_size" android:textColor="#fff0f4ff" android:gravity="center" android:id="@id/normal_input" android:background="@null" android:focusableInTouchMode="true" android:layout_width="0.0dip" android:layout_height="fill_parent" android:cursorVisible="true" android:singleLine="true" android:layout_weight="310.0" android:lineSpacingMultiplier="1.0" android:inputType="none" android:textAlignment="gravity" android:paddingStart="1.0dip" android:layout_marginStart="@dimen/oppo_dial_edittext_padding_left" />
+    <ImageButton android:gravity="center" android:id="@id/dial_del" android:background="@null" android:layout_width="0.0dip" android:layout_height="@dimen/oppo_dialpad_digits_height" android:src="@drawable/btn_dial_delete" android:layout_weight="50.0" android:contentDescription="@string/delete_description" android:paddingEnd="@oppo:dimen/M5" />
+</com.oppo.contacts.widget.DigitsContainer>

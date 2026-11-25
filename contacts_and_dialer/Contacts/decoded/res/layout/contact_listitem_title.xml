@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:enabled="false" android:orientation="vertical" android:id="@id/header" android:background="#ff121c38" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@oppo:dimen/M10"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:gravity="bottom" android:id="@id/title" android:textColor="#ff5affaa" android:textStyle="bold" android:layout_alignParentBottom="true" android:layout_marginStart="@oppo:dimen/M7" android:layout_marginEnd="@oppo:dimen/M7" style="@oppo:style/OppoPreferenceCategoryStyle.Title" />
+</RelativeLayout>

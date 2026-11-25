@@ -1,0 +1,193 @@
+.class public Lcom/android/settingslib/net/SummaryForAllUidLoader;
+.super Landroid/content/AsyncTaskLoader;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Landroid/content/AsyncTaskLoader",
+        "<",
+        "Landroid/net/NetworkStats;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field private static final KEY_END:Ljava/lang/String; = "end"
+
+.field private static final KEY_START:Ljava/lang/String; = "start"
+
+.field private static final KEY_TEMPLATE:Ljava/lang/String; = "template"
+
+
+# instance fields
+.field private final mArgs:Landroid/os/Bundle;
+
+.field private final mSession:Landroid/net/INetworkStatsSession;
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;Landroid/net/INetworkStatsSession;Landroid/os/Bundle;)V
+    .registers 4
+
+    invoke-direct {p0, p1}, Landroid/content/AsyncTaskLoader;-><init>(Landroid/content/Context;)V
+
+    #disallowed odex opcode
+    #iput-object-quick p2, p0, field@0x44
+    nop
+
+    #disallowed odex opcode
+    #iput-object-quick p3, p0, field@0x40
+    nop
+
+    return-void
+.end method
+
+.method public static buildArgs(Landroid/net/NetworkTemplate;JJ)Landroid/os/Bundle;
+    .registers 8
+
+    new-instance v0, Landroid/os/Bundle;
+
+    invoke-direct {v0}, Landroid/os/Bundle;-><init>()V
+
+    const-string/jumbo v1, "template"
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v1, p0}, vtable@112
+    nop
+
+    const-string/jumbo v1, "start"
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v1, p1, p2}, vtable@78
+    nop
+
+    const-string/jumbo v1, "end"
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v1, p3, p4}, vtable@78
+    nop
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public loadInBackground()Landroid/net/NetworkStats;
+    .registers 8
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x40
+    nop
+
+    const-string/jumbo v1, "template"
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v1}, vtable@100
+    nop
+
+    move-result-object v1
+
+    check-cast v1, Landroid/net/NetworkTemplate;
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x40
+    nop
+
+    const-string/jumbo v2, "start"
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v2}, vtable@41
+    nop
+
+    move-result-wide v2
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x40
+    nop
+
+    const-string/jumbo v4, "end"
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v4}, vtable@41
+    nop
+
+    move-result-wide v4
+
+    :try_start_1d
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x44
+    nop
+
+    const/4 v6, 0x0
+
+    invoke-interface/range {v0 .. v6}, Landroid/net/INetworkStatsSession;->getSummaryForAllUid(Landroid/net/NetworkTemplate;JJZ)Landroid/net/NetworkStats;
+    :try_end_23
+    .catch Landroid/os/RemoteException; {:try_start_1d .. :try_end_23} :catch_25
+
+    move-result-object v0
+
+    return-object v0
+
+    :catch_25
+    move-exception v0
+
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public bridge synthetic loadInBackground()Ljava/lang/Object;
+    .registers 2
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {p0}, vtable@50
+    nop
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method protected onReset()V
+    .registers 1
+
+    invoke-super {p0}, Landroid/content/AsyncTaskLoader;->onReset()V
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {p0}, vtable@12
+    nop
+
+    #disallowed odex opcode
+    #return-void-no-barrier
+    nop
+.end method
+
+.method protected onStartLoading()V
+    .registers 1
+
+    invoke-super {p0}, Landroid/content/AsyncTaskLoader;->onStartLoading()V
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {p0}, vtable@18
+    nop
+
+    #disallowed odex opcode
+    #return-void-no-barrier
+    nop
+.end method
+
+.method protected onStopLoading()V
+    .registers 1
+
+    invoke-super {p0}, Landroid/content/AsyncTaskLoader;->onStopLoading()V
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {p0}, vtable@12
+    nop
+
+    #disallowed odex opcode
+    #return-void-no-barrier
+    nop
+.end method

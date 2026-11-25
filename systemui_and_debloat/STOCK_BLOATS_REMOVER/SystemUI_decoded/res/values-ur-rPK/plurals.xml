@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">SIM کا PIN داخل کریں۔ %d کوششیں بقایا۔</item>
+        <item quantity="one">SIM کا PIN داخل کریں۔ %d کوشش باقی۔ اگر پاس ورڈ دوبارہ غلط ہوا تو آلے کو غیر مقفل کرنے کے لیے آپ کو کیریئر سے رابطہ کرنا ہو گا۔</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">SIMs اب غیر فعال ہیں۔ براہ مہربانی جاری رکھنے کے لیے PUK کوڈز داخل کریں۔ %d کوششیں باقی ہیں۔ اگر آپ دوبارہ ناکام ہوئے تو SIM مستقل طور پر غیر فعال کر دی جائے گی۔ براہ مہربانی مزید معلومات کے لیے کیریئرز سے رابطہ کریں۔</item>
+        <item quantity="one">SIM اب غیر فعال ہے۔ براہ مہربانی جاری رکھنے کے لیے PUK کوڈ داخل کریں۔ %d کوشش باقی ہے۔ اگر آپ دوبارہ ناکام ہوئے تو SIM مستقل طور پر غیر فعال کر دی جائے گی۔ براہ مہربانی مزید معلومات کے لیے کیریئر سے رابطہ کریں۔</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">SIM کا غلط PIN۔ %d کوششیں بقایا۔</item>
+        <item quantity="one">SIM کا غلط PIN۔ %d کوشش باقی۔ اگر پاس ورڈ دوبارہ غلط ہوا تو آلے کو غیر مقفل کرنے کے لیے آپ کو کیریئر سے رابطہ کرنا ہو گا۔</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">SIM کا غلط PUK کوڈ۔ %d کوششیں بقایا۔ اگر پاس ورڈ دوبارہ غلط ہوا تو SIMs مستقل طور پر غیر فعال کر دی جائیں گی۔</item>
+        <item quantity="one">SIM کا غلط PUK کوڈ۔ %d کوشش بقایا۔ اگر یہ دوبارہ غلط ہوا تو SIM مستقل طور پر غیر فعال کر دی جائے گی۔</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">آلہ %d گھنٹوں سے مقفل ہے۔ براہِ کرم پاس کوڈ کی تصدیق کریں۔</item>
+        <item quantity="one">آلہ %d گھنٹے سے مقفل ہے۔ براہِ کرم پاس کوڈ کی تصدیق کریں۔</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">آلہ %d گھنٹوں سے مقفل ہے۔ براہِ کرم غیر مقفل پیٹرن کی تصدیق کریں۔</item>
+        <item quantity="one">آلہ %d گھنٹے سے مقفل ہے۔ براہِ کرم غیر مقفل پیٹرن کی تصدیق کریں۔</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">آلہ %d گھنٹوں سے مقفل ہے۔ براہِ کرم PIN کی تصدیق کریں۔</item>
+        <item quantity="one">آلہ %d گھنٹے سے مقفل ہے۔ براہِ کرم PIN کی تصدیق کریں۔</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s اور %3$d دیگر اشیا</item>
+        <item quantity="one">%1$s, %2$s اور %3$d دیگر اشیاء</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">اس گروپ میں اب بھی %sاعلانات ہیں۔</item>
+        <item quantity="one">اس گروپ میں اب بھی%s اعلان ہے۔</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">اس ایپ کے لئے اعلان کا ١ زمرہ مختص کیا گیا (%d مجموعی طور پر)</item>
+        <item quantity="one">اس ایپ کے لئے اعلان ١ کا ایک زمرہ مختص کیا گیا (%d مجموعی طور پر)</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">جائزے میں %d سکرینیں</item>
+        <item quantity="one">جائزے میں ایک سکرین</item>
+    </plurals>
+</resources>

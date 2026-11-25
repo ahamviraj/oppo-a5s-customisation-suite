@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>تحديد من جهات الاتصال</item>
+        <item>إدخال رقم يدويًا</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>الإنجليزية</item>
+        <item>الصينية المبسطة</item>
+        <item>الصينية التقليدية</item>
+        <item>اليابانية</item>
+        <item>الكورية</item>
+        <item>الروسية</item>
+        <item>الفرنسية</item>
+        <item>الألمانية</item>
+        <item>الدانماركية</item>
+        <item>الهولندية</item>
+        <item>الفنلدية</item>
+        <item>الهنغارية</item>
+        <item>الإيطالية</item>
+        <item>النرويجية</item>
+        <item>البرتغالية</item>
+        <item>الإسبانية</item>
+        <item>السويدية</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>إضافة على أي حال</item>
+        <item>استبدال الجهة الحالية</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>عدم تحديد</item>
+        <item>إعلان</item>
+        <item>مبيعات التأمين</item>
+        <item>احتيال مشتبه به</item>
+        <item>مكالمات مزعجة</item>
+        <item>وكلاء عقارات</item>
+        <item>ناقل المراسلات والوجبات الجاهزة</item>
+        <item>ناقل المراسلات والوجبات الجاهزة</item>
+        <item>سائق سيارة أجرة</item>
+        <item>وكالة توظيف</item>
+        <item>خدمات مالية</item>
+        <item>تجديد وإصلاح</item>
+        <item>رقم مطلوب كثيرًا</item>
+        <item>رقم خدمة العملاء</item>
+        <item>تم الإبلاغ عن رقم مشبوه</item>
+    </string-array>
+</resources>

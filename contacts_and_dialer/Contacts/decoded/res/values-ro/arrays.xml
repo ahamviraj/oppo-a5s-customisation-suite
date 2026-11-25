@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>Alegeti din contacte</item>
+        <item>Introduceti un numar manual</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>Engleză</item>
+        <item>Chineză simplificată</item>
+        <item>Chineză tradițională</item>
+        <item>Japoneză</item>
+        <item>Coreeană</item>
+        <item>Rusă</item>
+        <item>Franceză</item>
+        <item>Germană</item>
+        <item>Daneză</item>
+        <item>Olandeză</item>
+        <item>Finlandeză</item>
+        <item>Maghiară</item>
+        <item>Italiană</item>
+        <item>Norvegiană</item>
+        <item>Portugheză</item>
+        <item>Spaniolă</item>
+        <item>Suedeză</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>Adaugati oricum</item>
+        <item>Inlocuiti contactul existent</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>Deselectare</item>
+        <item>Reclamă</item>
+        <item>Vânzări asigurări</item>
+        <item>Fraudă suspectată</item>
+        <item>Apeluri de hărțuire</item>
+        <item>Agenți imobiliari</item>
+        <item>Curier și livrări acasă</item>
+        <item>Curier și livrări acasă</item>
+        <item>Șofer de taxi</item>
+        <item>Headhunter</item>
+        <item>Servicii financiare</item>
+        <item>Renovări și reparații</item>
+        <item>Număr apelat frecvent</item>
+        <item>Număr Serviciu Clienți</item>
+        <item>Număr suspect raportat</item>
+    </string-array>
+</resources>

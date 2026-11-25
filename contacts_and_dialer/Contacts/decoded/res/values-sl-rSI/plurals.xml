@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">Št. stikov: %1$d</item>
+        <item quantity="one">%1$d stik</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">Št. članov: %d</item>
+        <item quantity="one">Št. članov: %d</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">Št. stikov: %d</item>
+        <item quantity="one">1 stik</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">Št. sporočil glasovne pošte: %1$d</item>
+        <item quantity="one">Glasovna pošta</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">Toliko stikov: %1$d je iz računa %2$s</item>
+        <item quantity="one">%2$s vsebuje toliko stikov: %1$d</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">Uvoza ni bilo mogoče dokončati. Št. uvoženih stikov: %1$d</item>
+        <item quantity="one">Uvoza ni bilo mogoče dokončati. Št. uvoženih stikov: %1$d</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">ŠT. NAJDENIH STIKOV: %d</item>
+        <item quantity="one">NAJDEN JE BIL 1 STIK</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">ŠTEVILO NAJDENIH SPLETNIH STIKOV ZA IZMENJAVO: %1$d (%2$s)</item>
+        <item quantity="one">NAJDEN JE BIL 1 SPLETNI STIK ZA IZMENJAVO (%2$s)</item>
+    </plurals>
+</resources>

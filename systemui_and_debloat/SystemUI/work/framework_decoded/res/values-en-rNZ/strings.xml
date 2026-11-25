@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="android_upgrading_apk">%1$d| %2$d| preparing new system, please wait …</string>
+    <string name="android_upgrading_complete">Finishing boot</string>
+    <string name="android_upgrading_starting_apps">Finishing boot</string>
+    <string name="android_upgrading_title">ColorOS is upgrading</string>
+    <string name="available_good_ssid">please select another Wi-Fi or cellular network.</string>
+    <string name="available_ssid">Poor network quality</string>
+    <string name="date_and_time" formatted="false">%-e/%m/%Y, %-l:%M:%S %p</string>
+    <string name="date_time">%1$s, %2$s</string>
+    <string name="ime_action_next">Next</string>
+    <string name="know_unavailable_ssid">Remind at Each Switching</string>
+    <string name="lock_to_app_toast">To unpin this screen, please press and hold the Multi-Task shortcut key.</string>
+    <string name="lockscreen_carrier_default">No service</string>
+    <string name="month_day_year" formatted="false">%-e %B %Y</string>
+    <string name="notification_hidden_text">Enter to view message content</string>
+    <string name="oppo_sla_cancel">Cancel</string>
+    <string name="oppo_sla_go_and_set">Go to Settings</string>
+    <string name="oppo_sla_reminder">The current Wi-Fi has been detected as being in poor condition. Turn on \"Double channel network acceleration\" to use Wi-Fi &amp; cellular data simultaneously for a smoother Internet experience.</string>
+    <string name="perms_new_perm_prefix">NEW:</string>
+    <string name="tethered_notification_message">Tap to set up</string>
+    <string name="time_of_day" formatted="false">%-l:%M:%S %p</string>
+    <string name="type_wifi_connect_failed">Wi-Fi connection failed</string>
+    <string name="unavailable_ssid">No Internet access</string>
+    <string name="vpn_text_long">Connected to %s; tap to manage the network</string>
+    <string name="wifi_assistant_allow">Allow</string>
+    <string name="wifi_assistant_deny">Decline</string>
+    <string name="wifi_enhance_know">OK</string>
+    <string name="wifi_enhance_unvalid">Unable to Connect to Network</string>
+    <string name="wifi_p2p_connect">Connect</string>
+    <string name="wifi_p2p_dialog_default_title">Connect to \"%1$s\"?</string>
+    <string name="wifi_p2p_failed_dialog_title">Failed to enable Wi-Fi Direct</string>
+    <string name="wifi_p2p_frequency_conflict_message">Wi-Fi will be disconnected during the connection.</string>
+    <string name="wifi_p2p_message">Accept the invitation to connect to \"%1$s\"?</string>
+    <string name="wifi_p2p_ok">OK</string>
+    <string name="wlan_assistant_select">, allow WiFi Assistant to switch to a better network?</string>
+    <string name="wlan_switch_data">, Wi-Fi Assistant has switched the network to cellular for you.</string>
+    <string name="wlan_switch_data_checkbox">"Don't Ask Again"</string>
+    <string name="wlan_switch_data_message">You can turn off this feature in \"Settings - Wi-Fi - Wi-Fi Assistant\".</string>
+</resources>

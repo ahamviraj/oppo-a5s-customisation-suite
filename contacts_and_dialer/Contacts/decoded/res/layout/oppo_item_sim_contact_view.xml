@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oppo.contacts.widget.OppoSimContactEditorView android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <include android:id="@id/name" layout="@layout/oppo_item_name_generic_editor" />
+        <include layout="@layout/oppo_editor_separator" />
+        <include android:id="@id/phone" layout="@layout/oppo_item_generic_editor" />
+        <ImageView android:id="@id/sim_phone_divider" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginEnd="@oppo:dimen/M3" style="@style/LeftPaddingDividerStyle" />
+        <include android:id="@id/phone2" layout="@layout/oppo_item_generic_editor" />
+        <include android:id="@id/sim_email_separator" layout="@layout/oppo_editor_separator" />
+        <include android:id="@id/email" layout="@layout/oppo_item_email_generic_editor" />
+    </LinearLayout>
+    <include android:id="@id/account_separator" layout="@layout/oppo_editor_separator" />
+    <include layout="@layout/editor_account_header_with_dropdown" />
+</com.oppo.contacts.widget.OppoSimContactEditorView>

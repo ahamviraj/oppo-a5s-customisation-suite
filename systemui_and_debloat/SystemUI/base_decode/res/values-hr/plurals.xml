@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s i još %3$d</item>
+        <item quantity="one">%1$s, %2$s i još %3$d</item>
+        <item quantity="few">%1$s, %2$s i još %3$d</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">U skupini je još %s obavijesti.</item>
+        <item quantity="one">U skupini je još %s obavijest.</item>
+        <item quantity="few">U skupini su još %s obavijesti.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">1 od %d kategorija obavijesti iz ove aplikacije</item>
+        <item quantity="one">1 od %d kategorije obavijesti iz ove aplikacije</item>
+        <item quantity="few">1 od %d kategorije obavijesti iz ove aplikacije</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">%d zaslona u Pregledu</item>
+        <item quantity="one">%d zaslon u Pregledu</item>
+        <item quantity="few">%d zaslona u Pregledu</item>
+    </plurals>
+</resources>

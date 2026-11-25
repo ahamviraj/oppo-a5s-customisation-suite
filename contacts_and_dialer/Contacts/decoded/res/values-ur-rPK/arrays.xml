@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>رابطوں سے منتخب کریں</item>
+        <item>خود نمبر لکھیں</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>انگریزی</item>
+        <item>سادہ چینی</item>
+        <item>روایتی چینی</item>
+        <item>جاپانی</item>
+        <item>کوریائی</item>
+        <item>روسی</item>
+        <item>فرانسیسی</item>
+        <item>جرمن</item>
+        <item>ڈینش</item>
+        <item>ڈچ</item>
+        <item>فنش</item>
+        <item>ہنگیرین</item>
+        <item>اطالوی</item>
+        <item>نارویجین</item>
+        <item>پرتگالی</item>
+        <item>ہسپانوی</item>
+        <item>سویڈش</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>پھر بھی شامل کریں</item>
+        <item>موجودہ رابطے کو بدل دیں</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>غیر نشان زد کریں</item>
+        <item>اشتہار</item>
+        <item>انشورنس کی فروخت</item>
+        <item>مشتبہ دھوکا دہی</item>
+        <item>ہراساں کرنے والی کالیں</item>
+        <item>ریئل اسٹیٹ ایجنٹس</item>
+        <item>کوریئر اور ٹیک اویز</item>
+        <item>کوریئر اور ٹیک اویز</item>
+        <item>ٹیکسی ڈرائیور</item>
+        <item>ملازم بھرتی کار</item>
+        <item>مالیاتی خدمات</item>
+        <item>تجدید و مرمت</item>
+        <item>اکثر کال شدہ نمبر</item>
+        <item>کسٹمر خدمت نمبر</item>
+        <item>رپورٹ شدہ مشکوک نمبر</item>
+    </string-array>
+</resources>

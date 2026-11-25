@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_select_ringtone_new">
+        <item>Colorful Life</item>
+        <item>Playground</item>
+        <item>Improvised Dance</item>
+        <item>Toys</item>
+        <item>Firefly</item>
+        <item>Mga artista</item>
+        <item>Serenity</item>
+        <item>Mga Alaala</item>
+        <item>Nostalgic</item>
+        <item>Gabi</item>
+        <item>Lakeside</item>
+        <item>Gaze</item>
+        <item>Messy</item>
+        <item>Relaxed</item>
+        <item>Childhood anecdotes</item>
+        <item>School Stories</item>
+        <item>Commuting</item>
+        <item>Gathering</item>
+        <item>Summer</item>
+        <item>Pagbibiyahe</item>
+        <item>Scenery</item>
+        <item>Dream</item>
+        <item>Bliss</item>
+        <item>Silence From Afar</item>
+        <item>Impression</item>
+        <item>Instant</item>
+        <item>Hearty</item>
+        <item>Ripple</item>
+        <item>Percussion</item>
+        <item>Musika</item>
+        <item>Harp</item>
+        <item>Joy</item>
+        <item>Tanggapin</item>
+        <item>Glittering</item>
+        <item>Splash</item>
+        <item>Maliwanag</item>
+        <item>Ingenious</item>
+        <item>Granules</item>
+        <item>Overtone</item>
+        <item>Masaya</item>
+        <item>Sunrise</item>
+        <item>Makinis</item>
+        <item>Pag-asa</item>
+        <item>Sound Waves</item>
+        <item>Good Morning</item>
+        <item>Delight</item>
+        <item>Morning Wishes</item>
+        <item>Exceptional Heart</item>
+    </string-array>
+    <string-array name="color_week_day_long">
+        <item>Lin</item>
+        <item>Lun</item>
+        <item>Mar</item>
+        <item>Miy</item>
+        <item>Huw</item>
+        <item>Biy</item>
+        <item>Sab</item>
+    </string-array>
+    <string-array name="color_week_day_short">
+        <item>Lin</item>
+        <item>Lunes</item>
+        <item>Martes</item>
+        <item>Miyerkules</item>
+        <item>Huwebes</item>
+        <item>Biyernes</item>
+        <item>Sab</item>
+    </string-array>
+    <string-array name="oppo_permissions_prompt">
+        <item>tumawag, papayagan mo ba?</item>
+        <item>magbasa ng mga log ng tawag, papayagan mo ba?</item>
+        <item>magbasa ng mga contact, papayagan mo ba?</item>
+        <item>magbasa ng mga log ng SMS, papayagan mo ba?</item>
+        <item>magpadala ng SMS, papayagan mo ba?</item>
+        <item>magpadala ng MMS, papayagan mo ba?</item>
+        <item>i-on/i-off ng koneksyon ng data, papayagan mo ba?</item>
+        <item>i-on/i-off ang Wi-Fi, papayagan mo ba?</item>
+        <item>i-on/i-off ang bluetooth, papayagan mo ba?</item>
+        <item>gumamit ng GPS (makukuha rin ng app ang impormasyon ng iyong lokasyon sa pamamagitan ng ibang paraan), papayagan mo ba?</item>
+        <item>gumamit ng camera, papayagan mo ba?</item>
+        <item>mag-record at mag-record ng mga tawag, papayagan mo ba?</item>
+        <item>i-on/i-off ang NFC, papayagan mo ba?</item>
+        <item>magsulat o mag-delete ng mga log ng tawag, papayagan mo ba?</item>
+        <item>magsulat at mag-delete ng mga contact, papayagan mo ba?</item>
+        <item>magsulat at mag-delete ng mga log ng SMS, papayagan mo ba?</item>
+        <item>magsulat o mag-delete ng mga log ng MMS, papayagan mo ba?</item>
+        <item>magbasa ng mga log ng MMS, papayagan mo ba?</item>
+    </string-array>
+    <string-array name="oppo_time_picker_ampm">
+        <item>AM</item>
+        <item>PM</item>
+    </string-array>
+    <string-array name="oppo_data_not_enough_array">
+        <item>Magpatuloy sa Paglilinis</item>
+        <item>Ilipat sa SD card</item>
+        <item>Kanselahin</item>
+    </string-array>
+    <string-array name="oppo_data_full_array">
+        <item>Paglinis ng Telepono</item>
+        <item>Mag-uninstall ng mga App</item>
+        <item>Kanselahin</item>
+    </string-array>
+    <string-array name="color_solor_mounth">
+        <item>Enero</item>
+        <item>Pebrero</item>
+        <item>Marso</item>
+        <item>Abril</item>
+        <item>Mayo</item>
+        <item>Hunyo</item>
+        <item>Hulyo</item>
+        <item>Agosto</item>
+        <item>Setyembre</item>
+        <item>Oktubre</item>
+        <item>Nobyembre</item>
+        <item>Disyembre</item>
+    </string-array>
+    <string-array name="color_resolver_target_pin">
+        <item>I-pin sa Itaas</item>
+        <item>Tingnan ang Mga Detalye ng App</item>
+    </string-array>
+    <string-array name="color_resolver_target_unpin">
+        <item>I-unpin</item>
+        <item>Tingnan ang Mga Detalye ng App</item>
+    </string-array>
+</resources>

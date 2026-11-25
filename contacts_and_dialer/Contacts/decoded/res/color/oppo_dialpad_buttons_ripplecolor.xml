@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_focused="true" android:color="?oppo:C05" android:alpha="0.1" />
+    <item android:state_enabled="false" android:state_pressed="true" android:color="?oppo:C05" android:alpha="0.1" />
+    <item android:state_enabled="true" android:color="?oppo:C05" android:alpha="0.1" />
+    <item android:color="@color/oppo_dialpad_buttons_rippleColor_normal" />
+</selector>

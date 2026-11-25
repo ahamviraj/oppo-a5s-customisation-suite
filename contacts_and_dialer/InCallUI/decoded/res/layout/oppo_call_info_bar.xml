@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.incallui.OppoCallInfoBar android:id="@id/oppo_oppo_call_bar_layout" android:layout_width="fill_parent" android:layout_height="@dimen/oppo_multicallcard_item_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center_vertical" android:id="@id/oppo_call_wrapper" android:background="@drawable/oppo_multi_call_line" android:paddingLeft="@dimen/oppo_multicallcard_paddingLeft" android:paddingRight="@dimen/oppo_multicallcard_paddingRight" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="@dimen/oppo_hold_call_name_size" android:textColor="?oppo:C12" android:id="@id/oppo_call_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/oppo_call_card_label_name_max_label" android:singleLine="true" android:layout_centerVertical="true" />
+        <Button android:id="@id/oppo_conference_manage_button" android:background="@drawable/oppo_conference_call_list_btn" android:visibility="gone" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginLeft="10.0dip" android:layout_toRightOf="@id/oppo_call_name" android:layout_centerVertical="true" android:contentDescription="@string/oppo_conference_description" />
+        <TextView android:textSize="@dimen/oppo_hold_call_number_size" android:textColor="?oppo:C12" android:id="@id/oppo_call_state" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/oppo_call_card_id_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dip" android:layout_toLeftOf="@id/oppo_call_state" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/oppo_hd_voice_icon" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dip" android:src="@drawable/oppo_hd_voice_icon" android:layout_toLeftOf="@id/oppo_call_card_id_icon" android:layout_centerVertical="true" />
+    </RelativeLayout>
+</com.android.incallui.OppoCallInfoBar>

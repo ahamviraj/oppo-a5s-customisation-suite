@@ -1,0 +1,35 @@
+.class Landroid/support/v4/view/ViewConfigurationCompat$HoneycombViewConfigurationVersionImpl;
+.super Landroid/support/v4/view/ViewConfigurationCompat$BaseViewConfigurationVersionImpl;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Landroid/support/v4/view/ViewConfigurationCompat;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x8
+    name = "HoneycombViewConfigurationVersionImpl"
+.end annotation
+
+
+# direct methods
+.method constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Landroid/support/v4/view/ViewConfigurationCompat$BaseViewConfigurationVersionImpl;-><init>()V
+
+    #disallowed odex opcode
+    #return-void-no-barrier
+    nop
+.end method
+
+
+# virtual methods
+.method public hasPermanentMenuKey(Landroid/view/ViewConfiguration;)Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method

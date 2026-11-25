@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>انتخاب از مخاطبان</item>
+        <item>وارد کردن دستی شماره</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>انگلیسی</item>
+        <item>چینی ساده شده</item>
+        <item>چینی سنتی</item>
+        <item>ژاپنی</item>
+        <item>کره‌ای</item>
+        <item>روسی</item>
+        <item>فرانسوی</item>
+        <item>آلمانی</item>
+        <item>دانمارکی</item>
+        <item>هلندی</item>
+        <item>فنلاندی</item>
+        <item>مجارستانی</item>
+        <item>ایتالیایی</item>
+        <item>نروژی</item>
+        <item>پرتغالی</item>
+        <item>اسپانیایی</item>
+        <item>سوئدی</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>به هر ترتیب اضافه کن</item>
+        <item>جایگزین مخاطب فعلی کن</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>حذف علامت</item>
+        <item>تبلیغات</item>
+        <item>فروش بیمه</item>
+        <item>احتمال کلاهبرداری</item>
+        <item>تماس‌های مزاحم</item>
+        <item>بنگاه‌های املاک</item>
+        <item>پیک سریع و بیرون‌بر</item>
+        <item>پیک سریع و بیرون‌بر</item>
+        <item>راننده تاکسی</item>
+        <item>بنگاه کاریابی</item>
+        <item>خدمات مالی</item>
+        <item>نوسازی و تعمیر</item>
+        <item>شماره‌های پرکاربرد</item>
+        <item>شماره خدمات مشتریان</item>
+        <item>شماره مشکوک گزارش شده</item>
+    </string-array>
+</resources>

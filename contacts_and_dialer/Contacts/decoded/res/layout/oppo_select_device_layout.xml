@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="?oppo:C28" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@oppo:dimen/M7" android:paddingEnd="@oppo:dimen/M7">
+        <TextView android:textSize="@oppo:dimen/TF15" android:textColor="?oppo:C20" android:gravity="center_horizontal" android:id="@id/notice_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/barcode_title_margin_top" android:text="@string/please_check_device" />
+        <TextView android:textSize="@oppo:dimen/TD07" android:textColor="?oppo:C17" android:gravity="center_horizontal" android:id="@id/notice" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@oppo:dimen/M9" android:text="@string/check_device_notice" />
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <RelativeLayout android:id="@id/view_iphone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <Button android:id="@id/iphone" android:background="@drawable/iphone_button_selector" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" />
+                <TextView android:textSize="@oppo:dimen/TD07" android:textColor="?oppo:C20" android:id="@id/iphone_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/string_iphone" android:layout_below="@id/iphone" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/view_android" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/barcode_icon2_margin_top">
+                <Button android:id="@id/android" android:background="@drawable/android_button_selector" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" />
+                <TextView android:textSize="@oppo:dimen/TD07" android:textColor="?oppo:C20" android:id="@id/android_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/string_others" android:layout_below="@id/android" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

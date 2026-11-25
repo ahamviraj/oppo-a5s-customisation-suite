@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="battery_options">
+        <item>Immer in Prozent anzeigen</item>
+        <item>Beim Laden Batteriestand in Prozent anzeigen (Standard)</item>
+        <item>Dieses Symbol nicht anzeigen</item>
+    </string-array>
+    <string-array name="clock_options">
+        <item>Stunden, Minuten und Sekunden anzeigen</item>
+        <item>Stunden und Minuten anzeigen (Standard)</item>
+        <item>Dieses Symbol nicht anzeigen</item>
+    </string-array>
+    <string-array name="nav_bar_layouts">
+        <item>Normal</item>
+        <item>Kompakt</item>
+        <item>Links halten</item>
+        <item>Rechts halten</item>
+    </string-array>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="battery_options">
+        <item>ရာခိုင္ႏႈန္းျဖင့္ အၿမဲျပပါ</item>
+        <item>အားသြင္းေနစဥ္ ဘက္ထရီကို ရာခိုင္ႏႈန္းျဖင့္ ျပပါ (ပံုေသ)</item>
+        <item>ဤအိုင္ကြန္ကို မျပပါႏွင့္</item>
+    </string-array>
+    <string-array name="clock_options">
+        <item>နာရီမ်ား၊ မိနစ္မ်ားႏွင့္ စကၠန္႔မ်ားကို ျပပါ</item>
+        <item>နာရီမ်ားႏွင့္ မိနစ္မ်ားကို ျပပါ (ပံုေသ)</item>
+        <item>ဤအိုင္ကြန္ကို မျပပါႏွင့္</item>
+    </string-array>
+    <string-array name="nav_bar_buttons">
+        <item>ကလစ္ဘုတ္</item>
+        <item>ကီး ကုဒ္</item>
+        <item>ကီးဘုတ္ ေျပာင္းအက္ပ္</item>
+        <item>တစ္ခုမွမဟုတ္</item>
+    </string-array>
+    <string-array name="nav_bar_layouts">
+        <item>ပံုမွန္</item>
+        <item>က်စ္လ်စ္</item>
+        <item>ဘယ္တြင္ထား</item>
+        <item>ညာတြင္ထား</item>
+    </string-array>
+</resources>

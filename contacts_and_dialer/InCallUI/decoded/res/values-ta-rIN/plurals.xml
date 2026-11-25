@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="duration_hours">
+        <item quantity="other">%d மநே</item>
+        <item quantity="one">1 மநே</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d நிமிடங்கள்</item>
+        <item quantity="one">1 நிமி</item>
+    </plurals>
+    <plurals name="duration_seconds">
+        <item quantity="other">%dவினாடிகள்</item>
+        <item quantity="one">1 நொடி</item>
+    </plurals>
+</resources>

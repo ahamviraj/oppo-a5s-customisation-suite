@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">Liczba członków: %1$d</item>
+        <item quantity="one">Liczba członków: %1$d</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d członków</item>
+        <item quantity="one">%d uczestnik</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">Liczba kontaktów: %d</item>
+        <item quantity="one">Liczba kontaktów: 1</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">Wiadomości głosowe: %1$d</item>
+        <item quantity="one">Poczta głosowa</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d Kontaktów z konta %2$s</item>
+        <item quantity="one">%2$s zawiera %1$d kontakt</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">Błąd importu. Zaimportowane kontakty: %1$d</item>
+        <item quantity="one">Błąd importu. Zaimportowane kontakty: %1$d</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">ZNALEZIONO KONTAKTÓW: %d</item>
+        <item quantity="one">ZNALEZIONO 1 KONTAKT</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">ZNALEZIONO KONTAKTY EXCHANGE ONLINE: %1$d (%2$s)</item>
+        <item quantity="one">ZNALEZIONO 1 KONTAKT EXCHANGE ONLINE (%2$s)</item>
+    </plurals>
+</resources>

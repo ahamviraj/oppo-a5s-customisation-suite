@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="android_upgrading_apk">%1$d| %2$d| preparando novo sistema, agarda …</string>
+    <string name="android_upgrading_complete">Final. arranque...</string>
+    <string name="android_upgrading_starting_apps">Final. arranque...</string>
+    <string name="android_upgrading_title">ColorOS actualizando</string>
+    <string name="date_and_time" formatted="false">%b %-e, %Y, %-l:%M:%S %p</string>
+    <string name="date_time">%1$s, %2$s</string>
+    <string name="lock_to_app_toast">Para soltar a pantalla, mantén premida a tecla de atallo multitarefa.</string>
+    <string name="lockscreen_carrier_default">Sen serv.</string>
+    <string name="month_day_year" formatted="false">%B %-e, %Y</string>
+    <string name="oppo_sla_cancel">Cancelar</string>
+    <string name="oppo_sla_go_and_set">Ir a Configuración</string>
+    <string name="oppo_sla_reminder">Detectouse que a Wi-Fi non funciona moi ben. Activa \"Aceleración de rede de canle dobre\" para usar Wi-Fi e datos móbiles simultaneamente e ter unha experiencia de Internet mellor.</string>
+    <string name="perms_new_perm_prefix">NOVO:</string>
+    <string name="tethered_notification_message">Toca para config.</string>
+    <string name="time_of_day" formatted="false">%-l:%M:%S %p</string>
+    <string name="unavailable_ssid">non ten conexión de datos</string>
+    <string name="vpn_text_long">Conectado a %s, toca para xestionar a rede</string>
+    <string name="wifi_assistant_allow">Permitir</string>
+    <string name="wifi_assistant_deny">Cancelar</string>
+    <string name="wifi_p2p_message">Aceptas o convite para conectar con \"%1$s\"?</string>
+    <string name="wlan_assistant_select">. Queres que o Asistente de Wi-Fi cambie a unha rede mellor?</string>
+    <string name="wlan_switch_data_checkbox">Non preguntar de novo</string>
+</resources>

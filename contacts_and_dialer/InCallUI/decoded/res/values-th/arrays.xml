@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>ยกเลิกการทำเครื่องหมาย</item>
+        <item>โฆษณา</item>
+        <item>การขายประกัน</item>
+        <item>สงสัยว่าจะเป็นการหลอกลวง</item>
+        <item>การโทรรบกวน</item>
+        <item>ตัวแทนขายอสังหาริมทรัพย์</item>
+        <item>บริการจัดส่งและสั่งกลับบ้าน</item>
+        <item>บริการจัดส่งและสั่งกลับบ้าน</item>
+        <item>คนขับแท็กซี่</item>
+        <item>การค้นหาบุคลากร</item>
+        <item>บริการด้านการเงิน</item>
+        <item>การปรับปรุงและซ่อมแซม</item>
+        <item>หมายเลขที่โทรบ่อย</item>
+        <item>หมายเลขฝ่ายบริการลูกค้า</item>
+        <item>รายงานหมายเลขที่น่าสงสัยแล้ว</item>
+    </string-array>
+</resources>

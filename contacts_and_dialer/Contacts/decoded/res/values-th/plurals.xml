@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">สมาชิก %1$d ราย</item>
+        <item quantity="one">สมาชิก %1$d ราย</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d ราย</item>
+        <item quantity="one">%d ราย</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d รายชื่อ</item>
+        <item quantity="one">1 รายชื่อ</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$dข้อความเสียง</item>
+        <item quantity="one">ข้อความเสียง</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d ผู้ติดต่อมาจาก %2$s</item>
+        <item quantity="one">%2$s มี %1$d ผู้ติดต่อ</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">การนำเข้าไม่สำเร็จ นำเข้าผู้ติดต่อแล้ว %1$d ราย</item>
+        <item quantity="one">การนำเข้าไม่สำเร็จ นำเข้าผู้ติดต่อแล้ว %1$d ราย</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">พบรายชื่อ%dราย</item>
+        <item quantity="one">" พบรายชื่อ 1 ราย"</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">พบผู้ติดต่อ Exchange ออนไลน์ %1$d ราย (%2$s)</item>
+        <item quantity="one">พบผู้ติดต่อ Exchange ออนไลน์ 1 ราย (%2$s)</item>
+    </plurals>
+</resources>

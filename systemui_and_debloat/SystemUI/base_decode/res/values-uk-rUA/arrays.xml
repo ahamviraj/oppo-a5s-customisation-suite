@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="battery_options">
+        <item>Завжди показувати у відсотках</item>
+        <item>Показувати заряд акумулятора у відсотках під час заряджання (за умовчанням)</item>
+        <item>Не показувати цей значок</item>
+    </string-array>
+    <string-array name="clock_options">
+        <item>Показувати години, хвилини й секунди</item>
+        <item>Показувати години та хвилини (за умовчанням)</item>
+        <item>Не показувати цей значок</item>
+    </string-array>
+    <string-array name="nav_bar_layouts">
+        <item>Звичайне відтворення</item>
+        <item>Компактний</item>
+        <item>Залишити зліва</item>
+        <item>Залишити справа</item>
+    </string-array>
+</resources>

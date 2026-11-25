@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>Επιλογή από επαφές</item>
+        <item>Χειροκίνητη εισαγωγή αριθμού</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>Αγγλικά</item>
+        <item>Απλοποιημένη Κινεζική</item>
+        <item>Παραδοσιακή Κινεζική</item>
+        <item>Ιαπωνικά</item>
+        <item>Κορεατικά</item>
+        <item>Ρωσικά</item>
+        <item>Γαλλικά</item>
+        <item>Γερμανικά</item>
+        <item>Δανικά</item>
+        <item>Ολλανδικά</item>
+        <item>Φινλανδικά</item>
+        <item>Ουγγρικά</item>
+        <item>Ιταλικά</item>
+        <item>Νορβηγικά</item>
+        <item>Πορτογαλικά</item>
+        <item>Ισπανικά</item>
+        <item>Σουηδικά</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>Προσθήκη οπωσδήποτε</item>
+        <item>Αντικατάσταση υπάρχουσας επαφής</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>Κατάργηση επισήμανσης</item>
+        <item>Διαφήμιση</item>
+        <item>Ασφαλιστικές πωλήσεις</item>
+        <item>Υποψία απάτης</item>
+        <item>Ενοχλητικές κλήσεις</item>
+        <item>Μεσίτες</item>
+        <item>Ταχυμεταφορές και delivery</item>
+        <item>Ταχυμεταφορές και delivery</item>
+        <item>Οδηγός ταξί</item>
+        <item>Κυνηγός κεφαλών</item>
+        <item>Χρηματοοικονομικές υπηρεσίες</item>
+        <item>Ανακαίνιση και επισκευή</item>
+        <item>Αριθμός συχνής χρήσης</item>
+        <item>Αριθμός εξυπηρέτησης πελατών</item>
+        <item>Καταγγελθείς ύποπτος αριθμός</item>
+    </string-array>
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>සබඳතාවලින් තෝරන්න</item>
+        <item>අංකයක් අතින් එක් කරන්න</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>ඉංග්‍රීසි</item>
+        <item>පහසු චීන</item>
+        <item>සාම්ප්‍රදායික චීන</item>
+        <item>ජපන්</item>
+        <item>කොරියානු</item>
+        <item>රුසියානු</item>
+        <item>ප්‍රංශ</item>
+        <item>ජර්මානු</item>
+        <item>ඩෙන්මාර්ක</item>
+        <item>ඕලන්ද</item>
+        <item>ෆින්ලන්ත</item>
+        <item>හන්ගේරියානු</item>
+        <item>ඉතාලි</item>
+        <item>නෝර්වේ</item>
+        <item>පෘතුගාල</item>
+        <item>ස්පඤ්ඤ</item>
+        <item>ස්වීඩන</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>කෙසේහෝ එක් කරන්න</item>
+        <item>පවතිය සබඳතාව යළි පිහිටුවන්න</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>ලකුණු නොකරන්න</item>
+        <item>දැන්වීම</item>
+        <item>රක්‍ෂණ අලෙවිය</item>
+        <item>සැක සහිත වංචාව</item>
+        <item>හිංසාකාරී ඇමතුම්</item>
+        <item>නිශ්චල දේපළ නියෝජිතයින්</item>
+        <item>කූරියර් සහ ගෙන යාම්</item>
+        <item>කූරියර් සහ ගෙන යාම්</item>
+        <item>කුලී රථ රියැදුරා</item>
+        <item>සේවා තැරැව්කරු</item>
+        <item>මූල්‍ය සේවා</item>
+        <item>ප්‍රතිසංස්කරණය සහ අලුත්වැඩියාව</item>
+        <item>නිතර අමතන ලද අංකය</item>
+        <item>පාරිභෝගික සේවා අංකය</item>
+        <item>වාර්තා කළ සැක සහිත අංකය</item>
+    </string-array>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s un vēl %3$d</item>
+        <item quantity="zero">%1$s, %2$s un vēl %3$d</item>
+        <item quantity="one">%1$s, %2$s un vēl %3$d</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">Vēl %s paziņojumi grupā.</item>
+        <item quantity="zero">Vēl %s paziņojumi grupā.</item>
+        <item quantity="one">Vēl %s paziņojums grupā.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">1 no %d šīs lietotnes paziņojumu kategorijām.</item>
+        <item quantity="zero">1 no %d šīs lietotnes paziņojumu kategorijām.</item>
+        <item quantity="one">1 no %d šīs lietotnes paziņojumu kategorijas.</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">%d ekrāni sadaļā Kopsavilkums</item>
+        <item quantity="zero">%d ekrānu sadaļā Kopsavilkums</item>
+        <item quantity="one">%d ekrāns sadaļā Kopsavilkums</item>
+    </plurals>
+</resources>

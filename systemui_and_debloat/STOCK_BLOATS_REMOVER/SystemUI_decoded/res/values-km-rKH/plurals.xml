@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">បញ្ចូលPIN របស់SIM។ នៅសល់ការព្យាយាម%d ដង។</item>
+        <item quantity="one">បញ្ចូលPIN របស់SIM ។ នៅសល់ការព្យាយាម%d ដង។ អ្នកនឹងត្រូវការទាក់ទងក្រុមហ៊ុនផ្ដល់សេវាទូរស័ព្ទដើម្បីជួយដោះសោឧបករណ៍ ប្រសិនបើវាមិនត្រឹមត្រូវម្ដងទៀត។</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">ឥឡូវនេះ SIMs ត្រូវបានបិទ។ សូមបញ្ចូលលេខកូដ PUK ដើម្បីបន្ត។ នៅសល់ការព្យាយាម %d ដង។ SIM នឹងត្រូវបិទជាអចិន្ត្រៃយ៍ ប្រសិនបើអ្នកបរាជ័យម្ដងទៀត។ សម្រាប់ព័ត៌មានបន្ថែម សូមទាក់ទងក្រុមហ៊ុនផ្ដល់សេវាទូរស័ព្ទ។</item>
+        <item quantity="one">ឥឡូវនេះ SIM ត្រូវបានបិទ។ សូមបញ្ចូលលេខកូដ PUK ដើម្បីបន្ត។ នៅសល់ការព្យាយាម%d ដង។ SIM នឹងត្រូវបិទជាអចិន្ត្រៃយ៍ ប្រសិនបើអ្នកបរាជ័យម្ដងទៀត។ ចំពោះព័ត៌មានបន្ថែម សូមទាក់ទងក្រុមហ៊ុនផ្ដល់សេវាទូរស័ព្ទ។</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">PIN ស៊ីមមិនត្រឹមត្រូវ។ %d ការប៉ុនប៉ងដែលនៅសល់។</item>
+        <item quantity="one">PIN ស៊ីមមិនត្រឹមត្រូវ។ %d ការប៉ុនប៉ងដែលនៅសល់។ អ្នកនឹងត្រូវការទាក់ទងក្រុមហ៊ុនផ្ដល់សេវាទូរស័ព្ទដើម្បីជួយដោះសោឧបករណ៍ ប្រសិនបើវាមិនត្រឹមត្រូវម្ដងទៀត។</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">កូដ PUK ស៊ីមមិនត្រឹមត្រូវ។ %d ការប៉ុនប៉ងដែលនៅសល់។ SIMs នឹងត្រូវបិទជាអចិន្ត្រៃយ៍ ប្រសិនបើវាមិនត្រឹមត្រូវម្ដងទៀត។</item>
+        <item quantity="one">កូដ PUK ស៊ីមមិនត្រឹមត្រូវ។ %d ការប៉ុនប៉ងដែលនៅសល់។ SIM នឹងត្រូវបិទជាអចិន្ត្រៃយ៍ ប្រសិនបើវាមិនត្រឹមត្រូវម្ដងទៀត។</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">ឧបករណ៍ត្រូវបានចាក់សោរយៈពេល %d ម៉ោង។ សូមបញ្ជាក់កូដសម្ងាត់។</item>
+        <item quantity="one">ឧបករណ៍ត្រូវបានចាក់សោរយៈពេល %d ម៉ោង។ សូមបញ្ជាក់កូដសម្ងាត់។</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">ឧបករណ៍ត្រូវបានចាក់សោរយៈពេល %d ម៉ោង។ សូមបញ្ជាក់គំរូដោះសោ។</item>
+        <item quantity="one">ឧបករណ៍ត្រូវបានចាក់សោរយៈពេល %d ម៉ោង។ សូមបញ្ជាក់គំរូដោះសោ។</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">ឧបករណ៍ត្រូវបានចាក់សោរយៈពេល %d ម៉ោង។ សូមបញ្ជាក់ PIN។</item>
+        <item quantity="one">ឧបករណ៍ត្រូវបានចាក់សោរយៈពេល %d ម៉ោង។ សូមបញ្ជាក់កូដសម្ងាត់។</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s និងធាតុ %3$d ផ្សេងទៀត</item>
+        <item quantity="one">%1$s, %2$s និងធាតុ %3$d ផ្សេងទៀត</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">នៅតែមានការជូនដំណឹង %s នៅក្នុងក្រុមនេះ។</item>
+        <item quantity="one">នៅតែមានការជូនដំណឹង %s នៅក្នុងក្រុមនេះ។</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">ប្រភេទការជូនដំណឹង 1 ត្រូវបានបញ្ជាក់សម្រាប់កម្មវិធីនេះ (សរុប%d)</item>
+        <item quantity="one">ប្រភេទការជូនដំណឹង 1 ត្រូវបានបញ្ជាក់សម្រាប់កម្មវិធីនេះ (សរុប%d)</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">%d អេក្រង់ក្នុងទិដ្ឋភាពទូទៅ</item>
+        <item quantity="one">មួយ អេក្រង់ក្នុងទិដ្ឋភាពទូទៅ</item>
+    </plurals>
+</resources>

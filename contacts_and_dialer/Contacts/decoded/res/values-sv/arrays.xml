@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>Välj från kontakter</item>
+        <item>Ange nummer</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>Engelska</item>
+        <item>Förenklad kinesiska</item>
+        <item>Traditionell kinesiska</item>
+        <item>Japanska</item>
+        <item>Koreanska</item>
+        <item>Ryska</item>
+        <item>Franska</item>
+        <item>Tyska</item>
+        <item>Danska</item>
+        <item>Nederländska</item>
+        <item>Finska</item>
+        <item>Ungerska</item>
+        <item>Italienska</item>
+        <item>Norska</item>
+        <item>Portugisiska</item>
+        <item>Spanska</item>
+        <item>Svenska</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>Lägg till ändå</item>
+        <item>Ersätt befintlig kontakt</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>Avmarkera</item>
+        <item>Annons</item>
+        <item>Försäkringsförsäljning</item>
+        <item>Misstänkt bedrägeri</item>
+        <item>Skräpsamtal</item>
+        <item>Fastighetsmäklare</item>
+        <item>Budtjänst och utkörningar</item>
+        <item>Budtjänst och utkörningar</item>
+        <item>Taxichaufför</item>
+        <item>Headhunter</item>
+        <item>Finansiella tjänster</item>
+        <item>Renovering och reparation</item>
+        <item>Ofta ringda nummer</item>
+        <item>Kundtjänstnummer</item>
+        <item>Rapporterade misstänkta nummer</item>
+    </string-array>
+</resources>

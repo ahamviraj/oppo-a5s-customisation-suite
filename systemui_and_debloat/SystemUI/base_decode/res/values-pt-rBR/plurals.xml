@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">Introduza o PIN do SIM. %d tentativa restante.</item>
+        <item quantity="one">Introduza o PIN do SIM. %d tentativa restante. Você precisa contatar a operadora para ajudar a desbloquear o dispositivo se ele estiver incorreto novamente.</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">Os SIMs agora estão desativados. Introduza os códigos PUK para continuar.%d tentativas restantes. O SIM será desativado permanentemente se você falhar mais uma vez. Contate as operadoras para obter mais informações.</item>
+        <item quantity="one">O SIM agora está desativado. Introduza o código PUK para continuar.%d tentativa restante. O SIM será desativado permanentemente se você falhar mais uma vez. Contate a operadora para obter mais informações.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">PIN do SIM incorreto. %d tentativa restante.</item>
+        <item quantity="one">PIN do SIM incorreto. %d tentativa restante. Você precisa contatar a operadora para ajudar a desbloquear o dispositivo se ele estiver incorreto novamente.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">Código PUK do SIM incorreto. %d tentativas restantes. Os SIMs serão desativados permanentemente se estiverem incorretos novamente.</item>
+        <item quantity="one">Código PUK do SIM incorreto. %d tentativa restante. O SIM será desativado permanentemente se estiver incorreto novamente.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">O dispositivo foi bloqueado por %d horas. Confirme o código de acesso.</item>
+        <item quantity="one">O dispositivo foi bloqueado por %d hora. Confirme o código de acesso.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">O dispositivo foi bloqueado por %d horas. Confirme o padrão de desbloqueio.</item>
+        <item quantity="one">O dispositivo foi bloqueado por %d hora. Confirme o padrão de desbloqueio.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">O dispositivo foi bloqueado por %d horas. Confirme o PIN.</item>
+        <item quantity="one">O dispositivo foi bloqueado por %d hora. Confirme o PIN.</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s e %3$d outros itens</item>
+        <item quantity="one">%1$s, %2$s e %3$d outros itens</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">Ainda há %s notificações neste grupo.</item>
+        <item quantity="one">Ainda há %s notificação neste grupo.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">1 categoria de notificação especificada para este aplicativo (%d no total)</item>
+        <item quantity="one">1 categoria de notificação especificada para este aplicativo (%d no total)</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">%d telas em Visão Geral</item>
+        <item quantity="one">Uma tela em Visão Geral</item>
+    </plurals>
+</resources>

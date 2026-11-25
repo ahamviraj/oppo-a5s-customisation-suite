@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="android_upgrading_apk">%1$d| %2$d| ກຳລັງກະກຽມລະບົບໃໝ່, ກະລຸນາລໍຖ້າ …</string>
+    <string name="android_upgrading_complete">ColorOS ອັບເກຣດສຳເລັດແລ້ວ</string>
+    <string name="android_upgrading_starting_apps">ColorOS ອັບເກຣດສຳເລັດແລ້ວ</string>
+    <string name="android_upgrading_title">ກໍາລັງອັບເກຣດ ColorOS …</string>
+    <string name="available_good_ssid">, ກະລຸນາເລືອກ Wi-Fi ຫຼືເຄືອຂ່າຍເຊລລູລາອື່ນ.</string>
+    <string name="available_ssid">ຄຸນນະພາບເຄືອຂ່າຍທີ່ຕໍ່າ</string>
+    <string name="ime_action_next">ຕໍ່ໄປ</string>
+    <string name="know_unavailable_ssid">ເຕືອນເມື່ອມີການສັບປ່ຽນແຕ່ລະຄັ້ງ</string>
+    <string name="lock_to_app_toast">ເພື່ອຖອນການປັກໝຸດໜ້າຈໍນີ້, ກະລຸນາກົດ ແລະ ລາກປຸ່ມທາງລັດຫຼາຍໜ້າວຽກ.</string>
+    <string name="lockscreen_carrier_default">ບໍ່ມີການບໍລິການ.</string>
+    <string name="notification_hidden_text">ປ້ອນເພື່ອເບິ່ງເນື້ອໃນຂອງຂໍ້ຄວາມ</string>
+    <string name="oppo_sla_cancel">ຍົກເລີກ</string>
+    <string name="oppo_sla_go_and_set">ໄປທີ່ການຕັ້ງຄ່າ</string>
+    <string name="oppo_sla_reminder">Wi-Fi ປະຈຸບັນໄດ້ຖືກກວດພົບວ່າຢູ່ໃນສະພາບຕໍ່າ. ເປີດ \"ເພີ່ມທະວິອັດຕະຄວາມໄວຂອງຊ່ອງທາງເຄືອຂ່າຍ\" ເພື່ອໃຊ້ Wi-Fi ແລະ ຂໍ້ມູນມືຖືພ້ອມກັນເພື່ອປະສົບການໃນການຫຼິ້ນອິນເຕີເນັດທີ່ຄ່ອງຕົວຍິ່ງຂຶ້ນ.</string>
+    <string name="perms_new_perm_prefix">ໃໝ່:</string>
+    <string name="tethered_notification_message">ແຕະເພື່ອຕັ້ງ</string>
+    <string name="type_wifi_connect_failed">ການເຊື່ອມຕໍ່ Wi-Fi ບໍ່ສຳເລັດ</string>
+    <string name="unavailable_ssid">​ບໍ່​ມີການເຊື່ີອມຕໍ່ຂໍ້ມູນ</string>
+    <string name="vpn_text_long">ເຊື່ອມຕໍ່ກັບ \"%s\" ແລ້ວ, ແຕະເພື່ອຈັດການເຄືອຂ່າຍ.</string>
+    <string name="wifi_assistant_allow">ອະນຸຍາດ</string>
+    <string name="wifi_assistant_deny">ປະຕິເສດ</string>
+    <string name="wifi_enhance_know">ຕົກລົງ</string>
+    <string name="wifi_enhance_unvalid">ບໍ່ສາມາດເຊື່ອມຕໍ່ກັບເຄືອຂ່າຍໄດ້</string>
+    <string name="wifi_p2p_connect">ເຊື່ອມຕໍ່</string>
+    <string name="wifi_p2p_dialog_default_title">ເຊື່ອມຕໍ່ກັບ \"%1$s\" ບໍ?</string>
+    <string name="wifi_p2p_failed_dialog_title">ບໍ່ສຳເລັດໃນການເປີດໃຊ້ງານ Wi-Fi Direct</string>
+    <string name="wifi_p2p_frequency_conflict_message">Wi-Fi ຈະຖືກຕັດການເຊື່ອມຕໍ່ໃນລະຫວ່າງການເຊື່ອມຕໍ່.</string>
+    <string name="wifi_p2p_message">ຍອມຮັບຄໍາເຊີນເພື່ອເຊື່ອມຕໍ່ກັບ \"%1$s\"ບໍ?</string>
+    <string name="wifi_p2p_ok">ຕົກລົງ</string>
+    <string name="wlan_assistant_select">, ອະນຸຍາດໃຫ້ຕົວຊ່ວຍ Wi-Fi ປັບປ່ຽນເຄືອຂ່າຍໄປເປັນເຄືອຂ່າຍທີ່ດີກວ່າເກົ່າບໍ?</string>
+    <string name="wlan_switch_data">, ຕົວຊ່ວຍ Wi-Fi ໄດ້ປັບປ່ຽນເຄືອຂ່າຍໄປເປັນເຊລລູລາໃຫ້ແກ່ທ່ານແລ້ວ.</string>
+    <string name="wlan_switch_data_checkbox">ຢ່າຖາມອີກ</string>
+    <string name="wlan_switch_data_message">ທ່ານສາມາດປິດໃຊ້ຄຸນສົມບັດນີ້ໄດ້ໃນ \"ການຕັ້ງຄ່າ - Wi-Fi - ຕົວຊ່ວຍ Wi-Fi\".</string>
+</resources>

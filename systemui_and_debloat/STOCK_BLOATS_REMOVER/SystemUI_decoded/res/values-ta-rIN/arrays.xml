@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="battery_options">
+        <item>எப்போதும் சதவிகிதத்தில் காட்டு</item>
+        <item>சார்ஜாகும் போது பேட்டரி பவரின் சதவிகிதத்தை காட்டு (இயல்புநிலை)</item>
+        <item>இந்த ஐகானை காட்டாதே</item>
+    </string-array>
+    <string-array name="clock_options">
+        <item>காட்சி மணிநேரம், நிமிடங்கள் மற்றும் வினாடிகள்</item>
+        <item>காட்சி மணிநேரம் மற்றும் நிமிடங்கள் (இயல்புநிலை)</item>
+        <item>இந்த ஐகானை காட்டாதே</item>
+    </string-array>
+    <string-array name="nav_bar_buttons">
+        <item>கிளிப்போர்டு</item>
+        <item>விசைக் குறியீடு</item>
+        <item>விசைப்பலகை மாற்றி</item>
+        <item>ஏதுமில்லை</item>
+    </string-array>
+    <string-array name="nav_bar_layouts">
+        <item>இயல்பு</item>
+        <item>கச்சிதம்</item>
+        <item>இடது புறமாய்</item>
+        <item>வலது புறமாய்</item>
+    </string-array>
+</resources>

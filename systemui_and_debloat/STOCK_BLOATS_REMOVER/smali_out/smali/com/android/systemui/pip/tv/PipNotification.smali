@@ -1,0 +1,700 @@
+.class public Lcom/android/systemui/pip/tv/PipNotification;
+.super Ljava/lang/Object;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/android/systemui/pip/tv/PipNotification$1;,
+        Lcom/android/systemui/pip/tv/PipNotification$2;,
+        Lcom/android/systemui/pip/tv/PipNotification$3;,
+        Lcom/android/systemui/pip/tv/PipNotification$4;
+    }
+.end annotation
+
+
+# static fields
+.field private static final ACTION_CLOSE:Ljava/lang/String; = "PipNotification.close"
+
+.field private static final ACTION_MENU:Ljava/lang/String; = "PipNotification.menu"
+
+.field private static final DEBUG:Z
+
+.field private static final NOTIFICATION_TAG:Ljava/lang/String;
+
+.field private static final TAG:Ljava/lang/String; = "PipNotification"
+
+
+# instance fields
+.field private mArt:Landroid/graphics/Bitmap;
+
+.field private mDefaultIconResId:I
+
+.field private mDefaultTitle:Ljava/lang/String;
+
+.field private final mEventReceiver:Landroid/content/BroadcastReceiver;
+
+.field private mMediaController:Landroid/media/session/MediaController;
+
+.field private mMediaControllerCallback:Landroid/media/session/MediaController$Callback;
+
+.field private final mNotificationBuilder:Landroid/app/Notification$Builder;
+
+.field private final mNotificationManager:Landroid/app/NotificationManager;
+
+.field private mNotified:Z
+
+.field private mPipListener:Lcom/android/systemui/pip/tv/PipManager$Listener;
+
+.field private final mPipManager:Lcom/android/systemui/pip/tv/PipManager;
+
+.field private final mPipMediaListener:Lcom/android/systemui/pip/tv/PipManager$MediaListener;
+
+.field private mTitle:Ljava/lang/String;
+
+
+# direct methods
+.method static synthetic -get0()Z
+    .locals 1
+
+    sget-boolean v0, Lcom/android/systemui/pip/tv/PipNotification;->DEBUG:Z
+
+    return v0
+.end method
+
+.method static synthetic -get1(Lcom/android/systemui/pip/tv/PipNotification;)Landroid/media/session/MediaController;
+    .locals 1
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x14
+    nop
+
+    return-object v0
+.end method
+
+.method static synthetic -get2(Lcom/android/systemui/pip/tv/PipNotification;)Landroid/media/session/MediaController$Callback;
+    .locals 1
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x18
+    nop
+
+    return-object v0
+.end method
+
+.method static synthetic -get3(Lcom/android/systemui/pip/tv/PipNotification;)Z
+    .locals 1
+
+    #disallowed odex opcode
+    #iget-boolean-quick v0, p0, field@0x38
+    nop
+
+    return v0
+.end method
+
+.method static synthetic -get4(Lcom/android/systemui/pip/tv/PipNotification;)Lcom/android/systemui/pip/tv/PipManager;
+    .locals 1
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x28
+    nop
+
+    return-object v0
+.end method
+
+.method static synthetic -set0(Lcom/android/systemui/pip/tv/PipNotification;Landroid/media/session/MediaController;)Landroid/media/session/MediaController;
+    .locals 0
+
+    #disallowed odex opcode
+    #iput-object-quick p1, p0, field@0x14
+    nop
+
+    return-object p1
+.end method
+
+.method static synthetic -wrap0(Lcom/android/systemui/pip/tv/PipNotification;)Z
+    .locals 1
+
+    invoke-direct {p0}, Lcom/android/systemui/pip/tv/PipNotification;->updateMediaControllerMetadata()Z
+
+    move-result v0
+
+    return v0
+.end method
+
+.method static synthetic -wrap1(Lcom/android/systemui/pip/tv/PipNotification;)V
+    .locals 0
+
+    invoke-direct {p0}, Lcom/android/systemui/pip/tv/PipNotification;->dismissPipNotification()V
+
+    #disallowed odex opcode
+    #return-void-no-barrier
+    nop
+.end method
+
+.method static synthetic -wrap2(Lcom/android/systemui/pip/tv/PipNotification;)V
+    .locals 0
+
+    invoke-direct {p0}, Lcom/android/systemui/pip/tv/PipNotification;->notifyPipNotification()V
+
+    #disallowed odex opcode
+    #return-void-no-barrier
+    nop
+.end method
+
+.method static constructor <clinit>()V
+    .locals 1
+
+    const-class v0, Lcom/android/systemui/pip/tv/PipNotification;
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0}, vtable@50
+    nop
+
+    move-result-object v0
+
+    sput-object v0, Lcom/android/systemui/pip/tv/PipNotification;->NOTIFICATION_TAG:Ljava/lang/String;
+
+    sget-boolean v0, Lcom/android/systemui/pip/tv/PipManager;->DEBUG:Z
+
+    sput-boolean v0, Lcom/android/systemui/pip/tv/PipNotification;->DEBUG:Z
+
+    #disallowed odex opcode
+    #return-void-no-barrier
+    nop
+.end method
+
+.method public constructor <init>(Landroid/content/Context;)V
+    .locals 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    invoke-static {}, Lcom/android/systemui/pip/tv/PipManager;->getInstance()Lcom/android/systemui/pip/tv/PipManager;
+
+    move-result-object v0
+
+    #disallowed odex opcode
+    #iput-object-quick v0, p0, field@0x28
+    nop
+
+    new-instance v0, Lcom/android/systemui/pip/tv/PipNotification$1;
+
+    invoke-direct {v0, p0}, Lcom/android/systemui/pip/tv/PipNotification$1;-><init>(Lcom/android/systemui/pip/tv/PipNotification;)V
+
+    #disallowed odex opcode
+    #iput-object-quick v0, p0, field@0x24
+    nop
+
+    new-instance v0, Lcom/android/systemui/pip/tv/PipNotification$2;
+
+    invoke-direct {v0, p0}, Lcom/android/systemui/pip/tv/PipNotification$2;-><init>(Lcom/android/systemui/pip/tv/PipNotification;)V
+
+    #disallowed odex opcode
+    #iput-object-quick v0, p0, field@0x18
+    nop
+
+    new-instance v0, Lcom/android/systemui/pip/tv/PipNotification$3;
+
+    invoke-direct {v0, p0}, Lcom/android/systemui/pip/tv/PipNotification$3;-><init>(Lcom/android/systemui/pip/tv/PipNotification;)V
+
+    #disallowed odex opcode
+    #iput-object-quick v0, p0, field@0x2c
+    nop
+
+    new-instance v0, Lcom/android/systemui/pip/tv/PipNotification$4;
+
+    invoke-direct {v0, p0}, Lcom/android/systemui/pip/tv/PipNotification$4;-><init>(Lcom/android/systemui/pip/tv/PipNotification;)V
+
+    #disallowed odex opcode
+    #iput-object-quick v0, p0, field@0x10
+    nop
+
+    const-string/jumbo v0, "notification"
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {p1, v0}, vtable@97
+    nop
+
+    move-result-object v0
+
+    check-cast v0, Landroid/app/NotificationManager;
+
+    #disallowed odex opcode
+    #iput-object-quick v0, p0, field@0x20
+    nop
+
+    new-instance v0, Landroid/app/Notification$Builder;
+
+    sget-object v1, Lcom/android/systemui/util/NotificationChannels;->TVPIP:Ljava/lang/String;
+
+    invoke-direct {v0, p1, v1}, Landroid/app/Notification$Builder;-><init>(Landroid/content/Context;Ljava/lang/String;)V
+
+    const/4 v1, 0x1
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v1}, vtable@67
+    nop
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v1}, vtable@69
+    nop
+
+    move-result-object v0
+
+    const-string/jumbo v1, "sys"
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v1}, vtable@40
+    nop
+
+    move-result-object v0
+
+    new-instance v1, Landroid/app/Notification$TvExtender;
+
+    invoke-direct {v1}, Landroid/app/Notification$TvExtender;-><init>()V
+
+    const-string/jumbo v2, "PipNotification.menu"
+
+    invoke-static {p1, v2}, Lcom/android/systemui/pip/tv/PipNotification;->createPendingIntent(Landroid/content/Context;Ljava/lang/String;)Landroid/app/PendingIntent;
+
+    move-result-object v2
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v1, v2}, vtable@19
+    nop
+
+    move-result-object v1
+
+    const-string/jumbo v2, "PipNotification.close"
+
+    invoke-static {p1, v2}, Lcom/android/systemui/pip/tv/PipNotification;->createPendingIntent(Landroid/content/Context;Ljava/lang/String;)Landroid/app/PendingIntent;
+
+    move-result-object v2
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v1, v2}, vtable@20
+    nop
+
+    move-result-object v1
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v1}, vtable@23
+    nop
+
+    move-result-object v0
+
+    #disallowed odex opcode
+    #iput-object-quick v0, p0, field@0x1c
+    nop
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x28
+    nop
+
+    #disallowed odex opcode
+    #iget-object-quick v1, p0, field@0x24
+    nop
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v1}, vtable@11
+    nop
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x28
+    nop
+
+    #disallowed odex opcode
+    #iget-object-quick v1, p0, field@0x2c
+    nop
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v1}, vtable@12
+    nop
+
+    new-instance v0, Landroid/content/IntentFilter;
+
+    invoke-direct {v0}, Landroid/content/IntentFilter;-><init>()V
+
+    const-string/jumbo v1, "PipNotification.menu"
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v1}, vtable@12
+    nop
+
+    const-string/jumbo v1, "PipNotification.close"
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v1}, vtable@12
+    nop
+
+    #disallowed odex opcode
+    #iget-object-quick v1, p0, field@0x10
+    nop
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {p1, v1, v0}, vtable@125
+    nop
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {p0, p1}, vtable@11
+    nop
+
+    return-void
+.end method
+
+.method private static createPendingIntent(Landroid/content/Context;Ljava/lang/String;)Landroid/app/PendingIntent;
+    .locals 3
+
+    new-instance v0, Landroid/content/Intent;
+
+    invoke-direct {v0, p1}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+
+    const/4 v1, 0x0
+
+    const/high16 v2, 0x10000000
+
+    invoke-static {p0, v1, v0, v2}, Landroid/app/PendingIntent;->getBroadcast(Landroid/content/Context;ILandroid/content/Intent;I)Landroid/app/PendingIntent;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method private dismissPipNotification()V
+    .locals 3
+
+    const/4 v0, 0x0
+
+    #disallowed odex opcode
+    #iput-boolean-quick v0, p0, field@0x38
+    nop
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x20
+    nop
+
+    sget-object v1, Lcom/android/systemui/pip/tv/PipNotification;->NOTIFICATION_TAG:Ljava/lang/String;
+
+    const/16 v2, 0x44c
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v1, v2}, vtable@14
+    nop
+
+    #disallowed odex opcode
+    #return-void-no-barrier
+    nop
+.end method
+
+.method private notifyPipNotification()V
+    .locals 5
+
+    const/4 v4, 0x0
+
+    const/4 v1, 0x1
+
+    #disallowed odex opcode
+    #iput-boolean-quick v1, p0, field@0x38
+    nop
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x1c
+    nop
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v1}, vtable@78
+    nop
+
+    move-result-object v0
+
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v2
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v2, v3}, vtable@95
+    nop
+
+    move-result-object v0
+
+    #disallowed odex opcode
+    #iget-quick v1, p0, field@0x34
+    nop
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v1}, vtable@79
+    nop
+
+    move-result-object v1
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x30
+    nop
+
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x30
+    nop
+
+    :goto_0
+    #disallowed odex opcode
+    #invoke-virtual-quick {v1, v0}, vtable@52
+    nop
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x8
+    nop
+
+    if-eqz v0, :cond_1
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x1c
+    nop
+
+    new-instance v1, Landroid/app/Notification$BigPictureStyle;
+
+    invoke-direct {v1}, Landroid/app/Notification$BigPictureStyle;-><init>()V
+
+    #disallowed odex opcode
+    #iget-object-quick v2, p0, field@0x8
+    nop
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v1, v2}, vtable@30
+    nop
+
+    move-result-object v1
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v1}, vtable@86
+    nop
+
+    :goto_1
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x20
+    nop
+
+    sget-object v1, Lcom/android/systemui/pip/tv/PipNotification;->NOTIFICATION_TAG:Ljava/lang/String;
+
+    #disallowed odex opcode
+    #iget-object-quick v2, p0, field@0x1c
+    nop
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v2}, vtable@15
+    nop
+
+    move-result-object v2
+
+    const/16 v3, 0x44c
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v1, v3, v2}, vtable@45
+    nop
+
+    #disallowed odex opcode
+    #return-void-no-barrier
+    nop
+
+    :cond_0
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0xc
+    nop
+
+    goto :goto_0
+
+    :cond_1
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x1c
+    nop
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v4}, vtable@86
+    nop
+
+    goto :goto_1
+.end method
+
+.method private updateMediaControllerMetadata()Z
+    .locals 4
+
+    const/4 v0, 0x0
+
+    #disallowed odex opcode
+    #iget-object-quick v1, p0, field@0x28
+    nop
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v1}, vtable@15
+    nop
+
+    move-result-object v1
+
+    if-eqz v1, :cond_4
+
+    #disallowed odex opcode
+    #iget-object-quick v1, p0, field@0x28
+    nop
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v1}, vtable@15
+    nop
+
+    move-result-object v1
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v1}, vtable@16
+    nop
+
+    move-result-object v2
+
+    if-eqz v2, :cond_4
+
+    const-string/jumbo v0, "android.media.metadata.DISPLAY_TITLE"
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v2, v0}, vtable@17
+    nop
+
+    move-result-object v0
+
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    const-string/jumbo v0, "android.media.metadata.TITLE"
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v2, v0}, vtable@17
+    nop
+
+    move-result-object v0
+
+    :cond_0
+    const-string/jumbo v1, "android.media.metadata.ALBUM_ART"
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v2, v1}, vtable@13
+    nop
+
+    move-result-object v1
+
+    if-nez v1, :cond_3
+
+    const-string/jumbo v1, "android.media.metadata.ART"
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v2, v1}, vtable@13
+    nop
+
+    move-result-object v1
+
+    move-object v3, v1
+
+    move-object v1, v0
+
+    move-object v0, v3
+
+    :goto_0
+    #disallowed odex opcode
+    #iget-object-quick v2, p0, field@0x30
+    nop
+
+    invoke-static {v1, v2}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1
+
+    #disallowed odex opcode
+    #iget-object-quick v2, p0, field@0x8
+    nop
+
+    if-eq v0, v2, :cond_2
+
+    :cond_1
+    #disallowed odex opcode
+    #iput-object-quick v1, p0, field@0x30
+    nop
+
+    #disallowed odex opcode
+    #iput-object-quick v0, p0, field@0x8
+    nop
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_2
+    const/4 v0, 0x0
+
+    return v0
+
+    :cond_3
+    move-object v3, v1
+
+    move-object v1, v0
+
+    move-object v0, v3
+
+    goto :goto_0
+
+    :cond_4
+    move-object v1, v0
+
+    goto :goto_0
+.end method
+
+
+# virtual methods
+.method onConfigurationChanged(Landroid/content/Context;)V
+    .locals 2
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {p1}, vtable@88
+    nop
+
+    move-result-object v0
+
+    const v1, 0x7f0b04f3
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v1}, vtable@55
+    nop
+
+    move-result-object v0
+
+    #disallowed odex opcode
+    #iput-object-quick v0, p0, field@0xc
+    nop
+
+    const v0, 0x7f020740
+
+    #disallowed odex opcode
+    #iput-quick v0, p0, field@0x34
+    nop
+
+    #disallowed odex opcode
+    #iget-boolean-quick v0, p0, field@0x38
+    nop
+
+    if-eqz v0, :cond_0
+
+    invoke-direct {p0}, Lcom/android/systemui/pip/tv/PipNotification;->notifyPipNotification()V
+
+    :cond_0
+    #disallowed odex opcode
+    #return-void-no-barrier
+    nop
+.end method

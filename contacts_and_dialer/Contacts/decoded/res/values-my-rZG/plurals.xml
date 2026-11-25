@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">အဖြဲ႔ဝင္ %1$d ဦး</item>
+        <item quantity="one">အဖြဲ႔ဝင္ %1$d ဦး</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">အဖြဲ႕ဝင္ %d ဦး</item>
+        <item quantity="one">အဖြဲ႕ဝင္ %d ဦး</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d အဆက္အသြယ္မ်ား</item>
+        <item quantity="one">1 အဆက္အသြယ္</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d အသံေမးလ္မ်ား</item>
+        <item quantity="one">အသံေမးလ္</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">အဆက္အသြယ္ %1$d ဦး မွာ %2$s မွ ျဖစ္သည္</item>
+        <item quantity="one">%2$s တြင္ အဆက္အသြယ္ %1$d ဦး ပါဝင္သည္</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">ကူးထည့္ျခင္း မေအာင္ျမင္ပါ။ အဆက္အသြယ္ %1$d ဦးကို ကူးထည့္လုိက္သည္</item>
+        <item quantity="one">ကူးထည့္ျခင္း မေအာင္ျမင္ပါ။ အဆက္အသြယ္ %1$d ဦးကို ကူးထည့္လုိက္သည္</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">%d အဆက္အသြယ္ ၁ ဦး ေတြ႔သည္</item>
+        <item quantity="one">1အဆက္အသြယ္ ၁ ဦး ေတြ႔သည္</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">FOUND %1$d အြန္လိုင္း ဖလွယ္ အဆက္အသြယ္မ်ား (%2$s)</item>
+        <item quantity="one">အြန္လိုင္း ဖလွယ္ အဆက္အသြယ္ ​၁ ဦး ေတြ႔သည္ (%2$s)</item>
+    </plurals>
+</resources>

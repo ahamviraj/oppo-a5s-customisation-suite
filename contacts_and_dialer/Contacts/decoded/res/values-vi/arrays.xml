@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>Chọn từ danh bạ</item>
+        <item>Nhập số thủ công</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>Tiếng Anh</item>
+        <item>Tiếng Trung giản thể</item>
+        <item>Tiếng Trung phồn thể</item>
+        <item>Tiếng Nhật</item>
+        <item>Tiếng Hàn Quốc</item>
+        <item>Tiếng Nga</item>
+        <item>Tiếng Pháp</item>
+        <item>Tiếng Đức</item>
+        <item>Tiếng Đan Mạch</item>
+        <item>Tiếng Hà Lan</item>
+        <item>Tiếng Phần Lan</item>
+        <item>Tiếng Hungari</item>
+        <item>Tiếng Ý</item>
+        <item>Tiếng Na Uy</item>
+        <item>Tiếng Bồ Đào Nha</item>
+        <item>Tiếng Tây Ban Nha</item>
+        <item>Tiếng Thụy Điển</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>Vẫn thêm nếu trùng tên đã tồn tại</item>
+        <item>Thay hồ sơ trùng tên</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>Bỏ đánh dấu</item>
+        <item>Quảng cáo</item>
+        <item>Kinh doanh bảo hiểm</item>
+        <item>Gian lận nghi ngờ</item>
+        <item>Cuộc gọi quấy rối</item>
+        <item>Công ty bất động sản</item>
+        <item>Chuyển phát nhanh và đồ mang đi</item>
+        <item>Chuyển phát nhanh và đồ mang đi</item>
+        <item>Người lái xe taxi</item>
+        <item>Người săn tuyển nhân sự</item>
+        <item>Dịch vụ tài chính</item>
+        <item>Cải tạo và sửa chữa</item>
+        <item>Số thường gọi</item>
+        <item>Số dịch vụ khách hàng</item>
+        <item>Số đáng ngờ đã được báo cáo</item>
+    </string-array>
+</resources>

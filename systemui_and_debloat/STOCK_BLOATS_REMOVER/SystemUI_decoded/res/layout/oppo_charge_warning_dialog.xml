@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:overScrollMode="ifContentScrolls"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:paddingBottom="@oppo:dimen/color_alert_dialog_content_panel_padding_bottom" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@oppo:dimen/oppo_dialog_customview_padding_left" android:paddingEnd="@oppo:dimen/oppo_dialog_customview_padding_right">
+        <ImageView android:gravity="center" android:layout_gravity="center" android:id="@id/image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@oppo:dimen/color_alert_dialog_content_panel_padding_top" android:contentDescription="@null" />
+        <TextView android:gravity="center" android:layout_gravity="center" android:id="@id/textView1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@oppo:dimen/color_alert_dialog_content_panel_padding_top" android:textIsSelectable="false" style="?oppo:attr/textAppearanceDialogLarge" />
+        <CheckBox android:id="@id/checkBox1" android:layout_width="wrap_content" android:layout_height="wrap_content" style="?oppo:attr/textAppearanceDialogSmall" />
+    </LinearLayout>
+</ScrollView>

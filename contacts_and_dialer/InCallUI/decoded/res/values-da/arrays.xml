@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>Ikke markeret</item>
+        <item>Annonce</item>
+        <item>Forsikringssalg</item>
+        <item>Mistanke om bedrageri</item>
+        <item>Chikaneopkald</item>
+        <item>Ejendomsmæglere</item>
+        <item>Kurer og fastfood</item>
+        <item>Kurer og fastfood</item>
+        <item>Taxachauffør</item>
+        <item>Headhunter</item>
+        <item>Finansielle tjenester</item>
+        <item>Renovering og reparation</item>
+        <item>Hyppigt opkaldte numre</item>
+        <item>Kundeservicenummer</item>
+        <item>Rapporteret mistænkeligt nummer</item>
+    </string-array>
+</resources>

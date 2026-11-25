@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>Seleziona dai contatti</item>
+        <item>Inserisci manualmente</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>Inglese</item>
+        <item>Cinese semplificato</item>
+        <item>Cinese tradizionale</item>
+        <item>Giapponese</item>
+        <item>Coreano</item>
+        <item>Russo</item>
+        <item>Francese</item>
+        <item>Tedesco</item>
+        <item>Danese</item>
+        <item>Olandese</item>
+        <item>Finlandese</item>
+        <item>Ungherese</item>
+        <item>Italiano</item>
+        <item>Norvegese</item>
+        <item>Portoghese</item>
+        <item>Spagnolo</item>
+        <item>Svedese</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>Aggiungi lo stesso</item>
+        <item>Sostituisci contatto esistente</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>Deseleziona</item>
+        <item>Pubblicità</item>
+        <item>Vendita prodotti assicurativi</item>
+        <item>Frode sospetta</item>
+        <item>Chiamate indesiderate</item>
+        <item>Agenti immobiliari</item>
+        <item>Corrieri e trasportatori</item>
+        <item>Corrieri e trasportatori</item>
+        <item>Tassista</item>
+        <item>Reclutatore</item>
+        <item>Servizi finanziari</item>
+        <item>Ristrutturazione e riparazione</item>
+        <item>Numero chiamato frequentemente</item>
+        <item>Numero servizio clienti</item>
+        <item>Numero sospetto segnalato</item>
+    </string-array>
+</resources>

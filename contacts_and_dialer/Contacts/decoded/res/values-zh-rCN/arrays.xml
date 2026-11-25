@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>从联系人选择</item>
+        <item>手动输入号码</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>英语</item>
+        <item>简体中文</item>
+        <item>繁体中文</item>
+        <item>日语</item>
+        <item>韩语</item>
+        <item>俄语</item>
+        <item>法语</item>
+        <item>德语</item>
+        <item>丹麦语</item>
+        <item>荷兰语</item>
+        <item>芬兰语</item>
+        <item>匈牙利语</item>
+        <item>意大利语</item>
+        <item>挪威语</item>
+        <item>葡萄牙语</item>
+        <item>西班牙语</item>
+        <item>瑞典语</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>同名记录仍添加</item>
+        <item>替换同名记录</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>取消标记</item>
+        <item>广告推销</item>
+        <item>保险销售</item>
+        <item>疑似诈骗</item>
+        <item>骚扰电话</item>
+        <item>房产中介</item>
+        <item>快递外卖</item>
+        <item>快递外卖</item>
+        <item>出租司机</item>
+        <item>招聘猎头</item>
+        <item>金融理财</item>
+        <item>装修维修</item>
+        <item>高频呼叫号码</item>
+        <item>客服号码</item>
+        <item>违法号码</item>
+    </string-array>
+    <string-array name="ted_classic_cn_marks">
+        <item>取消标记</item>
+        <item>广告推销</item>
+        <item>保险销售</item>
+        <item>疑似诈骗</item>
+        <item>骚扰电话</item>
+        <item>房产中介</item>
+        <item>快递服务</item>
+        <item>外卖送餐</item>
+        <item>出租司机</item>
+        <item>招聘猎头</item>
+        <item>金融理财</item>
+        <item>装修维修</item>
+        <item>高频呼叫号码</item>
+        <item>客服号码</item>
+        <item>违法号码</item>
+    </string-array>
+</resources>

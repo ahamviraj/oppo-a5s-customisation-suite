@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="duration_hours">
+        <item quantity="other">ཆུ་ཚོད་ %d</item>
+        <item quantity="one">ཆུ་ཚོད་ 1</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="other">སྐར་ %d</item>
+        <item quantity="one">སྐར་ 1</item>
+    </plurals>
+    <plurals name="duration_seconds">
+        <item quantity="other">%dསྐར་ཆ་རྣམས།</item>
+        <item quantity="one">སྐར་ཆ། 1</item>
+    </plurals>
+</resources>

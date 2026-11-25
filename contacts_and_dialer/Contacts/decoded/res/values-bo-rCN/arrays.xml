@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>འབྲེལ་གཏུག་དག་ནས་འདེམས།</item>
+        <item>ལག་པས་ཨང་གྲངས་ཞིག་འཇུག</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>དབྱིན་སྐད།</item>
+        <item>རྒྱ་ཡིག་ཚུགས་གསར།</item>
+        <item>རྒྱ་ཡིག་ཚུགས་རྙིང་།</item>
+        <item>ཉི་ཧོང་སྐད།</item>
+        <item>ཀོ་རི་ཡའི་སྐད།</item>
+        <item>ཨུ་རུ་སུའི་སྐད།</item>
+        <item>ཧྥ་རན་སིའི་སྐད།</item>
+        <item>འཇར་མན་སྐད་ཡིག</item>
+        <item>ཌེན་མརཀ་སྐད་</item>
+        <item>ཧོ་ལན་ཌའི་སྐད།</item>
+        <item>ཧྥི་ལན་སྐད་</item>
+        <item>ཧུང་གྷ་རིའི་སྐད་</item>
+        <item>ཨི་ཊ་ལིའི་སྐད།</item>
+        <item>ནོར་ཝེའི་སྐད་</item>
+        <item>ཕོར་ཆུ་གྷལ་སྐད།</item>
+        <item>སི་པེན་གྱི་སྐད།</item>
+        <item>སི་ཝེ་དེན་སྐད་</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>གང་ལྟར་སྣོན།</item>
+        <item>གནས་བཞིན་པའི་འབྲེལ་གཏུག་བརྗེ་ཚབ་བྱ།</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>རྟགས་རྒྱག་མེད་པ།</item>
+        <item>ཚོང་འཕྲིན།</item>
+        <item>ཉེན་སྲུང་ཕྱིར་བཙོང་</item>
+        <item>དོགས་ཡོད་གཡོ་ཟོལ།</item>
+        <item>བསུན་གཙེར་ཁ་པར་དག</item>
+        <item>ས་ཁང་བདག་ཁོངས་ངོ་ཚབ།</item>
+        <item>སྐྱེལ་འདྲེན་དང་འོར་འདྲེན།</item>
+        <item>སྐྱེལ་འདྲེན་དང་འོར་འདྲེན།</item>
+        <item>གླ་གཏོང་ཁ་ལོ་པ།</item>
+        <item>Headhunter</item>
+        <item>དངུལ་རྩའི་ཞབས་ཞུ།</item>
+        <item>སྒྲིག་བཟོ་དང་བསྐྱར་གསོ།</item>
+        <item>རྒྱུན་པར་གཏོང་བའི་ཨང་གྲངས།</item>
+        <item>ཚོང་ཤག་ཞབས་ཞུའི་ཨང་གྲངས།</item>
+        <item>དོགས་ཟོན་ཨང་གྲངས་ཞུ་གཏུག་བྱས་པ།</item>
+    </string-array>
+</resources>

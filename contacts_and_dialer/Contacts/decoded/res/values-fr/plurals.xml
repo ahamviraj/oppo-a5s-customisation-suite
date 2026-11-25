@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d membre(s)</item>
+        <item quantity="one">%1$d membre(s)</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d memb.</item>
+        <item quantity="one">%d memb.</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d contacts</item>
+        <item quantity="one">1 contact</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d messages vocaux</item>
+        <item quantity="one">Message vocal</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d contacts proviennent de %2$s</item>
+        <item quantity="one">%2$s contient %1$d contact</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">"L'importation a échoué, %1$d contacts importés"</item>
+        <item quantity="one">"L'importation a échoué, %1$d contacts importés"</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">%dCONTACTS TROUVÉS</item>
+        <item quantity="one">1 contact trouvé</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">%1$d CONTACTS ONLINE EXCHANGE TROUVÉS (%2$s)</item>
+        <item quantity="one">1 CONTACT ONLINE EXCHANGE TROUVÉ (%2$s)</item>
+    </plurals>
+</resources>

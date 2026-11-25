@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">Entrez le code PIN de la carte SIM. %d tentatives restantes.</item>
+        <item quantity="one">"Entrez le code PIN de la carte SIM. %d tentative restante. Si le code est toujours incorrect, vous devrez contacter l'opérateur pour qu'il vous aide à déverrouiller l'appareil."</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">"Les cartes SIM sont maintenant désactivées. Veuillez entrer les codes PUK pour continuer. %d tentatives restantes. En cas d'échec répété, les cartes SIM seront définitivement désactivées. Veuillez contacter les opérateurs pour plus d'informations."</item>
+        <item quantity="one">"La carte SIM est maintenant désactivée. Veuillez entrer le code PUK pour continuer. %d tentative restante. En cas d'échec répété, la carte SIM sera définitivement désactivée. Veuillez contacter l'opérateur pour plus d'informations."</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">Code PIN de la carte SIM incorrect. %d tentatives restantes.</item>
+        <item quantity="one">"Code PIN de la carte SIM incorrect. %d tentative restante. Si le code est toujours incorrect, vous devrez contacter l'opérateur pour qu'il vous aide à déverrouiller l'appareil."</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">Code PUK de la carte SIM incorrect. %d tentatives restantes. Si le code est toujours incorrect, les cartes SIM seront définitivement désactivées.</item>
+        <item quantity="one">Code PUK de la carte SIM incorrect. %d tentative restante. Si le code est toujours incorrect, la carte SIM sera définitivement désactivée.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">"L'appareil est verrouillé pendant %d heures. Confirmez le code."</item>
+        <item quantity="one">"L'appareil est verrouillé pendant %d heure. Confirmez le code."</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">"L'appareil est verrouillé pendant %d heures. Confirmez le schéma de déverrouillage."</item>
+        <item quantity="one">"L'appareil est verrouillé pendant %d heure. Confirmez le schéma de déverrouillage."</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">"L'appareil est verrouillé pendant %d heures. Confirmez le code PIN."</item>
+        <item quantity="one">"L'appareil est verrouillé pendant %d heure. Confirmez le code PIN."</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s et %3$d autres éléments</item>
+        <item quantity="one">%1$s, %2$s et %3$d autres éléments</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">Il y a encore %s notifications dans ce groupe.</item>
+        <item quantity="one">Il y a encore %s notification dans ce groupe.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">1 catégorie de notification spécifiée pour cette app (%d au total)</item>
+        <item quantity="one">1 catégorie de notification spécifiée pour cette app (%d au total)</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">%d écrans dans Aperçu</item>
+        <item quantity="one">Un écran dans Aperçu</item>
+    </plurals>
+</resources>

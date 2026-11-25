@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="android_upgrading_apk">%1$d| %2$d| កំពុងរៀបចំប្រព័ន្ធថ្មី សូមរង់ចាំ …</string>
+    <string name="android_upgrading_complete">បានដំឡើងជំនាន់ ColorOS ដោយជោគជ័យ</string>
+    <string name="android_upgrading_starting_apps">បានដំឡើងជំនាន់ ColorOS ដោយជោគជ័យ</string>
+    <string name="android_upgrading_title">កំពុងដំឡើងជំនាក់ ColorOS …</string>
+    <string name="available_good_ssid">, សូមជ្រើសបណ្ដាញWi-Fi ឬបណ្ដាញទិន្នន័យចល័តមួយផ្សេងទៀត។</string>
+    <string name="available_ssid">គុណភាពបណ្ដាញខ្សោយ</string>
+    <string name="ime_action_next">បន្ទាប់</string>
+    <string name="know_unavailable_ssid">រំលឹករាល់ពេលប្ដូរម្ដងៗ</string>
+    <string name="lock_to_app_toast">ដើម្បីដកខ្ទាស់អេក្រង់នេះ សូមចុចឲ្យជាប់គ្រាប់ចុចផ្លូវកាត់ពហុមុខងារ។</string>
+    <string name="lockscreen_carrier_default">គ្មានសេវា។</string>
+    <string name="notification_hidden_text">បញ្ចូលដើម្បីមើលមាតិកាសារ</string>
+    <string name="oppo_sla_cancel">បោះបង់</string>
+    <string name="oppo_sla_go_and_set">ទៅកាន់ការកំណត់</string>
+    <string name="oppo_sla_reminder">Wi-Fi បច្ចុប្បន្នត្រូវបានរកឃើញថាកំពុងមានស្ថានភាពខ្សោយ។ បើក \"ការបង្កើនល្បឿនបណ្ដាញទ្វេដង\" ដើម្បីប្រើ Wi-Fi &amp; ទិន្នន័យចល័តក្នុងពេលដំណាលគ្នាសម្រាប់បទពិសោធន៍អ៊ីនធឺណិតកាន់តែរលូន។</string>
+    <string name="perms_new_perm_prefix">ថ្មី:</string>
+    <string name="tethered_notification_message">ប៉ះដើម្បីបង្កើត</string>
+    <string name="type_wifi_connect_failed">ការភ្ជាប់ Wi-Fi បានបរាជ័យ</string>
+    <string name="unavailable_ssid">គ្មានការតភ្ជាប់ទិន្នន័យ</string>
+    <string name="vpn_text_long">បានភ្ជាប់ទៅ %s។ ប៉ះដើម្បីគ្រប់គ្រងបណ្តាញ។</string>
+    <string name="wifi_assistant_allow">អនុញ្ញាត</string>
+    <string name="wifi_assistant_deny">បដិសេធ</string>
+    <string name="wifi_enhance_know">ព្រម</string>
+    <string name="wifi_enhance_unvalid">មិនអាចភ្ជាប់ទៅបណ្តាញ</string>
+    <string name="wifi_p2p_connect">ភ្ជាប់</string>
+    <string name="wifi_p2p_dialog_default_title">ភ្ជាប់ទៅ \"%1$s\"?</string>
+    <string name="wifi_p2p_failed_dialog_title">បានបរាជ័យក្នុងការបើក Wi-Fi Direct</string>
+    <string name="wifi_p2p_frequency_conflict_message">Wi-Fi នឹងត្រូវផ្ដាច់ក្នុងអំឡុងពេលភ្ជាប់។</string>
+    <string name="wifi_p2p_message">ព្រមទទួលយកការអញ្ជើញដើម្បីភ្ជាប់ទៅ \"%1$s\"?</string>
+    <string name="wifi_p2p_ok">ព្រម</string>
+    <string name="wlan_assistant_select">អនុញ្ញាត​ឲ្យ​ជំនួយការ Wi-Fi ប្ដូរបណ្ដាញទៅ​បណ្ដាញដែលល្អជាងនេះឬ?</string>
+    <string name="wlan_switch_data">, ជំនួយការ​ Wi-Fi បានប្ដូរបណ្ដាញទៅទិន្នន័យចល័តសម្រាប់អ្នក។</string>
+    <string name="wlan_switch_data_checkbox">កុំសួរម្តងទៀត</string>
+    <string name="wlan_switch_data_message">អ្នកអាចបិទលក្ខណៈពិសេសនេះនៅក្នុង \"ការកំណត់ - Wi-Fi - ជំនួយការ Wi-Fi \"។</string>
+</resources>

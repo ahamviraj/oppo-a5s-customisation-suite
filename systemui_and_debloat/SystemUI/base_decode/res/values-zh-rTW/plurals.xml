@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">輸入 SIM PIN 碼，您還有 %d 次嘗試機會。</item>
+        <item quantity="one">輸入 SIM PIN 碼，您還有 %d 次嘗試機會。如果仍然失敗，則必須聯絡電信業者幫您解鎖裝置。</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">SIM 卡現已被停用。請輸入 PUK 碼後繼續。您還有 %d 次嘗試機會，如果仍然失敗，則 SIM 卡將永遠無法使用。請聯絡電信業者瞭解詳細資訊。</item>
+        <item quantity="one">SIM 卡現已被停用。請輸入 PUK 碼後繼續。您還有 %d 次嘗試機會，如果仍然失敗，則 SIM 卡將永遠無法使用。請聯絡電信業者瞭解詳細資訊。</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">SIM 卡 PIN 碼不正確，您還有 %d 次嘗試機會。</item>
+        <item quantity="one">SIM 卡 PIN 碼不正確，您還有 %d 次嘗試機會。如果仍不正確，則需要聯絡電信業者幫您解鎖裝置。</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">SIM 卡 PUK 碼不正確，您還有 %d 次嘗試機會。如果仍不正確，SIM 卡將永遠無法使用。</item>
+        <item quantity="one">SIM 卡 PUK 碼不正確，您還有 %d 次嘗試機會。如果仍不正確，SIM 卡將永遠無法使用。</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">裝置已保持鎖定狀態達 %d 小時。請確認密碼。</item>
+        <item quantity="one">裝置已保持鎖定狀態達 %d 小時。請確認密碼。</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">裝置已保持鎖定狀態達 %d 小時。請確認解鎖圖案。</item>
+        <item quantity="one">裝置已保持鎖定狀態達 %d 小時。請確認解鎖圖案。</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">裝置已保持鎖定狀態達 %d 小時。請確認 PIN。</item>
+        <item quantity="one">裝置已保持鎖定狀態達 %d 小時。請確認 PIN。</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s、%2$s 以及另外 %3$d 項</item>
+        <item quantity="one">%1$s、%2$s 以及另外 %3$d 項</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">此群組內還有 %s 則通知。</item>
+        <item quantity="one">此群組內還有 %s 則通知。</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">此應用指定的 1 個通知類別（共 %d 個）</item>
+        <item quantity="one">此應用指定的 1 個通知類別（共 %d 個）</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">總覽中有 %d 個螢幕</item>
+        <item quantity="one">總覽中有 1 個螢幕</item>
+    </plurals>
+</resources>

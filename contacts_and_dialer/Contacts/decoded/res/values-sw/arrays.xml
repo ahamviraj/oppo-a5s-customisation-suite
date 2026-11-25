@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>Chagua kutoka kwa waasiliani</item>
+        <item>Ingiza nambari kwa mkono</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>Kiingereza</item>
+        <item>Kichina kilio rahisi</item>
+        <item>Kichina kienyeji</item>
+        <item>Kijapani</item>
+        <item>Kikorea</item>
+        <item>Kirusi</item>
+        <item>Kifaransa</item>
+        <item>Ya Ujerumani</item>
+        <item>Ya Denimaki</item>
+        <item>Kiholanzi</item>
+        <item>Ya Ufini</item>
+        <item>Ya Hungaria</item>
+        <item>Kiitalia</item>
+        <item>Ya Norwei</item>
+        <item>Ya Ureno</item>
+        <item>Kihispania</item>
+        <item>Ya Uswidi</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>Ongeza hata hivyo</item>
+        <item>Badilisha mwasiliani aliyopo</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>Ondoa alama</item>
+        <item>Matangazo</item>
+        <item>Mauzo ya Bima</item>
+        <item>Ulaghai Unaoshukiwa</item>
+        <item>Simu Sumbufu</item>
+        <item>Maajenti wa Mali Isiyohamishika</item>
+        <item>Tarishi na Kuchukua</item>
+        <item>Tarishi na Kuchukua</item>
+        <item>Dereva wa Teksi</item>
+        <item>Mtafutaji wa wafanyakazi wanaofaa</item>
+        <item>Huduma za Kifedha</item>
+        <item>Ukarabati na Marekebisho</item>
+        <item>Nambari Inayopigwa Mara kwa Mara</item>
+        <item>Nambari ya Huduma kwa Wateja</item>
+        <item>Imeripoti Nambari Isiyoaminika</item>
+    </string-array>
+</resources>

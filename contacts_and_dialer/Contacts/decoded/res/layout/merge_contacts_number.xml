@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/oppo_option_menu_bar" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:oppo="http://schemas.android.com/apk/res/oppo">
+    <com.oppo.widget.OppoListView android:id="@id/list" android:paddingBottom="@oppo:dimen/M5" android:fitsSystemWindows="true" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:divider="@null" android:layout_above="@oppo:id/color_bottom_menu_view_id" android:layout_alignParentTop="true" oppo:springEnabled="true" oppo:fillDivider="false" style="@oppo:style/Widget.OPPO.ListView.Group" />
+    <com.color.widget.ColorSplitMenuView android:id="@oppo:id/color_bottom_menu_view_id" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+</RelativeLayout>

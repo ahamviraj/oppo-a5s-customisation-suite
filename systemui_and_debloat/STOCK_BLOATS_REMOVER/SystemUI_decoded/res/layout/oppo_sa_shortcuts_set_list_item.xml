@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="@dimen/oppo_shortcuts_dragsort_list_item_height" android:minHeight="@dimen/oppo_shortcuts_dragsort_list_item_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <FrameLayout android:id="@id/icon_bg" android:layout_width="@dimen/oppo_sa_setting_icon_bg_size" android:layout_height="@dimen/oppo_sa_setting_icon_bg_size" android:layout_marginStart="@oppo:dimen/color_list_item_default_left_margin" android:layout_marginEnd="@oppo:dimen/oppo_list_item_function_both_side_icon_between_text_margin">
+            <ImageView android:layout_gravity="center" android:id="@id/img_func" android:visibility="gone" android:layout_width="@dimen/oppo_sa_setting_icon_bg_size" android:layout_height="@dimen/oppo_sa_setting_icon_bg_size" android:contentDescription="@null" />
+            <ImageView android:layout_gravity="center" android:id="@id/img_app" android:visibility="gone" android:layout_width="28.0dip" android:layout_height="28.0dip" android:contentDescription="@null" />
+            <ImageView android:layout_gravity="center" android:id="@id/img_app_clone_corner" android:visibility="gone" android:layout_width="28.0dip" android:layout_height="28.0dip" android:src="@drawable/oppo_sa_app_clone_corner" android:contentDescription="@null" />
+        </FrameLayout>
+        <TextView android:textAppearance="?android:textAppearanceMedium" android:gravity="center_vertical" android:id="@id/text" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:textDirection="locale" />
+        <ImageView android:layout_gravity="center" android:tag="drag_view" android:background="@drawable/oppo_listview_dragsort_move" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@null" android:layout_marginStart="@oppo:dimen/oppo_list_item_margin_between_widget_and_title" android:layout_marginEnd="@oppo:dimen/oppo_list_item_function_icon_margin_right" />
+    </LinearLayout>
+    <ImageView android:layout_gravity="bottom" android:id="@id/coloritemdiver" android:background="@oppo:drawable/color_divider_horizontal_without_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" android:contentDescription="@null" android:layout_marginStart="@dimen/oppo_shortcuts_dragsort_list_driver_margin_start" />
+</FrameLayout>

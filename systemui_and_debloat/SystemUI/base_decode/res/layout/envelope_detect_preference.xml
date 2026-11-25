@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:background="@color/envelope_bg_color" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <RelativeLayout android:background="@drawable/envelope_settings_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/envelope_settings_bg_margin" android:layout_marginRight="@dimen/envelope_settings_bg_margin">
+            <TextView android:textColor="@color/oppo_color_c12" android:id="@id/count_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/envelope_settings_text_margin_top" android:text="@string/envelope_settings_count_text" android:layout_centerHorizontal="true" />
+            <TextView android:textSize="@oppo:dimen/TF22" android:textColor="#fffdda77" android:id="@id/envelope_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/envelope_settings_count_margin_top" android:layout_below="@id/count_text" android:layout_centerHorizontal="true" />
+            <TextView android:textColor="@color/oppo_color_c12" android:id="@id/count_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/envelope_settings_unit_margin_bottom" android:text="@string/envelope_settings_unit" android:layout_toRightOf="@id/envelope_count" android:layout_alignBottom="@id/envelope_count" android:layout_marginStart="@dimen/envelope_settings_unit_margin_start" />
+        </RelativeLayout>
+    </LinearLayout>
+</LinearLayout>

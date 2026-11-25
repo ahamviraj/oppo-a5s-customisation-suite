@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d সদস্য</item>
+        <item quantity="one">%1$d সদস্য</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d সদস্য</item>
+        <item quantity="one">%d সদস্য</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d পরিচিতজন</item>
+        <item quantity="one">১জন পরিচিতজন</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$dভয়েস মেইল</item>
+        <item quantity="one">ভয়েস মেইল</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d পরিচিতজন %2$s থেকে</item>
+        <item quantity="one">%2$s আছে %1$d পরিচিতজন</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">আমদানি ব্যর্থ হয়েছে। %1$d পরিচিতজন আমদানি হয়নি</item>
+        <item quantity="one">আমদানি ব্যর্থ হয়েছে। %1$d পরিচিতজন আমদানি হয়নি</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">%d পরিচিতজন পাওয়া গেছে</item>
+        <item quantity="one">1 জন পরিচিতজন পাওয়া গেছে</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">%1$d অনলাইন এক্সচেঞ্জ কনটাক্ট লাভ করুন (%2$s)</item>
+        <item quantity="one">১টি অনলাইন এক্সচেঞ্জ কনটাক্ট লাভ করুন (%2$s)</item>
+    </plurals>
+</resources>

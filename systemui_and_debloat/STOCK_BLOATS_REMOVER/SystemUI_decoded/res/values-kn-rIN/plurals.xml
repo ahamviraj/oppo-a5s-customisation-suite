@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">SIM PIN ನಮೂದಿಸಿ. %d ಪ್ರಯತ್ನಗಳು ಉಳಿದಿವೆ.</item>
+        <item quantity="one">SIM PIN ನಮೂದಿಸಿ. %d ಪ್ರಯತ್ನ ಉಳಿದಿದೆ. ಅದು ಮತ್ತೆ ತಪ್ಪಾದರೆ, ನೀವು ಸಾಧನವನ್ನು ಅನ್ ಲಾಕ್ ಮಾಡಲು ಸಹಾಯಕ್ಕಾಗಿ ವಾಹಕವನ್ನು ಸಂಪರ್ಕಿಸತಕ್ಕದ್ದು.</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">SIM ಗಳು ಈಗ ನಿಷ್ಕ್ರಿಯಗೊಂಡಿವೆ. ಮುಂದುವರಿಯಲು ದಯವಿಟ್ಟು PUK ಕೋಡ್ ಗಳನ್ನು ನಮೂದಿಸಿ. %d ಪ್ರಯತ್ನಗಳು ಉಳಿದಿವೆ. ನೀವು ಮತ್ತೊಮ್ಮೆ ವಿಫಲರಾದರೆ SIM ಶಾಶ್ವತವಾಗಿ ನಿಷ್ಕ್ರಿಯಗೊಳ್ಳುತ್ತದೆ. ಹೆಚ್ಚಿನ ಮಾಹಿತಿಗಾಗಿ ದಯವಿಟ್ಟು ವಾಹಕಗಳನ್ನು ಸಂಪರ್ಕಿಸಿ.</item>
+        <item quantity="one">SIM ಈಗ ನಿಷ್ಕ್ರಿಯಗೊಂಡಿದೆ. ಮುಂದುವರಿಯಲು ದಯವಿಟ್ಟು PUK ಕೋಡ್ ನಮೂದಿಸಿ. %d ಪ್ರಯತ್ನ ಉಳಿದಿದೆ. ನೀವು ಮತ್ತೊಮ್ಮೆ ವಿಫಲರಾದರೆ SIM ಶಾಶ್ವತವಾಗಿ ನಿಷ್ಕ್ರಿಯಗೊಳ್ಳುತ್ತದೆ. ಹೆಚ್ಚಿನ ಮಾಹಿತಿಗಾಗಿ ದಯವಿಟ್ಟು ನಿಮ್ಮ ವಾಹಕವನ್ನು ಸಂಪರ್ಕಿಸಿ.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">ತಪ್ಪು SIM PIN. %d ಪ್ರಯತ್ನಗಳು ಉಳಿದಿವೆ.</item>
+        <item quantity="one">ತಪ್ಪು SIM PIN. %d ಪ್ರಯತ್ನ ಉಳಿದಿದೆ. ಅದು ಮತ್ತೆ ತಪ್ಪಾದರೆ, ನೀವು ಸಾಧನವನ್ನು ಅನ್ ಲಾಕ್ ಮಾಡಲು ಸಹಾಯಕ್ಕಾಗಿ ವಾಹಕವನ್ನು ಸಂಪರ್ಕಿಸತಕ್ಕದ್ದು.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">ತಪ್ಪು SIM PUK ಕೋಡ್. %d ಪ್ರಯತ್ನಗಳು ಉಳಿದಿವೆ. ಅದು ಮತ್ತೆ ತಪ್ಪಾದರೆ SIM ಗಳು ಶಾಶ್ವತವಾಗಿ ನಿಷ್ಕ್ರಿಯಗೊಳ್ಳುತ್ತದೆ.</item>
+        <item quantity="one">ತಪ್ಪು SIM PUK ಕೋಡ್. %d ಪ್ರಯತ್ನ ಉಳಿದಿದೆ. ಅದು ಮತ್ತೆ ತಪ್ಪಾದರೆ SIM ಶಾಶ್ವತವಾಗಿ ನಿಷ್ಕ್ರಿಯಗೊಳ್ಳುತ್ತದೆ.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">ಸಾಧನವು %d ಗಂಟೆಗಳ ತನಕ ಲಾಕ್ ಆಗಿದೆ. ದಯವಿಟ್ಟು ಪಾಸ್‍ಕೋಡನ್ನು ದೃಢೀಕರಿಸಿ.</item>
+        <item quantity="one">ಸಾಧನವು %d ಗಂಟೆಯ ತನಕ ಲಾಕ್ ಆಗಿದೆ. ದಯವಿಟ್ಟು ಪಾಸ್‍ಕೋಡನ್ನು ದೃಢೀಕರಿಸಿ.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">ಸಾಧನವು %d ಗಂಟೆಗಳ ತನಕ ಲಾಕ್ ಆಗಿದೆ. ದಯವಿಟ್ಟು ಅನ್‍ಲಾಕ್ ವಿನ್ಯಾಸವನ್ನು ದೃಢೀಕರಿಸಿ.</item>
+        <item quantity="one">ಸಾಧನವು %d ಗಂಟೆಯ ತನಕ ಲಾಕ್ ಆಗಿದೆ. ದಯವಿಟ್ಟು ಅನ್‍ಲಾಕ್ ವಿನ್ಯಾಸವನ್ನು ದೃಢೀಕರಿಸಿ.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">ಸಾಧನವು %d ಗಂಟೆಗಳ ತನಕ ಲಾಕ್ ಆಗಿದೆ. ದಯವಿಟ್ಟು PIN ಅನ್ನು ದೃಢೀಕರಿಸಿ.</item>
+        <item quantity="one">ಸಾಧನವು %d ಗಂಟೆಯ ತನಕ ಲಾಕ್ ಆಗಿದೆ. ದಯವಿಟ್ಟು PIN ಅನ್ನು ದೃಢೀಕರಿಸಿ.</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s ಮತ್ತು %3$d ಇತರೆ ಐಟಂಗಳು</item>
+        <item quantity="one">%1$s, %2$s ಮತ್ತು %3$d ಇತರೆ ಐಟಂಗಳು</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">ಈ ಗುಂಪಿನಲ್ಲಿ ಇನ್ನೂ %s ಅಧಿಸೂಚನೆಗಳಿವೆ.</item>
+        <item quantity="one">ಈ ಗುಂಪಿನಲ್ಲಿ ಇನ್ನೂ %s ಅಧಿಸೂಚನೆ ಇದೆ.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">ಈ ಆಪ್ಲಿಕೇಶನ್ ಗಾಗಿ ನಿರ್ದಿಷ್ಟಪಡಿಸಲಾಗಿರುವ 1 ಅಧಿಸೂಚನೆಯ ವರ್ಗ (ಒಟ್ಟು %d)</item>
+        <item quantity="one">ಈ ಆಪ್ಲಿಕೇಶನ್ ಗಾಗಿ ನಿರ್ದಿಷ್ಟಪಡಿಸಲಾಗಿರುವ 1 ಅಧಿಸೂಚನೆಯ ವರ್ಗ (ಒಟ್ಟು%d)</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">ಅವಲೋಕನದಲ್ಲಿ %d ಸ್ಕ್ರೀನ್‌ಗಳು</item>
+        <item quantity="one">ಅವಲೋಕನದಲ್ಲಿ ಒಂದು ಸ್ಕ್ರೀನ್</item>
+    </plurals>
+</resources>

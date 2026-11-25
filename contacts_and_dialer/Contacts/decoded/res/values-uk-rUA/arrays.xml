@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>Вибрати з контактів телефону</item>
+        <item>Внести номер вручну</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>Англійська</item>
+        <item>Спрощена китайська</item>
+        <item>Традиційна китайська</item>
+        <item>Японська</item>
+        <item>Корейська</item>
+        <item>Російська</item>
+        <item>Французька</item>
+        <item>Німецька</item>
+        <item>Данська</item>
+        <item>Нідерландська</item>
+        <item>Фінська</item>
+        <item>Угорська</item>
+        <item>Італійська</item>
+        <item>Норвезька</item>
+        <item>Португальська</item>
+        <item>Іспанська</item>
+        <item>Шведська</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>Додати все одно</item>
+        <item>Замінити існуючий контакт</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>Скасувати позначення</item>
+        <item>Реклама</item>
+        <item>Страхові продажі</item>
+        <item>Підозри на шахрайство</item>
+        <item>Виклики з метою цькування</item>
+        <item>Агенти з нерухомості</item>
+        <item>"Кур'єр і послуги замовлення їжі \"на виніс\""</item>
+        <item>"Кур'єр і послуги замовлення їжі \"на виніс\""</item>
+        <item>Водій таксі</item>
+        <item>Рекрутер</item>
+        <item>Фінансові послуги</item>
+        <item>Реконструкція й ремонт</item>
+        <item>Номер, що часто викликається</item>
+        <item>Номер служби підтримки клієнтів</item>
+        <item>Повідомлений підозрілий номер</item>
+    </string-array>
+</resources>

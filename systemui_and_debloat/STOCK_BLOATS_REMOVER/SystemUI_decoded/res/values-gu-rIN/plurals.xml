@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">SIM PIN ધાખલ કરો. %d પ્રયાસો બાકી.</item>
+        <item quantity="one">SIM PIN દાખલ કરો. %d પ્રયાસ બાકી. જો તે ફરીથી ખોટું છે તો ઉપકરણને અનલૉક કરવામાં સહાય માટે તમારે કેરિયરનો સંપર્ક કરવો પડશે.</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">SIMs હવે અક્ષમ છે. ચાલુ રાખવા માટે કૃપા કરીને PUK કોડ દાખલ કરો. %d પ્રયાસો બાકી. જો તમે ફરીથી નિષ્ફળ થશો તો SIM કાયમ માટે અક્ષમ થશે. કૃપા કરીને વધુ માહિતી માટે કેરિયરોનો સંપર્ક કરો.</item>
+        <item quantity="one">SIM હવે અક્ષમ છે. ચાલુ રાખવા માટે કૃપા કરીને PUK કોડ દાખલ કરો. %dપ્રયાસ બાકી. જો તમે ફરીથી નિષ્ફળ થશો તો SIM કાયમ માટે અક્ષમ થશે. કૃપા કરીને વધુ માહિતી માટે કેરિયરનો સંપર્ક કરો.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">ખોટો SIM PIN. %d પ્રયાસો બાકી.</item>
+        <item quantity="one">ખોટો SIM PIN. %d પ્રયાસ બાકી. જો તે ફરીથી ખોટું છે તો ઉપકરણને અનલૉક કરવામાં સહાય માટે તમારે કેરિયરનો સંપર્ક કરવો પડશે.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">ખોટો SIM PUK કોડ. %d પ્રયાસો બાકી. જો તે ફરીથી ખોટું છે તો SIMs કાયમ માટે અક્ષમ થશે.</item>
+        <item quantity="one">ખોટો SIM PUK કોડ. %d પ્રયાસ બાકી. જો તે ફરીથી ખોટું છે, તો SIM કાયમ માટે અક્ષમ થશે.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">આ ઉપકરણ %d કલાક માટે લૉક થઇ ગયું છે. કૃપા કરી પાસકોડની પુષ્ટિ કરો.</item>
+        <item quantity="one">આ ઉપકરણ %d કલાક માટે લૉક થઇ ગયું છે. કૃપા કરી પાસકોડની પુષ્ટિ કરો.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">આ ઉપકરણ %d કલાક માટે લૉક થઇ ગયું છે. કૃપા કરી અનલૉક પેટર્નની પુષ્ટિ કરો.</item>
+        <item quantity="one">આ ઉપકરણ %d કલાક માટે લૉક થઇ ગયું છે. કૃપા કરી અનલૉક પેટર્નની પુષ્ટિ કરો.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">આ ઉપકરણ %d કલાક માટે લૉક થઇ ગયું છે. કૃપા કરી PIN ની પુષ્ટિ કરો.</item>
+        <item quantity="one">આ ઉપકરણ %d કલાક માટે લૉક થઇ ગયું છે. કૃપા કરી PIN ની પુષ્ટિ કરો.</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s અને %3$d અન્ય આઇટમો</item>
+        <item quantity="one">%1$s, %2$s અને %3$d અન્ય આઇટમો</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">હજી પણ %s આ જૂથમાં સૂચનો.</item>
+        <item quantity="one">હજી પણ %s આ જૂથમાં સૂચન.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">1 આ એપ્લિકેશન માટે સૂચના કેટેગરી (%d in total)ઉલ્લેખ કરેલ છે</item>
+        <item quantity="one">1 આ એપ્લિકેશન માટે સૂચના કેટેગરી (%d in total)ઉલ્લેખ કરેલ છે</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">%d સ્ક્રીન્સ ઓવરવ્યૂમાં છે</item>
+        <item quantity="one">એક સ્ક્રીન વિહંગાવલોકનમાં છે</item>
+    </plurals>
+</resources>

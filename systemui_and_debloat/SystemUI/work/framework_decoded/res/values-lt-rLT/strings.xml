@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_good_ssid">pasirinkite kitą „Wi-Fi“ arba mobilųjį tinklą.</string>
+    <string name="available_ssid">Prasta tinklo kokybė</string>
+    <string name="date_and_time" formatted="false">%b %-e, %Y, %-l:%M:%S %p</string>
+    <string name="date_time">%1$s, %2$s</string>
+    <string name="face_name_template">Veidas %d</string>
+    <string name="gr_abandon">Nutraukti</string>
+    <string name="gr_cancel">Atšaukti</string>
+    <string name="gr_do_down">Įdiegti...</string>
+    <string name="gr_do_down_down">Atsisiųsti...</string>
+    <string name="gr_down_tip_content">Įdiegiama „Google Services Framework“, palaukite...</string>
+    <string name="gr_down_tip_content_down">Atsisiunčiama „Google Services Framework“. Vėliau bus įdiegiama. Palaukite...</string>
+    <string name="gr_exception">„Google Services Framework“ diegimo klaida, bandykite dar kartą vėliau.</string>
+    <string name="gr_exception_down">„Google Services Framework“ atsisiuntimo ir diegimo klaida, bandykite dar kartą vėliau.</string>
+    <string name="gr_network">Tinklo triktys, patikrinkite tinklo ryšį ir bandykite dar kartą.</string>
+    <string name="gr_never_remind">Niekada nepriminti</string>
+    <string name="gr_no_oppo_roam_tip">Nepavyko pasiekti „Google“ paslaugų dėl apribojimų, susijusių su operatoriaus tinklu. Naudokite vietinę SIM kortelę arba įjunkite „Wi-Fi“ tinklą ir bandykite dar kartą.</string>
+    <string name="gr_not_access_tip">Nepavyko pasiekti „Google“ paslaugų naudojant dabartinį tinklą.</string>
+    <string name="gr_ok">Gerai</string>
+    <string name="gr_oppo_roam">„ORoaming“</string>
+    <string name="gr_oppo_roam_tip">Nepavyko pasiekti „Google“ paslaugų dėl apribojimų, susijusių su operatoriaus tinklu. Naudokite vietinę SIM kortelę, įjunkite „Wi-Fi“ tinklą arba įsigykite vietinį duomenų planą naudodamiesi „OPPO“ tarptinkliniu ryšiu ir bandykite dar kartą.</string>
+    <string name="gr_reinstall_progress_tip_content">Reikia iš naujo inicijuoti %s, kad būtų galima naudoti „Google Services Framework“. Palaukite...</string>
+    <string name="gr_space">Nepakanka laisvos vietos, išvalykite ir bandykite dar kartą.</string>
+    <string name="gr_succ">Inicijavimas atliktas, spustelėkite Gerai, kad paleistumėte %s.</string>
+    <string name="gr_succ_down">„Google Services Framework“ sėkmingai įdiegta. Spustelėkite Gerai, norėdami paleisti %s.</string>
+    <string name="gr_tip_content">%s reikia „Google Services Framework“. Nedelsiant įdiegti „Google Services Framework“?</string>
+    <string name="gr_tip_content_down">%s reikia „Google Services Framework“. Atsisiunčiant bus naudojami duomenys. Nedelsiant atsisiųsti ir įdiegti „Google Services Framework“?</string>
+    <string name="gr_tip_installing_gr">Įdiegiama „Google Services Framework“. Programa laikinai nepasiekiama. Bandykite dar kartą vėliau</string>
+    <string name="gr_tip_title">Įspėjimas</string>
+    <string name="know_unavailable_ssid">Priminti kiekvieną kartą perjungiant</string>
+    <string name="lockscreen_carrier_default">Nėra ryšio</string>
+    <string name="month_day_year" formatted="false">%B %-e, %Y</string>
+    <string name="not_allow_running_process">Pagal saugumo politiką programą draudžiama paleisti.</string>
+    <string name="notification_hidden_text">Įeikite, kad peržiūrėtumėte praneš. turinį</string>
+    <string name="oppo_lockscreen_carrier_default">No service</string>
+    <string name="oppo_sla_cancel">Atšaukti</string>
+    <string name="oppo_sla_go_and_set">Eiti į „Nuostatos“</string>
+    <string name="oppo_sla_reminder">Nustatyta, kad dabartinis „Wi-Fi“ veikia blogai. Įjunkite parinktį „Dvigubas kanalo tinklo spartinimas“, kad vienu metu būtų naudojami „Wi-Fi“ ir mobiliojo ryšio duomenys, siekdami užtikrinti, kad internetas veiktų sklandžiau.</string>
+    <string name="time_of_day" formatted="false">%-l:%M:%S %p</string>
+    <string name="type_wifi_connect_failed">„WiFi“ prisijungti nepavyko</string>
+    <string name="unavailable_ssid">Nėra duomenų ryšio</string>
+    <string name="wifi_assistant_allow">Leisti</string>
+    <string name="wifi_assistant_deny">Atmesti</string>
+    <string name="wifi_enhance_know">Supratau</string>
+    <string name="wifi_enhance_unvalid">Prisijungti prie tinklo nepavyko</string>
+    <string name="wlan_assistant_select">, leisti „Wi-Fi“ pagelbikliui įjungti geresnį tinklą?</string>
+    <string name="wlan_switch_data">„Wi-Fi“ pagelbiklis įjungė mobiliojo ryšio tinklą.</string>
+    <string name="wlan_switch_data_checkbox">Daugiau neklausti</string>
+    <string name="wlan_switch_data_message">Galite išjungti šią funkciją dalyje „Nustatymai – „Wi-Fi“ – „Wi-Fi“ pagelbiklis.</string>
+    <string name="zzz_engineeringmode_warning_message">Sistemos sutrikimo / gedimo pavojus, palieskite, kad uždarytumėte</string>
+    <string name="zzz_engineeringmode_warning_title">Įjungtas „Inžinerinis režimas“</string>
+</resources>

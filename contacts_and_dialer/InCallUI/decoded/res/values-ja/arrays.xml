@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>マーク解除</item>
+        <item>広告</item>
+        <item>保険セールス</item>
+        <item>不正行為の疑い</item>
+        <item>迷惑電話</item>
+        <item>不動産会社</item>
+        <item>宅配およびテイクアウト</item>
+        <item>宅配およびテイクアウト</item>
+        <item>タクシー運転手</item>
+        <item>ヘッドハンター</item>
+        <item>金融サービス</item>
+        <item>リフォームおよび修繕</item>
+        <item>通話頻度の高い番号</item>
+        <item>顧客サービス番号</item>
+        <item>報告された不審な番号</item>
+    </string-array>
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>સંપર્કોમાંથી પસંદ કરો</item>
+        <item>એક સંખ્યા મેન્યુઅલી દાખલ કરો</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>અંગ્રેજી</item>
+        <item>સરળીકૃત ચીની</item>
+        <item>પારંપરિક ચીની</item>
+        <item>જાપાનીઝ</item>
+        <item>કોરિયન</item>
+        <item>રશિયન</item>
+        <item>ફ્રેન્ચ</item>
+        <item>જર્મન</item>
+        <item>ડૅનિશ</item>
+        <item>ડચ</item>
+        <item>ફિનિશ</item>
+        <item>હંગેરિયન</item>
+        <item>ઇટાલિયન</item>
+        <item>નૉર્વેજિયન</item>
+        <item>પોર્ટુગીઝ</item>
+        <item>સ્પેનિશ</item>
+        <item>સ્વિડીશ</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>કોઈ પણ રીતે ઉમેરો</item>
+        <item>હાજર સંપર્કને બદલો</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>અચિહ્નિત કરો</item>
+        <item>જાહેરાત</item>
+        <item>વીમા વેચાણ</item>
+        <item>શંકાસ્પદ છેતરપીંડી</item>
+        <item>પજવણી કૉલ</item>
+        <item>રિયલ એસ્ટેટ એજન્ટો</item>
+        <item>કુરિયર અને ટેકઅવે</item>
+        <item>કુરિયર અને ટેકઅવે</item>
+        <item>ટૅક્સી ડ્રાઇવર</item>
+        <item>હેડહંટર</item>
+        <item>નાણાકીય સેવાઓ</item>
+        <item>નવીનીકરણ અને સમારકામ</item>
+        <item>વારંવાર કૉલ કરેલ નંબર</item>
+        <item>ગ્રાહક સેવા નંબર</item>
+        <item>જાણ કરાઈ હોય તેવો શંકાસ્પદ નંબર</item>
+    </string-array>
+</resources>

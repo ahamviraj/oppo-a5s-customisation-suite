@@ -1,0 +1,39 @@
+.class final synthetic Lcom/android/systemui/doze/-$Lambda$5D-qktfRQdiZuJWCYYe1CwTdSjk;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# direct methods
+.method private final synthetic $m$0()V
+    .locals 0
+
+    invoke-static {}, Lcom/android/systemui/doze/DozeUi;->lambda$-com_android_systemui_doze_DozeUi_5289()V
+
+    #disallowed odex opcode
+    #return-void-no-barrier
+    nop
+.end method
+
+.method public synthetic constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    #disallowed odex opcode
+    #return-void-no-barrier
+    nop
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 0
+
+    invoke-direct {p0}, Lcom/android/systemui/doze/-$Lambda$5D-qktfRQdiZuJWCYYe1CwTdSjk;->$m$0()V
+
+    #disallowed odex opcode
+    #return-void-no-barrier
+    nop
+.end method

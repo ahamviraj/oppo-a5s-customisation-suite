@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d dalībnieki</item>
+        <item quantity="one">%1$d dalībnieks</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d dalībnieki</item>
+        <item quantity="one">%d dalībnieks</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d kontaktpersonas</item>
+        <item quantity="one">1 kontaktpersona</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d balss pasta ziņojumi</item>
+        <item quantity="one">Balss pasts</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d kontaktpersonas ir no %2$s</item>
+        <item quantity="one">%2$s satur %1$d kontaktpersonu</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">Imports neizdevās. %1$d kontaktpersonas tika importētas</item>
+        <item quantity="one">Imports neizdevās. %1$d kontaktpersona tika importēta</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">ATRASTAS %d KONTAKTPERSONAS</item>
+        <item quantity="one">ATRASTA 1 KONTAKTPERSONA\u0009</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">ATRASTAS %1$d TIEŠSAISTES APMAIŅAS KONTAKTPERSONAS (%2$s)</item>
+        <item quantity="one">ATRASTA 1 TIEŠSAISTES APMAIŅAS KONTAKTPERSONA (%2$s)</item>
+    </plurals>
+</resources>

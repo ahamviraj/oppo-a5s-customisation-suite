@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>Atlasīt no kontaktpersonām</item>
+        <item>Ievadīt numuru manuāli</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>Angļu</item>
+        <item>Vienkāršotā ķīniešu valoda</item>
+        <item>Tradicionālā ķīniešu valoda</item>
+        <item>Japāņu</item>
+        <item>Korejiešu</item>
+        <item>Krievu</item>
+        <item>Franču</item>
+        <item>Vācu</item>
+        <item>Dāņu</item>
+        <item>Holandiešu</item>
+        <item>Somu</item>
+        <item>Ungāru</item>
+        <item>Itāļu</item>
+        <item>Norvēģu</item>
+        <item>Portugāļu</item>
+        <item>Spāņu</item>
+        <item>Zviedru</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>Pievienot jebkurā gadījumā</item>
+        <item>Aizstāt esošo kontaktu</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>Noņemt atzīmi</item>
+        <item>Reklāma</item>
+        <item>Apdrošināšanas pārdošana</item>
+        <item>Aizdomas par krāpšanu</item>
+        <item>Uzmācīgi zvani</item>
+        <item>Nekustamā īpašuma aģenti</item>
+        <item>Piegāde ar kurjeru un līdzņemšana</item>
+        <item>Piegāde ar kurjeru un līdzņemšana</item>
+        <item>Taksometra vadītājs</item>
+        <item>Kvalificētu kadru izraudzītājs</item>
+        <item>Finanšu pakalpojumi</item>
+        <item>Renovācija un remonts</item>
+        <item>Bieži izsaukts numurs</item>
+        <item>Klientu apkalpošanas tālruņa numurs</item>
+        <item>Ziņotais aizdomīgais numurs</item>
+    </string-array>
+</resources>

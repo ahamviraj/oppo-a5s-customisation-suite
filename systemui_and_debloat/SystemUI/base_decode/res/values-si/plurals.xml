@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">වැරදි SIM PIN ඇතුළු කරන්න. උත්සාහයන් %d ඉතිරියි.</item>
+        <item quantity="one">වැරදි SIM PIN ඇතුළු කරන්න. උත්සාහයන් %d ඉතිරියි. එය නැවතත් වැරදි නම් උපාංගයේ අගුළු හැරීමට ඔබට වාහකයා ඇමතීමට සිදු වනු ඇත.</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">දැන් SIM අක්‍රිය කර තිබේ. කරුණාකර තහවුරු කිරීමට PUK ඇතුළු කරන්න. උත්සාහයන් %d ඉතිරියි. ඔබ නැවතත් අසාර්ථක වුවහොත් SIM ස්ථිරවම අක්‍රීය වනු ඇත. වැඩි විස්තර සඳහා කරුණාකර වාහකයා අමතන්න.</item>
+        <item quantity="one">දැන් SIM අක්‍රීය කර තිබේ. කරුණාකර ඉදිරියට යාමට PUK ඇතුළු කරන්න. උත්සාහයන් %d ඉතිරියි. ඔබ නැවතත් අසාර්ථක වුවහොත් SIM ස්ථිරව අක්‍රීය කෙරෙනු ඇත. කරුණාකර වැඩි විස්තර සඳහා වාහකයා අමතන්න.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">වැරදි SIM PIN. උත්සාහයන් %d ඉතිරියි.</item>
+        <item quantity="one">වැරදි SIM PIN. උත්සාහයන් %d ඉතිරියි. එය නැවතත් වැරදි නම් උපාංගයේ අගුළු හැරීමට ඔබට වාහකයා ඇමතීමට සිදු වනු ඇත.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">වැරදි SIM PUK කේතයක්. උත්සාහයන් %d ඉතිරියි. එය නැවතත් වැරදුනහොත් SIM අක්‍රීය කෙරෙනු ඇත.</item>
+        <item quantity="one">වැරදි SIM PUK කේතයක්. උත්සාහයන් %d ඉතිරියි. එය නැවතත් වැරදුනහොත් SIM ස්ථිරවම අක්‍රීය කෙරෙනු ඇත.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">උපාංගය පැය %d සඳහා අගුළු දමා ඇත. මුරකේතය සනාථ කරන්න.</item>
+        <item quantity="one">උපාංගය පැය %d සඳහා අගුළු දමා ඇත. මුරකේතය සනාථ කරන්න.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">උපාංගය පැය %d සඳහා අගුළු දමා ඇත. අගුළු හැරීමේ රටාව සනාථ කරන්න.</item>
+        <item quantity="one">උපාංගය පැය %d සඳහා අගුළු දමා ඇත. අගුළු හැරීමේ රටාව සනාථ කරන්න.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">උපාංගය පැය %d සඳහා අගුළු දමා ඇත. PIN සනාථ කරන්න.</item>
+        <item quantity="one">උපාංගය පැය %d සඳහා අගුළු දමා ඇත. PIN සනාථ කරන්න.</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s සහ වෙනත් අයිතම %3$d</item>
+        <item quantity="one">%1$s, %2$s සහ වෙනත් අයිතම %3$d</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">මෙම සමූහයේ තවමත් දැනුම්දීම් %s ඇත.</item>
+        <item quantity="one">මෙම සමූහයේ තවමත් දැනුම්දීම් %s ඇත.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">මෙම යෙදුම සඳහා දැනුම්දීම් ප්‍රවර්ග 1ක් සඳහන් කෙරිණි (%d මුළු වශයෙන්)</item>
+        <item quantity="one">මෙම යෙදුම සඳහා දැනුම්දීම් ප්‍රවර්ග 1ක් සඳහන් කෙරිණි (%d මුළු වශයෙන්)</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">තිර %d දළ විශ්ලේෂණය තුළයි</item>
+        <item quantity="one">එක් තිරය දළ විශ්ලේෂණය තුළයි</item>
+    </plurals>
+</resources>

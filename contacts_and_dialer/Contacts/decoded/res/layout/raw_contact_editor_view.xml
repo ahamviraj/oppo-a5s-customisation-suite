@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.contacts.editor.RawContactEditorView android:orientation="vertical" android:id="@id/body" android:paddingBottom="@oppo:dimen/M5" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@oppo:drawable/color_listitem_backgroud_full" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <include android:id="@id/edit_photo" layout="@layout/item_photo_editor" />
+        <LinearLayout android:layout_gravity="top" android:orientation="vertical" android:id="@id/edit_name_fields" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="@oppo:dimen/M7">
+            <include android:id="@id/edit_name" layout="@layout/structured_name_editor_view" />
+            <include android:id="@id/edit_phonetic_name" layout="@layout/phonetic_name_editor_view" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/sect_fields" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <include layout="@layout/editor_account_header_with_dropdown" />
+    <TextView android:textAppearance="@oppo:style/TextAppearance.OPPO.FocusTitle" android:textSize="@oppo:dimen/TD08" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/button_add_field" android:background="@oppo:drawable/color_listitem_backgroud_full" android:paddingTop="@dimen/oppo_padding_top" android:paddingBottom="@dimen/oppo_padding_bottom" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@oppo:dimen/M5" android:text="@string/oppo_title_add_more_data_kind" android:paddingStart="@oppo:dimen/M7" android:paddingEnd="@oppo:dimen/M7" />
+</com.android.contacts.editor.RawContactEditorView>

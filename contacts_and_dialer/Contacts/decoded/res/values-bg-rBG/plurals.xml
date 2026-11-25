@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d члена</item>
+        <item quantity="one">%1$d член</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d членове</item>
+        <item quantity="one">%d членове</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d контакти</item>
+        <item quantity="one">1 контакт</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d Гласови пощи</item>
+        <item quantity="one">Гласова поща</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d контакти от %2$s</item>
+        <item quantity="one">%1$d контакт от %2$s</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">Неуспешно импортиране. %1$d импортирани контакти</item>
+        <item quantity="one">Неуспешно импортиране. %1$d импортиран контакт</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">%d контакти открити</item>
+        <item quantity="one">1 контакт открит</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">НАМЕРЕНИ СА %1$d КОНТАКТА ЗА ОБМЕН ОНЛАЙН (%2$s)</item>
+        <item quantity="one">НАМЕРЕН Е 1 КОНТАКТ ЗА ОБМЕН ОНЛАЙН(%2$s)</item>
+    </plurals>
+</resources>

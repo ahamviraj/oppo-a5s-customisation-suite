@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>Не позначено</item>
+        <item>Реклама</item>
+        <item>Страхові продажі</item>
+        <item>Підозри на шахрайство</item>
+        <item>Виклики з метою цькування</item>
+        <item>Агенти з нерухомості</item>
+        <item>"Кур'єр і послуги замовлення їжі \"на виніс\""</item>
+        <item>"Кур'єр і послуги замовлення їжі \"на виніс\""</item>
+        <item>Водій таксі</item>
+        <item>Рекрутер</item>
+        <item>Фінансові послуги</item>
+        <item>Реконструкція й ремонт</item>
+        <item>Номер, що часто викликається</item>
+        <item>Номер служби підтримки клієнтів</item>
+        <item>Повідомлений підозрілий номер</item>
+    </string-array>
+</resources>

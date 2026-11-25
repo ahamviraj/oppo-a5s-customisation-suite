@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent_device_default_50">#ff93b7f5</color>
+    <color name="accent_device_default_700">#ff5385db</color>
+    <color name="accent_device_default_dark">#ff5e97f6</color>
+    <color name="accent_device_default_light">#ff75a4f5</color>
+    <color name="background_device_default_dark">#ff232e33</color>
+    <color name="background_floating_device_default_dark">#ff3e5059</color>
+    <color name="button_material_dark">#ff919699</color>
+    <color name="primary_dark_device_default_dark">@color/black</color>
+    <color name="primary_device_default_dark">#33ffffff</color>
+    <color name="accent_device_default_dark_60_percent_opacity">#995e97f6</color>
+    <color name="button_normal_device_default_dark">@color/btn_default_material_dark</color>
+    <color name="error_color_device_default_dark">#fff4511e</color>
+    <color name="foreground_device_default_dark">@color/white</color>
+</resources>

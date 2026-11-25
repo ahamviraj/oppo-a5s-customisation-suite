@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/photo_container" android:background="@null" android:layout_width="fill_parent" android:layout_height="91.0dip" android:contentDescription="@string/viewContactDesription" android:layout_marginStart="@oppo:dimen/M5">
+        <com.color.widget.ColorRoundImageView android:id="@id/photo" android:layout_width="71.0dip" android:layout_height="71.0dip" android:layout_marginTop="@oppo:dimen/M5" android:layout_marginBottom="5.0dip" android:scaleType="centerCrop" android:adjustViewBounds="true" android:layout_marginEnd="4.0dip" android:layout_alignParentStart="true" />
+        <TextView android:textSize="@oppo:dimen/TD13" android:textColor="?oppo:C20" android:ellipsize="end" android:id="@id/name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="36.0dip" android:singleLine="true" android:layout_marginStart="8.0dip" android:layout_toEndOf="@id/photo" />
+        <ImageButton android:id="@id/open_details_push_layer" android:background="@null" android:layout_width="fill_parent" android:layout_height="fill_parent" android:contentDescription="@string/viewContactDesription" />
+    </RelativeLayout>
+</merge>

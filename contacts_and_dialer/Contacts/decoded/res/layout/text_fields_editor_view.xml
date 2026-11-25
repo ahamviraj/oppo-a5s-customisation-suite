@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.contacts.editor.TextFieldsEditorView android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/oppo_list_item_normal_height" android:layout_weight="1.0">
+        <LinearLayout android:gravity="center_vertical" android:id="@id/edit_contact_section_filed" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <include android:id="@id/delete_button_container" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@oppo:dimen/M5" android:layout_marginEnd="@oppo:dimen/M4" layout="@layout/edit_delete_button" />
+            <include android:id="@id/spinner" layout="@layout/edit_spinner" />
+            <ImageView android:id="@id/vertical_divider" android:background="@drawable/editor_vertical_divider" android:layout_width="wrap_content" android:layout_height="21.0dip" />
+            <include layout="@layout/edit_field_list_with_anchor_view" />
+            <include android:id="@id/expansion_view_container" android:visibility="gone" layout="@layout/edit_expansion_view" />
+        </LinearLayout>
+    </LinearLayout>
+    <ImageView android:id="@id/last_divider" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="@oppo:dimen/M7" style="@style/NoPaddingDividerStyle" />
+</com.android.contacts.editor.TextFieldsEditorView>

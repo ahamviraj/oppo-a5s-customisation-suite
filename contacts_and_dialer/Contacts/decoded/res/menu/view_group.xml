@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/ic_menu_compose_holo_dark" android:id="@id/menu_edit_group" android:title="@string/oppo_rename_group_name" android:alphabeticShortcut="e" />
+    <item android:icon="@drawable/ic_menu_trash_holo_light" android:id="@id/menu_delete_group" android:title="@string/oppo_delete_group" />
+    <item android:icon="@drawable/ic_menu_trash_holo_light" android:id="@id/oppo_group_add_member" android:title="@string/oppo_add_group_member" />
+    <item android:icon="@drawable/ic_menu_trash_holo_light" android:id="@id/oppo_view_group_menu_mark_multiple" android:title="@string/oppo_mark_multiple" />
+    <item android:id="@id/oppo_view_group_search" android:title="@string/menu_search" />
+    <item android:id="@id/oppo_group_ringtone_set" android:title="@string/oppo_title_menu_group_ringtone_set" />
+</menu>

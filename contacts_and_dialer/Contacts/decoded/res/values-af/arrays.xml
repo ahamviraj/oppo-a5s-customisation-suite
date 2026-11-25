@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>Kies van kontakte</item>
+        <item>"Voer per hand 'n nommer in"</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>Engels</item>
+        <item>Eenvoudige Chinees</item>
+        <item>Tradisionele Chinees</item>
+        <item>Japannees</item>
+        <item>Koreaans</item>
+        <item>Russies</item>
+        <item>Frans</item>
+        <item>Duits</item>
+        <item>Deens</item>
+        <item>Nederlands</item>
+        <item>Fins</item>
+        <item>Hongaars</item>
+        <item>Italiaans</item>
+        <item>Noorweegs</item>
+        <item>Portugees</item>
+        <item>Spaans</item>
+        <item>Sweeds</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>Voeg in elk geval by</item>
+        <item>Vervang bestaande kontak</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>Ontmerk</item>
+        <item>Advertensie</item>
+        <item>Versekeringverkope</item>
+        <item>Bedrog word vermoed</item>
+        <item>Teisteroproepe</item>
+        <item>Eiendomsagente</item>
+        <item>Koerier en wegneemetes</item>
+        <item>Koerier en wegneemetes</item>
+        <item>Taxibestuurder</item>
+        <item>Roofwerwer</item>
+        <item>Finansiële dienste</item>
+        <item>Opknapping en herstel</item>
+        <item>Dikwels geskakelde nommer</item>
+        <item>Kliëntediensnommer</item>
+        <item>Aangemelde verdagte nommer</item>
+    </string-array>
+</resources>

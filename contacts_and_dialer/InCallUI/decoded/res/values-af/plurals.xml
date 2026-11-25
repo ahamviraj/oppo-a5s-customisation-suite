@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="duration_hours">
+        <item quantity="other">%d ure</item>
+        <item quantity="one">1 uur</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d min.</item>
+        <item quantity="one">1 min.</item>
+    </plurals>
+    <plurals name="duration_seconds">
+        <item quantity="other">%dSekondes</item>
+        <item quantity="one">1 sekonde</item>
+    </plurals>
+</resources>

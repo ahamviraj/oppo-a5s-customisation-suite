@@ -1,0 +1,1329 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_select_ringtone_new">
+        <item>Colorful Life</item>
+        <item>Playground</item>
+        <item>Improvised Dance</item>
+        <item>Toys</item>
+        <item>Firefly</item>
+        <item>Stars</item>
+        <item>Serenity</item>
+        <item>Memories</item>
+        <item>Nostalgic</item>
+        <item>Night</item>
+        <item>Lakeside</item>
+        <item>Gaze</item>
+        <item>Messy</item>
+        <item>Relaxed</item>
+        <item>Childhood Fun</item>
+        <item>School Stories</item>
+        <item>Commuting</item>
+        <item>Gathering</item>
+        <item>Summer</item>
+        <item>Travel</item>
+        <item>Scenery</item>
+        <item>Dream</item>
+        <item>Bliss</item>
+        <item>Silence From Afar</item>
+        <item>Impression</item>
+        <item>Instant</item>
+        <item>Hearty</item>
+        <item>Ripple</item>
+        <item>Percussion</item>
+        <item>Music</item>
+        <item>Harp</item>
+        <item>Joy</item>
+        <item>Receive</item>
+        <item>Glittering</item>
+        <item>Splash</item>
+        <item>Bright</item>
+        <item>Ingenious</item>
+        <item>Granules</item>
+        <item>Overtone</item>
+        <item>Fun</item>
+        <item>Sunrise</item>
+        <item>Smooth</item>
+        <item>Hope</item>
+        <item>Sound Waves</item>
+        <item>Good Morning</item>
+        <item>Delight</item>
+        <item>Morning Wishes</item>
+        <item>Exceptional Heart</item>
+    </string-array>
+    <string-array name="oppo_select_ringtone_old">
+        <item>ringtone_001</item>
+        <item>ringtone_002</item>
+        <item>ringtone_003</item>
+        <item>ringtone_004</item>
+        <item>ringtone_005</item>
+        <item>ringtone_006</item>
+        <item>ringtone_007</item>
+        <item>ringtone_008</item>
+        <item>ringtone_009</item>
+        <item>ringtone_010</item>
+        <item>ringtone_011</item>
+        <item>ringtone_012</item>
+        <item>ringtone_013</item>
+        <item>ringtone_014</item>
+        <item>ringtone_015</item>
+        <item>ringtone_016</item>
+        <item>ringtone_017</item>
+        <item>ringtone_018</item>
+        <item>ringtone_019</item>
+        <item>ringtone_020</item>
+        <item>ringtone_021</item>
+        <item>ringtone_022</item>
+        <item>ringtone_023</item>
+        <item>ringtone_024</item>
+        <item>notification_001</item>
+        <item>notification_002</item>
+        <item>notification_003</item>
+        <item>notification_004</item>
+        <item>notification_005</item>
+        <item>notification_006</item>
+        <item>notification_007</item>
+        <item>notification_008</item>
+        <item>notification_009</item>
+        <item>notification_010</item>
+        <item>notification_011</item>
+        <item>notification_012</item>
+        <item>notification_013</item>
+        <item>notification_014</item>
+        <item>notification_015</item>
+        <item>notification_016</item>
+        <item>alarm_001</item>
+        <item>alarm_002</item>
+        <item>alarm_003</item>
+        <item>alarm_004</item>
+        <item>alarm_005</item>
+        <item>alarm_006</item>
+        <item>alarm_007</item>
+        <item>alarm_008</item>
+    </string-array>
+    <array name="android_config_mobile_hotspot_provision_app" />
+    <array name="android_config_virtualKeyVibePattern" />
+    <array name="android_common_nicknames" />
+    <string-array name="color_week_day_long">
+        <item>Sunday</item>
+        <item>Monday</item>
+        <item>Tuesday</item>
+        <item>Wednesday</item>
+        <item>Thursday</item>
+        <item>Friday</item>
+        <item>Saturday</item>
+    </string-array>
+    <string-array name="color_week_day_short">
+        <item>Sun</item>
+        <item>Mon</item>
+        <item>Tue</item>
+        <item>Wed</item>
+        <item>Thur</item>
+        <item>Fri</item>
+        <item>Sat</item>
+    </string-array>
+    <string-array name="color_number_keyboard_letters">
+        <item></item>
+        <item>ABC</item>
+        <item>DEF</item>
+        <item>GHI</item>
+        <item>JKL</item>
+        <item>MNO</item>
+        <item>PQRS</item>
+        <item>TUV</item>
+        <item>WXYZ</item>
+        <item></item>
+        <item></item>
+        <item></item>
+    </string-array>
+    <string-array name="color_longshot_scroll_forwardable_force">
+        <item>com.Qunar/#/=android.webkit.WebView</item>
+        <item>com.coloros.wirelesssettings/com.coloros.wirelesssettings.OppoWirelessSettingsActivity/=com.oppo.widget.OppoListView</item>
+        <item>com.jiongji.andriod.card/#/=android.webkit.WebView</item>
+        <item>com.sf.activity/#/android.webkit.WebView</item>
+        <item>com.storm.smart/#/=android.support.v7.widget.RecyclerView</item>
+        <item>com.vehicles.activities/#/=android.webkit.WebView</item>
+        <item>com.xinmao.depressive/#/=android.support.v7.widget.RecyclerView</item>
+        <item>com.xinhang.mobileclient/#/=android.webkit.WebView</item>
+        <item>com.youdao.dict/#/=android.widget.ScrollView</item>
+        <item>qsbk.app/#/=android.widget.ListView</item>
+        <item>\#/#/com.alibaba.mobileim.xblink.webview.XBHybridWebView</item>
+        <item>\#/#/com.aspsine.swipetoloadlayout.SwipeToLoadLayout</item>
+        <item>\#/#/com.baidu.browser.sailor.webkit.BdWebView</item>
+        <item>\#/#/com.baidu.homework.common.ui.widget.HybridWebView</item>
+        <item>\#/#/com.baidu.lbs.waimai.widget.FloatingGroupExpandableListView</item>
+        <item>\#/#/com.baidu.mapframework.widget.RouteCustomScrollView</item>
+        <item>\#/#/com.baojiazhijia.qichebaojia.lib.widget.pinnedheaderlistview.PinnedHeaderListView</item>
+        <item>\#/#/com.culiu.purchase.app.view.mhvp.PullToRefreshInnerListView$a</item>
+        <item>\#/#/com.didi.sdk.webview.BaseWebView</item>
+        <item>\#/#/com.hfdocument.h.a.m</item>
+        <item>\#/#/com.PPTReader.k</item>
+        <item>\#/#/com.ifeng.news2.widget.ListViewWithFlingDetector</item>
+        <item>\#/#/com.iqiyi.paopao.common.ui.view.HandleDataListView</item>
+        <item>\#/#/com.leadeon.cmcc.view.mine.html5.WebViewEx</item>
+        <item>\#/#/com.letv.android.client.commonlib.view.PullToRefreshListView$a</item>
+        <item>\#/#/com.letv.android.client.commonlib.view.refrensh.PullToRefreshListView</item>
+        <item>\#/#/com.meituan.android.base.ui.PulltoRefreshSafeWebView</item>
+        <item>\#/#/com.meitun.mama.widget.special.ScrollableLayout</item>
+        <item>\#/#/com.pingan.lifeinsurance.baselibrary.webview.PAWebView</item>
+        <item>\#/#/com.ss.android.article.base.ui.MyWebViewV9</item>
+        <item>\#/#/com.ss.android.detail.feature.detail.view.DetailScrollView</item>
+        <item>\#/#/com.taobao.qianniu.common.widget.BaseWebView</item>
+        <item>\#/#/com.tencent.smtt.sdk.TbsReaderView</item>
+        <item>\#/#/com.u51.android.jsbridge.EnNiuWebView</item>
+        <item>\#/#/com.uc.webkit.bn</item>
+        <item>\#/#/com.worklight.androidgap.SSLWLWebView</item>
+        <item>\#/#/com.xiaodao.jiemeng.activity.view.ProgressWebView</item>
+        <item>\#/#/com.yidian.news.ui.content.NewsContentView</item>
+        <item>\#/#/com.yidian.news.ui.widgets.NewsContentRecyclerView</item>
+        <item>\#/#/com.zhangdan.banka.rp.view.CustomWebView</item>
+        <item>\#/#/sogou.mobile.explorer.SogouWebView</item>
+    </string-array>
+    <string-array name="color_longshot_scroll_forwardable_offset">
+        <item>\#/#/com.tencent.smtt.webkit.adapter.X5WebViewAdapter</item>
+    </string-array>
+    <array name="color_longshot_scroll_cover_fix_header" />
+    <string-array name="color_longshot_scroll_cover_fix_footer">
+        <item>cn.mama.pregnant/#/com.handmark.pulltorefresh.library.PullToRefreshWebView$InternalWebViewSDK9</item>
+        <item>com.kugou.android/#/=android.widget.ListView</item>
+        <item>com.sf.activity/#/android.webkit.WebView</item>
+        <item>\#/#/com.kugou.ktv.android.common.widget.KtvScrollableLayout</item>
+        <item>\#/#/com.tencent.widget.PullToZoomHeaderListView</item>
+    </string-array>
+    <string-array name="color_longshot_scroll_dispatch_rootview">
+        <item>\#/#/=android.widget.FrameLayout</item>
+        <item>\#/#/com.autonavi.ae.gmap.GLMapView</item>
+        <item>\#/#/com.baidu.platform.comapi.map.MapGLSurfaceView</item>
+        <item>\#/#/com.cootek.smartdialer.feeds.view.FeedsWebview</item>
+        <item>\#/#/com.facebook.react.views.swiperefresh.ReactSwipeRefreshLayout</item>
+        <item>\#/#/org.chromium.content.browser.JellyBeanContentView</item>
+        <item>com.coloros.alarmclock/#/=android.widget.ColorListView</item>
+        <item>com.pingan.papd/#/#</item>
+    </string-array>
+    <string-array name="color_longshot_scroll_node_type_intercept">
+        <item>\#/#/cn.j.guang.ui.view.VerticalDrawerLayout</item>
+        <item>\#/#/cn.kuwo.ui.common.KwDragLayout</item>
+        <item>\#/#/com.oppo.browser.root.HomeFrame</item>
+        <item>\#/#/com.oppo.cdo.ui.detail.base.ScrollContentView</item>
+        <item>\#/#/com.oppo.market.ui.detail.base.ScrollContentView</item>
+        <item>\#/#/com.sankuai.meituan.takeoutnew.widget.scrollview.NoInterceptObservableScrollView</item>
+        <item>\#/#/com.tencent.qqmusic.activity.base.StackLayout</item>
+        <item>\#/#/ru.noties.scrollable.ScrollableLayout</item>
+    </string-array>
+    <string-array name="color_longshot_scroll_node_type_minor">
+        <item>cn.kuwo.player/#/=android.widget.ListView</item>
+        <item>cn.mama.pregnant/#/=android.widget.ListView</item>
+        <item>\#/#/cn.j.guang.library.pulltorefresh.PullToRefreshListView$b</item>
+        <item>\#/#/com.baidu.lbs.waimai.widget.FloatingGroupExpandableListView</item>
+        <item>\#/#/com.oppo.browser.action.news.view.NewsListView</item>
+        <item>\#/#/com.oppo.cdo.ui.detail.comment.TabCommentContentView</item>
+        <item>\#/#/com.oppo.cdo.ui.detail.detail.TabDetailContentView</item>
+        <item>\#/#/com.oppo.cdo.ui.detail.recommend.TabRecommendContentView</item>
+        <item>\#/#/com.oppo.cdo.ui.detail.welfare.TabWelfareContentView</item>
+        <item>\#/#/com.oppo.market.ui.detail.comment.TabCommentContentView</item>
+        <item>\#/#/com.oppo.market.ui.detail.detail.TabDetailContentView</item>
+        <item>\#/#/com.oppo.market.ui.detail.recommend.TabRecommendContentView</item>
+        <item>\#/#/com.qihoo.browser.navigation.NewsContentListView</item>
+        <item>\#/#/com.sankuai.meituan.takeoutnew.widget.stickyheaderlist.WrapperViewList</item>
+        <item>\#/#/com.tencent.qqmusic.ui.ScrollListenersListView</item>
+        <item>\#/#/me.ele.dfd</item>
+        <item>\#/#/^com.uc.application.infoflow.widget.</item>
+        <item>com.sankuai.meituan.takeoutnew/#/eaa</item>
+    </string-array>
+    <string-array name="color_longshot_scroll_node_type_avoid">
+        <item>\#/#/com.sina.weibo.page.view.trend.BounceBackViewPager</item>
+    </string-array>
+    <string-array name="color_longshot_scroll_node_type_skip">
+        <item>cn.xiaochuankeji.tieba/#/=android.support.v7.widget.RecyclerView</item>
+        <item>com.android.browser/#/=android.view.SurfaceView</item>
+        <item>com.babytree.apps.pregnancy/com.meitun.mama.ui.HomeActivity/=android.support.v7.widget.RecyclerView</item>
+        <item>com.cootek.smartdialer/#/=android.widget.TextView</item>
+        <item>com.enniu.fund/#/=android.widget.ImageView</item>
+        <item>com.handsgo.jiakao.android/#/com.github.anzewei.parallaxbacklayout.ParallaxBackLayout</item>
+        <item>com.letv.android.client/#/=android.support.v7.widget.RecyclerView</item>
+        <item>com.qq.reader/#/=android.widget.ScrollView</item>
+        <item>com.sankuai.meituan.takeoutnew/#/=android.support.v7.widget.AppCompatTextView</item>
+        <item>com.tencent.tgp.wzry/#/=android.widget.ListView</item>
+        <item>com.ts.chineseisfun.view_2/com.ts.chineseisfun.view_2.activity.ScenicDetailActivity/=android.webkit.WebView</item>
+        <item>com.tudou.android/#/=android.support.v7.widget.RecyclerView</item>
+        <item>com.vlocker.locker/#/=android.widget.TextView</item>
+        <item>com.xinmao.depressive/#/=android.webkit.WebView</item>
+        <item>com.youdao.dict/#/=android.support.v7.widget.AppCompatTextView</item>
+        <item>com.youdao.dict/#/=android.widget.TextView</item>
+        <item>me.ele/#/android.support.v4.widget.NestedScrollView</item>
+        <item>\#/#/^com.tencent.mtt.browser.homepage.view.</item>
+        <item>\#/#/android.widget.HorizontalScrollView</item>
+        <item>\#/#/cn.htjyb.ui.widget.headfooterlistview.HeaderFooterListView</item>
+        <item>\#/#/cn.kuwo.base.uilib.swipeback.SwipeBackLayout</item>
+        <item>\#/#/cn.toput.hx.android.widget.NonScrollListView</item>
+        <item>\#/#/cn.wps.moffice.pdf.renderattached.components.scrollbar.CusScrollBar</item>
+        <item>\#/#/com.anzogame.support.lib.slidr.widget.SliderPanel</item>
+        <item>\#/#/com.baidu.browser.explorer.BdExplorerView</item>
+        <item>\#/#/com.coloros.bbs.common.view.NoScrollListView</item>
+        <item>\#/#/com.coloros.bbs.common.view.NoScrollWebView</item>
+        <item>\#/#/com.culiu.purchase.app.view.MyGridView</item>
+        <item>\#/#/com.elong.android.home.ui.BoutiqueHotelListView</item>
+        <item>\#/#/com.facebook.react.views.text.ReactTextView</item>
+        <item>\#/#/com.github.pedrovgs.DraggableView</item>
+        <item>\#/#/com.ifeng.news2.widget.IfengWebView</item>
+        <item>\#/#/com.iqiyi.paopao.starwall.widget.VideoEnabledWebView</item>
+        <item>\#/#/com.kingpoint.gmcchh.widget.XListViewNoScroll</item>
+        <item>\#/#/com.kugou.common.widget.listview.PullToRefreshListView$InternalListViewSDK9</item>
+        <item>\#/#/com.kugou.ktv.android.common.widget.NoScrollScrollView</item>
+        <item>\#/#/com.lantern.browser.ui.WkDetailContentLayout</item>
+        <item>\#/#/com.leadeon.lib.view.WebViewEx</item>
+        <item>\#/#/com.meituan.SafeWebView</item>
+        <item>\#/#/com.meitun.mama.widget.member.XLoadmoreRecyclerView</item>
+        <item>\#/#/com.oppo.browser.tab.WebViewTab</item>
+        <item>\#/#/com.pingan.lifeinsurance.baselibrary.webview.view.ObservableWebView</item>
+        <item>\#/#/com.sankuai.meituan.takeoutnew.widget.scrollview.NoInterceptScrollView</item>
+        <item>\#/#/com.ss.android.detail.feature.detail.view.DetailScrollView</item>
+        <item>\#/#/com.syt.ui.widget.swipeback.SwipeBackLayout</item>
+        <item>\#/#/com.tencent.mtt.uifw2.base.ui.widget.b</item>
+        <item>\#/#/com.tencent.qqlive.ona.view.StableListView</item>
+        <item>\#/#/com.ximalaya.ting.android.framework.view.SlideView</item>
+        <item>\#/#/com.yidian.news.ui.widgets.ScrollWebView</item>
+        <item>\#/#/me.imid.swipebacklayout.lib.SwipeBackLayout</item>
+        <item>\#/#/sogou.webkit.SogouView$1</item>
+    </string-array>
+    <string-array name="color_longshot_scroll_node_type_child">
+        <item>com.android.browser/#/android.widget.ListView</item>
+    </string-array>
+    <string-array name="color_longshot_scroll_node_type_order">
+        <item>com.hunantv.imgo.activity/#/=android.support.v7.widget.RecyclerView</item>
+        <item>com.taobao.taobao/#/^c8.</item>
+        <item>\#/#/com.coloros.bbs.common.pulltorefresh.PullToRefreshListView$InternalListViewSDK9</item>
+        <item>\#/#/com.coloros.bbs.common.view.NoScrollWebView</item>
+        <item>\#/#/com.mgtv.widget.recyclerview.MGRecyclerView</item>
+    </string-array>
+    <string-array name="color_longshot_scroll_node_type_priority">
+        <item>com.coloros.operationManual/#/=android.widget.ScrollView</item>
+        <item>com.oppo.community/#/=android.widget.ListView</item>
+        <item>com.oppo.im/#/=android.widget.ScrollView</item>
+        <item>com.pingan.lifeinsurance/#/=android.widget.ListView</item>
+        <item>\#/#/com.achievo.vipshop.commons.ui.commonview.xlistview.XListViewAutoloadPinnedHeader</item>
+        <item>\#/#/com.anzogame.support.lib.pullToRefresh.PullToRefreshListView$InternalListViewSDK9</item>
+        <item>\#/#/com.aspsine.swipetoloadlayout.SwipeToLoadLayout</item>
+        <item>\#/#/com.facebook.react.views.swiperefresh.ReactSwipeRefreshLayout</item>
+        <item>\#/#/com.handmark.pulltorefresh.library.PullToRefreshListView$InternalListViewSDK9</item>
+        <item>\#/#/com.meiyou.framework.ui.widgets.pulltorefreshview.PullToRefreshListView$a</item>
+        <item>\#/#/com.tencent.qqmusic.ui.ASafeListView</item>
+        <item>\#/#/com.yidian.news.ui.content.NewsContentView</item>
+        <item>\#/#/com.youdao.dict.widget.ScrollListenerView</item>
+    </string-array>
+    <string-array name="color_longshot_scroll_node_type_multi">
+        <item>\#/#/com.lantern.browser.WkBrowserWebView</item>
+        <item>\#/#/com.ss.android.article.base.ui.MyWebViewV9</item>
+        <item>\#/#/com.ss.android.detail.feature.detail.view.MyListViewV9</item>
+        <item>\#/#/com.tencent.smtt.webkit.adapter.X5WebViewAdapter</item>
+        <item>\#/#/^com.lantern.browser.comment.ui.</item>
+    </string-array>
+    <string-array name="color_longshot_scroll_node_type_scrollable">
+        <item>com.hunantv.imgo.activity/#/=android.support.v7.widget.RecyclerView</item>
+        <item>\#/#/com.mgtv.widget.recyclerview.MGRecyclerView</item>
+    </string-array>
+    <string-array name="color_longshot_scroll_node_type_asminor">
+        <item>\#/#/^com.tencent.mtt.browser.feeds.</item>
+    </string-array>
+    <string-array name="color_longshot_scroll_node_type_other">
+        <item>\#/#/cn.wps.moffice.presentation.control.show.shell.slide.view.ReadSlideView</item>
+        <item>\#/#/cn.wps.moffice.writer.view.editor.EditorView</item>
+        <item>\#/#/com.DOCXReader.w</item>
+        <item>\#/#/com.Reader.am</item>
+        <item>\#/#/com.hfdocument.i.b</item>
+        <item>\#/#/com.shuqi.y4.view.ReadView</item>
+        <item>\#/#/com.sina.weibo.view.SplitTouchTagImageView</item>
+        <item>\#/#/com.tencent.mttreader.ReaderLinearView</item>
+        <item>\#/#/^com.uc.webview.export.internal.</item>
+    </string-array>
+    <string-array name="color_longshot_scroll_node_type_web">
+        <item>cn.ledongli.ldl/#/=android.support.v7.widget.RecyclerView</item>
+        <item>\#/#/android.webkit.WebView</item>
+        <item>\#/#/cn.xiaochuankeji.tieba.ui.widget.StickyNavLayout</item>
+        <item>\#/#/com.aspsine.swipetoloadlayout.SwipeToLoadLayout</item>
+        <item>\#/#/com.culiu.purchase.app.view.mhvp.PullToRefreshInnerListView$a</item>
+        <item>\#/#/com.elong.handmark.pulltorefresh.library.PullToRefreshScrollView$InternalScrollViewSDK9</item>
+        <item>\#/#/com.facebook.react.views.swiperefresh.ReactSwipeRefreshLayout</item>
+        <item>\#/#/com.fenbi.android.solar.ui.SolarScrollView</item>
+        <item>\#/#/com.hfdocument.h.a.m</item>
+        <item>\#/#/com.husor.beibei.martshow.productdetail.views.PageScrollView</item>
+        <item>\#/#/com.kugou.ktv.android.common.widget.KtvScrollableLayout</item>
+        <item>\#/#/com.PPTReader.k</item>
+        <item>\#/#/com.meituan.android.base.ui.PulltoRefreshSafeWebView</item>
+        <item>\#/#/com.pingan.lifeinsurance.baselibrary.webview.PAWebView</item>
+        <item>\#/#/com.tencent.mtt.external.reader.dex.view.d</item>
+        <item>\#/#/com.tencent.smtt.sdk.TbsReaderView</item>
+        <item>\#/#/com.ts.chineseisfun.view_2.view.ObservableScrollView</item>
+        <item>\#/#/com.u17.phone.read.core.ui.ComicReadContainerView</item>
+        <item>\#/#/org.chromium.content.browser.JellyBeanContentView</item>
+    </string-array>
+    <string-array name="color_longshot_scroll_node_type_text">
+        <item>\#/#/android.widget.TextView</item>
+    </string-array>
+    <string-array name="color_longshot_scroll_node_type_image">
+        <item>\#/#/android.widget.ImageView</item>
+    </string-array>
+    <string-array name="color_longshot_scroll_node_type_scroll">
+        <item>\#/#/android.widget.ScrollView</item>
+        <item>\#/#/com.tencent.widget.ScrollView</item>
+    </string-array>
+    <string-array name="color_longshot_scroll_node_type_adapter">
+        <item>\#/#/android.widget.AdapterView</item>
+        <item>\#/#/com.tencent.widget.AdapterView</item>
+    </string-array>
+    <string-array name="color_longshot_scroll_node_type_recycler">
+        <item>\#/#/RecyclerView$</item>
+        <item>\#/#/android.support.v7.widget.RecyclerView</item>
+        <item>\#/#/com.color.support.widget.ColorRecyclerView</item>
+    </string-array>
+    <string-array name="color_longshot_scroll_node_type_surface">
+        <item>\#/#/android.view.SurfaceView</item>
+    </string-array>
+    <string-array name="color_longshot_scroll_node_type_layout">
+        <item>\#/#/android.widget.FrameLayout</item>
+        <item>\#/#/android.widget.LinearLayout</item>
+        <item>\#/#/android.widget.RelativeLayout</item>
+    </string-array>
+    <string-array name="color_longshot_scroll_node_type_header">
+        <item>com.kugou.android/#/=android.widget.ListView</item>
+        <item>\#/#/cn.etouch.ecalendar.tools.stickylistheaders.i</item>
+        <item>\#/#/cn.mucang.android.wuhan.widget.PinnedHeaderListView</item>
+        <item>\#/#/com.alipay.mobile.nebulacore.android.AndroidWebView$WebViewEx</item>
+        <item>\#/#/com.android.contacts.widget.PinnedHeaderListView</item>
+        <item>\#/#/com.android.quicksearchbox.ui.ClusteredSuggestionsView</item>
+        <item>\#/#/com.autohome.commonlib.view.headerlistview.AHPinnedHeaderListView</item>
+        <item>\#/#/com.autohome.plugin.carscontrast.view.PinnedHeaderListView</item>
+        <item>\#/#/com.baidu.lbs.waimai.widget.FloatingGroupExpandableListView</item>
+        <item>\#/#/com.baojiazhijia.qichebaojia.lib.widget.pinnedheaderlistview.PinnedHeaderListView</item>
+        <item>\#/#/com.cleanmaster.base.widget.PinnedHeaderExpandableListView</item>
+        <item>\#/#/com.coloros.safecenter.clear.widget.ClearExpandableListView</item>
+        <item>\#/#/com.coloros.safecenter.clear.widget.ClearExpandableListView2</item>
+        <item>\#/#/com.facebook.react.views.recyclerview.RecyclerViewBackedScrollView</item>
+        <item>\#/#/com.mgtv.widget.PinnedSectionListView</item>
+        <item>\#/#/com.netease.mobimail.widget.ContactsView</item>
+        <item>\#/#/com.uc.webkit.bn</item>
+        <item>\#/#/com.ximalaya.ting.android.view.StickyNavLayout</item>
+        <item>\#/#/predictor.myview.observableScrollable.ObservableScrollView</item>
+        <item>\#/#/sogou.mobile.explorer.HomeView</item>
+        <item>\#/#/com.qq.reader.widget.PinnedHeaderListView</item>
+    </string-array>
+    <string-array name="color_longshot_scroll_node_type_header2">
+        <item>\#/#/com.baidu.homework.common.ui.widget.HybridWebView</item>
+        <item>\#/#/com.culiu.purchase.app.view.mhvp.PullToRefreshInnerListView$a</item>
+        <item>\#/#/com.kugou.ktv.android.common.widget.KtvScrollableLayout</item>
+    </string-array>
+    <string-array name="color_longshot_scroll_node_type_header3">
+        <item>\#/#/com.baidu.mapframework.widget.RouteCustomListView</item>
+    </string-array>
+    <array name="color_longshot_scroll_node_type_header4" />
+    <string-array name="color_longshot_scroll_node_type_pixel">
+        <item>com.android.browser/com.opera.android.BrowserActivity/#</item>
+        <item>com.coloros.wirelesssettings/com.coloros.wirelesssettings.OppoWirelessSettingsActivity/=com.oppo.widget.OppoListView</item>
+        <item>com.opera.browser/#/#</item>
+        <item>com.pingan.papd/#/#</item>
+        <item>\#/#/com.hfdocument.i.b</item>
+        <item>\#/#/com.iqiyi.paopao.common.ui.view.HandleDataListView</item>
+        <item>\#/#/com.qq.reader.widget.swipBackView.SwipeBackLayout</item>
+        <item>\#/#/com.yidian.news.ui.content.NewsContentView</item>
+    </string-array>
+    <string-array name="color_longshot_scroll_node_type_pixel2">
+        <item>\#/#/com.autonavi.ae.gmap.GLMapView</item>
+    </string-array>
+    <string-array name="color_longshot_scroll_node_type_delay">
+        <item>\#/#/cn.etouch.ecalendar.tools.stickylistheaders.i</item>
+        <item>\#/#/cn.wps.moffice.presentation.control.show.shell.slide.view.ReadSlideView</item>
+        <item>\#/#/com.alibaba.mobileim.xblink.webview.XBHybridWebView</item>
+        <item>\#/#/com.baidu.homework.common.ui.widget.HybridWebView</item>
+        <item>\#/#/com.u51.android.jsbridge.EnNiuWebView</item>
+        <item>\#/#/com.worklight.androidgap.SSLWLWebView</item>
+        <item>\#/#/ctrip.android.publicproduct.home.view.CtripHomeReBounceLayout</item>
+    </string-array>
+    <string-array name="color_longshot_scroll_node_type_delay2">
+        <item>com.cubic.autohome/#/=android.widget.ListView</item>
+    </string-array>
+    <string-array name="color_longshot_scroll_node_type_delay3">
+        <item>\#/#/com.hfdocument.h.a.m</item>
+        <item>\#/#/com.PPTReader.k</item>
+    </string-array>
+    <string-array name="color_longshot_scroll_node_type_border">
+        <item>\#/#/cn.kuwo.ui.common.KwDragLayout</item>
+        <item>\#/#/com.baidu.mapframework.widget.RouteCustomScrollView</item>
+        <item>\#/#/com.baidu.mapframework.widget.RouteCustomListView</item>
+    </string-array>
+    <string-array name="color_longshot_scroll_node_type_dynamic">
+        <item>\#/#/com.autohome.commonlib.view.tabbar.AHViewPagerTabBar</item>
+    </string-array>
+    <string-array name="color_longshot_cover_node_type_skip">
+        <item>\#/#/cc.pacer.androidapp.ui.common.plusbutton.RevealBackgroundView</item>
+        <item>\#/#/com.culiu.core.widget.CustomImageView</item>
+        <item>\#/#/com.culiu.purchase.app.view.HomePageHeaderViewStyle3</item>
+        <item>\#/#/com.culiu.purchase.app.view.mhvp.layout.SizeSensitiveLinearLayout</item>
+        <item>\#/#/com.culiu.purchase.categorynew.customview.GridWithHeaderView</item>
+        <item>\#/#/com.facebook.react.views.view.ReactViewGroup</item>
+        <item>\#/#/com.kugou.ktv.android.common.widget.NoScrollScrollView</item>
+        <item>\#/#/com.oppo.browser.action.news.view.NewsViewPager</item>
+        <item>\#/#/com.oppo.browser.root.SubcatContainer</item>
+        <item>\#/#/com.tencent.mm.pluginsdk.ui.chat.ChattingContent</item>
+        <item>\#/#/com.tencent.qgame.presentation.widget.AnimatedPathView</item>
+        <item>\#/#/com.zhihu.android.app.ui.widget.ArticleBottomLayout</item>
+        <item>\#/#/com.zhihu.android.app.ui.widget.ArticleHeaderLayout</item>
+        <item>\#/#/com.zhihu.android.app.ui.widget.ZHFloatingActionMenu</item>
+        <item>\#/#/=android.support.v7.widget.AppCompatTextView</item>
+        <item>cn.kuwo.player/#/=android.widget.FrameLayout</item>
+        <item>cn.kuwo.player/#/=android.widget.LinearLayout</item>
+        <item>cn.kuwo.player/#/=android.widget.RelativeLayout</item>
+        <item>com.autonavi.minimap/#/android.widget.RelativeLayout</item>
+        <item>com.autonavi.minimap/#/=android.view.View</item>
+        <item>com.culiukeji.huanletao/#/android.widget.FrameLayout</item>
+        <item>com.culiukeji.huanletao/#/android.widget.RelativeLayout</item>
+        <item>com.dp.android.elong/#/=android.view.View</item>
+        <item>com.dp.android.elong/#/=android.widget.FrameLayout</item>
+        <item>com.dp.android.elong/#/=android.widget.ImageView</item>
+        <item>com.dp.android.elong/#/=android.widget.LinearLayout</item>
+        <item>com.dp.android.elong/#/=android.widget.RadioButton</item>
+        <item>com.kugou.android/#/android.widget.FrameLayout</item>
+        <item>com.kugou.android/#/android.widget.LinearLayout</item>
+        <item>com.mandian.android.dongdong/#/=android.support.v7.widget.AppCompatImageView</item>
+        <item>com.mandian.android.dongdong/#/=android.widget.LinearLayout</item>
+        <item>com.ruanmei.ithome/#/=android.view.View</item>
+        <item>com.ruanmei.ithome/#/=com.ruanmei.ithome.views.ProgressViewMe</item>
+        <item>com.tencent.mobileqq/#/android.widget.ImageView</item>
+        <item>com.tencent.mtt/#/android.widget.ImageView</item>
+        <item>com.tencent.qgame/#/=android.view.View</item>
+        <item>com.tencent.qgame/#/=android.widget.TabWidget</item>
+        <item>com.ts.chineseisfun.view_2/#/=android.widget.ImageView</item>
+    </string-array>
+    <string-array name="color_longshot_cover_node_type_footer">
+        <item>\#/#/com.kugou.ktv.android.common.widget.KtvScrollableLayout</item>
+        <item>\#/#/com.tencent.mobileqq.apollo.ApolloSurfaceView</item>
+    </string-array>
+    <string-array name="color_longshot_item_node_easy_compare">
+        <item>\#/#/^com.uc.application.infoflow.widget.</item>
+    </string-array>
+    <string-array name="color_longshot_viewid_intersect_skip">
+        <item>com.baidu.BaiduMap:id/ll_location_buttons</item>
+        <item>com.baidu.BaiduMap:id/ll_map_buttons</item>
+    </string-array>
+    <string-array name="color_longshot_viewid_intersect_cover">
+        <item>cn.j.hers:id/home_title</item>
+        <item>com.autonavi.minimap:id/GpsButton</item>
+        <item>com.autonavi.minimap:id/mapBottomInteractiveView</item>
+        <item>com.autonavi.minimap:id/mapTopInteractiveView</item>
+        <item>com.autonavi.minimap:id/route_page_top_view</item>
+        <item>com.kugou.android:id/dj4</item>
+        <item>com.ximalaya.ting.android:id/fragment_playbar</item>
+    </string-array>
+    <string-array name="color_longshot_viewid_stitch_pixel">
+        <item>cn.wps.moffice_eng:id/infoflow_vertical</item>
+    </string-array>
+    <string-array name="color_longshot_viewid_scroll_other">
+        <item>cn.wps.moffice_eng:id/infoflow_vertical</item>
+        <item>ctrip.android.publicproduct:id/center_content_layout</item>
+    </string-array>
+    <string-array name="color_longshot_viewid_scroll_item">
+        <item>com.baidu.BaiduMap:id/route_car_bottombar_new</item>
+    </string-array>
+    <string-array name="color_longshot_ctrl_component_scroll_inject">
+        <item>\#/#/cn.wps.moffice.spreadsheet.control.common.RootFrameLayout</item>
+        <item>\#/#/com.cootek.smartdialer.feeds.view.FeedsWebview</item>
+        <item>\#/#/com.culiu.purchase.app.view.StickyNavScrollView</item>
+        <item>\#/#/com.iqiyi.paopao.common.ui.view.HandleDataListView</item>
+        <item>\#/#/com.meituan.android.base.ui.PulltoRefreshSafeWebView</item>
+        <item>com.tencent.qqmusic/com.tencent.qqmusic.activity.AppStarterActivity/com.tencent.smtt.sdk.WebView$b</item>
+        <item>com.tencent.qqmusic/com.tencent.qqmusic.activity.AppStarterActivity/com.tencent.smtt.webkit.adapter.X5WebViewAdapter</item>
+        <item>com.wwd_client/#/com.handmark.pulltorefresh.library.PullToRefreshListView$InternalListViewSDK9</item>
+        <item>com.fenbi.android.solar/#/com.fenbi.android.solar.ui.HorizonScrollableWebView</item>
+        <item>com.fenbi.android.solar/#/com.fenbi.android.solar.ui.SolarScrollView</item>
+    </string-array>
+    <string-array name="color_longshot_ctrl_component_no_scroll_mask">
+        <item>\#/#/cn.wps.moffice.spreadsheet.control.common.RootFrameLayout</item>
+        <item>\#/#/com.cootek.smartdialer.feeds.view.FeedsWebview</item>
+        <item>\#/#/com.culiu.purchase.app.view.StickyNavScrollView</item>
+        <item>\#/#/com.iqiyi.paopao.common.ui.view.HandleDataListView</item>
+        <item>\#/#/com.meituan.android.base.ui.PulltoRefreshSafeWebView</item>
+        <item>com.tencent.qqmusic/com.tencent.qqmusic.activity.AppStarterActivity/com.tencent.smtt.sdk.WebView$b</item>
+        <item>com.tencent.qqmusic/com.tencent.qqmusic.activity.AppStarterActivity/com.tencent.smtt.webkit.adapter.X5WebViewAdapter</item>
+        <item>com.wwd_client/#/com.handmark.pulltorefresh.library.PullToRefreshListView$InternalListViewSDK9</item>
+        <item>com.fenbi.android.solar/#/com.fenbi.android.solar.ui.HorizonScrollableWebView</item>
+        <item>com.fenbi.android.solar/#/com.fenbi.android.solar.ui.SolarScrollView</item>
+    </string-array>
+    <string-array name="color_longshot_ctrl_component_unsupported">
+        <item>com.budejie.www/cn.tatagou.sdk.activity.TaobaoH5Activity/=android.webkit.WebView</item>
+        <item>com.ct.client/com.ct.client.promotion.phone.ProductInfoActivity/com.ct.client.widget.ScrollListenerScrollView</item>
+    </string-array>
+    <array name="color_longshot_ctrl_viewid_scroll_inject" />
+    <array name="color_longshot_ctrl_viewid_no_scroll_mask" />
+    <string-array name="normal_touchsearch_keys">
+        <item>*</item>
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+        <item>E</item>
+        <item>F</item>
+        <item>G</item>
+        <item>H</item>
+        <item>I</item>
+        <item>J</item>
+        <item>K</item>
+        <item>L</item>
+        <item>M</item>
+        <item>N</item>
+        <item>O</item>
+        <item>P</item>
+        <item>Q</item>
+        <item>R</item>
+        <item>S</item>
+        <item>T</item>
+        <item>U</item>
+        <item>V</item>
+        <item>W</item>
+        <item>X</item>
+        <item>Y</item>
+        <item>Z</item>
+        <item>\#</item>
+    </string-array>
+    <string-array name="union_touchsearch_keys">
+        <item>*</item>
+        <item>A</item>
+        <item>•</item>
+        <item>D</item>
+        <item>•</item>
+        <item>G</item>
+        <item>•</item>
+        <item>I</item>
+        <item>•</item>
+        <item>L</item>
+        <item>•</item>
+        <item>O</item>
+        <item>•</item>
+        <item>R</item>
+        <item>•</item>
+        <item>T</item>
+        <item>•</item>
+        <item>W</item>
+        <item>•</item>
+        <item>Z</item>
+        <item>\#</item>
+    </string-array>
+    <string-array name="special_touchsearch_keys">
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+        <item>E</item>
+        <item>F</item>
+        <item>G</item>
+        <item>H</item>
+        <item>I</item>
+        <item>J</item>
+        <item>K</item>
+        <item>L</item>
+        <item>M</item>
+        <item>N</item>
+        <item>O</item>
+        <item>P</item>
+        <item>Q</item>
+        <item>R</item>
+        <item>S</item>
+        <item>T</item>
+        <item>U</item>
+        <item>V</item>
+        <item>W</item>
+        <item>X</item>
+        <item>Y</item>
+        <item>Z</item>
+        <item>\#</item>
+    </string-array>
+    <array name="color_longshot_component_array">
+        <item>@array/color_longshot_scroll_forwardable_force</item>
+        <item>@array/color_longshot_scroll_forwardable_offset</item>
+        <item>@array/color_longshot_scroll_cover_fix_header</item>
+        <item>@array/color_longshot_scroll_cover_fix_footer</item>
+        <item>@array/color_longshot_scroll_dispatch_rootview</item>
+        <item>@array/color_longshot_scroll_node_type_intercept</item>
+        <item>@array/color_longshot_scroll_node_type_minor</item>
+        <item>@array/color_longshot_scroll_node_type_avoid</item>
+        <item>@array/color_longshot_scroll_node_type_skip</item>
+        <item>@array/color_longshot_scroll_node_type_child</item>
+        <item>@array/color_longshot_scroll_node_type_order</item>
+        <item>@array/color_longshot_scroll_node_type_priority</item>
+        <item>@array/color_longshot_scroll_node_type_multi</item>
+        <item>@array/color_longshot_scroll_node_type_scrollable</item>
+        <item>@array/color_longshot_scroll_node_type_asminor</item>
+        <item>@array/color_longshot_scroll_node_type_other</item>
+        <item>@array/color_longshot_scroll_node_type_web</item>
+        <item>@array/color_longshot_scroll_node_type_text</item>
+        <item>@array/color_longshot_scroll_node_type_image</item>
+        <item>@array/color_longshot_scroll_node_type_scroll</item>
+        <item>@array/color_longshot_scroll_node_type_adapter</item>
+        <item>@array/color_longshot_scroll_node_type_recycler</item>
+        <item>@array/color_longshot_scroll_node_type_surface</item>
+        <item>@array/color_longshot_scroll_node_type_layout</item>
+        <item>@array/color_longshot_scroll_node_type_header</item>
+        <item>@array/color_longshot_scroll_node_type_header2</item>
+        <item>@array/color_longshot_scroll_node_type_header3</item>
+        <item>@array/color_longshot_scroll_node_type_header4</item>
+        <item>@array/color_longshot_scroll_node_type_pixel</item>
+        <item>@array/color_longshot_scroll_node_type_pixel2</item>
+        <item>@array/color_longshot_scroll_node_type_delay</item>
+        <item>@array/color_longshot_scroll_node_type_delay2</item>
+        <item>@array/color_longshot_scroll_node_type_delay3</item>
+        <item>@array/color_longshot_scroll_node_type_border</item>
+        <item>@array/color_longshot_scroll_node_type_dynamic</item>
+        <item>@array/color_longshot_cover_node_type_skip</item>
+        <item>@array/color_longshot_cover_node_type_footer</item>
+        <item>@array/color_longshot_item_node_easy_compare</item>
+    </array>
+    <array name="color_longshot_viewid_array">
+        <item>@array/color_longshot_viewid_intersect_skip</item>
+        <item>@array/color_longshot_viewid_intersect_cover</item>
+        <item>@array/color_longshot_viewid_stitch_pixel</item>
+        <item>@array/color_longshot_viewid_scroll_other</item>
+        <item>@array/color_longshot_viewid_scroll_item</item>
+    </array>
+    <array name="color_longshot_ctrl_component_array">
+        <item>@array/color_longshot_ctrl_component_scroll_inject</item>
+        <item>@array/color_longshot_ctrl_component_no_scroll_mask</item>
+        <item>@array/color_longshot_ctrl_component_unsupported</item>
+    </array>
+    <array name="color_longshot_ctrl_viewid_array">
+        <item>@array/color_longshot_ctrl_viewid_scroll_inject</item>
+        <item>@array/color_longshot_ctrl_viewid_no_scroll_mask</item>
+    </array>
+    <string-array name="oppo_plmn_name">
+        <item>@string/mmcmnc46001</item>
+        <item>@string/mmcmnc46000</item>
+        <item>@string/mmcmnc46002</item>
+        <item>@string/mmcmnc46003</item>
+        <item>@string/mmcmnc46006</item>
+        <item>@string/mmcmnc46007</item>
+        <item>@string/mmcmnc46009</item>
+        <item>@string/mmcmnc46011</item>
+        <item>@string/mmcmnc45400</item>
+        <item>@string/mmcmnc310410</item>
+        <item>@string/mmcmnc310120</item>
+        <item>@string/mmcmnc311480</item>
+        <item>@string/mmcmnc312770</item>
+        <item>@string/mmcmnc20404</item>
+        <item>@string/mmcmnc20408</item>
+        <item>@string/mmcmnc20416</item>
+        <item>@string/mmcmnc20810</item>
+        <item>@string/mmcmnc20811</item>
+        <item>@string/mmcmnc20815</item>
+        <item>@string/mmcmnc20820</item>
+        <item>@string/mmcmnc20821</item>
+        <item>@string/mmcmnc26201</item>
+        <item>@string/mmcmnc40410</item>
+        <item>@string/mmcmnc45005</item>
+        <item>@string/mmcmnc45008</item>
+        <item>@string/mmcmnc45407</item>
+        <item>@string/mmcmnc45410</item>
+        <item>@string/mmcmnc45412</item>
+        <item>@string/mmcmnc45413</item>
+        <item>@string/mmcmnc45415</item>
+        <item>@string/mmcmnc45416</item>
+        <item>@string/mmcmnc45419</item>
+        <item>@string/mmcmnc45429</item>
+        <item>@string/mmcmnc40411</item>
+        <item>@string/mmcmnc45500</item>
+        <item>@string/mmcmnc45501</item>
+        <item>@string/mmcmnc45502</item>
+        <item>@string/mmcmnc45504</item>
+        <item>@string/mmcmnc46601</item>
+        <item>@string/mmcmnc46688</item>
+        <item>@string/mmcmnc46689</item>
+        <item>@string/mmcmnc46692</item>
+        <item>@string/mmcmnc46693</item>
+        <item>@string/mmcmnc46697</item>
+        <item>@string/mmcmnc46699</item>
+        <item>@string/mmcmnc25001</item>
+        <item>@string/mmcmnc25003</item>
+        <item>@string/mmcmnc25005</item>
+        <item>@string/mmcmnc25007</item>
+        <item>@string/mmcmnc25012</item>
+        <item>@string/mmcmnc25014</item>
+        <item>@string/mmcmnc25016</item>
+        <item>@string/mmcmnc25017</item>
+        <item>@string/mmcmnc25019</item>
+        <item>@string/mmcmnc25023</item>
+        <item>@string/mmcmnc25039</item>
+        <item>@string/mmcmnc25099</item>
+        <item>@string/mmcmnc45201</item>
+        <item>@string/mmcmnc45202</item>
+        <item>@string/mmcmnc45204</item>
+        <item>@string/mmcmnc45205</item>
+        <item>@string/mmcmnc51001</item>
+        <item>@string/mmcmnc51008</item>
+        <item>@string/mmcmnc51010</item>
+        <item>@string/mmcmnc51011</item>
+        <item>@string/mmcmnc51089</item>
+    </string-array>
+    <string-array name="oppo_plmn_mcc_mnc">
+        <item>46001mmcmnc</item>
+        <item>46000mmcmnc</item>
+        <item>46002mmcmnc</item>
+        <item>46003mmcmnc</item>
+        <item>46006mmcmnc</item>
+        <item>46007mmcmnc</item>
+        <item>46009mmcmnc</item>
+        <item>46011mmcmnc</item>
+        <item>45400mmcmnc</item>
+        <item>310410mmcmnc</item>
+        <item>310120mmcmnc</item>
+        <item>311480mmcmnc</item>
+        <item>312770mmcmnc</item>
+        <item>20404mmcmnc</item>
+        <item>20408mmcmnc</item>
+        <item>20416mmcmnc</item>
+        <item>20810mmcmnc</item>
+        <item>20811mmcmnc</item>
+        <item>20815mmcmnc</item>
+        <item>20820mmcmnc</item>
+        <item>20821mmcmnc</item>
+        <item>26201mmcmnc</item>
+        <item>40410mmcmnc</item>
+        <item>45005mmcmnc</item>
+        <item>45008mmcmnc</item>
+        <item>45407mmcmnc</item>
+        <item>45410mmcmnc</item>
+        <item>45412mmcmnc</item>
+        <item>45413mmcmnc</item>
+        <item>45415mmcmnc</item>
+        <item>45416mmcmnc</item>
+        <item>45419mmcmnc</item>
+        <item>45429mmcmnc</item>
+        <item>40411mmcmnc</item>
+        <item>45500mmcmnc</item>
+        <item>45501mmcmnc</item>
+        <item>45502mmcmnc</item>
+        <item>45504mmcmnc</item>
+        <item>46601mmcmnc</item>
+        <item>46688mmcmnc</item>
+        <item>46689mmcmnc</item>
+        <item>46692mmcmnc</item>
+        <item>46693mmcmnc</item>
+        <item>46697mmcmnc</item>
+        <item>46699mmcmnc</item>
+        <item>25001mmcmnc</item>
+        <item>25002mmcmnc</item>
+        <item>25003mmcmnc</item>
+        <item>25005mmcmnc</item>
+        <item>25007mmcmnc</item>
+        <item>25012mmcmnc</item>
+        <item>25014mmcmnc</item>
+        <item>25016mmcmnc</item>
+        <item>25017mmcmnc</item>
+        <item>25019mmcmnc</item>
+        <item>25023mmcmnc</item>
+        <item>25039mmcmnc</item>
+        <item>25099mmcmnc</item>
+        <item>45201mmcmnc</item>
+        <item>45202mmcmnc</item>
+        <item>45204mmcmnc</item>
+        <item>45205mmcmnc</item>
+        <item>51001mmcmnc</item>
+        <item>51008mmcmnc</item>
+        <item>51010mmcmnc</item>
+        <item>51011mmcmnc</item>
+        <item>51089mmcmnc</item>
+    </string-array>
+    <string-array name="oppo_config_statusBarIcons">
+        <item>managed_profile</item>
+        <item>ime</item>
+        <item>sync_failing</item>
+        <item>sync_active</item>
+        <item>hotspot</item>
+        <item>tty</item>
+        <item>speakerphone</item>
+        <item>mute</item>
+        <item>wifi</item>
+        <item>cdma_eri</item>
+        <item>data_connection</item>
+        <item>phone_evdo_signal</item>
+        <item>phone_signal</item>
+        <item>battery</item>
+        <item>secure</item>
+        <item>clock</item>
+        <item>children_mode</item>
+        <item>game_speedup</item>
+        <item>protect_eye</item>
+        <item>cast</item>
+        <item>nfc</item>
+        <item>logging</item>
+        <item>volume</item>
+        <item>smart_driver</item>
+        <item>block_banner</item>
+        <item>zen</item>
+        <item>rotation</item>
+        <item>location</item>
+        <item>alarm_clock</item>
+        <item>bluetooth</item>
+        <item>headset</item>
+        <item>accessibility</item>
+    </string-array>
+    <string-array name="oppo_permissions_prompt">
+        <item>call, do you allow this?</item>
+        <item>read call logs, do you allow this?</item>
+        <item>read contacts, do you allow this?</item>
+        <item>read SMS logs, do you allow this?</item>
+        <item>send SMS , do you allow this?</item>
+        <item>send MMS, do you allow this?</item>
+        <item>turn data connection on/off, do you allow this?</item>
+        <item>turn Wi-Fi on/off, do you allow this?</item>
+        <item>turn bluetooth on/off, do you allow this?</item>
+        <item>use GPS (the app can also obtain your location information by other means), do you allow this?</item>
+        <item>use camera, do you allow this?</item>
+        <item>record and record calls, do you allow this?</item>
+        <item>turn NFC on/off, do you allow this?</item>
+        <item>write or delete call logs, do you allow this?</item>
+        <item>write and delete contacts, do you allow this?</item>
+        <item>write and delete SMS logs, do you allow this?</item>
+        <item>write or delete MMS logs, do you allow this?</item>
+        <item>read MMS logs, do you allow this?</item>
+    </string-array>
+    <string-array name="oppo_time_picker_ampm">
+        <item>AM</item>
+        <item>PM</item>
+    </string-array>
+    <string-array name="normal_touchsearch_keys_multi">
+        <item>*</item>
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+        <item>D</item>
+        <item>E</item>
+        <item>F</item>
+        <item>G</item>
+        <item>H</item>
+        <item>I</item>
+        <item>J</item>
+        <item>K</item>
+        <item>L</item>
+        <item>M</item>
+        <item>N</item>
+        <item>O</item>
+        <item>P</item>
+        <item>Q</item>
+        <item>R</item>
+        <item>S</item>
+        <item>T</item>
+        <item>U</item>
+        <item>V</item>
+        <item>W</item>
+        <item>X</item>
+        <item>Y</item>
+        <item>Z</item>
+        <item>\#</item>
+        <item>Â</item>
+        <item>Ê</item>
+        <item>Ô</item>
+        <item>Ơ</item>
+        <item>Ă</item>
+        <item>Đ</item>
+        <item>Ư</item>
+        <item>Ё</item>
+        <item>А</item>
+        <item>Б</item>
+        <item>В</item>
+        <item>Г</item>
+        <item>Д</item>
+        <item>Е</item>
+        <item>Ж</item>
+        <item>З</item>
+        <item>И</item>
+        <item>Й</item>
+        <item>К</item>
+        <item>Л</item>
+        <item>М</item>
+        <item>Н</item>
+        <item>О</item>
+        <item>П</item>
+        <item>Р</item>
+        <item>С</item>
+        <item>Т</item>
+        <item>У</item>
+        <item>Ф</item>
+        <item>Х</item>
+        <item>Ц</item>
+        <item>Ч</item>
+        <item>Ш</item>
+        <item>Щ</item>
+        <item>Ъ</item>
+        <item>Ы</item>
+        <item>Ь</item>
+        <item>Э</item>
+        <item>Ю</item>
+        <item>Я</item>
+        <item>ت</item>
+        <item>ث</item>
+        <item>ج</item>
+        <item>ح</item>
+        <item>خ</item>
+        <item>د</item>
+        <item>غ</item>
+        <item>ي</item>
+        <item>أ</item>
+        <item>ب</item>
+        <item>ذ</item>
+        <item>ر</item>
+        <item>ز</item>
+        <item>س</item>
+        <item>ش</item>
+        <item>ص</item>
+        <item>ض</item>
+        <item>ط</item>
+        <item>ظ</item>
+        <item>ع</item>
+        <item>ف</item>
+        <item>ق</item>
+        <item>ك</item>
+        <item>ل</item>
+        <item>م</item>
+        <item>ن</item>
+        <item>ه</item>
+        <item>و</item>
+        <item>ก</item>
+        <item>ข</item>
+        <item>ฃ</item>
+        <item>ค</item>
+        <item>ฅ</item>
+        <item>๑</item>
+        <item>ฆ</item>
+        <item>ง</item>
+        <item>จ</item>
+        <item>ฉ</item>
+        <item>๒</item>
+        <item>ช</item>
+        <item>ซ</item>
+        <item>ฌ</item>
+        <item>ญ</item>
+        <item>๓</item>
+        <item>ฎ</item>
+        <item>ฏ</item>
+        <item>ฐ</item>
+        <item>ฑ</item>
+        <item>ฒ</item>
+        <item>ณ</item>
+        <item>๔</item>
+        <item>ด</item>
+        <item>ต</item>
+        <item>ถ</item>
+        <item>ท</item>
+        <item>ธ</item>
+        <item>๕</item>
+        <item>น</item>
+        <item>บ</item>
+        <item>ป</item>
+        <item>ผ</item>
+        <item>ฝ</item>
+        <item>๖</item>
+        <item>พ</item>
+        <item>ฟ</item>
+        <item>ภ</item>
+        <item>ม</item>
+        <item>ย</item>
+        <item>๗</item>
+        <item>ร</item>
+        <item>ฤ</item>
+        <item>ล</item>
+        <item>ฦ</item>
+        <item>ว</item>
+        <item>ศ</item>
+        <item>ษ</item>
+        <item>๘</item>
+        <item>ส</item>
+        <item>ห</item>
+        <item>ฬ</item>
+        <item>อ</item>
+        <item>ฮ</item>
+        <item>๙</item>
+    </string-array>
+    <string-array name="touchsearch_keys_drawable_multi">
+        <item>touchsearch_popup_search</item>
+        <item>a</item>
+        <item>b</item>
+        <item>c</item>
+        <item>d</item>
+        <item>e</item>
+        <item>f</item>
+        <item>g</item>
+        <item>h</item>
+        <item>i</item>
+        <item>j</item>
+        <item>k</item>
+        <item>l</item>
+        <item>m</item>
+        <item>n</item>
+        <item>o</item>
+        <item>p</item>
+        <item>q</item>
+        <item>r</item>
+        <item>s</item>
+        <item>t</item>
+        <item>u</item>
+        <item>v</item>
+        <item>w</item>
+        <item>x</item>
+        <item>y</item>
+        <item>z</item>
+        <item>touchsearch_well</item>
+        <item>v00c2</item>
+        <item>v00ca</item>
+        <item>v00d4</item>
+        <item>v01a0</item>
+        <item>v0102</item>
+        <item>v0110</item>
+        <item>v01af</item>
+        <item>r0401</item>
+        <item>r0410</item>
+        <item>r0411</item>
+        <item>r0412</item>
+        <item>r0413</item>
+        <item>r0414</item>
+        <item>r0415</item>
+        <item>r0416</item>
+        <item>r0417</item>
+        <item>r0418</item>
+        <item>r0419</item>
+        <item>r041a</item>
+        <item>r041b</item>
+        <item>r041c</item>
+        <item>r041d</item>
+        <item>r041e</item>
+        <item>r041f</item>
+        <item>r0420</item>
+        <item>r0421</item>
+        <item>r0422</item>
+        <item>r0423</item>
+        <item>r0424</item>
+        <item>r0425</item>
+        <item>r0426</item>
+        <item>r0427</item>
+        <item>r0428</item>
+        <item>r0429</item>
+        <item>r042a</item>
+        <item>r042b</item>
+        <item>r042c</item>
+        <item>r042d</item>
+        <item>r042e</item>
+        <item>r042f</item>
+        <item>a062a</item>
+        <item>a062b</item>
+        <item>a062c</item>
+        <item>a062d</item>
+        <item>a062e</item>
+        <item>a062f</item>
+        <item>a063a</item>
+        <item>a064a</item>
+        <item>a0623</item>
+        <item>a0628</item>
+        <item>a0630</item>
+        <item>a0631</item>
+        <item>a0632</item>
+        <item>a0633</item>
+        <item>a0634</item>
+        <item>a0635</item>
+        <item>a0636</item>
+        <item>a0637</item>
+        <item>a0638</item>
+        <item>a0639</item>
+        <item>a0641</item>
+        <item>a0642</item>
+        <item>a0643</item>
+        <item>a0644</item>
+        <item>a0645</item>
+        <item>a0646</item>
+        <item>a0647</item>
+        <item>a0648</item>
+        <item>t0e01</item>
+        <item>t0e02</item>
+        <item>t0e03</item>
+        <item>t0e04</item>
+        <item>t0e05</item>
+        <item>t0e51</item>
+        <item>t0e06</item>
+        <item>t0e07</item>
+        <item>t0e08</item>
+        <item>t0e09</item>
+        <item>t0e52</item>
+        <item>t0e0a</item>
+        <item>t0e0b</item>
+        <item>t0e0c</item>
+        <item>t0e0d</item>
+        <item>t0e53</item>
+        <item>t0e0e</item>
+        <item>t0e0f</item>
+        <item>t0e10</item>
+        <item>t0e11</item>
+        <item>t0e12</item>
+        <item>t0e13</item>
+        <item>t0e54</item>
+        <item>t0e14</item>
+        <item>t0e15</item>
+        <item>t0e16</item>
+        <item>t0e17</item>
+        <item>t0e18</item>
+        <item>t0e55</item>
+        <item>t0e19</item>
+        <item>t0e1a</item>
+        <item>t0e1b</item>
+        <item>t0e1c</item>
+        <item>t0e1d</item>
+        <item>t0e56</item>
+        <item>t0e1e</item>
+        <item>t0e1f</item>
+        <item>t0e20</item>
+        <item>t0e21</item>
+        <item>t0e22</item>
+        <item>t0e57</item>
+        <item>t0e23</item>
+        <item>t0e24</item>
+        <item>t0e25</item>
+        <item>t0e26</item>
+        <item>t0e27</item>
+        <item>t0e28</item>
+        <item>t0e29</item>
+        <item>t0e58</item>
+        <item>t0e2a</item>
+        <item>t0e2b</item>
+        <item>t0e2c</item>
+        <item>t0e2d</item>
+        <item>t0e2e</item>
+        <item>t0e59</item>
+    </string-array>
+    <array name="oppo_preloaded_drawables">
+        <item>@drawable/oppo_activity_title_bar</item>
+        <item>@drawable/oppo_btn_default</item>
+        <item>@drawable/oppo_btn_check</item>
+        <item>@drawable/oppo_btn_radio</item>
+        <item>@drawable/oppo_btn_default_small</item>
+        <item>@drawable/oppo_divider_horizontal_default</item>
+        <item>@drawable/oppo_list_selector_background_pressed</item>
+        <item>@drawable/oppo_alertdialog_title_bar</item>
+        <item>@drawable/oppo_alertdialog_list_area</item>
+        <item>@drawable/oppo_alertdialog_button_background</item>
+        <item>@drawable/oppo_alertdialog_content_full_background</item>
+        <item>@drawable/oppo_alertdialog_content_background</item>
+        <item>@drawable/oppo_progressbar_progress_full</item>
+        <item>@drawable/oppo_progressbar_bg_full</item>
+        <item>@drawable/oppo_seek_thumb_normal</item>
+        <item>@drawable/oppo_scrollbar_handle_horizontal</item>
+        <item>@drawable/oppo_scrollbar_handle_vertical</item>
+        <item>@drawable/oppo_scrollview_background</item>
+        <item>@drawable/oppo_listview_spring_background</item>
+        <item>@drawable/color_empty_page</item>
+        <item>@drawable/color_back_arrow_selector</item>
+        <item>@drawable/oppo_searchview_textfield_default</item>
+        <item>@drawable/oppo_searchview_textfield_disable</item>
+        <item>@drawable/oppo_searchview_voice_normal</item>
+        <item>@drawable/oppo_searchview_voice_pressed</item>
+        <item>@drawable/oppo_ic_search</item>
+        <item>@drawable/oppo_spinner_dropdown_background_down</item>
+        <item>@drawable/oppo_spinner_dropdown_background_up</item>
+        <item>@drawable/oppo_list_selector_background_disabled</item>
+        <item>@drawable/oppo_searchview_textfield_anim_default</item>
+    </array>
+    <array name="oppo_preloaded_color_state_lists" />
+    <string-array name="oppo_oppotime_month_number_chinese">
+        <item>一月</item>
+        <item>二月</item>
+        <item>三月</item>
+        <item>四月</item>
+        <item>五月</item>
+        <item>六月</item>
+        <item>七月</item>
+        <item>八月</item>
+        <item>九月</item>
+        <item>十月</item>
+        <item>十一月</item>
+        <item>十二月</item>
+    </string-array>
+    <string-array name="oppo_oppotime_month_number_digit">
+        <item>1 月</item>
+        <item>2 月</item>
+        <item>3 月</item>
+        <item>4 月</item>
+        <item>5 月</item>
+        <item>6 月</item>
+        <item>7 月</item>
+        <item>8 月</item>
+        <item>9 月</item>
+        <item>10 月</item>
+        <item>11 月</item>
+        <item>12 月</item>
+    </string-array>
+    <string-array name="oppo_sms_filter_package_names">
+        <item>com.oppo.trafficmonitor</item>
+        <item>com.oppo.activation</item>
+    </string-array>
+    <string-array name="oppo_data_not_enough_array">
+        <item>Proceed to Cleanup</item>
+        <item>Transfer to SD Card</item>
+        <item>Cancel</item>
+    </string-array>
+    <string-array name="oppo_data_full_array">
+        <item>Phone Cleanup</item>
+        <item>Uninstall Apps</item>
+        <item>Cancel</item>
+    </string-array>
+    <string-array name="color_lunar_mounth">
+        <item>正月</item>
+        <item>二月</item>
+        <item>三月</item>
+        <item>四月</item>
+        <item>五月</item>
+        <item>六月</item>
+        <item>七月</item>
+        <item>八月</item>
+        <item>九月</item>
+        <item>十月</item>
+        <item>冬月</item>
+        <item>腊月</item>
+    </string-array>
+    <string-array name="color_solor_mounth">
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+    <string-array name="color_resolver_target_pin">
+        <item>Pin on Top</item>
+        <item>View App Details</item>
+    </string-array>
+    <string-array name="color_resolver_target_unpin">
+        <item>Unpin</item>
+        <item>View App Details</item>
+    </string-array>
+    <string-array name="color_security_numeric_keyboard_special_symbol">
+        <item>*</item>
+        <item>-</item>
+        <item>\@</item>
+        <item>$</item>
+    </string-array>
+    <array name="color_curved_display_pic_names_blue_green">
+        <item>@drawable/color_curved_display_bluegreen_top</item>
+        <item>@drawable/color_curved_display_bluegreen_bottom</item>
+        <item>@drawable/color_curved_display_bluegreen_left</item>
+        <item>@drawable/color_curved_display_bluegreen_right</item>
+    </array>
+    <array name="color_curved_display_pic_names_blue_purple">
+        <item>@drawable/color_curved_display_bluepurple_top</item>
+        <item>@drawable/color_curved_display_bluepurple_bottom</item>
+        <item>@drawable/color_curved_display_bluepurple_left</item>
+        <item>@drawable/color_curved_display_bluepurple_right</item>
+    </array>
+    <array name="color_curved_display_pic_names_orange">
+        <item>@drawable/color_curved_display_orangeyellow_top</item>
+        <item>@drawable/color_curved_display_orangeyellow_bottom</item>
+        <item>@drawable/color_curved_display_orangeyellow_left</item>
+        <item>@drawable/color_curved_display_orangeyellow_right</item>
+    </array>
+</resources>

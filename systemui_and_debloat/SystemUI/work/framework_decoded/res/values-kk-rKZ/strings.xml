@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="android_upgrading_apk">%1$d| %2$d| жаңа жүйе дайындауда, күте тұрыңыз …</string>
+    <string name="android_upgrading_complete">ColorOS сәтті жаңартылды</string>
+    <string name="android_upgrading_starting_apps">ColorOS сәтті жаңартылды</string>
+    <string name="android_upgrading_title">ColorOS жаңарту …</string>
+    <string name="available_good_ssid">, басқа Wi-Fi немесе ұялы желіні таңдаңыз.</string>
+    <string name="available_ssid">Желі сапасы нашар</string>
+    <string name="ime_action_next">Келесі</string>
+    <string name="know_unavailable_ssid">Әр ауысу кезінде еске салынсын</string>
+    <string name="lock_to_app_toast">Экран түйреуішін алып тастау үшін көп тапсырмалы төте жол пернесін басып тұрыңыз.</string>
+    <string name="lockscreen_carrier_default">Қызмет жоқ.</string>
+    <string name="notification_hidden_text">Хабар мазмұнын көру үшін енгізіңіз</string>
+    <string name="oppo_sla_cancel">Болдырмау</string>
+    <string name="oppo_sla_go_and_set">Параметрлерге өту</string>
+    <string name="oppo_sla_reminder">Қазіргі Wi-Fi желісінің күйі нашар болып анықталды. Интернет кедергісіз жұмыс істеуі үшін Wi-Fi желісін және ұялы байланыс деректерін \"Қос арналы желінің үдеуі\" функциясын қосып бір уақытта пайдаланыңыз.</string>
+    <string name="perms_new_perm_prefix">Жаңа:</string>
+    <string name="tethered_notification_message">Орнату үшін таңдау</string>
+    <string name="type_wifi_connect_failed">Wi-Fi байланысы сәтсіз болды</string>
+    <string name="unavailable_ssid">Деректер байланысы жоқ</string>
+    <string name="vpn_text_long">\"%s\" сеансына қосылды, желіні басқару үшін түртіңіз.</string>
+    <string name="wifi_assistant_allow">Рұқсат беру</string>
+    <string name="wifi_assistant_deny">Қабылдамау</string>
+    <string name="wifi_enhance_know">OK</string>
+    <string name="wifi_enhance_unvalid">Желіге қосылу мүмкін емес</string>
+    <string name="wifi_p2p_connect">Қосу</string>
+    <string name="wifi_p2p_dialog_default_title">\"%1$s\" құрылғысына қосылу керек пе?</string>
+    <string name="wifi_p2p_failed_dialog_title">Wi-Fi Direct қосылған жоқ</string>
+    <string name="wifi_p2p_frequency_conflict_message">Байланыс барысында Wi-Fi ажыратылады.</string>
+    <string name="wifi_p2p_message">\"%1$s\" қосылу үшін шақыруды қабылдау керек пе?</string>
+    <string name="wifi_p2p_ok">OK</string>
+    <string name="wlan_assistant_select">, Wi-Fi көмекшісіне желіні жақсырағына ауыстыру рұқсаты берілсін бе?</string>
+    <string name="wlan_switch_data">, Wi-Fi көмекшісі сіздің орныңызға желіні ұялыға ауыстырды.</string>
+    <string name="wlan_switch_data_checkbox">Қайта сұралмасын</string>
+    <string name="wlan_switch_data_message">Бұл мүмкіндікті \"Параметрлер - Wi-Fi - Wi-Fi көмекшісі\" ішінде өшіруге болады.</string>
+</resources>

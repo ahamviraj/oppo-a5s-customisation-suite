@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="battery_options">
+        <item>ಪರ್ಸಂಟೇಜ್‌ನಲ್ಲಿ ಯಾವಾಗಲೂ ಪ್ರದರ್ಶಿಸಿ</item>
+        <item>ಚಾರ್ಜ್‌ ಮಾಡುವಾಗ ಬ್ಯಾಟರಿ ಪವರ್‌ನ ಪೆರಚೆನತಗೆ ಅನ್ನು ಪ್ರದರ್ಶಿಸಿಪ್ರದರ್ಶಿಸಿ (ಡೀಫಾಲ್ಟ್)</item>
+        <item>ಈ ಐಕಾನ್ ಅನ್ನು ಪ್ರದರ್ಶಿಸಬೇಡಿ</item>
+    </string-array>
+    <string-array name="clock_options">
+        <item>ಗಂಟೆಗಳು, ನಿಮಿಷಗಳು ಮತ್ತು ಸೆಕೆಂಡುಗಳನ್ನು ಪ್ರದರ್ಶಿಸಿ</item>
+        <item>ಗಂಟೆಗಳು ಮತ್ತು ನಿಮಿಷಗಳನ್ನು ಪ್ರದರ್ಶಿಸಿ (ಡೀಫಾಲ್ಟ್)</item>
+        <item>ಈ ಐಕಾನ್ ಅನ್ನು ಪ್ರದರ್ಶಿಸಬೇಡಿ</item>
+    </string-array>
+    <string-array name="nav_bar_buttons">
+        <item>ಕ್ಲಿಪ್ ಬೋರ್ಡ್</item>
+        <item>ಕೀ ಕೋಡ್</item>
+        <item>ಕೀಬೋರ್ಡ್‌ ಸ್ವಿಚರ್</item>
+        <item>ಯಾವುದೂ ಅಲ್ಲ</item>
+    </string-array>
+    <string-array name="nav_bar_layouts">
+        <item>ಸಾಮಾನ್ಯ</item>
+        <item>ಕಾಂಪೆಕ್ಟ್</item>
+        <item>ಎಡಕ್ಕೆ ಇಡಿ</item>
+        <item>ಬಲಕ್ಕೆ ಇಡಿ</item>
+    </string-array>
+</resources>

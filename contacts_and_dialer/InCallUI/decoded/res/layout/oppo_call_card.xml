@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/oppo_call_card" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/oppo_primary_call_info" layout="@layout/oppo_primary_call_info" />
+    <ViewStub android:id="@id/oppo_multi_call_mode" android:layout="@layout/oppo_multi_call_mode" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ViewStub android:id="@id/oppo_multi_phone_mode" android:layout="@layout/oppo_multi_phone_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</RelativeLayout>

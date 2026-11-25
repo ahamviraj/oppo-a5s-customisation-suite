@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s a %3$d ďalších</item>
+        <item quantity="one">%1$s, %2$s a %3$d ďalší</item>
+        <item quantity="few">%1$s, %2$s a %3$d ďalšie</item>
+        <item quantity="many">%1$s, %2$s a %3$d ďalšieho</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">Skupina obsahuje ešte %s upozornení.</item>
+        <item quantity="one">Skupina obsahuje ešte %s upozornenie.</item>
+        <item quantity="few">Skupina obsahuje ešte %s upozornenia.</item>
+        <item quantity="many">Skupina obsahuje ešte %s upozornenia.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">1 z %d kategórií upozornení z tejto aplikácie</item>
+        <item quantity="one">1 z %d kategórie upozornení z tejto aplikácie</item>
+        <item quantity="few">1 z %d kategórií upozornení z tejto aplikácie</item>
+        <item quantity="many">1 z %d kategórie upozornení z tejto aplikácie</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">%d obrazoviek v Prehľade</item>
+        <item quantity="one">1 obrazovka v Prehľade</item>
+        <item quantity="few">%d obrazovky v Prehľade</item>
+        <item quantity="many">%d obrazovky v Prehľade</item>
+    </plurals>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingBottom="10.0dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@oppo:dimen/TD05" android:textColor="?oppo:C19" android:ellipsize="end" android:id="@id/volume_row_header" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="-2.0dip" android:maxLines="1" android:layout_marginStart="5.0dip" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageButton android:layout_gravity="center_vertical" android:id="@id/volume_row_icon" android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:soundEffectsEnabled="false" />
+        <SeekBar android:layout_gravity="center_vertical" android:id="@id/volume_row_slider" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="262.0dip" android:layout_height="34.0dip" android:layout_alignWithParentIfMissing="true" android:layout_marginStart="2.0dip" />
+    </LinearLayout>
+</LinearLayout>

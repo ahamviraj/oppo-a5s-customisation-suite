@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d leden</item>
+        <item quantity="one">%1$d lid</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d leden</item>
+        <item quantity="one">%d lid</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d contacten</item>
+        <item quantity="one">1 contact</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d Voicemails</item>
+        <item quantity="one">Voicemail</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d contacten zijn van %2$s</item>
+        <item quantity="one">%2$s bevat %1$d contact</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">Importeren mislukt, %1$d contacten geïmporteerd</item>
+        <item quantity="one">Importeren mislukt, %1$d contacten geïmporteerd</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">%d CONTACTEN GEVONDEN</item>
+        <item quantity="one">1 CONTACT GEVONDEN</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">%1$d ONLINE EXCHANGECONTACTEN GEVONDEN (%2$s)</item>
+        <item quantity="one">1 ONLINE EXCHANGECONTACT GEVONDEN (%2$s)</item>
+    </plurals>
+</resources>

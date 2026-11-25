@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:ex="http://schemas.android.com/apk/res/com.android.contacts">
+    <view android:layout_width="fill_parent" android:layout_height="wrap_content" ex:direction="widthToHeight" ex:ratio="0.5" class="com.android.contacts.widget.ProportionalLayout">
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </view>
+    <FrameLayout android:focusable="false" android:layout_width="fill_parent" android:layout_height="32.0dip" android:paddingStart="16.0dip" android:paddingEnd="16.0dip">
+        <TextView android:textColor="@oppo:color/oppo_list_text_color_large" android:ellipsize="end" android:background="@drawable/list_section_divider_holo_custom" android:text="@string/recent" android:singleLine="true" android:textAllCaps="true" android:paddingStart="8.0dip" android:paddingEnd="8.0dip" style="?android:attr/listSeparatorTextViewStyle" />
+    </FrameLayout>
+</LinearLayout>

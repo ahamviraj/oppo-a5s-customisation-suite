@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">ป้อนรหัส PIN ของซิม ลองใหม่ได้อีก %d ครั้ง</item>
+        <item quantity="one">ป้อนรหัส PIN ของซิม ลองใหม่ได้อีก %d ครั้ง หากป้อนผิดอีกครั้ง คุณจะต้องติดต่อบริษัทให้บริการให้ช่วยปลดล็อกอุปกรณ์</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">ซิมถูกปิดใช้งานแล้ว โปรดป้อนรหัส PUK เพื่อทำต่อ ลองใหม่ได้อีก %d ครั้ง ซิมจะถูกปิดใช้งานอย่างถาวรหากคุณป้อนผิดอีกครั้ง โปรดติดต่อบริษัทให้บริการเพื่อสอบถามข้อมูลเพิ่มเติม</item>
+        <item quantity="one">ซิมถูกปิดใช้งานแล้ว โปรดป้อนรหัส PUK เพื่อทำต่อ ลองใหม่ได้อีก %d ครั้ง ซิมจะถูกปิดใช้งานอย่างถาวรหากคุณป้อนผิดอีกครั้ง โปรดติดต่อบริษัทให้บริการเพื่อสอบถามข้อมูลเพิ่มเติม</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">รหัส PIN ไม่ถูกต้อง ลองใหม่ได้อีก %d ครั้ง</item>
+        <item quantity="one">รหัส PIN ไม่ถูกต้อง ลองใหม่ได้อีก %d ครั้ง หากป้อนผิดอีกครั้ง คุณจะต้องติดต่อบริษัทให้บริการให้ช่วยปลดล็อกอุปกรณ์</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">รหัส PUK ของซิมไม่ถูกต้อง ลองใหม่ได้อีก %d ครั้ง ซิมจะถูกปิดใช้งานอย่างถาวรหากป้อนผิดอีกครั้ง</item>
+        <item quantity="one">รหัส PUK ของซิมไม่ถูกต้อง ลองใหม่ได้อีก %d ครั้ง ซิมจะถูกปิดใช้งานอย่างถาวรหากป้อนผิดอีกครั้ง</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">อุปกรณ์ถูกล็อกเป็นเวลา %d ชั่วโมงแล้ว โปรดยืนยันรหัสผ่าน</item>
+        <item quantity="one">อุปกรณ์ถูกล็อกเป็นเวลา %d ชั่วโมงแล้ว โปรดยืนยันรหัสผ่าน</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">อุปกรณ์ถูกล็อกเป็นเวลา %d ชั่วโมงแล้ว โปรดยืนยันรูปแบบการปลดล็อก</item>
+        <item quantity="one">อุปกรณ์ถูกล็อกเป็นเวลา %d ชั่วโมงแล้ว โปรดยืนยันรูปแบบการปลดล็อก</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">อุปกรณ์ถูกล็อกเป็นเวลา %d ชั่วโมงแล้ว โปรดยืนยัน PIN</item>
+        <item quantity="one">อุปกรณ์ถูกล็อกเป็นเวลา %d ชั่วโมงแล้ว โปรดยืนยัน PIN</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s และรายการอื่นอีก %3$d รายการ</item>
+        <item quantity="one">%1$s, %2$s และรายการอื่นอีก %3$d รายการ</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">ยังมีการแจ้งเตือนอีก %s รายการในกลุ่มนี้</item>
+        <item quantity="one">ยังมีการแจ้งเตือนอีก %s รายการในกลุ่มนี้</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">มีการระบุหมวดหมู่การแจ้งเตือน 1 หมวดหมู่สำหรับแอปนี้ (ทั้งหมด %d หมวดหมู่)</item>
+        <item quantity="one">มีการระบุหมวดหมู่การแจ้งเตือน 1 หมวดหมู่สำหรับแอปนี้ (ทั้งหมด %d หมวดหมู่)</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">%d หน้าจอในภาพรวม</item>
+        <item quantity="one">หนึ่งหน้าจอในภาพรวม</item>
+    </plurals>
+</resources>

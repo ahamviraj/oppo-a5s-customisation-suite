@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="60.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="?android:textAppearanceLarge" android:textSize="@oppo:dimen/color_font_size_11" android:textColor="?oppo:C12" android:gravity="center_vertical" android:id="@id/conferenceCallerName" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="14.0dip" android:maxWidth="@dimen/oppo_call_card_label_name_max_label" android:singleLine="true" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:textDirection="ltr" />
+    <ImageButton android:id="@id/conferenceCallerSeparate" android:background="@drawable/oppo_conference_button_split_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="24.0dip" android:layout_toLeftOf="@id/conferenceCallerDisconnect" android:layout_centerVertical="true" android:contentDescription="@string/goPrivate" />
+    <ImageButton android:id="@id/conferenceCallerDisconnect" android:background="@drawable/oppo_conference_button_end_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="26.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="@string/onscreenEndCallText" />
+</RelativeLayout>

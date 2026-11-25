@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d jäsentä</item>
+        <item quantity="one">%1$d jäsen</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d jäsentä</item>
+        <item quantity="one">%d jäsen</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d yhteystietoa</item>
+        <item quantity="one">1 yhteystieto</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d vastaajaviestiä</item>
+        <item quantity="one">Vastaaja</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d yhteystietoa on tililtä %2$s</item>
+        <item quantity="one">%2$s sisältää %1$d yhteystiedon</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">Tuonti epäonnistui. %1$d yhteystietoa tuotu</item>
+        <item quantity="one">Tuonti epäonnistui. %1$d yhteystieto tuotu</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">LÖYTYI %d YHTEYSTIETOA</item>
+        <item quantity="one">LÖYTYI 1 YHTEYSTIETO</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">LÖYTYI %1$d ONLINE EXCHANGE -YHTEYSTIETOA (%2$s)</item>
+        <item quantity="one">LÖYTYI 1 ONLINE EXCHANGE -YHTEYSTIETO (%2$s)</item>
+    </plurals>
+</resources>

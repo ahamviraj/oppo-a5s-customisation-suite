@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>અચિહ્નિત</item>
+        <item>જાહેરાત</item>
+        <item>વીમા વેચાણ</item>
+        <item>છેતરપીંડીની શંકા</item>
+        <item>પજવણી કૉલ</item>
+        <item>રિયલ એસ્ટેટ એજન્ટો</item>
+        <item>કુરિયર અને ટેકઅવે</item>
+        <item>કુરિયર અને ટેકઅવે</item>
+        <item>ટૅક્સી ડ્રાઇવર</item>
+        <item>હેડહંટર</item>
+        <item>નાણાકીય સેવાઓ</item>
+        <item>નવીનીકરણ અને સમારકામ</item>
+        <item>વારંવાર કૉલ કરેલ નંબર</item>
+        <item>ગ્રાહક સેવા નંબર</item>
+        <item>જાણ કરાઈ હોય તેવો શંકાસ્પદ નંબર</item>
+    </string-array>
+</resources>

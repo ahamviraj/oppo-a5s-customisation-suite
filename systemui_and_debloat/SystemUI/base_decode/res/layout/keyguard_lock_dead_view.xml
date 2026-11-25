@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.keyguard.security.KeyguardLockDeadView android:id="@id/keyguard_lock_dead_view" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layoutDirection="ltr"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@oppo:dimen/TD07" android:textColor="@color/oppo_color_c17" android:gravity="center" android:id="@id/leave_phone_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/leave_phone_margin_top" android:text="@string/leave_phone_num" android:layout_centerHorizontal="true" android:lineSpacingMultiplier="1.2" />
+    <RelativeLayout android:id="@id/input_area" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/input_area_margin_top" android:layout_below="@id/leave_phone_num" android:layout_centerHorizontal="true">
+        <include layout="@layout/abs_security_key_input_view" />
+    </RelativeLayout>
+</com.android.keyguard.security.KeyguardLockDeadView>

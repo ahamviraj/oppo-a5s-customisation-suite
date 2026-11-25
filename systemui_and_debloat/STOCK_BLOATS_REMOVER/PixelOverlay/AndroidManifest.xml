@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.android.systemui.theme.dark"
+    platformBuildVersionCode="27"
+    platformBuildVersionName="8.1.0">
+    <overlay android:priority="1" android:targetPackage="com.android.systemui"/>
+    <application android:hasCode="false" android:label="@string/sysui_overlay_dark"/>
+</manifest>

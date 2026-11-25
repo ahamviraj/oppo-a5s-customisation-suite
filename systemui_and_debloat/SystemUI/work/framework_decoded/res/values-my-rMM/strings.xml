@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="android_upgrading_apk">%1$d| %2$d|_x000D_ စနစ်အသစ်ကို ပြင်ဆင်နေပါသည်၊ ကျေးဇူးပြု၍ စောင့်ပါ …</string>
+    <string name="android_upgrading_complete">ColorOS ကို အောင်မြင်စွာ အဆင့်မြှင့်ပြီးပြီ</string>
+    <string name="android_upgrading_starting_apps">ColorOS ကို အောင်မြင်စွာ အဆင့်မြှင့်ပြီးပြီ</string>
+    <string name="android_upgrading_title">ColorOS ကို အဆင့်မြှင့်တင်နေသည် …</string>
+    <string name="available_good_ssid">၊ ကျေးဇူးပြုပြီး Wi-Fi သို့မဟုတ် ဆယ်လူလာ နောက် ကွန်ရက် တစ်ခုကို ရွေးပါ။</string>
+    <string name="available_ssid">ကွန်ရက် အရည်အသွေး ညံ့</string>
+    <string name="ime_action_next">နောက်ထပ်</string>
+    <string name="know_unavailable_ssid">ပြောင်းမှု တစ်ခုစီကို သတိပေးပါ</string>
+    <string name="lock_to_app_toast">စခရင်ပင်ဖြုတ်ရန် အလုပ်-စုံ ရှော့ကတ်ကီးကို နှိပ်ထားပါ။</string>
+    <string name="lockscreen_carrier_default">လှိုင်းမရှိပါ။</string>
+    <string name="notification_hidden_text">မက်ဆေ့ဂျ် အကြောင်းအရာကို ကြည့်ရန် ဝင်ပါ</string>
+    <string name="oppo_sla_cancel">ပယ်ဖျက်ရန်</string>
+    <string name="oppo_sla_go_and_set">ဆက်တင်များသို့ သွားပါ</string>
+    <string name="oppo_sla_reminder">လက်ရှိ Wi-Fi သည် လိုင်းမကောင်းသော အခြေအနေတွင် ရှိကြောင်းတွေ့ရသည်။ ပိုချောမွေ့သော အင်တာနက်အတွေ့အကြုံအတွက် Wi-Fi နှင့် ဆယ်လူလာဒေတာကို တပြိုင်နက်သုံးရန် \"လိုင်းနှစ်ခုသုံး ကွန်ရက် အရှိန်မြှင့်ခြင်း\" ကို ဖွင့်ပါ။</string>
+    <string name="perms_new_perm_prefix">အသစ်-</string>
+    <string name="tethered_notification_message">တပ်ဆင်ရန် တို့ပါ</string>
+    <string name="type_wifi_connect_failed">Wi-Fi ချိတ်ဆက်မှု မအောင်မြင်ပါ</string>
+    <string name="unavailable_ssid">ဒေတာချိတ်ဆက်မှု မရှိပ</string>
+    <string name="vpn_text_long">\"%s\" နှင့် ချိတ်ဆက်ထားပါသည်။ ကွန်ရက်အားစီမံရန် တို့ထိပါ။</string>
+    <string name="wifi_assistant_allow">ခွင့်ပြုမည်</string>
+    <string name="wifi_assistant_deny">ငြင်းမည်</string>
+    <string name="wifi_enhance_know">အိုကေ</string>
+    <string name="wifi_enhance_unvalid">ဤကွန်ရက်သို့ ယခုချိတ်ဆက်၍မရပါ</string>
+    <string name="wifi_p2p_connect">ချိတ်ဆက်ရန်</string>
+    <string name="wifi_p2p_dialog_default_title">\"%1$s\" သို့ ချိတ်ဆက်မလား။</string>
+    <string name="wifi_p2p_failed_dialog_title">Wi-Fi Direct ကို ဖွင့်ရန် မအောင်မြင်ခဲ့ပါ</string>
+    <string name="wifi_p2p_frequency_conflict_message">ချိတ်နေစဉ်အတွင်း Wi-Fi ပြတ်တောက်သွားပါလိမ့်မည်။</string>
+    <string name="wifi_p2p_message">\"%1$s\" နှင့် ချိတ်ရန် ဖိတ်ခေါ်မှုကို လက်ခံမလား။</string>
+    <string name="wifi_p2p_ok">အိုကေ</string>
+    <string name="wlan_assistant_select">ပိုကောင်းသည့်ကွန်ရက်သို့ပြောင်းရန် Wi-Fi လက်ထောက်ကို ခွင့်ပြုမလား။?</string>
+    <string name="wlan_switch_data">၊ Wi-Fi အထောက်အကူက ကွန်ရက်ကို သင့်အတွက် ဆယ်လူလာသို့ ပြောင်းခဲ့သည်။</string>
+    <string name="wlan_switch_data_checkbox">နောက်ထပ် မမေးပါနှင့်</string>
+    <string name="wlan_switch_data_message">သင်သည် ယင်းအင်္ဂါရပ်ကို \"ဆက်တင်များ - Wi-Fi - Wi-Fi အထောက်အကူ\"ထဲ ပိတ်နိုင်သည်။</string>
+</resources>

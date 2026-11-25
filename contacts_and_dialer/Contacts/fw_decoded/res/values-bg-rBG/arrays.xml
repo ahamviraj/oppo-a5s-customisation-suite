@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_select_ringtone_new">
+        <item>Лайфстайл</item>
+        <item>Игрище</item>
+        <item>Страстен танц</item>
+        <item>Играчки</item>
+        <item>Светулка</item>
+        <item>Звезди</item>
+        <item>Тишина</item>
+        <item>Спомени</item>
+        <item>Припомняне</item>
+        <item>Нощ</item>
+        <item>Езерен район</item>
+        <item>Съзерцаване</item>
+        <item>Бъркотия</item>
+        <item>Релаксиране</item>
+        <item>Детство</item>
+        <item>За училището</item>
+        <item>Пътуване за работа</item>
+        <item>Събиране</item>
+        <item>Лято</item>
+        <item>Пътуване</item>
+        <item>Видение</item>
+        <item>Мечта</item>
+        <item>Блаженство</item>
+        <item>Тишина отдалеч</item>
+        <item>Впечатление</item>
+        <item>Миг</item>
+        <item>Сърдечност</item>
+        <item>Вълничка</item>
+        <item>Перкусии</item>
+        <item>Музика</item>
+        <item>Арфа</item>
+        <item>Радост</item>
+        <item>Получаване</item>
+        <item>Блещукане</item>
+        <item>Плясък</item>
+        <item>Ярък</item>
+        <item>Изобретателен</item>
+        <item>Гранули</item>
+        <item>Оттенък</item>
+        <item>Забавление</item>
+        <item>Издигане</item>
+        <item>Нежност</item>
+        <item>Надежда</item>
+        <item>Звуков</item>
+        <item>Сутрин</item>
+        <item>Очарован</item>
+        <item>Сутрешно желание</item>
+        <item>Необикновено сърце</item>
+    </string-array>
+    <string-array name="color_week_day_long">
+        <item>Нед</item>
+        <item>Пон</item>
+        <item>Вто</item>
+        <item>Сря</item>
+        <item>Чет</item>
+        <item>Пет</item>
+        <item>Съб</item>
+    </string-array>
+    <string-array name="color_week_day_short">
+        <item>Нед</item>
+        <item>Пон</item>
+        <item>Вто</item>
+        <item>Сря</item>
+        <item>Чет</item>
+        <item>Пет</item>
+        <item>Съб</item>
+    </string-array>
+    <string-array name="oppo_permissions_prompt">
+        <item>call, do you allow?</item>
+        <item>read call logs, do you allow?</item>
+        <item>read contacts, do you allow?</item>
+        <item>read SMS logs, do you allow?</item>
+        <item>send SMS , do you allow?</item>
+        <item>send MMS, do you allow?</item>
+        <item>turn data connection on/off, do you allow?</item>
+        <item>turn Wi-Fi on/off, do you allow?</item>
+        <item>turn bluetooth on/off, do you allow?</item>
+        <item>use GPS (the app can also obtain your location information by other means), do you allow?</item>
+        <item>use camera, do you allow?</item>
+        <item>record and record calls, do you allow?</item>
+        <item>turn NFC on/off, do you allow?</item>
+        <item>write or delete call logs, do you allow?</item>
+        <item>write and delete contacts, do you allow?</item>
+        <item>write and delete SMS logs, do you allow?</item>
+        <item>write or delete MMS logs, do you allow ?</item>
+        <item>read MMS logs, do you allow?</item>
+    </string-array>
+    <string-array name="oppo_time_picker_ampm">
+        <item>AM</item>
+        <item>PM</item>
+    </string-array>
+    <string-array name="oppo_data_not_enough_array">
+        <item>Продължаване към изчистването</item>
+        <item>Прехвърляне в SD картата</item>
+        <item>Отмяна</item>
+    </string-array>
+    <string-array name="oppo_data_full_array">
+        <item>Изчистване на телефона</item>
+        <item>Деинсталиране на приложение</item>
+        <item>Отмяна</item>
+    </string-array>
+    <string-array name="color_solor_mounth">
+        <item>Януари</item>
+        <item>Февруари</item>
+        <item>Март</item>
+        <item>Април</item>
+        <item>Май</item>
+        <item>Юни</item>
+        <item>Юли</item>
+        <item>Август</item>
+        <item>Септември</item>
+        <item>Октомври</item>
+        <item>Ноември</item>
+        <item>Декември</item>
+    </string-array>
+    <string-array name="color_resolver_target_pin">
+        <item>Закачване в началото</item>
+        <item>Преглед на подробности за приложението</item>
+    </string-array>
+    <string-array name="color_resolver_target_unpin">
+        <item>Откачване</item>
+        <item>Преглед на подробности за приложението</item>
+    </string-array>
+</resources>

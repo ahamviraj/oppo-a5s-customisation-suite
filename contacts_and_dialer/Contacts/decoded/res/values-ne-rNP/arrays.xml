@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>सम्पर्कहरूबाट चयन गर्नुहोस्</item>
+        <item>एउटा नम्बर हातैले प्रविष्ट गर्नुहोस्</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>अंग्रेजी</item>
+        <item>सरलिकृत चिनियाँ</item>
+        <item>परम्परागत चिनियाँ</item>
+        <item>जापानी</item>
+        <item>कोरियाली</item>
+        <item>रूसी</item>
+        <item>फ्रान्सेली</item>
+        <item>जर्मन</item>
+        <item>डेनिश</item>
+        <item>डच</item>
+        <item>फिनिश</item>
+        <item>हङ्गेरियन</item>
+        <item>इटालियन</item>
+        <item>नर्वेजियन</item>
+        <item>पोर्चुगिज</item>
+        <item>स्पेनी</item>
+        <item>स्विडिश</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>तापनि थप्नुहोस्</item>
+        <item>अवस्थित सम्पर्कसँग साट्नुहोस्</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>चिन्ह हटाउनुहोस्</item>
+        <item>विज्ञापन</item>
+        <item>बीमा बिक्री</item>
+        <item>शंकास्पद ठगी</item>
+        <item>उत्पीडन गर्ने कलहरू</item>
+        <item>घर जग्गा एजेन्ट</item>
+        <item>कुरियर तथा टेकअवे</item>
+        <item>कुरियर तथा टेकअवे</item>
+        <item>ट्याक्सी चालक</item>
+        <item>हेडहन्टर</item>
+        <item>वित्तीय सेवा</item>
+        <item>जिर्णोद्वार तथा मर्मत सम्भार</item>
+        <item>धेरै कल गरिने नम्बरहरू</item>
+        <item>ग्राहक सेवा नम्बर</item>
+        <item>रिपोर्ट गरिएका शंकास्पद नम्बर</item>
+    </string-array>
+</resources>

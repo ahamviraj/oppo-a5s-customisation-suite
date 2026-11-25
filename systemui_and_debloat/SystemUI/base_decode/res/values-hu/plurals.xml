@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">Adja meg a SIM PIN-t. %d próbálkozás maradt.</item>
+        <item quantity="one">Adja meg a SIM PIN-t. %d próbálkozás maradt. Ha ismételten helytelenül adja meg, a telefon feloldásához szolgáltatójához kell fordulnia.</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">A SIM-ek le lettek tiltva. A folytatáshoz adja meg a PUK kódokat. %d kísérlet maradt. Ha a művelet ismét sikertelen, a SIM véglegesen le lesz tiltva. További információért forduljon a szolgáltatókhoz.</item>
+        <item quantity="one">A SIM most le van tiltva. A Folytatáshoz adja meg a PUK kódot. %d próbálkozás maradt. Ha a művelet ismét sikertelen, a SIM véglegesen le lesz tiltva. További információért forduljon a szolgáltatóhoz.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">Helytelen SIM PIN. %d próbálkozás maradt.</item>
+        <item quantity="one">Helytelen SIM PIN. %d próbálkozás maradt. Ha ismételten helytelenül adja meg, a telefon feloldásához szolgáltatójához kell fordulnia.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">Helytelen SIM PUK-kód. %d próbálkozás maradt. Ha ismét helytelenül adja meg, a SIM le lesz tiltva.</item>
+        <item quantity="one">Helytelen SIM PUK-kód. %d próbálkozás maradt. Ha ismét helytelenül adja meg a SIM le lesz tiltva.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">Az eszköz %d órára blokkolva lett. Erősítse meg a jelkódot.</item>
+        <item quantity="one">Az eszköz %d órára blokkolva lett. Erősítse meg a jelkódot.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">Az eszköz %d órára blokkolva lett. Erősítse meg a feloldási mintát.</item>
+        <item quantity="one">Az eszköz %d órára blokkolva lett. Erősítse meg a feloldási mintát.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">Az eszköz %d órára blokkolva lett. Erősítse meg a PIN-t.</item>
+        <item quantity="one">Az eszköz %d órára blokkolva lett. Erősítse meg a PIN-t.</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s és %3$d egyéb tétel</item>
+        <item quantity="one">%1$s, %2$s és %3$d egyéb tétel</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">Még %s értesítés található ebben a csoportban.</item>
+        <item quantity="one">Még %s értesítés található ebben a csoportban.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">1 értesítési kategória meghatározva ehhez az alkalmazáshoz (%d összesen)</item>
+        <item quantity="one">1 értesítési kategória meghatározva ehhez az alkalmazáshoz (%d összesen)</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">%d képernyő az áttekintésben</item>
+        <item quantity="one">Egy képernyő az áttekintésben</item>
+    </plurals>
+</resources>

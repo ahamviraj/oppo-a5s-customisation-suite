@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/grid_view_item" android:background="@drawable/speed_dial_num_background" android:layout_width="@dimen/oppo_speed_dial_item_width" android:layout_height="@dimen/oppo_speed_dial_item_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/contact_photo" android:layout_width="@dimen/oppo_speed_dial_number_size" android:layout_height="@dimen/oppo_speed_dial_number_size" android:layout_marginTop="@oppo:dimen/M3" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="@oppo:dimen/TF13" android:textColor="?oppo:C12" android:gravity="center" android:id="@id/number_key" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@oppo:dimen/M5" android:layout_marginStart="@oppo:dimen/M8" />
+    <TextView android:textSize="@oppo:dimen/TD08" android:textColor="?oppo:C20" android:gravity="center" android:id="@id/name" android:layout_width="fill_parent" android:layout_height="@dimen/oppo_speed_dial_name_height" android:layout_marginBottom="1.0dip" android:singleLine="true" android:layout_below="@id/contact_photo" android:textIsSelectable="false" android:paddingStart="@oppo:dimen/M2" android:paddingEnd="@oppo:dimen/M2" />
+</RelativeLayout>

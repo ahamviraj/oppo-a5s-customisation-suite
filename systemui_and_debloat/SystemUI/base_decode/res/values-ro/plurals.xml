@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">Introduceți PIN-ul pentru SIM. %d încercări rămase.</item>
+        <item quantity="one">Introduceți PIN-ul pentru SIM. %d încercări rămase. Va trebui să contactați operatorul pentru a vă ajuta la deblocarea dispozitivului, dacă este din nou incorect.</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">Cartelele SIM sunt acum dezactivate. Introduceți codurile PUK pentru a continua. %d încercări rămase. Cartela SIM va fi dezactivată permanent dacă greșiți iar. Contactați operatorii pentru mai multe informații.</item>
+        <item quantity="one">Cartela SIM este acum dezactivată. Introduceți codul PUK pentru a continua. %d încercări rămase. Cartela SIM va fi dezactivată permanent dacă greșiți iar. Contactați operatorul pentru mai multe informații.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">PIN SIM incorect. %d încercări rămase.</item>
+        <item quantity="one">PIN SIM incorect. %d încercări rămase. Va trebui să contactați operatorul pentru a vă ajuta la deblocarea dispozitivului, dacă este din nou incorect.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">Cod PUK SIM incorect. %d încercări rămase. Cartelele SIM vor fi dezactivate permanent dacă este din nou incorect.</item>
+        <item quantity="one">Cod PUK SIM incorect. %d încercare rămasă. Cartela SIM va fi dezactivată permanent dacă este din nou incorect.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">Dispozitivul a fost blocat pentru %d ore. Confirmați codul de acces.</item>
+        <item quantity="one">Dispozitivul a fost blocat pentru %d oră. Confirmați codul de acces.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">Dispozitivul a fost blocat pentru %d ore. Confirmați modelul de deblocare.</item>
+        <item quantity="one">Dispozitivul a fost blocat pentru %d oră. Confirmați modelul de deblocare.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">Dispozitivul a fost blocat pentru %d ore. Confirmați PIN-ul.</item>
+        <item quantity="one">Dispozitivul a fost blocat pentru %d oră. Confirmați PIN-ul.</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s și %3$d alte articole</item>
+        <item quantity="one">%1$s, %2$s și %3$d alt articol</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">În acest grup mai există %s notificări.</item>
+        <item quantity="one">Mai există %s notificare în acest grup.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">1 categorie de notificări specificată pentru această aplicație (%d în total)</item>
+        <item quantity="one">1 categorie de notificări specificată pentru această aplicație (%d în total)</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">%d ecrane în Vizualizare generală</item>
+        <item quantity="one">Un ecran în Vizualizare generală</item>
+    </plurals>
+</resources>

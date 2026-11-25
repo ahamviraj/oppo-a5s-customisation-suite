@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>Pasirinkti iš adresatų</item>
+        <item>Įvesti numerį rankiniu būdu</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>Anglų</item>
+        <item>Supaprastintoji kinų</item>
+        <item>Tradicinė kinų</item>
+        <item>Japonų</item>
+        <item>Korėjiečių</item>
+        <item>Rusų</item>
+        <item>Prancūzų</item>
+        <item>Vokiečių</item>
+        <item>Danų</item>
+        <item>Olandų</item>
+        <item>Suomių</item>
+        <item>Vengrų</item>
+        <item>Italų</item>
+        <item>Norvegų</item>
+        <item>Portugalų</item>
+        <item>Ispanų</item>
+        <item>Švedų</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>Vis tiek pridėti</item>
+        <item>Pakeisti esamą adresatą</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>Naikinti žymėjimą</item>
+        <item>Reklama</item>
+        <item>Draudimo pardavimai</item>
+        <item>Įtariamas sukčiavimas</item>
+        <item>Trukdantys skambučiai</item>
+        <item>Nekilnojamojo turto agentai</item>
+        <item>Kurjeriai ir maistas išsinešti</item>
+        <item>Kurjeriai ir maistas išsinešti</item>
+        <item>Taksi vairuotojai</item>
+        <item>Darbuotojų paieška</item>
+        <item>Finansinės paslaugos</item>
+        <item>Remontas ir taisymas</item>
+        <item>Numeris, į kurį dažnai skambinama</item>
+        <item>Klientų aptarnavimo numeris</item>
+        <item>Praneštas įtartinas numeris</item>
+    </string-array>
+</resources>

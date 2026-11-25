@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">أدخل SIM PIN. تبقت %d من المحاولات.</item>
+        <item quantity="one">أدخل SIM PIN. تبقت %d من المحاولات. ستحتاج إلى الاتصال بشركة الاتصالات للمساعدة في إلغاء قفل الجهاز إذا كان الرمز غير صحيح مرة أخرى.</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">بطاقات الـ SIMs معطّلة الآن. الرجاء إدخال رموز PUK للمتابعة. تبقت %d من المحاولات. سيتم تعطيل بطاقة الـ SIM نهائيًا إذا فشلت مرة أخرى. الرجاء الاتصال بشركات الاتصالات للحصول على مزيد من المعلومات.</item>
+        <item quantity="one">بطاقة الـ SIM معطّلة الآن. الرجاء إدخال رمز PUK للمتابعة. تبقت %d من المحاولات. سيتم تعطيل بطاقة الـ SIM نهائيًا إذا فشلت مرة أخرى. الرجاء الاتصال بشركة الاتصالات للحصول على مزيد من المعلومات.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">SIM PIN غير صحيح. تبقت %d من المحاولات.</item>
+        <item quantity="one">SIM PIN غير صحيح. تبقت %d من المحاولات. ستحتاج إلى الاتصال بشركة الاتصالات للمساعدة في إلغاء قفل الجهاز إذا كان الرمز غير صحيح مرة أخرى.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">رمز SIM PUK غير صحيح. تبقت %d من المحاولات. سيتم تعطيل بطاقات الـ SIMs نهائيًا إذا كان الرمز غير صحيح مرة أخرى.</item>
+        <item quantity="one">رمز SIM PUK غير صحيح. تبقت %d من المحاولات. سيتم تعطيل بطاقة الـ SIM نهائيًا إذا كان الرمز غير صحيح مرة أخرى.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">تم قفل الجهاز لمدة %d من الساعات، يرجى تأكيد رمز الدخول.</item>
+        <item quantity="one">تم قفل الجهاز لمدة %d من الساعات، يرجى تأكيد رمز الدخول.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">تم قفل الجهاز لمدة %d من الساعات، يرجى تأكيد نقش فتح القفل.</item>
+        <item quantity="one">تم قفل الجهاز لمدة %d من الساعات، يرجى تأكيد نقش فتح القفل.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">تم قفل الجهاز لمدة %d من الساعات، يرجى تأكيد الـ PIN.</item>
+        <item quantity="one">تم قفل الجهاز لمدة %d من الساعات، يرجى تأكيد الـ PIN.</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s و %3$d من العناصر الأخرى</item>
+        <item quantity="one">%1$s, %2$s و %3$d من العناصر الأخرى</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">لا يزال هناك %s من الإشعارات في هذه المجموعة.</item>
+        <item quantity="one">لا يزال هناك %s إشعار في هذه المجموعة.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">تم تخصيص فئة إشعار واحدة لهذا التطبيق (%d إجمالاً)</item>
+        <item quantity="one">تم تخصيص فئة إشعار واحدة لهذا التطبيق (%d إجمالاً)</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">%d من الشاشات في وضع النظرة العامة</item>
+        <item quantity="one">شاشة واحدة في وضع النظرة العامة</item>
+    </plurals>
+</resources>

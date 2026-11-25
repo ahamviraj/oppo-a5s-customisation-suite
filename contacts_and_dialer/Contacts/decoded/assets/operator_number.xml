@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<operators>
+<version operatorContacts_version = "1" />
+<operator_contact operator_name="VODAFONE" contact_name="Vodafone" contact_phone="+61426320000_1555" contact_email="support@vodafone.com.au" />
+<operator_contact operator_name="VODAFONE_POSTPAID" contact_name="Vodafone" contact_phone="+61426320000_1555" contact_email="support@vodafone.com.au" />
+<operator_contact operator_name="VODAFONE_PREPAID" contact_name="Vodafone" contact_phone="+61426320000_1555" contact_email="support@vodafone.com.au" />
+<operator_contact operator_name="TELSTRA_POSTPAID" contact_name="Call 1234" contact_phone="1234" contact_email="" />
+<operator_contact operator_name="TELSTRA_POSTPAID" contact_name="MessageBank" contact_phone="+61101" contact_email="" />
+<operator_contact operator_name="TELSTRA_PREPAID" contact_name="Call 1234" contact_phone="1234" contact_email="" />
+<operator_contact operator_name="TELSTRA_PREPAID" contact_name="MessageBank" contact_phone="+61101" contact_email="" />
+<operator_contact operator_name="TELSTRA" contact_name="Call 1234" contact_phone="1234" contact_email="" />
+<operator_contact operator_name="TELSTRA" contact_name="MessageBank" contact_phone="+61101" contact_email="" />
+<operator_contact operator_name="MOVISTAR" contact_name="Atención al Cliente" contact_phone="1004" contact_email="" />
+<operator_contact operator_name="MOVISTAR" contact_name="At. Cliente (extranjero)" contact_phone="+34699991004" contact_email="" />
+<operator_contact operator_name="MOVISTAR" contact_name="Inf. 11822" contact_phone="11822" contact_email="" />
+<operator_contact operator_name="MOVISTAR" contact_name="Activar Buzón Movistar" contact_phone="22500" contact_email="" />
+<operator_contact operator_name="MOVISTAR" contact_name="Emergencias" contact_phone="112" contact_email="" />
+<operator_contact operator_name="MOVISTAR" contact_name="Atención Negocios" contact_phone="900101010" contact_email="" />
+</operators>

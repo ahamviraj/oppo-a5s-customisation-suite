@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">အဖွဲ့ဝင် %1$d ဦး</item>
+        <item quantity="one">အဖွဲ့ဝင် %1$d ဦး</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">အဖွဲ့ဝင် %d ဦး</item>
+        <item quantity="one">အဖွဲ့ဝင် %d ဦး</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">အဆက်အသွယ် %d ဦး</item>
+        <item quantity="one">အဆက်အသွယ် 1 ဦး</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d အသံမေးလ်များ</item>
+        <item quantity="one">အသံမေးလ်</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">အဆက်အသွယ် %1$d ဦး မှာ %2$s မှ ဖြစ်သည်</item>
+        <item quantity="one">%2$s တွင် အဆက်အသွယ် %1$d ဦး ပါဝင်သည်</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">ကူးထည့်ခြင်း မအောင်မြင်ပါ။ အဆက်အသွယ် %1$d ဦးကို ကူးထည့်လိုက်သည်</item>
+        <item quantity="one">ကူးထည့်ခြင်း မအောင်မြင်ပါ။ အဆက်အသွယ် %1$d ဦးကို ကူးထည့်လိုက်သည်</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">အဆက်အသွယ် %d ဦးတွေ့သည်</item>
+        <item quantity="one">အဆက်အသွယ် ၁ ဦးတွေ့သည်</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">FOUND %1$d အွန်လိုင်း ဖလှယ် အဆက်အသွယ်များ (%2$s)</item>
+        <item quantity="one">အွန်လိုင်း ဖလှယ် အဆက်အသွယ် ​၁ ဦး တွေ့သည် (%2$s)</item>
+    </plurals>
+</resources>

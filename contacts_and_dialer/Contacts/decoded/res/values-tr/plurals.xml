@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d üye</item>
+        <item quantity="one">%1$d üye</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d üye</item>
+        <item quantity="one">%d üye</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d kişi</item>
+        <item quantity="one">1 kişi</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d Sesli mesaj</item>
+        <item quantity="one">Sesli mesaj</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d kişi %2$s hesap türünden</item>
+        <item quantity="one">%2$s hesabında %1$d kişi var</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">İçe aktarma başarısız. %1$d kişi içe aktarıldı</item>
+        <item quantity="one">İçe aktarma başarısız. %1$d kişi içe aktarıldı</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">%d KİŞİ BULUNDU</item>
+        <item quantity="one">1 kişi bulundu</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">%1$d ADET ÇEVRİM İÇİN KİŞİSİ (%2$s)</item>
+        <item quantity="one">1 ÇEVRİMİÇİ EXCHANGE KİŞİSİ (%2$s)</item>
+    </plurals>
+</resources>

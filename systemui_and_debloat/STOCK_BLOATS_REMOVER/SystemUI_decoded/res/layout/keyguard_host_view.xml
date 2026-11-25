@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.keyguard.KeyguardHostView android:id="@id/keyguard_host_view" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:importantForAccessibility="yes"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.android.keyguard.wallpaper.KeyguardWallpaperContainer android:id="@id/background_container" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+    <com.android.keyguard.KeyguardPagedView android:id="@id/paged_view" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <include layout="@layout/faceunlock_view" />
+    </com.android.keyguard.KeyguardPagedView>
+</com.android.keyguard.KeyguardHostView>

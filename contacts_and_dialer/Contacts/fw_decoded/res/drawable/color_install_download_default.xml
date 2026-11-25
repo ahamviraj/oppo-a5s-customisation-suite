@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <nine-patch android:src="@drawable/color_install_download_default_raw" android:tint="?colorTintControlPressed" />
+    </item>
+    <item>
+        <nine-patch android:src="@drawable/color_install_download_default_raw" android:tint="?colorTintControlNormal" />
+    </item>
+</selector>

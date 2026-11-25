@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="battery_options">
+        <item>ਹਮੇਸ਼ਾ ਪ੍ਰਤੀਸ਼ਤ ਵਿੱਚ ਦਿਖਾਓ</item>
+        <item>ਚਾਰਜ ਕਰਦੇ ਸਮੇਂ ਬੈਟਰੀ ਪਾਵਰ ਦੀ ਪ੍ਰਤੀਸ਼ਤ ਦਿਖਾਓ (ਡਿਫੌਲਟ)</item>
+        <item>ਇਸ ਆਈਕੋਨ ਨੂੰ ਨਾ ਦਿਖਾਓ</item>
+    </string-array>
+    <string-array name="clock_options">
+        <item>ਘੰਟੇ, ਮਿੰਟ ਅਤੇ ਸਕਿੰਟ ਦਿਖਾਓ</item>
+        <item>ਘੰਟੇ ਅਤੇ ਮਿੰਟ ਦਿਖਾਓ (ਡਿਫੌਲਟ)</item>
+        <item>ਇਸ ਆਈਕੋਨ ਨੂੰ ਨਾ ਦਿਖਾਓ</item>
+    </string-array>
+    <string-array name="nav_bar_buttons">
+        <item>ਕਲਿਪਬੋਰਡ</item>
+        <item>ਕੀ ਕੋਡ</item>
+        <item>ਕੀਬੋਰਡ ਸਵਿੱਚਰ</item>
+        <item>ਕੋਈ ਨਹੀਂ</item>
+    </string-array>
+    <string-array name="nav_bar_layouts">
+        <item>ਸਧਾਰਨ</item>
+        <item>ਸੰਖੇਪ</item>
+        <item>ਖੱਬੇ ਪਾਸੇ ਰੱਖੋ</item>
+        <item>ਸੱਜੇ ਪਾਸੇ ਰੱਖੋ</item>
+    </string-array>
+</resources>

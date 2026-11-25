@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/controls" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/voicemail_status" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_alignParentStart="true">
+        <include layout="@layout/call_log_voicemail_status" />
+    </FrameLayout>
+    <LinearLayout android:id="@id/voicemail_container" android:background="@android:color/black" android:paddingBottom="@oppo:dimen/M2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" />
+    <LinearLayout android:orientation="vertical" android:id="@id/call_log_photo_background" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:id="@id/calllog_background_sizer" android:background="@drawable/oppo_contacts_photo_background" android:layout_width="@dimen/color_detail_photo_background_size" android:layout_height="@dimen/color_detail_photo_background_size">
+            <com.oppo.contacts.widget.ColorRoundLocalImageView android:layout_gravity="center" android:id="@id/calls_detail_photo" android:focusable="true" android:layout_width="@dimen/color_detail_photo_size" android:layout_height="@dimen/color_detail_photo_size" android:src="@oppo:drawable/color_ic_contact_picture" android:scaleType="centerCrop" android:contentDescription="@string/attach_photo_dialog_title" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/number_detail_container" android:background="@android:color/transparent" android:paddingTop="@oppo:dimen/M1" android:paddingBottom="@oppo:dimen/M9" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@oppo:dimen/M7" android:paddingEnd="@oppo:dimen/M7">
+            <TextView android:textAppearance="?android:textAppearanceLarge" android:ellipsize="end" android:gravity="center" android:id="@id/number" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="2" android:textDirection="ltr" style="@style/ContactDetailLagerItemType" />
+            <com.oppo.contacts.widget.AutoWrapLinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/mark_and_location" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" app:position="middle">
+                <TextView android:textSize="@oppo:dimen/TD03" android:textColor="@color/oppo_phone_flag_color" android:gravity="center_horizontal" android:id="@id/phone_flag" android:background="@drawable/oppo_phone_flag_background" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:shadowDy="1.0" android:shadowRadius="1.0" android:layout_marginEnd="@oppo:dimen/M4" style="@style/ContactDetailItemType" />
+                <TextView android:ellipsize="end" android:gravity="center_horizontal" android:id="@id/location" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" style="@style/ContactDetailItemType" />
+            </com.oppo.contacts.widget.AutoWrapLinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <RelativeLayout android:orientation="vertical" android:id="@id/separator" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@oppo:dimen/M5" android:layout_below="@id/call_log_photo_background" />
+    <LinearLayout android:orientation="vertical" android:id="@id/call_detail_number_list" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/separator" />
+    <FrameLayout android:id="@id/more_calllog_container" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/call_detail_number_list">
+        <include layout="@layout/ted_oppo_more_call_log_view" />
+    </FrameLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/ted_detail_view_container" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/more_calllog_container" />
+</RelativeLayout>

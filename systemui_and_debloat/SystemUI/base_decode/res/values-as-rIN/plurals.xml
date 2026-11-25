@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">SIM পিন প্ৰৱেশ কৰাওক। %d প্ৰয়াস বাকী আছে।</item>
+        <item quantity="one">"SIM পিন প্ৰৱেশ কৰাওক। %d প্ৰয়াস বাকী আছে। যদি ডিভাইচটো পুনৰ অশুদ্ধ হয় তেন্তে এইটো আনলক কৰাত সহায়ৰ অৰ্থে আপুনি কেৰিয়াৰৰ লগত যোগাযোগ কৰাটো প্ৰয়োজনীয় হ'ব।"</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">"SIMসমূহ এতিয়া অক্ষম। অব্যাহত ৰাখিবলৈ অনুগ্ৰহ কৰি PUK কোডসমূহ প্ৰৱেশ কৰাওক। %dটা প্ৰয়াস বাকী আছে। যদি আপুনি পুনৰ ব্যৰ্থ হয় SIM স্থায়ীভাবে অক্ষম হ'ব। অধিক তথ্যৰ বাবে অনুগ্ৰহ কৰি কেৰিয়াৰৰ লগত যোগাযোগ কৰক।"</item>
+        <item quantity="one">"SIM এতিয়া অক্ষম। অব্যাহত ৰাখিবলৈ অনুগ্ৰহ কৰি PUK কোড প্ৰৱিষ্ট কৰক। %dটা প্ৰয়াস বাকী আছে। যদি আপুনি পুনৰ ব্যৰ্থ হয় SIM স্থায়ীভাবে অক্ষম হ'ব। অধিক তথ্যৰ বাবে অনুগ্ৰহ কৰি কেৰিয়াৰৰ লগত যোগাযোগ কৰক।"</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">অশুদ্ধ SIM PIN। %d প্ৰয়াস বাকী আছে।</item>
+        <item quantity="one">"অশুদ্ধ SIM PIN। %d প্ৰয়াস বাকী আছে। যদি ডিভাইচটো পুনৰ অশুদ্ধ হয় তেন্তে এইটো আনলক কৰাত সহায়ৰ অৰ্থে আপুনি কেৰিয়াৰৰ লগত যোগাযোগ কৰাটো প্ৰয়োজনীয় হ'ব।"</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">"অশুদ্ধ SIM PUK কোড। %d প্ৰয়াস বাকী আছে। SIMসমূহ স্থায়ীভাবে অক্ষম হ'ব যদিহে এইটো পুনৰ অশুদ্ধ হয়।"</item>
+        <item quantity="one">"অশুদ্ধ SIM PUK কোড। %d প্ৰয়াস বাকী আছে। SIM স্থায়ীভাবে অক্ষম হ'ব যদিহে এইটো পুনৰ অশুদ্ধ হয়।"</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">এই ডিভাইচটো %d ঘণ্টাৰ কাৰণে লক কৰি থৈ দিয়া হৈছিল। অনুগ্ৰহ কৰি পাছকোড নিশ্চিত কৰক।</item>
+        <item quantity="one">এই ডিভাইচটো %d ঘণ্টাৰ কাৰণে লক কৰি থৈ দিয়া হৈছিল। অনুগ্ৰহ কৰি পাছকোড নিশ্চিত কৰক।</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">এই ডিভাইচটো %d ঘণ্টাৰ কাৰণে লক কৰি থৈ দিয়া হৈছিল। অনুগ্ৰহ কৰি আনলক আৰ্হি নিশ্চিত কৰক।</item>
+        <item quantity="one">এই ডিভাইচটো %d ঘণ্টাৰ কাৰণে লক কৰি থৈ দিয়া হৈছিল। অনুগ্ৰহ কৰি আনলক আৰ্হি নিশ্চিত কৰক।</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">এই ডিভাইচটো %d ঘণ্টাৰ কাৰণে লক কৰি থৈ দিয়া হৈছিল। অনুগ্ৰহ কৰি PIN নিশ্চিত কৰক।</item>
+        <item quantity="one">এই ডিভাইচটো %d ঘণ্টাৰ কাৰণে লক কৰি থৈ দিয়া হৈছিল। অনুগ্ৰহ কৰি PIN নিশ্চিত কৰক।</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s আৰু %3$dটা অন্যান্য আইটেম</item>
+        <item quantity="one">%1$s, %2$s আৰু %3$dটা অন্যান্য আইটেম</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">এইটো গোটত এতিয়াও %sটা জাননী আছে।</item>
+        <item quantity="one">এইটো গোটত এতিয়াও %sটা জাননী আছে।</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">এইটো এপ্পৰ বাবে 1টা জাননীৰ বৰ্গ নিৰ্দিষ্ট কৰা হৈছিল (মুঠ %d)</item>
+        <item quantity="one">এইটো এপ্পৰ বাবে 1টা জাননীৰ বৰ্গ নিৰ্দিষ্ট কৰা হৈছিল (মুঠ %d)</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">"অ'ভাৰভিউত %d খন স্ক্ৰীণ"</item>
+        <item quantity="one">"অ'ভাৰভিউত এখন স্ক্ৰীণ"</item>
+    </plurals>
+</resources>

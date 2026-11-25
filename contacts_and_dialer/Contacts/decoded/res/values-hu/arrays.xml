@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>Kiválasztás a névjegyekből</item>
+        <item>Szám megadása manuálisan</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>angol</item>
+        <item>Egyszerűsített kínai</item>
+        <item>Hagyományos kínai</item>
+        <item>japán</item>
+        <item>koreai</item>
+        <item>orosz</item>
+        <item>francia</item>
+        <item>Német</item>
+        <item>Dán</item>
+        <item>Holland</item>
+        <item>Finn</item>
+        <item>Magyar</item>
+        <item>olasz</item>
+        <item>Norvég</item>
+        <item>portugál</item>
+        <item>spanyol</item>
+        <item>Svéd</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>Hozzáadás mégis</item>
+        <item>Létező névjegy cseréje</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>Jelölés eltávolítása</item>
+        <item>Reklám</item>
+        <item>Biztosítás értékesítések</item>
+        <item>Csalás gyanúja</item>
+        <item>Zaklató hívások</item>
+        <item>Ingatlanügynökök</item>
+        <item>Futár és kiszállítók</item>
+        <item>Futár és kiszállítók</item>
+        <item>Taxisofőr</item>
+        <item>Fejvadász</item>
+        <item>Pénzügyi szolgáltatások</item>
+        <item>Renoválás és javítás</item>
+        <item>Gyakran hívott szám</item>
+        <item>Vevőszolgálat száma</item>
+        <item>Jelentett gyanús szám</item>
+    </string-array>
+</resources>

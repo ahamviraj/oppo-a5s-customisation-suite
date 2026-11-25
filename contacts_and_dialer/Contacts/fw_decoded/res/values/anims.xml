@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="anim" name="android_push_down_in">@android:anim/lock_screen_behind_enter</item>
+    <item type="anim" name="android_push_down_out">@android:anim/lock_screen_behind_enter_subtle</item>
+    <item type="anim" name="android_push_up_in">@android:anim/lock_screen_enter</item>
+    <item type="anim" name="android_push_up_out">@android:anim/lock_screen_exit</item>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@android:id/icon_preferred" android:background="@drawable/color_alertdialog_full_background" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@android:id/pending_intent_tag" android:paddingTop="@dimen/color_alert_dialog_top_panel_padding_top" android:paddingBottom="@dimen/color_alert_dialog_top_panel_padding_bottom" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/oppo_dialog_title_min_height">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@android:id/overlay_display_window_title" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/M10" android:layout_marginRight="@dimen/M10" android:layout_weight="1.0">
+            <ImageView android:layout_gravity="top" android:id="@android:id/icon" android:paddingTop="0.0dip" android:paddingRight="0.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@android:drawable/ic_dialog_info" />
+            <com.android.internal.widget.DialogTitle android:textStyle="bold" android:ellipsize="end" android:gravity="bottom|center" android:id="@android:id/KEYCODE_W" android:layout_width="fill_parent" android:layout_height="fill_parent" style="@style/OppoDialogTextAppearance.Title" />
+        </LinearLayout>
+        <ImageView android:gravity="fill_horizontal" android:layout_gravity="bottom" android:id="@android:id/outsideOverlay" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:scaleType="fitXY" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@android:id/ampm_layout" android:paddingTop="@dimen/color_alert_dialog_content_panel_padding_top" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/TD07" android:textColor="?C20" android:gravity="center" android:id="@android:id/message" android:paddingLeft="@dimen/M10" android:paddingRight="@dimen/M10" android:paddingBottom="@dimen/color_alert_dialog_content_panel_padding_bottom" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:background="@drawable/color_divider_horizontal_without_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <ScrollView android:id="@android:id/listContainer" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="never" />
+        </LinearLayout>
+    </LinearLayout>
+    <FrameLayout android:id="@android:id/app_ops" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <FrameLayout android:gravity="center" android:id="@android:id/custom" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </FrameLayout>
+</LinearLayout>

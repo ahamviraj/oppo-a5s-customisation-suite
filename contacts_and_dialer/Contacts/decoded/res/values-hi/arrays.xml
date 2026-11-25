@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>संपर्क से चुनें</item>
+        <item>कोई नंबर मैन्युअल रूप से दर्ज करें</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>अंग्रेज़ी</item>
+        <item>सरलीकृत चीनी</item>
+        <item>पारंपरिक चीनी</item>
+        <item>जापानी</item>
+        <item>कोरियाई</item>
+        <item>रूसी</item>
+        <item>फ़्रांसीसी</item>
+        <item>जर्मन</item>
+        <item>डैनिश</item>
+        <item>डच</item>
+        <item>फ़िनिश</item>
+        <item>हंगेरियन</item>
+        <item>इतालवी</item>
+        <item>नार्वेजियन</item>
+        <item>पुर्तगाली</item>
+        <item>स्पेनी</item>
+        <item>स्वीडिश</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>जोड़ ही दें</item>
+        <item>मौजूदा संपर्क प्रतिस्‍थापित करें</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>चिह्न हटाएँ</item>
+        <item>विज्ञापन</item>
+        <item>बीमा विक्रय</item>
+        <item>संदेहास्पद छल</item>
+        <item>परेशान करने वाली कॉल</item>
+        <item>जमीन-जायदाद एजेंट</item>
+        <item>कूरियर और ढाबे</item>
+        <item>कूरियर और ढाबे</item>
+        <item>टैक्सी ड्राइवर</item>
+        <item>Headhunter</item>
+        <item>वित्तीय सेवाएँ</item>
+        <item>नवीनीकरण और मरम्मत</item>
+        <item>बारंबार कॉल किए गए नंबर</item>
+        <item>ग्राहक सेवा नंबर</item>
+        <item>रिपोर्ट किया गया संदिग्ध नंबर</item>
+    </string-array>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.color.widget.ColorRoundImageView android:id="@id/imageView1" android:layout_marginTop="2.0dip" android:src="@oppo:drawable/color_ic_contacts_picture" android:scaleType="fitXY" android:layout_marginStart="0.0dip" style="@style/oppo_contact_header_view" />
+    <TextView android:textAppearance="?android:textAppearanceLarge" android:ellipsize="end" android:id="@id/attach_list_item_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:paddingStart="4.0dip" android:layout_toEndOf="@id/imageView1" />
+    <TextView android:id="@id/attach_list_item_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_alignBottom="@id/imageView1" android:paddingStart="4.0dip" android:layout_alignStart="@id/attach_list_item_name" style="@style/oppo_list_item_secondly_view" />
+</RelativeLayout>

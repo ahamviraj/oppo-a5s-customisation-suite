@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="xml" name="android_apns">@android:xml/apns</item>
+    <item type="xml" name="android_password_kbd_symbols_shift">@android:xml/password_kbd_extension</item>
+</resources>

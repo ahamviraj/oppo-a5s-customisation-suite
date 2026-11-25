@@ -1,0 +1,64 @@
+.class Lcom/android/settingslib/bluetooth/BluetoothEventManager$UuidChangedHandler;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lcom/android/settingslib/bluetooth/BluetoothEventManager$Handler;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/android/settingslib/bluetooth/BluetoothEventManager;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x2
+    name = "UuidChangedHandler"
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/android/settingslib/bluetooth/BluetoothEventManager;
+
+
+# direct methods
+.method private constructor <init>(Lcom/android/settingslib/bluetooth/BluetoothEventManager;)V
+    .locals 0
+
+    #disallowed odex opcode
+    #iput-object-quick p1, p0, field@0x8
+    nop
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method synthetic constructor <init>(Lcom/android/settingslib/bluetooth/BluetoothEventManager;Lcom/android/settingslib/bluetooth/BluetoothEventManager$1;)V
+    .locals 0
+
+    invoke-direct {p0, p1}, Lcom/android/settingslib/bluetooth/BluetoothEventManager$UuidChangedHandler;-><init>(Lcom/android/settingslib/bluetooth/BluetoothEventManager;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onReceive(Landroid/content/Context;Landroid/content/Intent;Landroid/bluetooth/BluetoothDevice;)V
+    .locals 1
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x8
+    nop
+
+    invoke-static {v0}, Lcom/android/settingslib/bluetooth/BluetoothEventManager;->access$1300(Lcom/android/settingslib/bluetooth/BluetoothEventManager;)Lcom/android/settingslib/bluetooth/CachedBluetoothDeviceManager;
+
+    move-result-object v0
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, p3}, vtable@20
+    nop
+
+    #disallowed odex opcode
+    #return-void-no-barrier
+    nop
+.end method

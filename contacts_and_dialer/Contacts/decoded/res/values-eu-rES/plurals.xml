@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d kide</item>
+        <item quantity="one">%1$d kide</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d kide</item>
+        <item quantity="one">%d kide</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d kontaktu</item>
+        <item quantity="one">1 kontaktu</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d ahots-posta</item>
+        <item quantity="one">Ahots-posta</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d kontaktu hemengoak dira: %2$s</item>
+        <item quantity="one">%2$s taldeak %1$d kontaktu du</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">Ezin izan da inportatu. %1$d kontaktu inportatu dira</item>
+        <item quantity="one">Ezin izan da inportatu. %1$d kontaktu inportatu da</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">%d KONTAKTU AURKITU DIRA</item>
+        <item quantity="one">1 KONTAKTU AURKITU DA</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">SAREKO %1$d EXCHANGE KONTAKTU AURKITU DIRA (%2$s)</item>
+        <item quantity="one">SAREKO 1 EXCHANGE KONTAKTU AURKITU DA (%2$s)</item>
+    </plurals>
+</resources>

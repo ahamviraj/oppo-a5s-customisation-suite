@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>Κατάργηση σημείωσης</item>
+        <item>Διαφήμιση</item>
+        <item>Ασφαλιστικές πωλήσεις</item>
+        <item>Υποψία απάτης</item>
+        <item>Ενοχλητικές κλήσεις</item>
+        <item>Μεσίτες</item>
+        <item>Ταχυμεταφορές και delivery</item>
+        <item>Ταχυμεταφορές και delivery</item>
+        <item>Οδηγός ταξί</item>
+        <item>Κυνηγός κεφαλών</item>
+        <item>Χρηματοοικονομικές υπηρεσίες</item>
+        <item>Ανακαίνιση και επισκευή</item>
+        <item>Αριθμός συχνής χρήσης</item>
+        <item>Αριθμός εξυπηρέτησης πελατών</item>
+        <item>Καταγγελθείς ύποπτος αριθμός</item>
+    </string-array>
+</resources>

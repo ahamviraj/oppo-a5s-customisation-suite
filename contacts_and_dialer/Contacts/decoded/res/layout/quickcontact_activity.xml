@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<view android:id="@id/floating_layout" android:focusable="true" android:focusableInTouchMode="true" android:descendantFocusability="afterDescendants" android:layout_width="fill_parent" android:layout_height="fill_parent" class="com.android.contacts.quickcontact.FloatingChildLayout"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@android:id/content" android:background="@oppo:drawable/oppo_alertdialog_content_full_background" android:layout_width="fill_parent" android:layout_height="@dimen/oppo_quick_contact_height" android:layout_marginStart="@oppo:dimen/M7" android:layout_marginEnd="@oppo:dimen/M7">
+        <include layout="@layout/oppo_quickcontact_photo_container" />
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="38.0dip" android:layout_marginTop="4.0dip">
+            <View android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="37.0dip" style="@style/LeftPaddingDividerStyle" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/type_content" android:layout_width="fill_parent" android:layout_height="38.0dip" android:layout_marginStart="@oppo:dimen/M5" android:layout_marginEnd="@oppo:dimen/M5">
+                <include layout="@layout/quickcontact_track" />
+            </LinearLayout>
+        </FrameLayout>
+        <View android:id="@id/line_after_track" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="@oppo:dimen/M5" android:layout_marginEnd="@oppo:dimen/M5" style="@style/NoPaddingDividerStyle" />
+        <android.support.v4.view.ViewPager android:id="@id/item_list_pager" android:layout_width="fill_parent" android:layout_height="@dimen/oppo_quick_contact_view_pager_height" android:overScrollMode="never" />
+    </LinearLayout>
+</view>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oppo.contacts.widget.OppoCheckedRelativeLayout android:orientation="vertical" android:id="@id/editor_item_layout" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <CheckedTextView android:textAppearance="?oppo:textAppearanceDialogLarge" android:ellipsize="marquee" android:id="@android:id/text1" android:paddingTop="@dimen/oppo_padding_top" android:paddingBottom="@dimen/oppo_padding_bottom" android:layout_width="fill_parent" android:layout_height="wrap_content" android:checkMark="?android:listChoiceIndicatorSingle" android:singleLine="true" android:paddingStart="@oppo:dimen/M8" android:paddingEnd="10.0dip" />
+    <View android:id="@id/eidtor_lable_item_divider" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignBottom="@android:id/text1" style="@style/LeftPaddingDividerStyle" />
+</com.oppo.contacts.widget.OppoCheckedRelativeLayout>

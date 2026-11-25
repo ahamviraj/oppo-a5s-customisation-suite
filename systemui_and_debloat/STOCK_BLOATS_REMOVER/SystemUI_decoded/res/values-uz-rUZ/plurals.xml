@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">SIM PIN kodini kiriting. %d ta urinish qoldi.</item>
+        <item quantity="one">SIM PIN kodini kiriting. %d ta urinish qoldi. Agar yana ocha olmasangiz, qurilma qulfini ochishda yordam olish uchun aloqa operatoriga murojaat qiling.</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">SIM kartalar bloklandi. Davom etish uchun PUK kodlarni kiriting. %d marta urinish qoldi. Agar yana ocha olmasangiz, SIM karta butunlay bloklanadi. Batafsil axborot olish uchun aloqa operatorlariga murojaat qiling.</item>
+        <item quantity="one">SIM bloklandi. Davom etish uchun PUK kodni kiriting. %d marta urinish qoldi. Yana xato qilsangiz, SIM karta butunlay bloklanadi. Batafsil axborot olish uchun aloqa operatoriga murojaat qiling.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">SIM PIN kodi noto‘g‘ri. %d ta urinish qoldi.</item>
+        <item quantity="one">SIM PIN kodi noto‘g‘ri. %d ta urinish qoldi. Agar yana ocha olmasangiz, qurilma qulfini ochishda yordam olish uchun aloqa operatoriga murojaat qiling.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">SIM PUK kodi xato. %d ta urinish qoldi. Agar yana xato kiritsangiz, SIM kartalar butunlay bloklanadi.</item>
+        <item quantity="one">SIM PUK kodi xato. %d ta urinish qoldi. Agar yana xato kiritsangiz, SIM karta butunlay bloklanadi.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">Qurilma %d soatdan beri qulflangan. Maxfiy kodni tasdiqlang.</item>
+        <item quantity="one">Qurilma %d soatdan beri qulflangan. Maxfiy kodni tasdiqlang.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">Qurilma %d soatdan beri qulflangan. Grafik kalitni tasdiqlang.</item>
+        <item quantity="one">Qurilma %d soatdan beri qulflangan. Grafik kalitni tasdiqlang.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">Qurilma %d soatdan beri qulflangan. PIN kodni tasdiqlang.</item>
+        <item quantity="one">Qurilma %d soatdan beri qulflangan. PIN kodni tasdiqlang.</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s va yana %3$d ta</item>
+        <item quantity="one">%1$s, %2$s va yana %3$d ta</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">Bu guruhda yana %s ta bildirishnoma bor.</item>
+        <item quantity="one">Bu guruhda yana %s ta bildirishnoma bor.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">Bu ilova uchun 1 ta bildirishnoma turkumi aniqlandi (jami %d ta)</item>
+        <item quantity="one">Bu ilova uchun 1 ta bildirishnoma turkumi aniqlandi (jami %d ta)</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">Menyuda %d ta ekran</item>
+        <item quantity="one">Menyuda bitta ekran</item>
+    </plurals>
+</resources>

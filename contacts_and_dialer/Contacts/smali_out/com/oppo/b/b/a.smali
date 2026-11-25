@@ -1,0 +1,117 @@
+.class public Lcom/oppo/b/b/a;
+.super Ljava/lang/Object;
+.source "AppLogBean.java"
+
+# interfaces
+.implements Lcom/oppo/b/b/j;
+
+
+# instance fields
+.field private agr:Ljava/lang/String;
+
+.field private mType:Ljava/lang/String;
+
+
+# virtual methods
+.method public getBody()Ljava/lang/String;
+    .registers 2
+
+    .prologue
+    .line 28
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x8
+    nop
+
+    return-object v0
+.end method
+
+.method public getDataType()I
+    .registers 2
+
+    .prologue
+    .line 37
+    const/4 v0, 0x4
+
+    return v0
+.end method
+
+.method public getType()Ljava/lang/String;
+    .registers 2
+
+    .prologue
+    .line 20
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0xc
+    nop
+
+    return-object v0
+.end method
+
+.method public toString()Ljava/lang/String;
+    .registers 3
+
+    .prologue
+    .line 42
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 43
+    const-string v1, "type is :"
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v1}, vtable@77
+    nop
+
+    .line 44
+    #disallowed odex opcode
+    #invoke-virtual-quick {p0}, vtable@12
+    nop
+
+    move-result v1
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v1}, vtable@72
+    nop
+
+    .line 45
+    const-string v1, "\n"
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v1}, vtable@77
+    nop
+
+    .line 46
+    const-string v1, "body is :"
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v1}, vtable@77
+    nop
+
+    .line 47
+    #disallowed odex opcode
+    #invoke-virtual-quick {p0}, vtable@11
+    nop
+
+    move-result-object v1
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v1}, vtable@77
+    nop
+
+    .line 48
+    const-string v1, "\n"
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v1}, vtable@77
+    nop
+
+    .line 49
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0}, vtable@7
+    nop
+
+    move-result-object v0
+
+    return-object v0
+.end method

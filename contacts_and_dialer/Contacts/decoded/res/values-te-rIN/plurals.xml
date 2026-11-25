@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d సభ్యులు</item>
+        <item quantity="one">%1$d సభ్యులు</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d సభ్యులు</item>
+        <item quantity="one">%d సభ్యుడు</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d పరిచయాలు</item>
+        <item quantity="one">1 పరిచయం</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d వాయిస్ మెయిల్ లు</item>
+        <item quantity="one">వాయిస్ మెయిల్</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%2$s నుంచి %1$d కాంటాక్ట్‌లు</item>
+        <item quantity="one">%1$d కాంటాక్ట్‌లో %2$s ఉన్నాయి</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">ఇంపోర్ట్ విఫలమైంది. %1$d పరిచయాలు ఇంపోర్ట్ అయ్యాయి</item>
+        <item quantity="one">ఇంపోర్ట్ విఫలమైంది. %1$d పరిచయాలు ఇంపోర్ట్ అయ్యాయి</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">%d పరిచయాలు కనుగొనబడ్డాయి</item>
+        <item quantity="one">1 పరిచయాలు కనుగొనబడ్డాయి</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">%1$d ఆన్‌లైన్ ఎక్సేంజ్ కాంటాక్ట్‌లు కనుగొనబడ్డాయి (%2$s)</item>
+        <item quantity="one">1 ఆన్‌లైన్ ఎక్సేంజ్ కాంటాక్ట్ కనుగొనబడింది (%2$s)</item>
+    </plurals>
+</resources>

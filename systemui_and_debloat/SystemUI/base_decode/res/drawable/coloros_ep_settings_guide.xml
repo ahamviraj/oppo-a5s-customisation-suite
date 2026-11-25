@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list android:oneshot="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:duration="2000" android:drawable="@drawable/coloros_ep_settings_guide_0001" />
+    <item android:duration="32" android:drawable="@drawable/coloros_ep_settings_guide_0002" />
+    <item android:duration="32" android:drawable="@drawable/coloros_ep_settings_guide_0003" />
+    <item android:duration="32" android:drawable="@drawable/coloros_ep_settings_guide_0004" />
+    <item android:duration="32" android:drawable="@drawable/coloros_ep_settings_guide_0005" />
+    <item android:duration="32" android:drawable="@drawable/coloros_ep_settings_guide_0006" />
+    <item android:duration="32" android:drawable="@drawable/coloros_ep_settings_guide_0007" />
+    <item android:duration="32" android:drawable="@drawable/coloros_ep_settings_guide_0008" />
+    <item android:duration="32" android:drawable="@drawable/coloros_ep_settings_guide_0009" />
+    <item android:duration="32" android:drawable="@drawable/coloros_ep_settings_guide_0010" />
+    <item android:duration="32" android:drawable="@drawable/coloros_ep_settings_guide_0011" />
+    <item android:duration="32" android:drawable="@drawable/coloros_ep_settings_guide_0012" />
+    <item android:duration="32" android:drawable="@drawable/coloros_ep_settings_guide_0013" />
+    <item android:duration="32" android:drawable="@drawable/coloros_ep_settings_guide_0014" />
+    <item android:duration="32" android:drawable="@drawable/coloros_ep_settings_guide_0015" />
+    <item android:duration="32" android:drawable="@drawable/coloros_ep_settings_guide_0016" />
+    <item android:duration="32" android:drawable="@drawable/coloros_ep_settings_guide_0017" />
+    <item android:duration="32" android:drawable="@drawable/coloros_ep_settings_guide_0018" />
+    <item android:duration="32" android:drawable="@drawable/coloros_ep_settings_guide_0019" />
+    <item android:duration="2000" android:drawable="@drawable/coloros_ep_settings_guide_0020" />
+    <item android:duration="32" android:drawable="@drawable/coloros_ep_settings_guide_0021" />
+    <item android:duration="32" android:drawable="@drawable/coloros_ep_settings_guide_0022" />
+    <item android:duration="32" android:drawable="@drawable/coloros_ep_settings_guide_0023" />
+    <item android:duration="32" android:drawable="@drawable/coloros_ep_settings_guide_0024" />
+    <item android:duration="32" android:drawable="@drawable/coloros_ep_settings_guide_0025" />
+    <item android:duration="32" android:drawable="@drawable/coloros_ep_settings_guide_0026" />
+    <item android:duration="32" android:drawable="@drawable/coloros_ep_settings_guide_0027" />
+    <item android:duration="32" android:drawable="@drawable/coloros_ep_settings_guide_0028" />
+    <item android:duration="32" android:drawable="@drawable/coloros_ep_settings_guide_0029" />
+    <item android:duration="32" android:drawable="@drawable/coloros_ep_settings_guide_0030" />
+    <item android:duration="32" android:drawable="@drawable/coloros_ep_settings_guide_0031" />
+</animation-list>

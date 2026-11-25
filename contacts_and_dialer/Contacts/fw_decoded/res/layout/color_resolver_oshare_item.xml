@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/oshare_user_item" android:layout_width="84.0dip" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:oppo="http://schemas.android.com/apk/res/oppo">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="center" android:id="@id/oshare_user_pic" android:focusable="false" android:clickable="false" android:layout_width="46.0dip" android:layout_height="46.0dip" android:src="@drawable/color_ic_contacts_picture" android:scaleType="fitCenter" />
+        <com.color.widget.ColorTransferProgress android:layout_gravity="center" android:id="@id/oshare_progress" android:focusable="false" android:visibility="invisible" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@null" oppo:colorDefaultDrawable="@drawable/color_oshare_progress_background" oppo:colorStrokeWidth="1.0dip" />
+    </FrameLayout>
+    <TextView android:textSize="@dimen/TF04" android:textColor="?C20" android:ellipsize="end" android:id="@id/oshare_user_name" android:paddingTop="3.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:maxWidth="70.0dip" android:singleLine="true" />
+    <TextView android:textSize="@dimen/TF03" android:textColor="?C18" android:ellipsize="end" android:id="@id/oshare_user_status" android:paddingBottom="3.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:maxWidth="70.0dip" android:singleLine="true" />
+</LinearLayout>

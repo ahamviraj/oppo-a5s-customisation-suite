@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <public type="string" name="sysui_overlay_dark" id="0x7f020000" />
+    <public type="style" name="qs_base" id="0x7f030000" />
+    <public type="color" name="qs_detail_progress_track" id="0x7f040000" />
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@oppo:drawable/color_listitem_backgroud_full" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="@oppo:dimen/M15" android:paddingBottom="@oppo:dimen/M5" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@oppo:dimen/M7" android:paddingEnd="@oppo:dimen/M7">
+        <ImageView android:id="@id/app_icon" android:layout_width="28.0dip" android:layout_height="28.0dip" android:scaleType="centerInside" android:contentDescription="@null" android:layout_marginEnd="@oppo:dimen/M11" />
+        <TextView android:textSize="@oppo:dimen/TD09" android:textColor="?oppo:C20" android:id="@id/app_name" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <View android:background="@drawable/color_divider_preference_ex_icon" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+</RelativeLayout>

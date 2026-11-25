@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>連絡先から選択</item>
+        <item>手動で番号を入力</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>英語</item>
+        <item>簡体字中国語</item>
+        <item>繁体字中国語</item>
+        <item>日本語</item>
+        <item>韓国語</item>
+        <item>ロシア語</item>
+        <item>フランス語</item>
+        <item>ドイツ語</item>
+        <item>デンマーク語</item>
+        <item>オランダ語</item>
+        <item>フィンランド語</item>
+        <item>ハンガリア語</item>
+        <item>イタリア語</item>
+        <item>ノルウェー語</item>
+        <item>ポルトガル語</item>
+        <item>スペイン語</item>
+        <item>スウェーデン語</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>置き換えずに追加する</item>
+        <item>同名の連絡先と置き換える</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>マーク解除</item>
+        <item>広告</item>
+        <item>保険セールス</item>
+        <item>不正行為の疑い</item>
+        <item>迷惑電話</item>
+        <item>不動産会社</item>
+        <item>宅配およびテイクアウト</item>
+        <item>宅配およびテイクアウト</item>
+        <item>タクシー運転手</item>
+        <item>ヘッドハンター</item>
+        <item>金融サービス</item>
+        <item>リフォームおよび修繕</item>
+        <item>通話頻度の高い番号</item>
+        <item>顧客サービス番号</item>
+        <item>報告された不審な番号</item>
+    </string-array>
+</resources>

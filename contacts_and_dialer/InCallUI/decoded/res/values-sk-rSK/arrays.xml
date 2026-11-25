@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>Odznačené</item>
+        <item>Reklama</item>
+        <item>Predaj poistenia</item>
+        <item>Podozrenie na podvod</item>
+        <item>Obťažujúce hovory</item>
+        <item>Agenti z realitných kancelárií</item>
+        <item>Kuriér a donáška jedla</item>
+        <item>Kuriér a donáška jedla</item>
+        <item>Taxi</item>
+        <item>Lovec mozgov</item>
+        <item>Finančné služby</item>
+        <item>Renovácie a opravy</item>
+        <item>Často volané číslo</item>
+        <item>Číslo služieb zákazníkom</item>
+        <item>Nahlásené podozrivé číslo</item>
+    </string-array>
+    <string-array name="absent_num">
+        <item>ABSENT NUMBER</item>
+        <item>ABSENTNUMBER</item>
+    </string-array>
+    <string-array name="international_idp">
+        <item>+33</item>
+    </string-array>
+    <string-array name="international_idp_values">
+        <item>0033</item>
+    </string-array>
+    <string-array name="voicemail_notification_vibrate_when_values">
+        <item>always</item>
+        <item>silent</item>
+        <item>never</item>
+    </string-array>
+</resources>

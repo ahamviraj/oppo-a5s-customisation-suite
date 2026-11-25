@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/oppo_card_recognize_name" android:key="pref_key_card_recognize"
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:contacts="http://schemas.android.com/apk/res/com.android.contacts">
+    <PreferenceCategory android:key="pref_key_card_language">
+        <com.color.preference.ColorJumpPreference android:layout="@oppo:layout/color_preference" android:title="@string/oppo_card_recognize_language" android:key="card_recognize_language" />
+    </PreferenceCategory>
+    <PreferenceCategory android:key="pref_key_online_recognize_switch">
+        <SwitchPreference android:title="@string/oppo_online_card_recognize" android:key="online_card_recognize_switch" />
+    </PreferenceCategory>
+    <Preference android:layout="@oppo:layout/color_detail_preference" android:selectable="false" android:key="pref_key_online_card_recognize_switch_tips" android:summary="@string/oppo_online_card_recognize_tips" />
+</PreferenceScreen>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s in %3$d drugih</item>
+        <item quantity="one">%1$s, %2$s in %3$d drug</item>
+        <item quantity="two">%1$s, %2$s in %3$d druga</item>
+        <item quantity="few">%1$s, %2$s in %3$d drugi</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">Notri je še %s obvestil.</item>
+        <item quantity="one">Notri je še %s obvestilo.</item>
+        <item quantity="two">Notri sta še %s obvestili.</item>
+        <item quantity="few">Notri so še %s obvestila.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">1 od %d kategorij obvestil iz te aplikacije</item>
+        <item quantity="one">1 od %d kategorije obvestil iz te aplikacije</item>
+        <item quantity="two">1 od %d kategorij obvestil iz te aplikacije</item>
+        <item quantity="few">1 od %d kategorij obvestil iz te aplikacije</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">%d zaslonov v pregledu</item>
+        <item quantity="one">%d zaslon v pregledu</item>
+        <item quantity="two">%d zaslona v pregledu</item>
+        <item quantity="few">%d zasloni v pregledu</item>
+    </plurals>
+</resources>

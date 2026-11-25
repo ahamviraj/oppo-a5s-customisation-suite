@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:id="@id/oppo_preference" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/M7" android:paddingEnd="@dimen/M7">
+        <ImageView android:layout_gravity="center" android:id="@android:id/icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/oppo_preference_icon_margin_left" android:layout_marginEnd="@dimen/oppo_preference_icon_margin_right" />
+        <RelativeLayout android:paddingTop="11.0dip" android:paddingBottom="@dimen/M5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/oppo_preference_text_margin_left" android:layout_marginEnd="@dimen/oppo_preference_text_margin_right">
+            <TextView android:textColor="@color/color_focus_text_color" android:id="@android:id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" style="?android:attr/textAppearanceLarge" />
+            <TextView android:id="@android:id/summary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@android:id/title" android:layout_alignStart="@android:id/title" style="?android:attr/textAppearanceSmall" />
+        </RelativeLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@android:id/widget_frame" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <ImageView android:gravity="bottom" android:id="@id/color_preference_divider" android:background="@drawable/color_divider_preference_default" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

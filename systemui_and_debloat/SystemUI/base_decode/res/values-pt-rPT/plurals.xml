@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s e mais %3$d</item>
+        <item quantity="one">%1$s, %2$s e mais %3$d</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">Mais %s notificações no grupo.</item>
+        <item quantity="one">Mais %s notificação no grupo.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">1 de %d categorias de notificação desta aplicação</item>
+        <item quantity="one">1 de %d categoria de notificação desta aplicação</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">%d ecrãs na Vista geral</item>
+        <item quantity="one">1 ecrã na Vista geral</item>
+    </plurals>
+</resources>

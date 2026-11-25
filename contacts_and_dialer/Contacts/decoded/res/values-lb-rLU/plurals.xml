@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d Memberen</item>
+        <item quantity="one">%1$d Member</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d Memberen</item>
+        <item quantity="one">%d Member</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d Kontakter</item>
+        <item quantity="one">1 Kontakt</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d Sproochnoriichten</item>
+        <item quantity="one">Sproochnoriichten</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d Kontakter si vu(n) %2$s</item>
+        <item quantity="one">%2$s enthält %1$d Kontakt</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">Importéiere feelgeschloen. %1$d Kontakter importéiert</item>
+        <item quantity="one">Importéiere feelgeschloen. %1$d Kontakt importéiert</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">%d KONTAKTER FONNT</item>
+        <item quantity="one">1 KONTAKT FONNT</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">%1$d ONLINEAUSTAUSCHKONTAKTER FONNT (%2$s)</item>
+        <item quantity="one">1 ONLINEAUSTAUSCHKONTAKT FONNT (%2$s)</item>
+    </plurals>
+</resources>

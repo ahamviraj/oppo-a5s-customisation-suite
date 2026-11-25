@@ -1,0 +1,43 @@
+.class public final Landroid/support/v7/widget/GridLayoutManager$DefaultSpanSizeLookup;
+.super Landroid/support/v7/widget/GridLayoutManager$SpanSizeLookup;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Landroid/support/v7/widget/GridLayoutManager;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "DefaultSpanSizeLookup"
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Landroid/support/v7/widget/GridLayoutManager$SpanSizeLookup;-><init>()V
+
+    #disallowed odex opcode
+    #return-void-no-barrier
+    nop
+.end method
+
+
+# virtual methods
+.method public getSpanIndex(II)I
+    .registers 4
+
+    rem-int v0, p1, p2
+
+    return v0
+.end method
+
+.method public getSpanSize(I)I
+    .registers 3
+
+    const/4 v0, 0x1
+
+    return v0
+.end method

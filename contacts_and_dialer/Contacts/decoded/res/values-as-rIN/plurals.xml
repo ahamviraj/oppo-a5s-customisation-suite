@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d জন সদস্য</item>
+        <item quantity="one">%1$d জন সদস্য</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d সদস্যসকল</item>
+        <item quantity="one">%d সদস্য</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d টা সম্পৰ্ক</item>
+        <item quantity="one">1 টা সম্পৰ্ক</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d ভইচমেইল</item>
+        <item quantity="one">ভইচমেইল</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d টা সম্পৰ্ক %2$s-ৰ পৰা অহা</item>
+        <item quantity="one">%2$s-ত %1$d টা সম্পৰ্ক অন্তৰ্ভুক্ত</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">"আমদানি ব্যৰ্থ হ'ল। %1$d টা সম্পৰ্ক আমদানি কৰা হৈছে"</item>
+        <item quantity="one">"আমদানি ব্যৰ্থ হ'ল। %1$d টা সম্পৰ্ক আমদানি কৰা হৈছে"</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">"%d টা সম্পৰ্ক পোৱা গ'ল"</item>
+        <item quantity="one">"1 টা সম্পৰ্ক পোৱা গ'ল"</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">"%1$d-টা অনলাইন এক্সেঞ্জ সম্পৰ্কসমূহ পোৱা গ'ল (%2$s)"</item>
+        <item quantity="one">"1 টা অনলাইন এক্সেঞ্জ সম্পৰ্ক পোৱা গ'ল (%2$s)"</item>
+    </plurals>
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>Контактілерден таңдау</item>
+        <item>Нөмірді қолмен енгізу</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>Ағылшын</item>
+        <item>Қарапайым Қытай</item>
+        <item>Дәстүрлі Қытай</item>
+        <item>Жапон</item>
+        <item>Корей</item>
+        <item>Орыс</item>
+        <item>Француз</item>
+        <item>Неміс</item>
+        <item>Дат</item>
+        <item>Голланд</item>
+        <item>Фин</item>
+        <item>Венгр</item>
+        <item>Итальян</item>
+        <item>Норвег</item>
+        <item>Португал</item>
+        <item>Испан</item>
+        <item>Швед</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>Дегенмен қосу</item>
+        <item>Бар контактіні ауыстыру</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>Белгіні алу</item>
+        <item>Жарнама</item>
+        <item>Сақтандыру сатылымдары</item>
+        <item>Күдікті алаяқтық</item>
+        <item>Мазалайтын қоңыраулар</item>
+        <item>Жылжымайтын мүлік агенттері</item>
+        <item>Курьер және үйге жіберілетіндер</item>
+        <item>Курьер және үйге жіберілетіндер</item>
+        <item>Такси жүргізушісі</item>
+        <item>Бас аңшысы</item>
+        <item>Қаржылық қызметтер</item>
+        <item>Қалпына келтіру және жөндеу</item>
+        <item>Жиі қоңырау шалынатын нөмір</item>
+        <item>Клиенттер қызметінің нөмірі</item>
+        <item>Күдікті нөмір хабарланды</item>
+    </string-array>
+</resources>

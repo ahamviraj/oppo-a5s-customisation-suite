@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">Wanachama %1$d</item>
+        <item quantity="one">Mwanachama %1$d</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">Wanachama %d</item>
+        <item quantity="one">Mwanachama %d</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">Waasiliani %d</item>
+        <item quantity="one">Mwasiliani 1</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">Barua %1$d za sauti</item>
+        <item quantity="one">Barua ya sauti</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">Anwani %1$d kutoka %2$s</item>
+        <item quantity="one">%2$s ina anwani %1$d</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">Imeshindwa kuleta. Waasiliani %1$d wameletwa</item>
+        <item quantity="one">Imeshindwa kuleta. Waasiliani %1$d wameletwa</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">Waasiliani %d wamepatikana</item>
+        <item quantity="one">Mwasiliani 1 amepatikana</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">IMEPATA ANWANI %1$d ZA UBADILISHAJI WA MTANDAONI (%2$s)</item>
+        <item quantity="one">IMEPATA ANWANI 1 YA UBADILISHAJI WA MTANDAONI (%2$s)</item>
+    </plurals>
+</resources>

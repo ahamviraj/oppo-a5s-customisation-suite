@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/contact_list_view" android:background="@drawable/list_background_holo" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:oppo="http://schemas.android.com/apk/res/oppo">
+    <com.color.widget.ColorSearchViewAnim android:layout_gravity="center" android:id="@id/search_header" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.oppo.contacts.widget.ColorRefreshView android:id="@id/pullrefresh" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.oppo.contacts.widget.ColorRefreshHeaderView android:layout_gravity="top" android:id="@id/refresh_progress" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/oppoTouchSearchView_width" />
+        <RelativeLayout android:id="@id/contact_list" android:background="@drawable/list_background_holo" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <view android:id="@android:id/list" android:background="@drawable/list_background_holo" android:scrollbars="none" android:fadingEdge="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fastScrollEnabled="false" android:fastScrollAlwaysVisible="false" android:layout_toStartOf="@id/oppo_spell_bar" oppo:springEnabled="true" oppo:fillDivider="false" class="com.android.contacts.widget.PinnedHeaderListView" />
+            <TextView android:gravity="center" android:id="@id/emptyText" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" style="@oppo:style/Widget.OPPO.ColorNoContentStyle" />
+            <com.oppo.contacts.widget.ContactTouchSearchView android:layout_gravity="end" android:id="@id/oppo_spell_bar" android:paddingTop="@oppo:dimen/M2" android:paddingBottom="@oppo:dimen/M2" android:visibility="gone" android:layout_width="@dimen/oppoTouchSearchView_width" android:layout_height="fill_parent" android:layout_marginTop="@dimen/oppoTouchSearchView_margin_top" android:layout_marginBottom="@dimen/oppoTouchSearchView_margin" android:layout_marginEnd="0.0dip" android:layout_alignParentEnd="true" oppo:oppoMarginRigh="0.0dip" oppo:oppoMarginLeft="0.0dip" oppo:oppoUnionEnable="true" oppo:oppoPopupWinTextSize="@oppo:dimen/TD20" oppo:oppoFirstIsCharacter="true" />
+            <ImageView android:id="@id/foreground" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <TextView android:gravity="center" android:id="@id/empty_view" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" style="@oppo:style/Widget.OPPO.ColorNoContentStyle" />
+        </RelativeLayout>
+    </com.oppo.contacts.widget.ColorRefreshView>
+</LinearLayout>

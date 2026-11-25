@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_select_ringtone_new">
+        <item>Bizimodua</item>
+        <item>Jolastokia</item>
+        <item>Dantza-zalea</item>
+        <item>Jostailuak</item>
+        <item>Ipurtargia</item>
+        <item>Izarrak</item>
+        <item>Isiltasuna</item>
+        <item>Oroitzapenak</item>
+        <item>Oroitzapenak</item>
+        <item>Gaua</item>
+        <item>Laku-ertza</item>
+        <item>Begirada</item>
+        <item>Nahasia</item>
+        <item>Hartu atseden</item>
+        <item>Haurtzaroa</item>
+        <item>Eskolari buruz</item>
+        <item>Eguneroko joan-etorria</item>
+        <item>Bilera</item>
+        <item>Uda</item>
+        <item>Bidaiak</item>
+        <item>Ikusmena</item>
+        <item>Ametsa</item>
+        <item>Zoriontasuna</item>
+        <item>Isildu urrunetik</item>
+        <item>Marka</item>
+        <item>Istantekoa</item>
+        <item>Bihotz-bihotzetik</item>
+        <item>Uhin txikia</item>
+        <item>Perkusioa</item>
+        <item>Musika</item>
+        <item>Harpa</item>
+        <item>Poza</item>
+        <item>Jaso</item>
+        <item>Distiratsua</item>
+        <item>Zipriztindu</item>
+        <item>Distiratsua</item>
+        <item>Burutsua</item>
+        <item>Pikorrak</item>
+        <item>Gaintonua</item>
+        <item>Dibertigarria</item>
+        <item>Esnatzea</item>
+        <item>Umila</item>
+        <item>Itxaropena</item>
+        <item>Sonikoa</item>
+        <item>Goiza</item>
+        <item>Pozarren</item>
+        <item>Goizeko nahia</item>
+        <item>Bihotz aparta</item>
+    </string-array>
+    <string-array name="color_week_day_long">
+        <item>Igandea</item>
+        <item>Astelehena</item>
+        <item>Asteartea</item>
+        <item>Asteazkena</item>
+        <item>Osteguna</item>
+        <item>Ostirala</item>
+        <item>Larunbata</item>
+    </string-array>
+    <string-array name="color_week_day_short">
+        <item>ig.</item>
+        <item>al.</item>
+        <item>ar.</item>
+        <item>az.</item>
+        <item>og.</item>
+        <item>or.</item>
+        <item>lr.</item>
+    </string-array>
+    <string-array name="oppo_permissions_prompt">
+        <item>deitu, deitu nahi duzu?</item>
+        <item>irakurri dei-erregistroak, baimendu nahi duzu?</item>
+        <item>irakurri kontaktuak, baimendu nahi duzu?</item>
+        <item>irakurri SMS erregistroak, baimendu nahi duzu?</item>
+        <item>bidali SMSa, baimendu nahi duzu?</item>
+        <item>bidali MMSa, baimendu nahi duzu?</item>
+        <item>datu-konexioa aktibatu/desaktibatu, baimendu nahi duzu?</item>
+        <item>Wi-Fi aktibatu/desaktibatu, baimendu nahi duzu?</item>
+        <item>Bluetootha aktibatu/desaktibatu, baimendu nahi duzu?</item>
+        <item>erabili GPSa (beste bitarteko batzuen bidez ere lor dezake kokapen-informazioa aplikazioak), baimendu nahi duzu?</item>
+        <item>erabili kamera, baimendu nahi duzu?</item>
+        <item>grabatu eta grabatu deiak, baimendu nahi duzu?</item>
+        <item>NFC aktibatu/desaktibatu, baimendu nahi duzu?</item>
+        <item>irakurri edo ezabatu dei-erregistroak, baimendu nahi duzu?</item>
+        <item>irakurri eta ezabatu kontaktuak, baimendu nahi duzu?</item>
+        <item>irakurri eta ezabatu SMS erregistroak, baimendu nahi duzu?</item>
+        <item>irakurri edo ezabatu MMS dei-erregistroak, baimendu nahi duzu?</item>
+        <item>irakurri MMS erregistroak, baimendu nahi duzu?</item>
+    </string-array>
+    <string-array name="oppo_data_not_enough_array">
+        <item>Jarraitu eta garbitu</item>
+        <item>Transferitu SD txartelera</item>
+        <item>Utzi</item>
+    </string-array>
+    <string-array name="oppo_data_full_array">
+        <item>Telefonoaren garbiketa</item>
+        <item>Desinstalatu aplikazioa</item>
+        <item>Utzi</item>
+    </string-array>
+    <string-array name="color_solor_mounth">
+        <item>Urtarrila</item>
+        <item>Otsaila</item>
+        <item>Martxoa</item>
+        <item>Apirila</item>
+        <item>Maiatza</item>
+        <item>Ekaina</item>
+        <item>Uztaila</item>
+        <item>Abuztua</item>
+        <item>Iraila</item>
+        <item>Urria</item>
+        <item>Azaroa</item>
+        <item>Abendua</item>
+    </string-array>
+    <string-array name="color_resolver_target_pin">
+        <item>Ainguratu goian</item>
+        <item>Ikusi aplikazioaren xehetasunak</item>
+    </string-array>
+    <string-array name="color_resolver_target_unpin">
+        <item>Kendu aingura</item>
+        <item>Ikusi aplikazioaren xehetasunak</item>
+    </string-array>
+</resources>

@@ -1,0 +1,2 @@
+.class public interface abstract Lcom/android/settingslib/core/lifecycle/LifecycleObserver;
+.super Ljava/lang/Object;

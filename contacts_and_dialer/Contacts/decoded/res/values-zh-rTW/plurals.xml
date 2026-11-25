@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d 位成員</item>
+        <item quantity="one">%1$d 位成員</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d 位成員</item>
+        <item quantity="one">%d 位成員</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d 位聯絡人</item>
+        <item quantity="one">1 位聯絡人</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d 則語音郵件</item>
+        <item quantity="one">語音郵件</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">有%1$d人來自%2$s</item>
+        <item quantity="one">%2$s中有%1$d位聯絡人</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">匯入失敗，成功匯入 %1$d 位聯絡人</item>
+        <item quantity="one">匯入失敗，成功匯入 %1$d 位聯絡人</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">找到 %d 位聯絡人</item>
+        <item quantity="one">找到 1 位聯絡人</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">找到 %1$d 位線上 Exchange 聯絡人 (%2$s)</item>
+        <item quantity="one">找到 1 位線上 Exchange 聯絡人 (%2$s)</item>
+    </plurals>
+</resources>

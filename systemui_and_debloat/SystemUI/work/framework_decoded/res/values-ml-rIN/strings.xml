@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="android_upgrading_apk">%1$d| %2$d| പുതിയ സിസ്റ്റം തയ്യാറാക്കുന്നു, ദയവായി കാത്തിരിക്കുക …</string>
+    <string name="android_upgrading_complete">ColorOS വിജയകരമായി അപ്‌ഗ്രേഡ് ചെയ്തു</string>
+    <string name="android_upgrading_starting_apps">ColorOS വിജയകരമായി അപ്‌ഗ്രേഡ് ചെയ്തു</string>
+    <string name="android_upgrading_title">ColorOS … അപ്‌ഗ്രേഡ് ചെയ്യുന്നു</string>
+    <string name="available_good_ssid">, മറ്റൊരു Wi-Fi അല്ലെങ്കിൽ സെല്ലുലാർ നെറ്റ്‌വർക്ക് തിരഞ്ഞെടുക്കുക.</string>
+    <string name="available_ssid">നെറ്റ്‌വർക്ക് ‌നിലവാരം മോശം</string>
+    <string name="ime_action_next">അടുത്തത്</string>
+    <string name="know_unavailable_ssid">ഓരോ സ്വിച്ചിംഗിലും ഓർമ്മപ്പെടുത്തുക</string>
+    <string name="lock_to_app_toast">ഈ സ്‌ക്രീൻ അൺപിൻ ചെയ്യുന്നതിന്, മൾട്ടി-ടാസ്‌ക്ക് ഷോർട്ട് കീ അമർത്തിപ്പിടിക്കുക.</string>
+    <string name="lockscreen_carrier_default">സേവനം ഇല്ല.</string>
+    <string name="notification_hidden_text">സന്ദേശത്തിന്റെ ഉള്ളടക്കം കാണാൻ സ്‌പർശിക്കൂ</string>
+    <string name="oppo_sla_cancel">റദ്ദാക്കുക</string>
+    <string name="oppo_sla_go_and_set">ക്രമീകരണങ്ങളിലേക്ക് പോവുക</string>
+    <string name="oppo_sla_reminder">നിലവിലെ Wi-Fi മോശം അവസ്ഥയിലുള്ളതായി കണ്ടെത്തിയിരിക്കുന്നു. Wi-Fi-യും സെല്ലുലാർ ഡാറ്റയും ഒരു സുഗമമായ ഇന്റർനെറ്റ് അനുഭവത്തിനായി ഒരേസമയം ഉപയോഗിക്കാൻ \"ഡബിൾ ചാനൽ നെറ്റ്‌വർക്ക് ആക്സിലറേഷൻ\" ഓണാക്കുക.</string>
+    <string name="perms_new_perm_prefix">പുതിയത്:</string>
+    <string name="tethered_notification_message">സജ്ജീകരിക്കാനായി ടാപ്പുചെയ്യുക</string>
+    <string name="type_wifi_connect_failed">Wi-Fi കണക്ഷൻ പരാജയപ്പെട്ടു</string>
+    <string name="unavailable_ssid">ഡാറ്റ കണാക്ഷൻ ഇല്ല</string>
+    <string name="vpn_text_long">\"%s\" എന്നതിലേക്ക് കണക്റ്റുചെയ്തു. നെറ്റ്‌വർക്ക് മാനേജുചെയ്യുന്നതിന് ടാപ്പുചെയ്യുക.</string>
+    <string name="wifi_assistant_allow">അനുവദിക്കുക</string>
+    <string name="wifi_assistant_deny">നിരസിക്കുക</string>
+    <string name="wifi_enhance_know">ശരി</string>
+    <string name="wifi_enhance_unvalid">നെറ്റ്‍വർക്കിലേക്ക് കണക്‌‌റ്റുചെയ്യാനാവുന്നില്ല</string>
+    <string name="wifi_p2p_connect">കണക്ടുചെയ്യുക</string>
+    <string name="wifi_p2p_dialog_default_title">\"%1$s\" എന്നതിലേക്ക് കണക്‌റ്റുചെയ്യണോ?</string>
+    <string name="wifi_p2p_failed_dialog_title">Wi-Fi Direct പ്രവർത്തനസജ്ജമാക്കാനായില്ല</string>
+    <string name="wifi_p2p_frequency_conflict_message">കണക്‌റ്റുചെയ്യുന്നതിനിടെ Wi-Fi വിച്ഛേദിക്കും.</string>
+    <string name="wifi_p2p_message">\"%1$s\" എന്നതിലേക്ക് കണക്‌റ്റുചെയ്യാനുള്ള ക്ഷണം സ്വീകരിക്കണോ?</string>
+    <string name="wifi_p2p_ok">OK</string>
+    <string name="wlan_assistant_select">, മികച്ച ഒരു നെറ്റ്‌വർക്കിലേക്ക് ‌മാറ്റാൻWi-Fi അസിസ്റ്റന്റിനെ അനുവദിക്കണോ?</string>
+    <string name="wlan_switch_data">, Wi-Fi അസിസ്റ്റന്റ് ‌നിങ്ങൾക്കായി നെറ്റ്‌വർക്ക് ‌സെല്ലുലാറിലേക്ക് മാറ്റിയിരിക്കുന്നു.</string>
+    <string name="wlan_switch_data_checkbox">വീണ്ടും ചോദിക്കരുത്</string>
+    <string name="wlan_switch_data_message">ഈ സവിശേഷത \"ക്രമീകരണങ്ങൾ - Wi-Fi - Wi-Fi അസിസ്റ്റന്റ്\" എന്നതിൽ നിങ്ങൾക്ക് ഓഫ് ചെയ്യാൻ കഴിയും.</string>
+</resources>

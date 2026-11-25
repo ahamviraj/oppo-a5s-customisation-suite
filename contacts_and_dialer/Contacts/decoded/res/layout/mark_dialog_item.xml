@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@oppo:dimen/M7" android:paddingEnd="@oppo:dimen/M7">
+        <RelativeLayout android:layout_gravity="center_vertical" android:paddingTop="@dimen/oppo_padding_top" android:paddingBottom="@dimen/oppo_padding_bottom" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/markItem" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textAppearance="?android:textAppearanceLarge" android:id="@id/markType" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAlignment="viewStart" />
+                <TextView android:textAppearance="?android:textAppearanceSmall" android:id="@id/markTip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/oppo_add_to_blacklist_after_mark" android:textAlignment="viewStart" />
+            </LinearLayout>
+        </RelativeLayout>
+        <RadioButton android:layout_gravity="end|center" android:id="@id/checkbox" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <ImageView android:gravity="bottom" android:id="@id/mark_item_divider" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/LeftPaddingDividerStyle" />
+</LinearLayout>

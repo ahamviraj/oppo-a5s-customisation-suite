@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d baill</item>
+        <item quantity="one">%1$d ball</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d baill</item>
+        <item quantity="one">%d ball</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d teagmhálaí</item>
+        <item quantity="one">Teagmhálaí 1</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d Glórphostanna</item>
+        <item quantity="one">Glórphost</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d teagmhálaí ar as %2$s</item>
+        <item quantity="one">Istigh leis %2$s tá %1$d teagmhálaí</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">Theip ar iompórtáil. %1$d teagmhálaithe iompórtáilte</item>
+        <item quantity="one">Theip ar iompórtáil. %1$d teagmhálaí iompórtáilte</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">%d TEAGMHÁLAÍ AIMSITHE</item>
+        <item quantity="one">1 TEAGMHÁLAÍ AIMSITHE</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">AIMISTHE %1$d TEAGMHÁLAITHE MARLARTACHA AR LÍNE (%2$s)</item>
+        <item quantity="one">TEAGMHÁLAÍ MARLARTACH AR 1 LÍNE AIMSITHE (%2$s)</item>
+    </plurals>
+</resources>

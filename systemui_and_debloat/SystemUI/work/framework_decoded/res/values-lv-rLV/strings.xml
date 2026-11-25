@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_good_ssid">lūdzu, izvēlieties citu Wi-Fi vai mobilo tīklu.</string>
+    <string name="available_ssid">Slikta tīkla kvalitāte</string>
+    <string name="date_and_time" formatted="false">%b %-e, %Y, %-l:%M:%S %p</string>
+    <string name="date_time">%1$s, %2$s</string>
+    <string name="face_name_template">Seja %d</string>
+    <string name="gr_abandon">Pamest</string>
+    <string name="gr_cancel">Atcelt</string>
+    <string name="gr_do_down">Instalē...</string>
+    <string name="gr_do_down_down">Lejupielādē...</string>
+    <string name="gr_down_tip_content">Instalē Google Services Framework, lūdzu, kādu brīdi uzgaidiet...</string>
+    <string name="gr_down_tip_content_down">Notiek Google Services Framework lejupielāde, instalācija notiks vēlāk, lūdzu, kādu brīdi uzgaidiet...</string>
+    <string name="gr_exception">Google Services Framework instalēšanas kļūda, lūdzu, vēlāk mēģiniet vēlreiz.</string>
+    <string name="gr_exception_down">Google Services Framework lejupielādes un instalēšanas kļūda, lūdzu, vēlāk mēģiniet vēlreiz.</string>
+    <string name="gr_network">Tīkls nedarbojas pareizi. Lūdzu, pārbaudiet tīkla savienojuma statusu un mēģiniet vēlreiz.</string>
+    <string name="gr_never_remind">Nekad neatgādināt</string>
+    <string name="gr_no_oppo_roam_tip">Nevar piekļūt Google pakalpojumiem mobilo pakalpojumu sniedzēja tīkla ierobežojumu dēļ. Lūdzu, izmantojiet vietējo SIM karti vai pārslēdzieties uz Wi-Fi tīklu un mēģiniet vēlreiz.</string>
+    <string name="gr_not_access_tip">Nevar piekļūt Google pakalpojumiem, izmantojot pašreizējo tīklu.</string>
+    <string name="gr_ok">Labi</string>
+    <string name="gr_oppo_roam">ORoaming</string>
+    <string name="gr_oppo_roam_tip">Nevar piekļūt Google pakalpojumiem mobilo pakalpojumu sniedzēja tīkla ierobežojumu dēļ. Lūdzu, izmantojiet vietējo SIM karti, pārslēdzieties uz Wi-Fi tīklu vai iegādājieties vietējo datu plānu, izmantojot “OPPO viesabonēšanu”, un mēģiniet vēlreiz.</string>
+    <string name="gr_reinstall_progress_tip_content">Lai izmantotu Google Services Framework, %s nepieciešama atkārtota inicializēšana, lūdzu, kādu brīdi uzgaidiet...</string>
+    <string name="gr_space">Nepietiek vietas, atbrīvojiet to un mēģiniet vēlreiz.</string>
+    <string name="gr_succ">Inicializēšana ir pabeigta, noklikšķiniet uz Labi, lai palaistu %s.</string>
+    <string name="gr_succ_down">Lietotne Google Services Framework ir veiksmīgi instalēta, noklikšķiniet uz Labi, lai palaistu %s.</string>
+    <string name="gr_tip_content">%s nepieciešama lietotne Google Services Framework. Vai nekavējoties instalēt Google Service Framework?</string>
+    <string name="gr_tip_content_down">%s nepieciešama lietotne Google Services Framework, tās lejupielāde patērēs daļu datu. Vai nekavējoties lejupielādēt un instalēt Google Service Framework?</string>
+    <string name="gr_tip_installing_gr">Google pakalpojumu sistēma tiek instalēta, un lietotne šobrīd nav pieejama. Lūdzu, vēlāk mēģiniet vēlreiz</string>
+    <string name="gr_tip_title">Brīdinājums</string>
+    <string name="know_unavailable_ssid">Atgādināt pie katras pārslēgšanās</string>
+    <string name="month_day_year" formatted="false">%B %-e, %Y</string>
+    <string name="not_allow_running_process">Saskaņā ar drošības politiku nav atļauts palaist lietotni.</string>
+    <string name="notification_hidden_text">Atveriet, lai skatītu ziņojuma saturu</string>
+    <string name="oppo_lockscreen_carrier_default">No service</string>
+    <string name="oppo_sla_cancel">Atcelt</string>
+    <string name="oppo_sla_go_and_set">Pāriet uz sadaļu Iestatījumi</string>
+    <string name="oppo_sla_reminder">Pašreizējam Wi-Fi tīklam ir noteikts slikts stāvoklis. Ieslēdziet opciju “Dubulta kanāla tīkla paātrinājums”, lai vienlaikus izmantotu Wi-Fi tīklu un mobilos datus un nodrošinātu nevainojamu interneta darbību.</string>
+    <string name="time_of_day" formatted="false">%-l:%M:%S %p</string>
+    <string name="type_wifi_connect_failed">WiFi savienojums neizdevās</string>
+    <string name="unavailable_ssid">Nav datu savienojuma</string>
+    <string name="wifi_assistant_allow">Atļaut</string>
+    <string name="wifi_assistant_deny">Noraidīt</string>
+    <string name="wifi_enhance_know">Sapratu</string>
+    <string name="wifi_enhance_unvalid">Neizdevās izveidot savienojumu ar tīklu</string>
+    <string name="wlan_assistant_select">, ļaut Wi-Fi palīgam pārslēgt tīklu uz labāku?</string>
+    <string name="wlan_switch_data">Wi-Fi palīgs ir pārslēdzis tīklu uz mobilo datu savienojumu.</string>
+    <string name="wlan_switch_data_checkbox">Turpmāk vairs nejautāt</string>
+    <string name="wlan_switch_data_message">Šo funkciju var izslēgt sadaļā “Iestatījumi — Wi-Fi — Wi-Fi palīgs”.</string>
+    <string name="zzz_engineeringmode_warning_message">Pastāv sistēmas nepareizas darbības/avārijas risks, pieskarieties, lai aizvērtu</string>
+    <string name="zzz_engineeringmode_warning_title">Iespējots “Inženierijas režīms”</string>
+</resources>

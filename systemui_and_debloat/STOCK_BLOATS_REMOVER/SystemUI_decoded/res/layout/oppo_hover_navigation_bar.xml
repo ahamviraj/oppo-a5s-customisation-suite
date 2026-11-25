@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oppo.systemui.nav.HoverNavigationBarView android:gravity="bottom|center" android:orientation="horizontal" android:id="@id/gestrue_guide_bar" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/oppo_navigation_bar_recent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/oppo_gesture_bar_left" />
+    <View android:id="@id/oppo_navigation_bar_gap1" android:layout_width="@dimen/oppo_hover_navigation_bar_edge" android:layout_height="fill_parent" />
+    <ImageView android:id="@id/oppo_navigation_bar_home" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/oppo_gesture_bar_middle" />
+    <View android:id="@id/oppo_navigation_bar_gap2" android:layout_width="@dimen/oppo_hover_navigation_bar_edge" android:layout_height="fill_parent" />
+    <ImageView android:id="@id/oppo_navigation_bar_back" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/oppo_gesture_bar_right" />
+</com.oppo.systemui.nav.HoverNavigationBarView>

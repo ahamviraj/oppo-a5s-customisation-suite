@@ -1,0 +1,134 @@
+.class Lcom/oppo/systemui/notification/NotificationInfoManager$1;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Landroid/hardware/SensorEventListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/oppo/systemui/notification/NotificationInfoManager;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/oppo/systemui/notification/NotificationInfoManager;
+
+
+# direct methods
+.method constructor <init>(Lcom/oppo/systemui/notification/NotificationInfoManager;)V
+    .registers 2
+
+    #disallowed odex opcode
+    #iput-object-quick p1, p0, field@0x8
+    nop
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onAccuracyChanged(Landroid/hardware/Sensor;I)V
+    .registers 3
+
+    #disallowed odex opcode
+    #return-void-no-barrier
+    nop
+.end method
+
+.method public onSensorChanged(Landroid/hardware/SensorEvent;)V
+    .registers 7
+
+    const/4 v4, 0x0
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p1, field@0xc
+    nop
+
+    if-eqz v0, :cond_3d
+
+    #disallowed odex opcode
+    #iget-object-quick v1, p1, field@0x8
+    nop
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v1}, vtable@25
+    nop
+
+    move-result v1
+
+    const/16 v2, 0x8
+
+    if-ne v2, v1, :cond_3d
+
+    sget-boolean v1, Lcom/android/keyguard/utils/LogUtil;->QE_ASSERT:Z
+
+    if-eqz v1, :cond_2f
+
+    const-string/jumbo v1, "NotificationInfoManager"
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string/jumbo v3, "Notification--onSensorChanged sensorValues[0] = "
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v2, v3}, vtable@77
+    nop
+
+    move-result-object v2
+
+    aget v3, v0, v4
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v2, v3}, vtable@71
+    nop
+
+    move-result-object v2
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v2}, vtable@7
+    nop
+
+    move-result-object v2
+
+    invoke-static {v1, v2}, Lcom/android/keyguard/utils/LogUtil;->d(Ljava/lang/String;Ljava/lang/String;)V
+
+    :cond_2f
+    aget v0, v0, v4
+
+    float-to-double v0, v0
+
+    const-wide/16 v2, 0x0
+
+    cmpl-double v0, v0, v2
+
+    if-lez v0, :cond_3d
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x8
+    nop
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0}, vtable@38
+    nop
+
+    :cond_3d
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x8
+    nop
+
+    invoke-static {v0}, Lcom/oppo/systemui/notification/NotificationInfoManager;->-wrap0(Lcom/oppo/systemui/notification/NotificationInfoManager;)V
+
+    #disallowed odex opcode
+    #return-void-no-barrier
+    nop
+.end method

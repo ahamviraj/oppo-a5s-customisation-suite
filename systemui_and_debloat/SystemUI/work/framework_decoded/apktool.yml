@@ -1,0 +1,22 @@
+version: 2.11.1
+apkFileName: framework-res.apk
+isFrameworkApk: true
+usesFramework:
+  ids:
+  tag: null
+sdkInfo:
+  minSdkVersion: 27
+  targetSdkVersion: 27
+packageInfo:
+  forcedPackageId: 1
+  renameManifestPackage: null
+versionInfo:
+  versionCode: 27
+  versionName: 8.1.0
+sharedLibrary: false
+sparseResources: false
+compactEntries: false
+doNotCompress:
+- arsc
+- ogg
+- png

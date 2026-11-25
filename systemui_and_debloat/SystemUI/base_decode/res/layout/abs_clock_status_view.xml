@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.keyguard.sliding.StatusView android:gravity="start|center|top" android:id="@id/keyguard_status_view_face_palm" android:focusable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/clock_view_margin_top" android:layout_marginStart="@dimen/clock_view_margin_left"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/abs_clock_and_date" />
+    <include android:id="@id/keyguard_sim_plmn" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/date" layout="@layout/keyguard_sim_plmn" />
+</com.android.keyguard.sliding.StatusView>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="byteShort">B</string>
+    <string name="date_and_time" formatted="false">%b %-e, %Y, %-l:%M:%S %p</string>
+    <string name="date_time">%1$s, %2$s</string>
+    <string name="month_day_year" formatted="false">%B %-e, %Y</string>
+    <string name="notification_hidden_text">Idħol biex tara l-kontenut tal-messaġġ</string>
+    <string name="oppo_sla_cancel">Ikkanċella</string>
+    <string name="oppo_sla_go_and_set">"Mur f'Settings"</string>
+    <string name="oppo_sla_reminder">"Il-Wi-Fi kurrenti Instab li huwa f'Kundizzjoni Ħażina. Ixgħel l-\"Aċċellerazzjoni tan-Netwerk ta' Stazzjon Doppju\" biex Tuża Dejta Ċellulari Simultanju u tal-Wi-Fi għal Esperjenza tal-Internet Bla Xkiel."</string>
+    <string name="petabyteShort">PB</string>
+    <string name="time_of_day" formatted="false">%-l:%M:%S %p</string>
+    <string name="wlan_switch_data_checkbox">Terġa’ tistaqsi qatt</string>
+    <string name="gigabyteShort">GB</string>
+    <string name="kilobyteShort">KB</string>
+    <string name="megabyteShort">MB</string>
+    <string name="terabyteShort">TB</string>
+</resources>

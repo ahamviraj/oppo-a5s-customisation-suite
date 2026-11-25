@@ -1,0 +1,110 @@
+.class Lcom/android/contacts/voicemail/VoicemailPlaybackLayout$1;
+.super Ljava/lang/Object;
+.source "VoicemailPlaybackLayout.java"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/android/contacts/voicemail/VoicemailPlaybackLayout;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic acA:Lcom/android/contacts/voicemail/VoicemailPlaybackLayout;
+
+
+# direct methods
+.method constructor <init>(Lcom/android/contacts/voicemail/VoicemailPlaybackLayout;)V
+    .registers 2
+
+    .prologue
+    .line 69
+    #disallowed odex opcode
+    #iput-object-quick p1, p0, field@0x8
+    nop
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onClick(Landroid/view/View;)V
+    .registers 4
+
+    .prologue
+    .line 72
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x8
+    nop
+
+    invoke-static {v0}, Lcom/android/contacts/voicemail/VoicemailPlaybackLayout;->a(Lcom/android/contacts/voicemail/VoicemailPlaybackLayout;)Lcom/android/contacts/voicemail/VoicemailPlaybackPresenter;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_25
+
+    .line 73
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x8
+    nop
+
+    invoke-static {v0}, Lcom/android/contacts/voicemail/VoicemailPlaybackLayout;->a(Lcom/android/contacts/voicemail/VoicemailPlaybackLayout;)Lcom/android/contacts/voicemail/VoicemailPlaybackPresenter;
+
+    move-result-object v0
+
+    #disallowed odex opcode
+    #iget-object-quick v1, p0, field@0x8
+    nop
+
+    invoke-static {v1}, Lcom/android/contacts/voicemail/VoicemailPlaybackLayout;->b(Lcom/android/contacts/voicemail/VoicemailPlaybackLayout;)Z
+
+    move-result v1
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v1}, vtable@17
+    nop
+
+    .line 74
+    #disallowed odex opcode
+    #iget-object-quick v1, p0, field@0x8
+    nop
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x8
+    nop
+
+    invoke-static {v0}, Lcom/android/contacts/voicemail/VoicemailPlaybackLayout;->b(Lcom/android/contacts/voicemail/VoicemailPlaybackLayout;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_26
+
+    const/4 v0, 0x1
+
+    :goto_22
+    #disallowed odex opcode
+    #invoke-virtual-quick {v1, v0}, vtable@997
+    nop
+
+    .line 76
+    :cond_25
+    #disallowed odex opcode
+    #return-void-no-barrier
+    nop
+
+    .line 74
+    :cond_26
+    const/4 v0, 0x0
+
+    goto :goto_22
+.end method

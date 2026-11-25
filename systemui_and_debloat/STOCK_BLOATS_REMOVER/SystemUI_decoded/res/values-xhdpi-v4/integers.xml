@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="min_velocity_for_auto_scroll">2500</integer>
+    <integer name="min_velocity_for_move_to_bottom">2000</integer>
+    <integer name="unlock_animation_duration">250</integer>
+</resources>

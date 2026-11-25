@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>Atzīme ir noņemta</item>
+        <item>Reklāma</item>
+        <item>Apdrošināšanas pārdošana</item>
+        <item>Aizdomas par krāpšanu</item>
+        <item>Uzmācīgi zvani</item>
+        <item>Nekustamā īpašuma aģenti</item>
+        <item>Piegāde ar kurjeru un līdzņemšana</item>
+        <item>Piegāde ar kurjeru un līdzņemšana</item>
+        <item>Taksometra vadītājs</item>
+        <item>Kvalificētu kadru izraudzītājs</item>
+        <item>Finanšu pakalpojumi</item>
+        <item>Renovācija un remonts</item>
+        <item>Bieži izsaukts numurs</item>
+        <item>Klientu apkalpošanas tālruņa numurs</item>
+        <item>Ziņotais aizdomīgais numurs</item>
+    </string-array>
+    <string-array name="absent_num">
+        <item>ABSENT NUMBER</item>
+        <item>ABSENTNUMBER</item>
+    </string-array>
+    <string-array name="international_idp">
+        <item>+33</item>
+    </string-array>
+    <string-array name="international_idp_values">
+        <item>0033</item>
+    </string-array>
+    <string-array name="voicemail_notification_vibrate_when_values">
+        <item>always</item>
+        <item>silent</item>
+        <item>never</item>
+    </string-array>
+</resources>

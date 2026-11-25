@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@oppo:dimen/M10"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <TextView android:gravity="start|bottom|center" android:id="@id/account_type" android:layout_width="0.0dip" android:layout_weight="1.0" android:textAlignment="viewStart" style="@oppo:style/OppoPreferenceCategoryStyle.Title" />
+        <TextView android:ellipsize="end" android:gravity="end|bottom|center" android:id="@id/account_name" android:layout_width="0.0dip" android:layout_weight="1.0" style="@oppo:style/OppoPreferenceCategoryStyle.Title" />
+    </LinearLayout>
+</RelativeLayout>

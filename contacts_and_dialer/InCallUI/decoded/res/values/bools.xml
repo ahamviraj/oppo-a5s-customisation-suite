@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="add_multi_participants_enabled">false</bool>
+    <bool name="add_participant_only_in_conference">false</bool>
+    <bool name="config_call_session_event_toast">true</bool>
+    <bool name="config_display_data_usage_toast">true</bool>
+    <bool name="config_display_video_quality_toast">true</bool>
+    <bool name="config_emergency_display">false</bool>
+    <bool name="config_enable_enhance_video_call_ui">false</bool>
+    <bool name="config_enable_modify_call_preview">false</bool>
+    <bool name="config_enable_volume_boost">true</bool>
+    <bool name="config_regional_display_contact_photo_video_call_off">false</bool>
+    <bool name="config_regional_noti_move_away_lte_video_call">false</bool>
+    <bool name="config_regional_number_patterns_video_call">false</bool>
+    <bool name="def_incallui_clearcode_enabled">false</bool>
+    <bool name="enable_call_record">false</bool>
+    <bool name="is_layout_landscape">false</bool>
+    <bool name="mark_emergency_call">false</bool>
+    <bool name="use_custom_video_ui">false</bool>
+    <bool name="video_call_auto_fullscreen">true</bool>
+    <bool name="video_call_use_ext">true</bool>
+</resources>

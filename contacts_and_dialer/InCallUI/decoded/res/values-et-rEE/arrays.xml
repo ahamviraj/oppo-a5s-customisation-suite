@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>Märkimata</item>
+        <item>Reklaam</item>
+        <item>Kindlustuse müük</item>
+        <item>Oletatav pettus</item>
+        <item>Ahistavad kõned</item>
+        <item>Kinnisvaramaaklerid</item>
+        <item>Kuller ja toidu kohaletoimetamine</item>
+        <item>Kuller ja toidu kohaletoimetamine</item>
+        <item>Taksojuht</item>
+        <item>Värbaja</item>
+        <item>Finantsteenused</item>
+        <item>Renoveerimine ja remont</item>
+        <item>Sageli valitud number</item>
+        <item>Klienditeeninduse number</item>
+        <item>Teatatud kahtlane number</item>
+    </string-array>
+    <string-array name="absent_num">
+        <item>ABSENT NUMBER</item>
+        <item>ABSENTNUMBER</item>
+    </string-array>
+    <string-array name="international_idp">
+        <item>+33</item>
+    </string-array>
+    <string-array name="international_idp_values">
+        <item>0033</item>
+    </string-array>
+    <string-array name="voicemail_notification_vibrate_when_values">
+        <item>always</item>
+        <item>silent</item>
+        <item>never</item>
+    </string-array>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:id="@id/system_icons" android:layout_width="wrap_content" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.android.keyguard.AlphaOptimizedLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/statusIcons" android:layout_width="wrap_content" android:layout_height="fill_parent" />
+    <com.android.systemui.BatteryMeterView android:orientation="horizontal" android:id="@id/battery" android:layout_width="wrap_content" android:layout_height="fill_parent">
+        <FrameLayout android:id="@id/battery_content" android:layout_width="@dimen/battery_background_width" android:layout_height="@dimen/battery_background_height" android:layout_marginStart="1.0dip" android:layout_marginEnd="1.0dip">
+            <LinearLayout android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <ProgressBar android:id="@id/oppo_battery_view" android:background="@drawable/battery" android:layout_width="fill_parent" android:layout_height="fill_parent" android:max="100" android:progressDrawable="@drawable/battery_progess_view" android:mirrorForRtl="true" style="@android:style/Widget.ProgressBar.Horizontal" />
+            </LinearLayout>
+            <com.oppo.systemui.statusbar.widget.OppoCustomTextView android:textAppearance="@style/TextAppearance.StatusBar.Clock" android:textSize="8.0dip" android:textStyle="bold" android:gravity="center" android:id="@id/battery_text" android:paddingTop="@dimen/battery_percentage_text_padding_top" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:maxLines="1" android:includeFontPadding="false" android:importantForAccessibility="no" />
+        </FrameLayout>
+        <ImageView android:id="@id/battery_charge" android:layout_width="wrap_content" android:layout_height="fill_parent" android:scaleType="center" />
+    </com.android.systemui.BatteryMeterView>
+</LinearLayout>

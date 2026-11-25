@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d membres</item>
+        <item quantity="one">%1$d membre</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d membres</item>
+        <item quantity="one">%d membre</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d contactes</item>
+        <item quantity="one">1 contacte</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d bústies de veu</item>
+        <item quantity="one">Bústia de veu</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d contactes són de %2$s</item>
+        <item quantity="one">%2$s té %1$d contacte</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">Error en importar. %1$d contactes importats</item>
+        <item quantity="one">Error en importar. %1$d contacte importat</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">"S'HAN TROBAT %d CONTACTES"</item>
+        <item quantity="one">"S'HA TROBAT 1 CONTACTE"</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">"S'HA TROBAT %1$d CONTACTES D'INTERCANVI EN LÍNIA (%2$s)"</item>
+        <item quantity="one">"S'HA TROBAT 1 CONTACTE D'INTERCANVI EN LÍNIA (%2$s)"</item>
+    </plurals>
+</resources>

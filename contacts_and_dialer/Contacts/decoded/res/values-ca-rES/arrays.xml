@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>Selecciona dels contactes</item>
+        <item>Introdueix un número manualment</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>Anglès</item>
+        <item>Xinès simplificat</item>
+        <item>Xinès tradicional</item>
+        <item>Japonès</item>
+        <item>Coreà</item>
+        <item>Rus</item>
+        <item>Francès</item>
+        <item>Alemany</item>
+        <item>Danès</item>
+        <item>Neerlandès</item>
+        <item>Finès</item>
+        <item>Hongarès</item>
+        <item>Italià</item>
+        <item>Noruec</item>
+        <item>Portuguès</item>
+        <item>Espanyol</item>
+        <item>Suec</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>Afegir de totes maneres</item>
+        <item>Reemplaça el contacte existent</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>Desmarca</item>
+        <item>Anunci</item>
+        <item>"Venda d'assegurances"</item>
+        <item>Sospita de frau</item>
+        <item>"Trucades d'assetjament"</item>
+        <item>Agents immobiliaris</item>
+        <item>Servei de missatgeria i de menjar per emportar-se</item>
+        <item>Servei de missatgeria i de menjar per emportar-se</item>
+        <item>Taxista</item>
+        <item>Caçatalents</item>
+        <item>Serveis financers</item>
+        <item>Renovació i reparació</item>
+        <item>Número de trucada freqüent</item>
+        <item>"Número d'atenció al client"</item>
+        <item>Número sospitós denunciat</item>
+    </string-array>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/control_panel" android:background="@drawable/mask_bottom" android:layout_width="fill_parent" android:layout_height="@dimen/camera_control_panel_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/control_panel_button_layout" android:layout_width="fill_parent" android:layout_height="@dimen/camera_control_button_height" android:layout_alignParentTop="true">
+        <com.coloros.contacts.camera.RotateImageView android:id="@id/thumbnail" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/color_menu_ic_photo" android:layout_centerVertical="true" android:contentDescription="@string/oppo_album_description" android:layout_marginStart="@dimen/thumbnail_margin_left" android:layout_alignParentStart="true" />
+        <ImageButton android:id="@id/shutterbtn" android:background="@drawable/take_pic_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" android:layout_centerVertical="true" android:contentDescription="@string/oppo_take_picture_description" />
+        <com.coloros.contacts.camera.RotateImageView android:id="@id/flash_mode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/flash_switch_off" android:scaleType="centerInside" android:layout_centerVertical="true" android:contentDescription="@string/oppo_flashlight_description" android:layout_marginEnd="@dimen/thumbnail_margin_left" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <HorizontalScrollView android:id="@id/control_panel_menu" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="@dimen/control_menu_margin_bottom" android:layout_below="@id/control_panel_button_layout" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+        <LinearLayout android:orientation="horizontal" android:id="@id/layout_menu" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layoutDirection="ltr" />
+    </HorizontalScrollView>
+    <ViewStub android:id="@id/control_panel_buttons" android:visibility="gone" android:layout="@layout/control_panel_batch_mode" android:layout_width="fill_parent" android:layout_height="@dimen/camera_head_height" android:layout_below="@id/control_panel_button_layout" android:layout_alignParentBottom="true" android:layout_centerVertical="true" />
+</RelativeLayout>

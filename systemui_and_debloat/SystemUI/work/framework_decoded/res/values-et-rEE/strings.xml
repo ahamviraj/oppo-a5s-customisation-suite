@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_good_ssid">valige teine Wi-Fi- või mobiilsidevõrk.</string>
+    <string name="available_ssid">Kehv võrgu kvaliteet</string>
+    <string name="date_and_time" formatted="false">%b %-e, %Y, %-l:%M:%S %p</string>
+    <string name="date_time">%1$s, %2$s</string>
+    <string name="face_name_template">Nägu %d</string>
+    <string name="gr_abandon">Jäta pooleli</string>
+    <string name="gr_cancel">Tühista</string>
+    <string name="gr_do_down">Installimine …</string>
+    <string name="gr_do_down_down">Allalaadimine …</string>
+    <string name="gr_down_tip_content">Google’i teenuste raamistiku installimine, oodake veidi …</string>
+    <string name="gr_down_tip_content_down">Google’i teenuste raamistiku allalaadimine, installimine toimub hiljem, oodake veidi …</string>
+    <string name="gr_exception">Google’i teenuste raamistiku installimise tõrge, proovige hiljem uuesti.</string>
+    <string name="gr_exception_down">Google’i teenuste raamistiku allalaadimise ja installimise tõrge, proovige hiljem uuesti.</string>
+    <string name="gr_network">Võrgu anomaalia, kontrollige võrgu olekut ja proovige uuesti.</string>
+    <string name="gr_never_remind">Ära tuleta enam kunagi meelde</string>
+    <string name="gr_no_oppo_roam_tip">Operaatori võrgupiirangute tõttu ei saa Google’i teenustele juurdepääsu. Kasutage kohalikku SIM-kaarti või ühenduge Wi-Fi-võrku ja proovige uuesti.</string>
+    <string name="gr_not_access_tip">Praegust võrku kasutades ei saa Google’i teenustele juurdepääsu.</string>
+    <string name="gr_ok">OK</string>
+    <string name="gr_oppo_roam">ORoaming</string>
+    <string name="gr_oppo_roam_tip">Operaatori võrgupiirangute tõttu ei saa Google’i teenustele juurdepääsu. Kasutage kohalikku SIM-kaarti, ühenduge Wi-Fi-võrku või ostke OPPO-rändluse kaudu kohalik andmeplaan ja proovige uuesti.</string>
+    <string name="gr_reinstall_progress_tip_content">Google’i teenuste raamistiku kasutamiseks tuleb %s uuesti lähtesada, oodake veidi …</string>
+    <string name="gr_space">Pole piisavalt ruumi, puhastage ja proovige uuesti.</string>
+    <string name="gr_succ">Lähtestamine lõpule viidud, rakenduse %s käivitamiseks klõpsake nuppu OK.</string>
+    <string name="gr_succ_down">Google’i teenuste raamistik on edukalt installitud, rakenduse %s käivitamiseks klõpsake nuppu OK.</string>
+    <string name="gr_tip_content">%s vajab Google’i teenuste raamistikku. Kas installida Google’i teenuste raamistik kohe?</string>
+    <string name="gr_tip_content_down">%s vajab Google’i teenuste raamistikku, allalaadimine kasutab andmesidet. Kas laadida alla ja installida Google’i teenuste raamistik kohe?</string>
+    <string name="gr_tip_installing_gr">Google’i teenuste raamistikku installitakse ja rakendus pole ajutiselt saadaval. Proovige hiljem uuesti</string>
+    <string name="gr_tip_title">Hoiatus</string>
+    <string name="know_unavailable_ssid">Tuleta meelde igal vahetamiskorral</string>
+    <string name="lockscreen_carrier_default">Teenus puudub</string>
+    <string name="month_day_year" formatted="false">%B %-e, %Y</string>
+    <string name="not_allow_running_process">Turbepoliitika kohaselt on keelatud rakendust käivitada.</string>
+    <string name="notification_hidden_text">Sisenege sõnumi sisu vaatamiseks</string>
+    <string name="oppo_lockscreen_carrier_default">No service</string>
+    <string name="oppo_sla_cancel">Tühista</string>
+    <string name="oppo_sla_go_and_set">Avage menüü Sätted</string>
+    <string name="oppo_sla_reminder">Praeguse Wi-Fi-ühenduse oleks tuvastati kui kehv. Wi-Fi ja mobiiliandmeside samaaegseks kasutamiseks sujuvama internetikogemuse heaks lülitage sisse funktsioon „Double Channel Network Acceleration“ (kahekanaline võrgukiirendus).</string>
+    <string name="time_of_day" formatted="false">%-l:%M:%S %p</string>
+    <string name="type_wifi_connect_failed">Wi-Fi-ühendus ebaõnnestus</string>
+    <string name="unavailable_ssid">Andmesideühendus puudub</string>
+    <string name="wifi_assistant_allow">Luba</string>
+    <string name="wifi_assistant_deny">Keeldu</string>
+    <string name="wifi_enhance_know">Sain aru</string>
+    <string name="wifi_enhance_unvalid">Võrguga ei saa ühendust</string>
+    <string name="wlan_assistant_select">, kas lubada Wi-Fi assistendil võrk parema vastu vahetada?</string>
+    <string name="wlan_switch_data">, Wi-Fi assistent on vahetanud võrgu mobiilside vastu.</string>
+    <string name="wlan_switch_data_checkbox">Ära enam küsi</string>
+    <string name="wlan_switch_data_message">Saate selle funktsiooni välja lülitada, tehes valikud Sätted – Wi-Fi – Wi-Fi assistent.</string>
+    <string name="zzz_engineeringmode_warning_message">Süsteemi rikete/kokkujooksmise oht, koputage, et sulgeda</string>
+    <string name="zzz_engineeringmode_warning_title">Insenerirežiim on lubatud</string>
+</resources>

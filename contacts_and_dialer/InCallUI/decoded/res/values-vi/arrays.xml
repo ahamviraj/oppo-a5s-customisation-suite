@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>Không đánh dấu</item>
+        <item>Quảng cáo</item>
+        <item>Kinh doanh bảo hiểm</item>
+        <item>Gian lận nghi ngờ</item>
+        <item>Cuộc gọi quấy rối</item>
+        <item>Công ty bất động sản</item>
+        <item>Chuyển phát hanh và đồ mang đi</item>
+        <item>Chuyển phát hanh và đồ mang đi</item>
+        <item>Người lái xe taxi</item>
+        <item>Người săn tuyển nhân sự</item>
+        <item>Dịch vụ tài chính</item>
+        <item>Cải tạo và sửa chữa</item>
+        <item>Số thường gọi</item>
+        <item>Số dịch vụ khách hàng</item>
+        <item>Số đáng ngờ đã được báo cáo</item>
+    </string-array>
+</resources>

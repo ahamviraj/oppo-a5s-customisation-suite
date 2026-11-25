@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_good_ssid">hautatu beste Wi-Fi edo sare mugikor bat.</string>
+    <string name="available_ssid">Kalitate txarreko sarea</string>
+    <string name="date_and_time" formatted="false">%b %-e, %Y, %-l:%M:%S %p</string>
+    <string name="date_time">%1$s, %2$s</string>
+    <string name="face_name_template">%d aurpegia</string>
+    <string name="gr_abandon">Utzi</string>
+    <string name="gr_cancel">Utzi</string>
+    <string name="gr_do_down">Instalatu…</string>
+    <string name="gr_do_down_down">Deskargatu…</string>
+    <string name="gr_down_tip_content">Google zerbitzuen markoa instalatzen. Itxaron une bat…</string>
+    <string name="gr_down_tip_content_down">Google zerbitzuen markoa deskargatzen. Ondoren, instalatu egingo da. Itxaron une bat…</string>
+    <string name="gr_exception">Instalatu Google zerbitzuen markoa. Saiatu berriro geroago.</string>
+    <string name="gr_exception_down">Deskargatu eta instalatu Google zerbitzuen markoa. Saiatu berriro geroago.</string>
+    <string name="gr_network">Irregulartasunak daude sarean. Egiaztatu sare-egoera eta saiatu berriro.</string>
+    <string name="gr_never_remind">Ez gogoratu inoiz</string>
+    <string name="gr_no_oppo_roam_tip">Operadorearen sare-muga dela-eta, ezin dira atzitu Google zerbitzuak. Erabili tokiko SIM txartela edo aldatu Wi-Fi sare batera, eta saiatu berriro.</string>
+    <string name="gr_not_access_tip">Uneko sarea erabiliz, ezin dira atzitu Google zerbitzuak.</string>
+    <string name="gr_ok">Ados</string>
+    <string name="gr_oppo_roam">ORoaming</string>
+    <string name="gr_oppo_roam_tip">Operadorearen sare-muga dela-eta, ezin dira atzitu Google zerbitzuak. Erabili tokiko SIM txartela, aldatu Wi-Fi sare batera edo erosi tokiko datu-plana \"OPPO ibiltaritza\" bidez eta saiatu berriro.</string>
+    <string name="gr_reinstall_progress_tip_content">%s berrabiarazi egin behar da Google zerbitzuen markoa erabiltzeko. Itxaron une bat…</string>
+    <string name="gr_space">Toki gutxiegi dago. Garbitu eta saiatu berriro.</string>
+    <string name="gr_succ">Hasieratu da. Sakatu Ados %s abiarazteko.</string>
+    <string name="gr_succ_down">Google zerbitzuen markoa ongi instalatu da. Sakatu Ados %s abiarazteko.</string>
+    <string name="gr_tip_content">%s aplikazioak Google zerbitzuen markoa behar du. Google zerbitzuen markoa instalatu?</string>
+    <string name="gr_tip_content_down">%s aplikazioa Google zerbitzuen markoa behar du. Deskargatuz gero datuak kontsumituko ditu. Google zerbitzuen markoa deskargatu eta instalatu?</string>
+    <string name="gr_tip_installing_gr">Google zerbitzuaren markoa instalatzen ari da eta aplikazioa ez dago erabilgarri une batez. Saiatu berriro geroago</string>
+    <string name="gr_tip_title">Abisua</string>
+    <string name="know_unavailable_ssid">Gogoratu aldatzen den bakoitzean</string>
+    <string name="month_day_year" formatted="false">%B %-e, %Y</string>
+    <string name="not_allow_running_process">Segurtasun-gidalerroen arabera, debekatuta dago aplikazioa abiaraztea.</string>
+    <string name="notification_hidden_text">Sartu mezuaren edukia ikusteko</string>
+    <string name="oppo_lockscreen_carrier_default">No service</string>
+    <string name="oppo_sla_cancel">Utzi</string>
+    <string name="oppo_sla_go_and_set">Joan ezarpenetara</string>
+    <string name="oppo_sla_reminder">Uneko Wi-Fi baldintza kaskarreko gisa detektatu da. Aktibatu \"Kanalaren sare-azelerazio bikoitza\" Wi-Fi eta datu mugikorrak aldi berean erabiltzeko eta Interneteko esperientzia leunagoa izateko.</string>
+    <string name="time_of_day" formatted="false">%-l:%M:%S %p</string>
+    <string name="type_wifi_connect_failed">Ezin izan da Wi-Fi konektatu</string>
+    <string name="unavailable_ssid">Ez dago datu-konexiorik</string>
+    <string name="wifi_assistant_allow">Baimendu</string>
+    <string name="wifi_assistant_deny">Baztertu</string>
+    <string name="wifi_enhance_know">Ados</string>
+    <string name="wifi_enhance_unvalid">Ezin izan da konektatu sarera</string>
+    <string name="wifi_p2p_message">\"%1$s\" erabiltzailearekin konektatzeko gonbidapena onartu nahi duzu?</string>
+    <string name="wlan_assistant_select">, Wi-Fi laguntzaileari sare hobeago batera aldatzea baimendu?</string>
+    <string name="wlan_switch_data">, Wi-Fi laguntzaileak sare mugikor batera aldatu du zure ordez.</string>
+    <string name="wlan_switch_data_checkbox">Ez galdetu berriro</string>
+    <string name="wlan_switch_data_message">\"Ezarpenak - Wi-Fi - Wi-Fi laguntzailea\" aukeran desaktiba dezakezu eginbidea.</string>
+    <string name="zzz_engineeringmode_warning_message">Gaizki funtzionatzeko / hondatzeko arriskua. Sakatu ixteko</string>
+    <string name="zzz_engineeringmode_warning_title">\"Ingeniaritza modua\" gaituta</string>
+</resources>

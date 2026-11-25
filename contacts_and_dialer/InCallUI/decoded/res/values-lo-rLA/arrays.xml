@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>ບໍ່ໄດ້ໝາຍ</item>
+        <item>ການໂຄສະນາ</item>
+        <item>ການຂາຍປະກັນໄພ</item>
+        <item>ການສໍ້ໂກງທີ່ໜ້າສົງໄສ</item>
+        <item>ສາຍໂທລົບກວນ</item>
+        <item>ຕົວແທນອະສັງຫາລິມະຊັບ</item>
+        <item>​ຜູ້​ຈັດ​ສົ່ງ ແລະ ເອົາ​ອອກ​ໄປ</item>
+        <item>​ຜູ້​ຈັດ​ສົ່ງ ແລະ ເອົາ​ອອກ​ໄປ</item>
+        <item>ຄົນຂັບລົດແທັກຊີ</item>
+        <item>ຜູ້ທາບທາມ</item>
+        <item>ການບໍລິການທາງການເງິນ</item>
+        <item>ການປັບປຸງ ແລະສ້ອມແປງ</item>
+        <item>ໝາຍເລກທີ່ໂທເປັນປະຈໍາ</item>
+        <item>ໝາຍເລກການບໍລິການລູກຄ້າ</item>
+        <item>ໝາຍເລກໜ້າສົງໄສທີ່ລາຍງານ</item>
+    </string-array>
+</resources>

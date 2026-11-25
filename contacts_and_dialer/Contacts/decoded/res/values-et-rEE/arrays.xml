@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>Valige kontaktide hulgast</item>
+        <item>Sisestage number käsitsi</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>Eesti</item>
+        <item>Lihtsustatud hiina keel</item>
+        <item>Traditsiooniline hiina keel</item>
+        <item>Jaapani keel</item>
+        <item>Korea keel</item>
+        <item>Vene keel</item>
+        <item>Prantsuse</item>
+        <item>Saksa keel</item>
+        <item>Taani keel</item>
+        <item>Hollandi keel</item>
+        <item>Soome keel</item>
+        <item>Ungari keel</item>
+        <item>Itaalia keel</item>
+        <item>Norra keel</item>
+        <item>Portugali keel</item>
+        <item>Hispaania keel</item>
+        <item>Rootsi keel</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>Lisa ikkagi</item>
+        <item>Asenda olemasolev kontakt</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>Eemalda märge</item>
+        <item>Reklaam</item>
+        <item>Kindlustuse müük</item>
+        <item>Oletatav pettus</item>
+        <item>Ahistavad kõned</item>
+        <item>Kinnisvaramaaklerid</item>
+        <item>Kuller ja toidu kohaletoimetamine</item>
+        <item>Kuller ja toidu kohaletoimetamine</item>
+        <item>Taksojuht</item>
+        <item>Värbaja</item>
+        <item>Finantsteenused</item>
+        <item>Renoveerimine ja remont</item>
+        <item>Sageli valitud number</item>
+        <item>Klienditeeninduse number</item>
+        <item>Teatatud kahtlane number</item>
+    </string-array>
+</resources>

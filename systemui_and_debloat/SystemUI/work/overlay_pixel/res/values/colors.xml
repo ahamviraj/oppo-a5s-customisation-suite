@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="qs_panel_text_color">#fff0f4ff</color>
+    <color name="qs_panel_bottom_driver_color">#ff32406a</color>
+    <color name="qs_panel_detail_button_color">#ff6ecdff</color>
+    <color name="qs_panel_detail_button_color_pressed">#666ecdff</color>
+    <color name="qs_panel_tile_icon_tint_normal_color">#ff6ecdff</color>
+    <color name="qs_panel_tile_icon_tint_enable_color">#fff0f4ff</color>
+    <color name="qs_panel_tile_icon_tint_disable_color">#665a6a9a</color>
+    <color name="qs_panel_loading_arc_color">#ff6ecdff</color>
+    <color name="qs_panel_brightness_mirror_bg">#e60a1024</color>
+    <color name="notification_shade_background_color">#ff0a1024</color>
+    <color name="expand_background_backup">#ff0a1024</color>
+    <color name="notification_material_background_color">#ffffffff</color>
+    <color name="notification_material_background_low_priority_color">#fff5f5f5</color>
+    <color name="notification_material_background_dimmed_color">#ccf3f3f3</color>
+    <color name="notification_item_content_bg_color">#ffffffff</color>
+    <color name="notification_item_bg_color">#b2ffffff</color>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.keyguard.sliding.pikachuvooc.KeyguardPikachuVoocContainer android:gravity="center_horizontal" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layoutDirection="ltr"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/pikachu_anim_view" android:layout_width="@dimen/keyguard_pikachu_anim_view_width" android:layout_height="@dimen/keyguard_pikachu_anim_view_height" android:layout_marginTop="@dimen/keyguard_pikachu_anim_view_margin_top" />
+    <ImageView android:id="@id/pikachu_copyright_view" android:visibility="gone" android:layout_width="@dimen/keyguard_pikachu_copyright_width" android:layout_height="@dimen/keyguard_pikachu_copyright_height" android:layout_marginLeft="@dimen/keyguard_pikachu_copyright_margin_left" android:layout_marginTop="@dimen/keyguard_pikachu_copyright_margin_top" android:src="@drawable/ic_pikachu_copyright" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/pikachu_head_power" android:layout_width="@dimen/keyguard_pikachu_power_head_width" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/keyguard_pikachu_power_head_margin_left" android:layout_marginTop="@dimen/keyguard_pikachu_power_head_margin_top">
+        <LinearLayout android:orientation="horizontal" android:id="@id/pikachu_head_power_value" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:id="@id/pikachu_power_value_first" android:visibility="gone" android:layout_width="@dimen/keyguard_pikachu_power_value_width" android:layout_height="@dimen/keyguard_pikachu_power_value_height" />
+            <ImageView android:id="@id/pikachu_power_value_second" android:visibility="gone" android:layout_width="@dimen/keyguard_pikachu_power_value_width" android:layout_height="@dimen/keyguard_pikachu_power_value_height" />
+            <ImageView android:id="@id/pikachu_power_value_third" android:visibility="gone" android:layout_width="@dimen/keyguard_pikachu_power_value_width" android:layout_height="@dimen/keyguard_pikachu_power_value_height" />
+        </LinearLayout>
+        <ImageView android:id="@id/pikachu_head_power_percent" android:visibility="gone" android:layout_width="@dimen/keyguard_pikachu_power_percent_width" android:layout_height="@dimen/keyguard_pikachu_power_percent_height" android:src="@drawable/ic_pikachu_power_percent" />
+    </LinearLayout>
+    <ImageView android:id="@id/pikachu_logo" android:visibility="gone" android:layout_width="@dimen/keyguard_pikachu_logo_width" android:layout_height="@dimen/keyguard_pikachu_logo_height" android:layout_marginLeft="@dimen/keyguard_pikachu_logo_margin_left" android:layout_marginTop="@dimen/keyguard_pikachu_logo_margin_top" />
+</com.android.keyguard.sliding.pikachuvooc.KeyguardPikachuVoocContainer>

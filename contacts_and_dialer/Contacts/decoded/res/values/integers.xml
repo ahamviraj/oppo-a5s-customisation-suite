@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="oppo_contactphoto_roundangle">8</integer>
+    <integer name="oppo_list_item_height">96</integer>
+    <integer name="config_export_file_max_index">99999</integer>
+    <integer name="config_export_file_min_index">1</integer>
+    <integer name="contact_tile_column_count">2</integer>
+    <integer name="oppo_defult_max_length">200</integer>
+    <integer name="oppo_max_file_name_length">50</integer>
+    <integer name="snippet_length_before_tokenize">30</integer>
+    <integer name="updates_tab_snippet_max_lines">3</integer>
+</resources>

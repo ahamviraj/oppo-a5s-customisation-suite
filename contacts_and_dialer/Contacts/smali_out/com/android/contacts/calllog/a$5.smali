@@ -1,0 +1,79 @@
+.class Lcom/android/contacts/calllog/a$5;
+.super Ljava/lang/Object;
+.source "CallLogAdapter.java"
+
+# interfaces
+.implements Landroid/content/DialogInterface$OnClickListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/android/contacts/calllog/a;->b(JLjava/util/ArrayList;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic wN:J
+
+.field final synthetic yQ:Lcom/android/contacts/calllog/a;
+
+.field final synthetic zg:Ljava/util/ArrayList;
+
+
+# direct methods
+.method constructor <init>(Lcom/android/contacts/calllog/a;JLjava/util/ArrayList;)V
+    .registers 5
+
+    .prologue
+    .line 1769
+    #disallowed odex opcode
+    #iput-object-quick p1, p0, field@0x8
+    nop
+
+    #disallowed odex opcode
+    #iput-wide-quick p2, p0, field@0x10
+    nop
+
+    #disallowed odex opcode
+    #iput-object-quick p4, p0, field@0xc
+    nop
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onClick(Landroid/content/DialogInterface;I)V
+    .registers 7
+
+    .prologue
+    .line 1772
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x8
+    nop
+
+    #disallowed odex opcode
+    #iget-wide-quick v2, p0, field@0x10
+    nop
+
+    #disallowed odex opcode
+    #iget-object-quick v1, p0, field@0xc
+    nop
+
+    invoke-static {v0, v2, v3, v1}, Lcom/android/contacts/calllog/a;->f(Lcom/android/contacts/calllog/a;JLjava/util/ArrayList;)V
+
+    .line 1773
+    invoke-interface {p1}, Landroid/content/DialogInterface;->dismiss()V
+
+    .line 1774
+    #disallowed odex opcode
+    #return-void-no-barrier
+    nop
+.end method

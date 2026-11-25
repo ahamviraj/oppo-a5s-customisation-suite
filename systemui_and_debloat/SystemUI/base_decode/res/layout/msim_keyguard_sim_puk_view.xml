@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.keyguard.security.msim.MSimKeyguardSimPukView android:id="@id/msim_keyguard_sim_puk_view" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layoutDirection="ltr"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/abs_security_sim_view" />
+</com.android.keyguard.security.msim.MSimKeyguardSimPukView>

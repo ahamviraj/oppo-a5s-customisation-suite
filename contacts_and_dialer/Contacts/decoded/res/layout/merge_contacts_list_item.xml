@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:focusable="false" android:clickable="false" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/main_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_toStartOf="@id/operation_area" layout="@layout/merge_attach_view" />
+    <LinearLayout android:orientation="vertical" android:id="@id/attach_view" android:clickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/main_view" android:layout_toStartOf="@id/operation_area" android:layout_alignStart="@id/main_view" />
+    <FrameLayout android:id="@id/operation_area" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="?android:listPreferredItemHeight" android:layout_alignParentTop="true" android:paddingStart="@oppo:dimen/M3" android:paddingEnd="@oppo:dimen/M5" android:layout_alignParentEnd="true">
+        <CheckBox android:layout_gravity="end|center" android:id="@id/check" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingEnd="@dimen/check_box_paddingRight" />
+        <Button android:ellipsize="end" android:layout_gravity="end|center" android:id="@id/manual_merge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/oppo_merge_button_max_width" android:text="@string/merge_manually" style="?android:attr/buttonStyleSmall" />
+    </FrameLayout>
+    <View android:id="@id/bottom_divider" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" style="@style/LeftPaddingDividerStyle" />
+</RelativeLayout>

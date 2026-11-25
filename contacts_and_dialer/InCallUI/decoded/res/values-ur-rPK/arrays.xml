@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>غیر نشان زد</item>
+        <item>اشتہار</item>
+        <item>انشورنس کی فروخت</item>
+        <item>مشتبہ دھوکا دہی</item>
+        <item>ہراساں کرنے والی کالیں</item>
+        <item>ریئل اسٹیٹ ایجنٹس</item>
+        <item>کوریئر اور ٹیک اویز</item>
+        <item>کوریئر اور ٹیک اویز</item>
+        <item>ٹیکسی ڈرائیور</item>
+        <item>ملازم بھرتی کار</item>
+        <item>مالیاتی خدمات</item>
+        <item>تجدید و مرمت</item>
+        <item>اکثر کال شدہ نمبر</item>
+        <item>کسٹمر خدمت نمبر</item>
+        <item>رپورٹ شدہ مشکوک نمبر</item>
+    </string-array>
+</resources>

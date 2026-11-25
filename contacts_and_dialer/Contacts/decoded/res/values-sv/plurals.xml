@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d medlemmar</item>
+        <item quantity="one">%1$d medlem</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d medlemmar</item>
+        <item quantity="one">%d medlem</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d kontakter</item>
+        <item quantity="one">1 kontakt</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d Röstmeddelanden</item>
+        <item quantity="one">Röstmeddelande</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d kontakter är från %2$s</item>
+        <item quantity="one">%2$s innehåller %1$d kontakt</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">Importen misslyckades. %1$d kontakter har importerats</item>
+        <item quantity="one">Importen misslyckades. %1$d kontakter har importerats</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">%d kontakter hittade</item>
+        <item quantity="one">1 kontakt hittad</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">HITTADE %1$d ONLINE EXCHANGE-KONTAKTER (%2$s)</item>
+        <item quantity="one">HITTADE 1 ONLINE EXCHANGE-KONTAKT (%2$s)</item>
+    </plurals>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:key="description_category">
+        <com.coloros.edgepanel.view.EdgePanelDescriptionPreference android:persistent="false" android:enabled="false" android:key="edge_panel_description" />
+    </PreferenceCategory>
+    <PreferenceCategory android:key="toggle_category">
+        <android.preference.SwitchPreference android:persistent="false" android:title="@string/coloros_ep_settings_title" android:key="edge_panel_toggle" />
+        <android.preference.SwitchPreference android:persistent="false" android:title="@string/coloros_ep_land_only_settings_title" android:key="edge_panel_land_only_toggle" android:dependency="edge_panel_toggle" />
+    </PreferenceCategory>
+</PreferenceScreen>

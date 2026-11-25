@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>Neoznačeno</item>
+        <item>Reklama</item>
+        <item>Prodej pojištění</item>
+        <item>Podezření na podvod</item>
+        <item>Obtěžující telefonáty</item>
+        <item>Realitní makléři</item>
+        <item>Kurýr a odvoz domů</item>
+        <item>Kurýr a odvoz domů</item>
+        <item>Řidič taxi</item>
+        <item>Náborář</item>
+        <item>Finanční služby</item>
+        <item>Stavební úpravy a přestavby</item>
+        <item>Často volané číslo</item>
+        <item>Číslo služeb zákazníkům</item>
+        <item>Oznámeno podezřelé číslo</item>
+    </string-array>
+</resources>

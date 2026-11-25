@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="oppo_video_small_surface_height">400</integer>
+    <integer name="oppo_video_small_surface_width">300</integer>
+    <integer name="call_card_max_buttons">6</integer>
+    <integer name="check_idp">0</integer>
+    <integer name="check_idp_reconvert_idx">-1</integer>
+    <integer name="check_idp_roaming_idx">-1</integer>
+    <integer name="config_enable_video_calling">0</integer>
+    <integer name="oppoShowanimationTime">220</integer>
+    <integer name="oppoShowanimationTimeMin">220</integer>
+    <integer name="oppo_video_call_audio_answer_padding">33</integer>
+    <integer name="reveal_animation_duration">333</integer>
+    <integer name="shrink_animation_duration">333</integer>
+    <integer name="video_animation_duration">257</integer>
+    <integer name="video_call_auto_fullscreen_timeout">5000</integer>
+</resources>

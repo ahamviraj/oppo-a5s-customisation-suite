@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:sharedUserId="android.uid.phone" coreApp="true" package="com.android.incallui" platformBuildVersionCode="27" platformBuildVersionName="8.1.0">
+    <original-package android:name="com.android.incallui"/>
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.BROADCAST_STICKY"/>
+    <uses-permission android:name="android.permission.CALL_PHONE"/>
+    <uses-permission android:name="android.permission.CALL_PRIVILEGED"/>
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS"/>
+    <uses-permission android:name="android.permission.READ_CALL_LOG"/>
+    <uses-permission android:name="android.permission.WRITE_CONTACTS"/>
+    <uses-permission android:name="android.permission.WRITE_CALL_LOG"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.STATUS_BAR_SERVICE"/>
+    <uses-permission android:name="android.permission.INTERNAL_SYSTEM_WINDOW"/>
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
+    <uses-permission android:name="android.permission.REORDER_TASKS"/>
+    <uses-permission android:name="android.permission.CHANGE_CONFIGURATION"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="android.permission.STATUS_BAR"/>
+    <uses-permission android:name="android.permission.READ_SMS"/>
+    <uses-permission android:name="android.permission.SEND_SMS"/>
+    <uses-permission android:name="android.permission.SEND_RESPOND_VIA_MESSAGE"/>
+    <uses-permission android:name="android.permission.SET_TIME_ZONE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.MODIFY_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.DEVICE_POWER"/>
+    <uses-permission android:name="android.permission.DISABLE_KEYGUARD"/>
+    <uses-permission android:name="android.permission.PROCESS_OUTGOING_CALLS"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.WRITE_APN_SETTINGS"/>
+    <uses-permission android:name="android.permission.BROADCAST_SMS"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.SHUTDOWN"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.REBOOT"/>
+    <uses-permission android:name="android.permission.UPDATE_LOCK"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.WRITE_MEDIA_STORAGE"/>
+    <uses-permission android:name="android.permission.STOP_APP_SWITCHES"/>
+    <uses-permission android:name="android.permission.GET_TASKS"/>
+    <uses-permission android:name="android.permission.ACCESS_SURFACE_FLINGER"/>
+    <uses-permission android:name="android.permission.CONTROL_INCALL_EXPERIENCE"/>
+    <uses-permission android:name="android.permission.CAPTURE_AUDIO_OUTPUT"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.READ_LOGS"/>
+    <uses-permission android:name="oppo.permission.OPPO_COMPONENT_SAFE"/>
+    <uses-permission android:name="android.permission.READ_PRIVILEGED_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.READ_WALLPAPER_INTERNAL"/>
+    <application android:icon="@drawable/oppo_ic_launcher_incallui" android:label="@string/inCallLabel" android:name="com.android.incallui.OppoInCallApp" android:supportsRtl="true" android:theme="@oppo:style/Theme.OPPO.ColorTheme1">
+        <uses-library android:name="com.coloros.statistics" android:required="false"/>
+        <meta-data android:name="versionCommit" android:value="_8bcc39e"/>
+        <meta-data android:name="versionDate" android:value="190904"/>
+        <meta-data android:name="AppCode" android:value="20109"/>
+        <activity android:configChanges="keyboardHidden" android:directBootAware="true" android:excludeFromRecents="true" android:exported="false" android:label="@string/inCallLabel" android:launchMode="singleInstance" android:name="com.android.incallui.InCallActivity" android:screenOrientation="nosensor" android:theme="@style/Theme.InCallScreen"/>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation|screenSize|uiMode" android:directBootAware="true" android:excludeFromRecents="true" android:exported="true" android:label="@string/inCallLabel" android:launchMode="singleInstance" android:name="com.android.incallui.OppoInCallActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:theme="@style/OppoInCallScreenTheme"/>
+        <receiver android:directBootAware="true" android:exported="false" android:name="com.android.incallui.InCallApp$NotificationBroadcastReceiver">
+            <intent-filter>
+                <action android:name="com.android.incallui.ACTION_HANG_UP_ONGOING_CALL"/>
+            </intent-filter>
+        </receiver>
+        <activity android:configChanges="keyboardHidden|orientation" android:excludeFromRecents="true" android:exported="false" android:label="@string/inCallLabel" android:launchMode="singleInstance" android:name="com.android.incallui.OppoAutoRedialNotificationUI" android:resizeableActivity="false" android:screenOrientation="nosensor" android:theme="@style/OppoAutoRedialTheme">
+            <intent-filter>
+                <action android:name="com.incallui.action.autoredial"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|screenSize" android:excludeFromRecents="true" android:launchMode="singleInstance" android:name="com.android.incallui.oppo.share.OppoInCallDialogActivity" android:resizeableActivity="false" android:theme="@style/OppoDialogActivityStyle"/>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation|screenSize|uiMode" android:excludeFromRecents="true" android:launchMode="singleInstance" android:name="com.android.incallui.oppo.share.OppoSelectPhoneAccountDialog" android:resizeableActivity="false" android:theme="@style/OppoDialogActivityStyle"/>
+        <service android:directBootAware="true" android:name="com.android.incallui.OppoInCallServiceImpl" android:permission="android.permission.BIND_INCALL_SERVICE" android:process="com.android.incallui">
+            <intent-filter>
+                <action android:name="android.telecom.InCallService"/>
+            </intent-filter>
+        </service>
+        <service android:exported="false" android:name="com.android.incallui.oppo.audiorecord.OppoAutoClearRecordService"/>
+        <service android:exported="false" android:name="com.android.incallui.oppo.share.OppoStatisticsService"/>
+        <service android:name="com.android.incallui.oppo.audiorecord.OppoThirdRecordService">
+            <intent-filter>
+                <action android:name="oppo.action.third.record.start"/>
+                <action android:name="oppo.action.third.record.stop"/>
+            </intent-filter>
+        </service>
+    </application>
+</manifest>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>從聯絡人選擇</item>
+        <item>手動輸入號碼</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>同名記錄仍添加</item>
+        <item>替換同名記錄</item>
+    </string-array>
+</resources>

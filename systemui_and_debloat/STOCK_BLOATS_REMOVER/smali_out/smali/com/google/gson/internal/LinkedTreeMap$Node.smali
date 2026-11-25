@@ -1,0 +1,458 @@
+.class final Lcom/google/gson/internal/LinkedTreeMap$Node;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Ljava/util/Map$Entry;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/google/gson/internal/LinkedTreeMap;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x18
+    name = "Node"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<K:",
+        "Ljava/lang/Object;",
+        "V:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "Ljava/util/Map$Entry",
+        "<TK;TV;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field height:I
+
+.field final key:Ljava/lang/Object;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "TK;"
+        }
+    .end annotation
+.end field
+
+.field left:Lcom/google/gson/internal/LinkedTreeMap$Node;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lcom/google/gson/internal/LinkedTreeMap$Node",
+            "<TK;TV;>;"
+        }
+    .end annotation
+.end field
+
+.field next:Lcom/google/gson/internal/LinkedTreeMap$Node;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lcom/google/gson/internal/LinkedTreeMap$Node",
+            "<TK;TV;>;"
+        }
+    .end annotation
+.end field
+
+.field parent:Lcom/google/gson/internal/LinkedTreeMap$Node;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lcom/google/gson/internal/LinkedTreeMap$Node",
+            "<TK;TV;>;"
+        }
+    .end annotation
+.end field
+
+.field prev:Lcom/google/gson/internal/LinkedTreeMap$Node;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lcom/google/gson/internal/LinkedTreeMap$Node",
+            "<TK;TV;>;"
+        }
+    .end annotation
+.end field
+
+.field right:Lcom/google/gson/internal/LinkedTreeMap$Node;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lcom/google/gson/internal/LinkedTreeMap$Node",
+            "<TK;TV;>;"
+        }
+    .end annotation
+.end field
+
+.field value:Ljava/lang/Object;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "TV;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 v0, 0x0
+
+    #disallowed odex opcode
+    #iput-object-quick v0, p0, field@0x8
+    nop
+
+    #disallowed odex opcode
+    #iput-object-quick p0, p0, field@0x18
+    nop
+
+    #disallowed odex opcode
+    #iput-object-quick p0, p0, field@0x10
+    nop
+
+    return-void
+.end method
+
+.method constructor <init>(Lcom/google/gson/internal/LinkedTreeMap$Node;Ljava/lang/Object;Lcom/google/gson/internal/LinkedTreeMap$Node;Lcom/google/gson/internal/LinkedTreeMap$Node;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/google/gson/internal/LinkedTreeMap$Node",
+            "<TK;TV;>;TK;",
+            "Lcom/google/gson/internal/LinkedTreeMap$Node",
+            "<TK;TV;>;",
+            "Lcom/google/gson/internal/LinkedTreeMap$Node",
+            "<TK;TV;>;)V"
+        }
+    .end annotation
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    #disallowed odex opcode
+    #iput-object-quick p1, p0, field@0x14
+    nop
+
+    #disallowed odex opcode
+    #iput-object-quick p2, p0, field@0x8
+    nop
+
+    const/4 v0, 0x1
+
+    #disallowed odex opcode
+    #iput-quick v0, p0, field@0x24
+    nop
+
+    #disallowed odex opcode
+    #iput-object-quick p3, p0, field@0x10
+    nop
+
+    #disallowed odex opcode
+    #iput-object-quick p4, p0, field@0x18
+    nop
+
+    #disallowed odex opcode
+    #iput-object-quick p0, p4, field@0x10
+    nop
+
+    #disallowed odex opcode
+    #iput-object-quick p0, p3, field@0x18
+    nop
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public equals(Ljava/lang/Object;)Z
+    .locals 3
+
+    const/4 v0, 0x0
+
+    instance-of v1, p1, Ljava/util/Map$Entry;
+
+    if-nez v1, :cond_0
+
+    return v0
+
+    :cond_0
+    check-cast p1, Ljava/util/Map$Entry;
+
+    #disallowed odex opcode
+    #iget-object-quick v1, p0, field@0x8
+    nop
+
+    if-eqz v1, :cond_2
+
+    #disallowed odex opcode
+    #iget-object-quick v1, p0, field@0x8
+    nop
+
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v2
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v1, v2}, vtable@1
+    nop
+
+    move-result v1
+
+    if-nez v1, :cond_3
+
+    :cond_1
+    :goto_0
+    return v0
+
+    :cond_2
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v1
+
+    if-nez v1, :cond_1
+
+    :cond_3
+    #disallowed odex opcode
+    #iget-object-quick v1, p0, field@0x20
+    nop
+
+    if-eqz v1, :cond_5
+
+    #disallowed odex opcode
+    #iget-object-quick v1, p0, field@0x20
+    nop
+
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v2
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v1, v2}, vtable@1
+    nop
+
+    move-result v1
+
+    if-eqz v1, :cond_1
+
+    :cond_4
+    const/4 v0, 0x1
+
+    goto :goto_0
+
+    :cond_5
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_4
+
+    goto :goto_0
+.end method
+
+.method public first()Lcom/google/gson/internal/LinkedTreeMap$Node;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lcom/google/gson/internal/LinkedTreeMap$Node",
+            "<TK;TV;>;"
+        }
+    .end annotation
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0xc
+    nop
+
+    :goto_0
+    if-nez v0, :cond_0
+
+    return-object p0
+
+    :cond_0
+    #disallowed odex opcode
+    #iget-object-quick v1, v0, field@0xc
+    nop
+
+    move-object p0, v0
+
+    move-object v0, v1
+
+    goto :goto_0
+.end method
+
+.method public getKey()Ljava/lang/Object;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()TK;"
+        }
+    .end annotation
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x8
+    nop
+
+    return-object v0
+.end method
+
+.method public getValue()Ljava/lang/Object;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()TV;"
+        }
+    .end annotation
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x20
+    nop
+
+    return-object v0
+.end method
+
+.method public hashCode()I
+    .locals 3
+
+    const/4 v1, 0x0
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x8
+    nop
+
+    if-eqz v0, :cond_1
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x8
+    nop
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0}, vtable@4
+    nop
+
+    move-result v0
+
+    :goto_0
+    #disallowed odex opcode
+    #iget-object-quick v2, p0, field@0x20
+    nop
+
+    if-eqz v2, :cond_0
+
+    #disallowed odex opcode
+    #iget-object-quick v1, p0, field@0x20
+    nop
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v1}, vtable@4
+    nop
+
+    move-result v1
+
+    :cond_0
+    xor-int/2addr v0, v1
+
+    return v0
+
+    :cond_1
+    move v0, v1
+
+    goto :goto_0
+.end method
+
+.method public last()Lcom/google/gson/internal/LinkedTreeMap$Node;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lcom/google/gson/internal/LinkedTreeMap$Node",
+            "<TK;TV;>;"
+        }
+    .end annotation
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x1c
+    nop
+
+    :goto_0
+    if-nez v0, :cond_0
+
+    return-object p0
+
+    :cond_0
+    #disallowed odex opcode
+    #iget-object-quick v1, v0, field@0x1c
+    nop
+
+    move-object p0, v0
+
+    move-object v0, v1
+
+    goto :goto_0
+.end method
+
+.method public setValue(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TV;)TV;"
+        }
+    .end annotation
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x20
+    nop
+
+    #disallowed odex opcode
+    #iput-object-quick p1, p0, field@0x20
+    nop
+
+    return-object v0
+.end method
+
+.method public toString()Ljava/lang/String;
+    .locals 2
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    #disallowed odex opcode
+    #iget-object-quick v1, p0, field@0x8
+    nop
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v1}, vtable@76
+    nop
+
+    move-result-object v0
+
+    const-string/jumbo v1, "="
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v1}, vtable@77
+    nop
+
+    move-result-object v0
+
+    #disallowed odex opcode
+    #iget-object-quick v1, p0, field@0x20
+    nop
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v1}, vtable@76
+    nop
+
+    move-result-object v0
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0}, vtable@7
+    nop
+
+    move-result-object v0
+
+    return-object v0
+.end method

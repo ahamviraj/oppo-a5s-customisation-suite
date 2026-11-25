@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>चिन्ह हटाइएको</item>
+        <item>विज्ञापन</item>
+        <item>बीमा बिक्री</item>
+        <item>शंकास्पद ठगी</item>
+        <item>उत्पीडन गर्ने कलहरू</item>
+        <item>घर जग्गा एजेन्ट</item>
+        <item>कुरियर तथा टेकअवे</item>
+        <item>कुरियर तथा टेकअवे</item>
+        <item>ट्याक्सी चालक</item>
+        <item>हेडहन्टर</item>
+        <item>वित्तीय सेवा</item>
+        <item>जिर्णोद्वार तथा मर्मत सम्भार</item>
+        <item>धेरै कल गरिने नम्बरहरू</item>
+        <item>ग्राहक सेवा नम्बर</item>
+        <item>रिपोर्ट गरिएका शंकास्पद नम्बर</item>
+    </string-array>
+</resources>

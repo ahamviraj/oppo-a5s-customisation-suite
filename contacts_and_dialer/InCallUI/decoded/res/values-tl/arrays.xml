@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>Hindi minarkahan</item>
+        <item>Advertisement</item>
+        <item>Mga Benta sa Insurance</item>
+        <item>Pinaghihinalaang Panloloko</item>
+        <item>Mga Nanliligalig na Tawag</item>
+        <item>Mga Real Estate Agent</item>
+        <item>Courier at Mga Takeaway</item>
+        <item>Courier at Mga Takeaway</item>
+        <item>Taxi Driver</item>
+        <item>Headhunter</item>
+        <item>Mga Serbisyong Pampinansyal</item>
+        <item>Pag-renovate at Pagkukumpuni</item>
+        <item>Madalas Tawagang Numero</item>
+        <item>Numero ng Serbisyo sa Customer</item>
+        <item>Nag-ulat ng Kahina-hinalang Numero</item>
+    </string-array>
+</resources>

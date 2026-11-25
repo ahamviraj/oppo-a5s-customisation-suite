@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/oppo_navigation_bar_settings_title" android:key="navigation_bar"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:GestureGuideItem="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:layout="@oppo:layout/color_preference_category_height_wrap_content" android:title="@string/oppo_navigation_type" android:key="navigation_type_pref_key">
+        <com.color.preference.ColorMarkPreference android:persistent="false" android:layout="@oppo:layout/oppo_preference_divider" android:title="@string/oppo_navigation_bar_type" android:key="navigation_bar_type_key" android:disableDependentsState="true" />
+        <com.color.preference.ColorMarkPreference android:persistent="false" android:layout="@oppo:layout/oppo_preference_divider" android:title="@string/oppo_navigation_gesture_type" android:key="screen_up_gesture_type_key" android:disableDependentsState="true" />
+    </PreferenceCategory>
+    <PreferenceCategory android:layout="@oppo:layout/color_preference_category_layout_without_shadow" android:title="@string/navigation_bar_combination_category" android:key="navigation_bar_select_combination">
+        <com.oppo.systemui.nav.NavigationBarCombinationPreference android:persistent="false" android:key="navigation_bar_recent_left" android:disableDependentsState="true" />
+        <com.oppo.systemui.nav.NavigationBarCombinationPreference android:persistent="false" android:key="navigation_bar_recent_right" android:disableDependentsState="true" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/guesture_operation_pref" android:key="navigation_gesture_combination_pref_key">
+        <com.oppo.systemui.nav.GeatureGuideItemPreference android:key="navigation_gesture_combination_sides_back" />
+        <com.oppo.systemui.nav.GeatureGuideItemPreference android:key="navigation_gesture_combination_only_home" />
+        <com.oppo.systemui.nav.GeatureGuideItemPreference android:key="navigation_gesture_combination_right_back_key" />
+        <com.oppo.systemui.nav.GeatureGuideItemPreference android:key="navigation_gesture_combination_left_back_key" />
+    </PreferenceCategory>
+    <PreferenceCategory android:layout="@oppo:layout/color_preference_category_layout_without_shadow" android:key="navigationbar_hide_single_enable_key_pref">
+        <SwitchPreference android:title="@string/oppo_navigation_bar_hide_enable" android:key="navigationbar_hide_single_enable_key" />
+    </PreferenceCategory>
+    <PreferenceCategory android:layout="@oppo:layout/color_preference_category_layout_without_shadow" android:key="navigate_gesture_mistouch_prevention_key_pref">
+        <SwitchPreference android:title="@string/oppo_shortcuts_gesture_hide_guide_bar" android:key="navigate_gesture_hide_guide_bar_key" />
+        <SwitchPreference android:title="@string/oppo_shortcuts_gesture_mistouch_prevention" android:key="navigate_gesture_mistouch_prevention_key" />
+    </PreferenceCategory>
+    <Preference android:layout="@oppo:layout/color_detail_preference_without_shadow" android:key="navigate_gesture_mistouch_prevention_key_summary" android:summary="@string/oppo_shortcuts_gesture_mistouch_prevention_tips" />
+    <PreferenceCategory android:key="navigation_bar_settings_bottom" />
+</PreferenceScreen>

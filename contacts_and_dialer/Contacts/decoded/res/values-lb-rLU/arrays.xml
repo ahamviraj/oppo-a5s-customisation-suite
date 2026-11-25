@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>Aus Kontakter auswielen</item>
+        <item>Manuell eng Nummer aginn</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>Englech</item>
+        <item>Vereinfacht Chinesesch</item>
+        <item>Traditionnell Chinesesch</item>
+        <item>Japanesch</item>
+        <item>Koreanesch</item>
+        <item>Russesch</item>
+        <item>Franséisch</item>
+        <item>Däitsch</item>
+        <item>Dänesch</item>
+        <item>Hollännesch</item>
+        <item>Finnesch</item>
+        <item>Ungaresch</item>
+        <item>Italienesch</item>
+        <item>Norwegesch</item>
+        <item>Portugisesch</item>
+        <item>Spuenesch</item>
+        <item>Schwedesch</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>Nawell derbäisetzen</item>
+        <item>Existente Kontakt ersetzen</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>Onmarkéier</item>
+        <item>Reklamm</item>
+        <item>Versécherungsverkeef</item>
+        <item>Verdächtege Bedruch</item>
+        <item>Belästegungsuriff</item>
+        <item>Immobilienagenten</item>
+        <item>Coursier an Takeaways</item>
+        <item>Coursier an Takeaways</item>
+        <item>Taxichauffer</item>
+        <item>Headhunter</item>
+        <item>Finanziell Servicer</item>
+        <item>Renovatioun a Reparatur</item>
+        <item>Dacks Gewielten Nummer</item>
+        <item>Clientszerwiss Number</item>
+        <item>Beriicht Verdächteg Nummer</item>
+    </string-array>
+</resources>

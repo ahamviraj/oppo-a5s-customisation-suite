@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="android_upgrading_apk">%1$d| %2$d| కొత్త సిస్టమ్‌ను సిద్ధం చేస్తోంది, దయచేసి వేచి ఉండండి …</string>
+    <string name="android_upgrading_complete">ColorOS విజయవంతంగా అప్‌గ్రేడ్ చేయబడింది</string>
+    <string name="android_upgrading_starting_apps">ColorOS విజయవంతంగా అప్‌గ్రేడ్ చేయబడింది</string>
+    <string name="android_upgrading_title">ColorOS …ని అప్‌గ్రేడ్ చేస్తోంది</string>
+    <string name="available_good_ssid">, దయచేసి మరో Wi-Fi లేదా సెల్యూలర్ నెట్‌వర్క్ ఎంచుకోండి.</string>
+    <string name="available_ssid">నెట్‌వర్క్ క్వాలిటీ సరిగ్గా లేదు</string>
+    <string name="ime_action_next">తర్వాత</string>
+    <string name="know_unavailable_ssid">మారినప్పుడల్లా గుర్తు చేయి</string>
+    <string name="lock_to_app_toast">ఈ స్క్రీన్‌ని అన్‌పిన్ చేయడం కొరకు, మల్టీ టాస్క్ షార్ట్ కట్ కీని దయచేసి ప్రెస్ చేయండి మరియు పట్టుకోండి.</string>
+    <string name="lockscreen_carrier_default">సేవ లేదు.</string>
+    <string name="notification_hidden_text">సందేశ కంటెంట్ చూడటం కొరకు ఎంటర్ చేయండి</string>
+    <string name="oppo_sla_cancel">రద్దు చేయి</string>
+    <string name="oppo_sla_go_and_set">సెట్టింగ్‌లకు వెళ్లండి</string>
+    <string name="oppo_sla_reminder">ప్రస్తుత Wi-Fi బలహీనమైన స్థితిలో ఉన్నట్లు గుర్తించబడింది. సుగమమైన ఇంటర్నెట్ అనుభవం కోసం ఒకే సమయంలో Wi-Fi &amp; సెల్యులార్ డేటాని ఉపయోగించడానికి \"రెండు ఛానళ్ల నెట్‌వర్క్ వేగపెంపు\"ని ఆన్ చేయండి.</string>
+    <string name="perms_new_perm_prefix">కొత్త:</string>
+    <string name="tethered_notification_message">సెటప్ చేయడానికి తట్టండి.</string>
+    <string name="type_wifi_connect_failed">Wi-Fi కనెక్షన్ విఫలమైంది</string>
+    <string name="unavailable_ssid">డేటా కనెక్షన్ లేదు</string>
+    <string name="vpn_text_long">\"%s\"కి కనెక్ట్ చేయబడింది. నెట్‌వర్క్‌ను నిర్వహించడానికి తట్టండి.</string>
+    <string name="wifi_assistant_allow">అనుమతించు</string>
+    <string name="wifi_assistant_deny">నిరాకరించు</string>
+    <string name="wifi_enhance_know">ఒ.కె.</string>
+    <string name="wifi_enhance_unvalid">నెట్‌వర్క్‌కు కనెక్ట్ చేయలేకపోయింది.</string>
+    <string name="wifi_p2p_connect">అనుసంధానించు</string>
+    <string name="wifi_p2p_dialog_default_title">\"%1$s\"కి అనుసంధానించు?</string>
+    <string name="wifi_p2p_failed_dialog_title">Wi-Fi Directని ప్రారంభించడం విఫలమైంది.</string>
+    <string name="wifi_p2p_frequency_conflict_message">కనెక్షన్ సమయంలో Wi-Fi డిస్‌కనెక్ట్ చేయబడుతుంది.</string>
+    <string name="wifi_p2p_message">\"%1$s\"ని కనెక్ట్ చేయడం కొరకు ఆహ్వానాన్ని ఆమోదించాలా?</string>
+    <string name="wifi_p2p_ok">ఒ.కె.</string>
+    <string name="wlan_assistant_select">, Wi-Fi అసిస్టెంట్ నెట్‌వర్క్‌ని మెరుగైన దానికి మార్చడం కొరకు అనుమతిస్తారా?</string>
+    <string name="wlan_switch_data">, Wi-Fi అసిస్టెంట్ మీ కొరకు నెట్‌వర్క్‌ని సెల్యూలర్‌కు మార్చింది.</string>
+    <string name="wlan_switch_data_checkbox">మళ్ళీ అడగవద్దు</string>
+    <string name="wlan_switch_data_message">\"సెట్టింగ్‌లు - Wi-Fi - Wi-Fi అసిస్టెంట్‌\"లో ఈ ఫీచర్‌ని మీరు ఆఫ్ చేయవచ్చు.</string>
+</resources>

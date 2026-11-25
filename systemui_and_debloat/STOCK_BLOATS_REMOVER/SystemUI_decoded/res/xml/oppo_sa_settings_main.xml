@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:key="description_category">
+        <android.preference.Preference android:persistent="false" android:enabled="false" android:key="screen_assistant_description" />
+    </PreferenceCategory>
+    <PreferenceCategory android:key="toggle_category">
+        <android.preference.SwitchPreference android:persistent="false" android:title="@string/oppo_sa_setting_title" android:key="screen_assistant_toggle" />
+    </PreferenceCategory>
+    <PreferenceCategory android:key="sub_jump_category">
+        <com.color.preference.ColorJumpPreference android:persistent="false" android:title="@string/oppo_sa_apps_title" android:key="shortcut_apps_sub">
+            <intent android:targetPackage="com.android.systemui" android:targetClass="com.oppo.systemui.screenassistant.OppoSASubSettingActivity">
+                <extra android:name="title_sys_tag" android:value="apps" />
+            </intent>
+        </com.color.preference.ColorJumpPreference>
+        <com.color.preference.ColorJumpPreference android:persistent="false" android:title="@string/oppo_sa_funcs_title" android:key="shortcut_funcs_sub">
+            <intent android:targetPackage="com.android.systemui" android:targetClass="com.oppo.systemui.screenassistant.OppoSASubSettingActivity">
+                <extra android:name="title_sys_tag" android:value="funcs" />
+            </intent>
+        </com.color.preference.ColorJumpPreference>
+    </PreferenceCategory>
+    <Preference android:persistent="false" android:layout="@oppo:layout/color_detail_preference" android:key="footer_hint" android:summary="@string/oppo_sa_setting_foot_description" />
+</PreferenceScreen>

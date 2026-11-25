@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/group_list_header" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" layout="@layout/group_browse_list_account_header" />
+    <RelativeLayout android:id="@id/group_detail" android:duplicateParentState="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/group_list_header" android:layout_alignParentStart="true">
+        <CheckBox android:id="@oppo:id/oppo_listview_scrollchoice_checkbox" android:focusable="false" android:visibility="gone" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="@oppo:dimen/M5" android:layout_alignParentStart="true" />
+        <RelativeLayout android:id="@id/group_detail_right_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentStart="true">
+            <com.color.widget.ColorRoundImageView android:id="@id/icon" android:layout_width="@dimen/contact_browser_list_item_photo_size" android:layout_height="@dimen/contact_browser_list_item_photo_size" android:layout_centerVertical="true" android:layout_marginStart="@oppo:dimen/M7" android:layout_marginEnd="@dimen/oppo_photo_margin_right" android:layout_alignParentStart="true" />
+            <RelativeLayout android:orientation="horizontal" android:id="@id/name_count" android:paddingTop="@dimen/oppo_padding_top" android:paddingBottom="@dimen/oppo_padding_bottom" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="@oppo:dimen/M7" android:layout_marginEnd="@oppo:dimen/M5" android:layout_toStartOf="@id/jump_button" android:layout_toEndOf="@id/icon">
+                <TextView android:textAppearance="?android:textAppearanceLarge" android:ellipsize="end" android:gravity="start" android:id="@id/label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:textAlignment="viewStart" android:layout_marginEnd="@oppo:dimen/M5" android:layout_toStartOf="@id/count" android:layout_alignParentStart="true" />
+                <TextView android:textAppearance="?android:textAppearanceSmall" android:ellipsize="end" android:gravity="end" android:id="@id/count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:textAlignment="viewEnd" android:layout_marginStart="@oppo:dimen/M4" android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+            <ImageView android:id="@id/jump_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="?oppo:colorButtonNextStyle" android:layout_centerVertical="true" android:layout_marginEnd="@oppo:dimen/M7" android:layout_alignParentEnd="true" />
+            <ImageView android:id="@id/list_divider_left_padding" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" style="@style/LeftPaddingDividerStyle" />
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

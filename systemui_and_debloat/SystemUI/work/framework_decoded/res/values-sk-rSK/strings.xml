@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_good_ssid">vyberte prosím inú sieť Wi-Fi alebo mobilnú sieť.</string>
+    <string name="available_ssid">Zlá kvalita siete</string>
+    <string name="date_and_time" formatted="false">%b %-e, %Y, %-l:%M:%S %p</string>
+    <string name="date_time">%1$s, %2$s</string>
+    <string name="face_name_template">Tvár %d</string>
+    <string name="gr_abandon">Opustiť</string>
+    <string name="gr_cancel">Zrušiť</string>
+    <string name="gr_do_down">Inštaluje sa...</string>
+    <string name="gr_do_down_down">Sťahuje sa...</string>
+    <string name="gr_down_tip_content">Inštaluje sa Google Services Framework, prosím čakajte...</string>
+    <string name="gr_down_tip_content_down">Sťahuje sa Google Services Framework, inštalácia prebehne neskôr, prosím čakajte...</string>
+    <string name="gr_exception">Chyba inštalácie Google Services Framework, skúste to znova neskôr.</string>
+    <string name="gr_exception_down">Chyba sťahovania a inštalácie Google Services Framework, skúste to znova neskôr.</string>
+    <string name="gr_network">Odchýlky siete, skontrolujte prosím stav siete a skúste to znova.</string>
+    <string name="gr_never_remind">Viac nepripomínať</string>
+    <string name="gr_no_oppo_roam_tip">Prístup k službám Google nie je možný kvôli obmedzeniam siete operátora. Použite prosím lokálnu kartu SIM alebo prepnite na sieť Wi-Fi a skúste to znova.</string>
+    <string name="gr_not_access_tip">Prístup k službám Google nie je možný cez aktuálnu sieť.</string>
+    <string name="gr_ok">OK</string>
+    <string name="gr_oppo_roam">ORoaming</string>
+    <string name="gr_oppo_roam_tip">Prístup k službám Google nie je možný kvôli obmedzeniam siete operátora. Použite prosím lokálnu kartu SIM, prepnite na sieť Wi-Fi, alebo si zakúpte lokálny dátový balík cez \"OPPO Roaming\" a skúste to znova.</string>
+    <string name="gr_reinstall_progress_tip_content">%s musí byť opätovne inicializovaná na použitie Google Services Framework, prosím čakajte...</string>
+    <string name="gr_space">Nedostatočný priestor, uvolnite nejaký a skúste to znova.</string>
+    <string name="gr_succ">Inicializácia dokončená, ťuknutím na OK spustite %s.</string>
+    <string name="gr_succ_down">Google Services Framework boli úspešne nainštalované, ťuknutím na OK spustite %s.</string>
+    <string name="gr_tip_content">%s vyžaduje Google Services Framework, nainštalovať Google Service Framework teraz?</string>
+    <string name="gr_tip_content_down">%s vyžaduje Google Services Framework, sťahovanie spotrebuje dáta, stiahnuť a nainštalovať Google Service Framework teraz?</string>
+    <string name="gr_tip_installing_gr">Google service framework sa inštaluje a aplikácia je momentálne nedostupná. Skúste to prosím znova neskôr</string>
+    <string name="gr_tip_title">Varovanie</string>
+    <string name="know_unavailable_ssid">Pripomínať pri každom prepnutí</string>
+    <string name="month_day_year" formatted="false">%B %-e, %Y</string>
+    <string name="not_allow_running_process">Na základe bezpečnostných pravidiel, má aplikácia zakázané spustenie.</string>
+    <string name="notification_hidden_text">Vstúpte na zobrazenie obsahu správy</string>
+    <string name="oppo_lockscreen_carrier_default">No service</string>
+    <string name="oppo_sla_cancel">Zrušiť</string>
+    <string name="oppo_sla_go_and_set">Prejsť na Nastavenia</string>
+    <string name="oppo_sla_reminder">Zistilo sa, že aktuálna sieť Wi-Fi sa nachádza v zlom stave. Zapnite možnosť „Dvojkanálové zrýchlenie siete“, aby ste súčasne používali Wi-Fi a mobilné dáta za účelom dosiahnutia plynulejšieho zážitku z internetu.</string>
+    <string name="time_of_day" formatted="false">%-l:%M:%S %p</string>
+    <string name="type_wifi_connect_failed">Wi-Fi pripojenie zlyhalo</string>
+    <string name="unavailable_ssid">Chýba dátové pripojenie</string>
+    <string name="wifi_assistant_allow">Povoliť</string>
+    <string name="wifi_assistant_deny">Odmietnuť</string>
+    <string name="wifi_enhance_know">Rozumiem</string>
+    <string name="wifi_enhance_unvalid">K sieti sa nemožno pripojiť</string>
+    <string name="wifi_p2p_message">Chcete prijať pozvanie na pripojenie k „%1$s“?</string>
+    <string name="wlan_assistant_select">, povoliť Wi-Fi asistentovi prepnúť na lepšiu sieť?</string>
+    <string name="wlan_switch_data">, Wi-Fi asistent prepol na mobilnú sieť.</string>
+    <string name="wlan_switch_data_checkbox">Viac sa nepýtať</string>
+    <string name="wlan_switch_data_message">Túto funkciu môžete vypnúť v položke \"Nastavenia - Wi-Fi - Wi-Fi asistent\".</string>
+    <string name="zzz_engineeringmode_warning_message">Riziko nestability/pádu systému, ťuknutím zatvorte</string>
+    <string name="zzz_engineeringmode_warning_title">\"Technický režim\" zapnutý</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/oppo_manageConferencePanel" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/multi_call_shadow_photo" android:background="@drawable/oppo_call_card_shadow" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ViewStub android:id="@id/manage_conference_fragment_stub" android:layout="@layout/oppo_conference_manager_fragment_stub" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</RelativeLayout>

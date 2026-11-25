@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/contact_list_header" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center_vertical" android:id="@id/oppo_sim_layout" android:background="?android:selectableItemBackground" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@oppo:dimen/M7">
+        <com.color.widget.ColorRoundImageView android:id="@id/photo" android:clickable="true" android:layout_width="@dimen/contact_browser_list_item_photo_size" android:layout_height="@dimen/contact_browser_list_item_photo_size" android:src="@oppo:drawable/color_ic_group_picture" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/oppo_photo_margin_right" android:layout_alignParentStart="true" />
+        <TextView android:textAppearance="?android:textAppearanceLarge" android:paddingTop="@dimen/oppo_padding_top" android:paddingBottom="@dimen/oppo_padding_bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/adn_dialog_title" android:layout_centerVertical="true" android:layout_toEndOf="@id/photo" />
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="?oppo:colorButtonNextStyle" android:layout_centerVertical="true" android:layout_marginEnd="@oppo:dimen/M4" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</RelativeLayout>

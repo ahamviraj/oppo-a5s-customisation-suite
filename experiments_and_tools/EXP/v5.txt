@@ -1,0 +1,55 @@
+== vintf files
+ls: /vendor/etc/vintf/: No such file or directory
+-rw-r--r-- 1 root root 21000 2021-03-19 17:20 /vendor/manifest.xml
+grep: /vendor/etc/vintf/manifest.xml: No such file or directory
+/vendor/manifest.xml:2
+== init rc
+#copy from device/mediatek/common/init.volte.rc
+
+service volte_imcb /vendor/bin/volte_imcb
+    class core
+    socket volte_imsa1 stream 660 root radio
+    socket volte_imsa2 stream 660 root radio
+#    socket volte_imsvt1 stream 660 root radio
+#    socket volte_imsvt2 stream 660 root radio
+    socket volte_ut stream 660 root radio
+    user root 
+    group system log inet radio
+    oneshot
+    disabled
+
+#
+# VoLTE related services (End)
+#
+== who implements imsa
+== boot log
+11-01 14:20:23.792     1     1 I (6)[1:init]: [PropSet]: pid:371 uid:1000 gid:1000 ctl.interface_start, vendor.mediatek.hardware.imsa@1.0::IImsa/imsa
+11-01 14:20:23.792     1     1 E (6)[1:init]: no such service 'vendor.mediatek.hardware.imsa@1.0::IImsa/imsa'
+11-01 14:20:24.799     1     1 I (4)[1:init]: [PropSet]: pid:371 uid:1000 gid:1000 ctl.interface_start, vendor.mediatek.hardware.imsa@1.0::IImsa/imsa
+11-01 14:20:24.799     1     1 E (4)[1:init]: no such service 'vendor.mediatek.hardware.imsa@1.0::IImsa/imsa'
+11-01 14:20:25.804     1     1 I (5)[1:init]: [PropSet]: pid:371 uid:1000 gid:1000 ctl.interface_start, vendor.mediatek.hardware.imsa@1.0::IImsa/imsa
+11-01 14:20:25.804     1     1 E (5)[1:init]: no such service 'vendor.mediatek.hardware.imsa@1.0::IImsa/imsa'
+11-01 14:20:26.809     1     1 I (6)[1:init]: [PropSet]: pid:371 uid:1000 gid:1000 ctl.interface_start, vendor.mediatek.hardware.imsa@1.0::IImsa/imsa
+11-01 14:20:26.809     1     1 E (6)[1:init]: no such service 'vendor.mediatek.hardware.imsa@1.0::IImsa/imsa'
+11-01 14:20:27.814     1     1 I (5)[1:init]: [PropSet]: pid:371 uid:1000 gid:1000 ctl.interface_start, vendor.mediatek.hardware.imsa@1.0::IImsa/imsa
+11-01 14:20:27.814     1     1 E (5)[1:init]: no such service 'vendor.mediatek.hardware.imsa@1.0::IImsa/imsa'
+11-01 14:20:28.819     1     1 I (5)[1:init]: [PropSet]: pid:371 uid:1000 gid:1000 ctl.interface_start, vendor.mediatek.hardware.imsa@1.0::IImsa/imsa
+11-01 14:20:28.819     1     1 E (5)[1:init]: no such service 'vendor.mediatek.hardware.imsa@1.0::IImsa/imsa'
+11-01 14:20:29.823     1     1 I (6)[1:init]: [PropSet]: pid:371 uid:1000 gid:1000 ctl.interface_start, vendor.mediatek.hardware.imsa@1.0::IImsa/imsa
+11-01 14:20:29.823     1     1 E (6)[1:init]: no such service 'vendor.mediatek.hardware.imsa@1.0::IImsa/imsa'
+11-01 14:20:30.826     1     1 I (6)[1:init]: [PropSet]: pid:371 uid:1000 gid:1000 ctl.interface_start, vendor.mediatek.hardware.imsa@1.0::IImsa/imsa
+11-01 14:20:30.826     1     1 E (6)[1:init]: no such service 'vendor.mediatek.hardware.imsa@1.0::IImsa/imsa'
+11-01 14:20:31.831     1     1 I (7)[1:init]: [PropSet]: pid:371 uid:1000 gid:1000 ctl.interface_start, vendor.mediatek.hardware.imsa@1.0::IImsa/imsa
+11-01 14:20:31.831     1     1 E (7)[1:init]: no such service 'vendor.mediatek.hardware.imsa@1.0::IImsa/imsa'
+11-01 14:20:32.837     1     1 I (7)[1:init]: [PropSet]: pid:371 uid:1000 gid:1000 ctl.interface_start, vendor.mediatek.hardware.imsa@1.0::IImsa/imsa
+11-01 14:20:32.837     1     1 E (7)[1:init]: no such service 'vendor.mediatek.hardware.imsa@1.0::IImsa/imsa'
+[ 9117.387648] (5)[1:init]init: [PropSet]: pid:371 uid:1000 gid:1000 ctl.interface_start, vendor.mediatek.hardware.imsa@1.0::IImsa/imsa
+[ 9117.387732] (5)[1:init]init: no such service 'vendor.mediatek.hardware.imsa@1.0::IImsa/imsa'
+[ 9118.391453] (6)[1:init]init: [PropSet]: pid:371 uid:1000 gid:1000 ctl.interface_start, vendor.mediatek.hardware.imsa@1.0::IImsa/imsa
+[ 9118.391566] (6)[1:init]init: no such service 'vendor.mediatek.hardware.imsa@1.0::IImsa/imsa'
+[ 9119.394668] (6)[1:init]init: [PropSet]: pid:371 uid:1000 gid:1000 ctl.interface_start, vendor.mediatek.hardware.imsa@1.0::IImsa/imsa
+[ 9119.394803] (6)[1:init]init: no such service 'vendor.mediatek.hardware.imsa@1.0::IImsa/imsa'
+[ 9120.399923] (7)[1:init]init: [PropSet]: pid:371 uid:1000 gid:1000 ctl.interface_start, vendor.mediatek.hardware.imsa@1.0::IImsa/imsa
+[ 9120.400014] (7)[1:init]init: no such service 'vendor.mediatek.hardware.imsa@1.0::IImsa/imsa'
+[ 9121.405372] (7)[1:init]init: [PropSet]: pid:371 uid:1000 gid:1000 ctl.interface_start, vendor.mediatek.hardware.imsa@1.0::IImsa/imsa
+[ 9121.405445] (7)[1:init]init: no such service 'vendor.mediatek.hardware.imsa@1.0::IImsa/imsa'

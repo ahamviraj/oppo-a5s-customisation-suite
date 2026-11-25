@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@oppo:drawable/color_listitem_backgroud_head" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/generic_bg" android:duplicateParentState="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:ellipsize="end" android:id="@id/label" android:paddingTop="@dimen/oppo_padding_top" android:paddingBottom="@dimen/oppo_padding_bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/oppo_incoming_ring" android:layout_centerVertical="true" android:textAlignment="viewStart" android:paddingStart="@oppo:dimen/M7" android:layout_toStartOf="@id/content" android:layout_alignParentStart="true" style="@style/oppo_contact_data_spinner" />
+        <TextView android:ellipsize="end" android:gravity="end" android:id="@id/content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/item_subtitle_max_width" android:text="@string/default_ringtone" android:layout_centerVertical="true" android:paddingStart="@oppo:dimen/M5" android:paddingEnd="@oppo:dimen/M4" android:layout_toStartOf="@id/icon" style="@style/oppo_contact_small_text" />
+        <ImageView android:id="@id/icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="?oppo:colorButtonNextStyle" android:layout_centerVertical="true" android:layout_marginEnd="@oppo:dimen/M7" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <ImageView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" style="@style/LeftPaddingDividerStyle" />
+</LinearLayout>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">SIM kart PIN kodunu girin. Kalan deneme sayısı %d.</item>
+        <item quantity="one">SIM kartı PIN kodunu girin. Kalan deneme sayısı %d. Tekrar hatalı olursa aygıtın kilidinin açılmasına yardımcı olması için operatörle iletişime geçmeniz gerekecek.</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">SIM kartlar şu an etkisizleştirildi. Devam etmek için lütfen PUK kodlarını girin.Kalan deneme sayısı %d. Tekrar başarısız olursanız SIM kart kalıcı olarak etkisizleştirilecek. Daha fazla bilgi için lütfen operatörlerle iletişime geçin.</item>
+        <item quantity="one">SIM kartı şu an etkisizleştirildi. Devam etmek için lütfen PUK kodunu girin.Kalan deneme sayısı %d. Tekrar başarısız olursanız SIM kart kalıcı olarak etkisizleştirilecek. Daha fazla bilgi için lütfen operatörle iletişime geçin.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">Yanlış SIM PIN Kodu. Kalan deneme sayısı %d.</item>
+        <item quantity="one">Yanlış SIM PIN Kodu. Kalan deneme sayısı %d. Tekrar hatalı olursa aygıtın kilidinin açılmasına yardımcı olması için operatörle iletişime geçmeniz gerekecek.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">Yanlış SIM PUK kodu. Kalan deneme sayısı %d. Tekrar hatalı olursa SIM kartlar kalıcı olarak etkisizleştirilecek.</item>
+        <item quantity="one">Yanlış SIM PUK kodu. Kalan deneme sayısı %d. Tekrar hatalı olursa SIM kart kalıcı olarak etkisizleştirilecek.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">Aygıt %d saat boyunca kilitlendi. Lütfen parolayı doğrulayın.</item>
+        <item quantity="one">Aygıt %d saat boyunca kilitlendi. Lütfen parolayı doğrulayın.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">Aygıt %d saat boyunca kilitlendi. Lütfen kilit açma desenini doğrulayın.</item>
+        <item quantity="one">Aygıt %d saat boyunca kilitlendi. Lütfen kilit açma desenini doğrulayın.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">Aygıt %d saat boyunca kilitlendi. Lütfen PIN kodunu doğrulayın.</item>
+        <item quantity="one">Aygıt %d saat boyunca kilitlendi. Lütfen PIN kodunu doğrulayın.</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s ve %3$d diğer öğe</item>
+        <item quantity="one">%1$s, %2$s ve %3$d diğer öğe</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">Bu grupta hala %s bildirim var.</item>
+        <item quantity="one">Bu grupta hala %s bildirim var.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">Bu uygulama için 1 bildirim kategorisi belirlendi (toplam %d)</item>
+        <item quantity="one">Bu uygulama için 1 bildirim kategorisi belirlendi (toplam %d)</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">Genel Bakışta %d ekran</item>
+        <item quantity="one">"Genel Bakış'ta bir ekran"</item>
+    </plurals>
+</resources>

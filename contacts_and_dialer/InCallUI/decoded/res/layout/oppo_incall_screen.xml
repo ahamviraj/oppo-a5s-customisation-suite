@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/main" android:background="@drawable/pixel_starry_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/background" android:background="@drawable/pixel_starry_bg" android:src="@drawable/pixel_starry_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" android:importantForAccessibility="no" />
+    <fragment android:name="com.android.incallui.VideoCallFragment" android:layout_gravity="center|top" android:id="@id/videoCallFragment" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_alignParentTop="true" />
+    <fragment android:name="com.android.incallui.OppoCallCardFragment" android:id="@id/oppoCallCardFragment" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <fragment android:name="com.android.incallui.OppoCallButtonFragment" android:id="@id/oppoCallButtonFragment" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <FrameLayout android:fitsSystemWindows="true" android:clipToPadding="true" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <fragment android:name="com.android.incallui.OppoAnswerFragment" android:id="@id/oppoAnswerFragment" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+    <fragment android:name="com.android.incallui.ColorConferenceManagerFragment" android:id="@id/colorConferenceManagerFragment" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</FrameLayout>

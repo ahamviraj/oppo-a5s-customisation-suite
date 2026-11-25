@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/oppo_option_menu_bar" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:oppo="http://schemas.android.com/apk/res/oppo">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@oppo:id/color_bottom_menu_view_id">
+        <com.oppo.contacts.widget.OppoMultiChoiceListview android:id="@android:id/list" android:fitsSystemWindows="true" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" oppo:springEnabled="true" oppo:fillDivider="false" />
+        <TextView android:gravity="center" android:id="@id/empty_view" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" style="@oppo:style/Widget.OPPO.ColorNoContentStyle" />
+    </LinearLayout>
+    <RelativeLayout android:id="@id/loading" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.color.widget.ColorLoadingView android:id="@id/loading_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="234.0dip" android:layout_centerHorizontal="true" style="?oppo:attr/colorLoadingViewLargeStyle" />
+        <TextView android:textAppearance="?android:textAppearanceLarge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/loading" android:layout_below="@id/loading_view" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <com.color.widget.ColorSplitMenuView android:id="@oppo:id/color_bottom_menu_view_id" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+</RelativeLayout>

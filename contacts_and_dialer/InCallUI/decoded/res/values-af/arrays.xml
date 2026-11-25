@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>Ongemerk</item>
+        <item>Advertensie</item>
+        <item>Versekeringverkope</item>
+        <item>Bedrog word vermoed</item>
+        <item>Teisteroproepe</item>
+        <item>Eiendomsagente</item>
+        <item>Koerier en wegneemetes</item>
+        <item>Koerier en wegneemetes</item>
+        <item>Taxibestuurder</item>
+        <item>Roofwerwer</item>
+        <item>Finansiële dienste</item>
+        <item>Opknapping en herstel</item>
+        <item>Dikwels geskakelde nommer</item>
+        <item>Kliëntediensnommer</item>
+        <item>Aangemelde verdagte nommer</item>
+    </string-array>
+</resources>

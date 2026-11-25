@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/QuickContactListItemStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_gravity="center_vertical" android:id="@id/actions_view_container" android:nextFocusRight="@id/secondary_action_button" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/QuickContactListItemTextWrapperStyle">
+        <ImageView android:id="@id/type_icon" android:background="@null" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentStart="true" />
+        <TextView android:textAppearance="?android:textAppearanceLarge" android:ellipsize="end" android:id="@android:id/text1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_alignWithParentIfMissing="true" android:layout_marginStart="8.0dip" android:layout_toEndOf="@id/type_icon" />
+        <TextView android:textAppearance="?android:textAppearanceSmall" android:ellipsize="end" android:id="@android:id/text2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_below="@android:id/text1" android:textAllCaps="true" android:layout_alignStart="@android:id/text1" />
+        <TextView android:textAppearance="?oppo:textAppearanceDialogSmall" android:id="@id/place" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignTop="@android:id/text2" android:textAllCaps="true" android:layout_toEndOf="@android:id/text2" android:layout_alignParentEnd="true" style="@style/ContactDetailItemType" />
+    </RelativeLayout>
+    <include layout="@layout/quickcontact_list_item_base" />
+</LinearLayout>

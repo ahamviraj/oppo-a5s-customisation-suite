@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="battery_options">
+        <item>Always display in percentage</item>
+        <item>Display percentage of battery power while charging (default)</item>
+        <item>Do not display this icon</item>
+    </string-array>
+    <string-array name="clock_options">
+        <item>Display hours, minutes and seconds</item>
+        <item>Display hours and minutes (default)</item>
+        <item>Do not display this icon</item>
+    </string-array>
+    <string-array name="nav_bar_buttons">
+        <item>Clipboard</item>
+        <item>Key code</item>
+        <item>Keyboard Switcher</item>
+        <item>None</item>
+    </string-array>
+    <string-array name="nav_bar_layouts">
+        <item>Normal</item>
+        <item>Compact</item>
+        <item>Keep left</item>
+        <item>Keep right</item>
+    </string-array>
+</resources>

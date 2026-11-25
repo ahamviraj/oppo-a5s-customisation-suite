@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.contacts.editor.OppoKindSectionView android:orientation="vertical" android:paddingBottom="@oppo:dimen/M5" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/kind_section_seprator" layout="@layout/oppo_editor_separator" />
+    <LinearLayout android:orientation="vertical" android:id="@id/kind_editors" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.oppo.widget.OppoEditText android:textSize="@oppo:dimen/TD09" android:textColor="#fff0f4ff" android:textColorHint="#ff96a2c4" android:id="@id/kind_place_holder" android:paddingTop="@dimen/oppo_padding_top" android:paddingBottom="@dimen/oppo_padding_bottom" android:longClickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/oppo_work_company" android:maxLines="2" android:textAlignment="viewStart" android:paddingEnd="@oppo:dimen/M5" />
+</com.android.contacts.editor.OppoKindSectionView>

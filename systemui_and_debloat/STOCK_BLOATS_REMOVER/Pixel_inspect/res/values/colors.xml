@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="qs_panel_bottom_driver_color">#ff2060c0</color>
+    <color name="qs_panel_brightness_mirror_bg">#cc0a0a1e</color>
+    <color name="qs_panel_detail_button_color">#ff2060c0</color>
+    <color name="qs_panel_detail_button_color_pressed">#4d2060c0</color>
+    <color name="qs_panel_loading_arc_color">#ff00dcaa</color>
+    <color name="qs_panel_text_color">#ffe0e8ff</color>
+    <color name="qs_panel_tile_icon_tint_disable_color">#6600dcaa</color>
+    <color name="qs_panel_tile_icon_tint_enable_color">#f200dcaa</color>
+    <color name="qs_panel_tile_icon_tint_normal_color">#ff00dcaa</color>
+    <color name="qs_panel_tile_label_color">#ccb0d8ff</color>
+    <color name="qs_panel_tile_label_disable_color">#4d8090b0</color>
+    <color name="qs_subhead">#99b0d8ff</color>
+</resources>

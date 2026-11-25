@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="?oppo:C21" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/camera_layout" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.coloros.contacts.camera.CameraSurfaceView android:id="@id/surface_view" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <com.coloros.contacts.camera.FocusIndicatorLayout android:layout_gravity="center" android:id="@id/focus_indicator_layout" android:background="@drawable/ic_focus_indicator" android:visibility="invisible" android:layout_width="@dimen/focus_indicator_layout_width" android:layout_height="@dimen/focus_indicator_layout_height" />
+        <com.coloros.contacts.camera.TakePictureGuideView android:layout_gravity="center_horizontal" android:id="@id/take_picture_guide_layout" android:background="@drawable/color_take_picture_guide" android:visibility="visible" android:layout_width="@dimen/take_picture_guide_view_width" android:layout_height="@dimen/take_picture_guide_view_height" />
+        <com.coloros.contacts.camera.RotateTextView android:textSize="@oppo:dimen/TF05" android:textColor="?oppo:C12" android:ellipsize="end" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/take_picture_tips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/take_photo_tips_margin_top" android:text="@string/oppo_card_capture_tips" android:maxLines="2" android:shadowColor="?oppo:C21" android:shadowDx="0.0" android:shadowDy="1.0" android:shadowRadius="2.0" android:layout_marginStart="20.0dip" android:layout_marginEnd="20.0dip" />
+    </FrameLayout>
+    <RelativeLayout android:id="@id/head_layout" android:layout_width="fill_parent" android:layout_height="@dimen/camera_head_height" android:layout_alignParentTop="true">
+        <TextView android:textSize="@oppo:dimen/TF05" android:textColor="@color/take_pictures_tips_color" android:id="@id/take_count_tips" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        <ImageView android:id="@id/language_settings" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:src="@drawable/oppo_card_language_setting" android:scaleType="centerInside" android:layout_alignParentBottom="true" android:contentDescription="@string/business_card_language_settings_description" android:layout_marginEnd="@dimen/thumbnail_margin_left" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <include android:layout_width="fill_parent" android:layout_height="@dimen/camera_control_panel_height" android:layout_alignParentBottom="true" layout="@layout/control_panel" />
+</RelativeLayout>

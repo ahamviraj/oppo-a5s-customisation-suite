@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>Jelöletlen</item>
+        <item>Reklám</item>
+        <item>Biztosítás értékesítések</item>
+        <item>Csalás gyanúja</item>
+        <item>Zaklató hívások</item>
+        <item>Ingatlanügynökök</item>
+        <item>Futár és kiszállítók</item>
+        <item>Futár és kiszállítók</item>
+        <item>Taxisofőr</item>
+        <item>Fejvadász</item>
+        <item>Pénzügyi szolgáltatások</item>
+        <item>Renoválás és javítás</item>
+        <item>Gyakran hívott szám</item>
+        <item>Vevőszolgálat száma</item>
+        <item>Jelentett gyanús szám</item>
+    </string-array>
+</resources>

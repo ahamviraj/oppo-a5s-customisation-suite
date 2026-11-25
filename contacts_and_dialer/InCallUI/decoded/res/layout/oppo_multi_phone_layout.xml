@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.incallui.OppoMultiPhoneView android:id="@id/oppo_multi_phone_mode_layout" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="top" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_alignParentTop="true">
+        <LinearLayout android:orientation="vertical" android:id="@id/oppo_multi_phone" android:background="@null" android:layout_width="fill_parent" android:layout_height="120.0dip">
+            <RelativeLayout android:gravity="center_vertical" android:id="@id/first_phone_wrapper" android:background="@drawable/oppo_multi_call_line" android:paddingLeft="@dimen/oppo_multicallcard_paddingLeft" android:paddingRight="@dimen/oppo_multicallcard_paddingRight" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="fill_parent" android:layout_height="@dimen/oppo_multicallcard_item_height">
+                <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@dimen/oppo_hold_call_name_size" android:textColor="?oppo:C12" android:gravity="center|left" android:id="@id/first_phone_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/oppo_call_card_label_name_max_label" android:singleLine="true" />
+                    <LinearLayout android:orientation="horizontal" android:id="@id/first_secondline_num_location" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="@dimen/oppo_hold_call_number_size" android:textColor="?oppo:C12" android:id="@id/first_phone_number" android:paddingRight="14.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/oppo_multicall_card_label_number_max_length" android:maxLines="1" android:singleLine="true" />
+                        <TextView android:textSize="@dimen/oppo_hold_call_number_size" android:textColor="?oppo:C12" android:id="@id/first_phone_location" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+                    </LinearLayout>
+                </LinearLayout>
+                <TextView android:textSize="@dimen/oppo_call_card_id_textsize" android:textColor="?oppo:C12" android:id="@id/first_phone_simIndicator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_alignParentRight="true" />
+                <ImageView android:id="@id/first_phone_sim_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/oppo_call_card_id_margin_top" android:layout_marginRight="@dimen/oppo_call_card_id_margin_right" android:layout_toLeftOf="@id/first_phone_simIndicator" />
+                <TextView android:textSize="@dimen/oppo_hold_call_number_size" android:textColor="?oppo:C12" android:id="@id/first_phone_state" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_below="@id/first_phone_simIndicator" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <RelativeLayout android:gravity="center_vertical" android:id="@id/second_phone_wrapper" android:background="@drawable/oppo_multi_call_line_hl" android:paddingLeft="@dimen/oppo_multicallcard_paddingLeft" android:paddingRight="@dimen/oppo_multicallcard_paddingRight" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="fill_parent" android:layout_height="@dimen/oppo_multicallcard_item_height">
+                <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@dimen/oppo_hold_call_name_size" android:textColor="?oppo:C12" android:gravity="center|left" android:id="@id/second_phone_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/oppo_call_card_label_name_max_label" android:singleLine="true" />
+                    <LinearLayout android:orientation="horizontal" android:id="@id/second_phone_secondline_num_location" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="@dimen/oppo_hold_call_number_size" android:textColor="?oppo:C12" android:id="@id/second_phone_number" android:paddingRight="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/oppo_multicall_card_label_number_max_length" android:maxLines="1" android:singleLine="true" />
+                        <TextView android:textSize="@dimen/oppo_hold_call_number_size" android:textColor="?oppo:C12" android:id="@id/second_phone_location" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+                    </LinearLayout>
+                </LinearLayout>
+                <TextView android:textSize="@dimen/oppo_call_card_id_textsize" android:textColor="?oppo:C12" android:id="@id/second_phone_simIndicator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_alignParentRight="true" />
+                <ImageView android:id="@id/second_phone_sim_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/oppo_call_card_id_margin_top" android:layout_marginRight="@dimen/oppo_call_card_id_margin_right" android:layout_toLeftOf="@id/second_phone_simIndicator" />
+                <TextView android:textSize="@dimen/oppo_hold_call_number_size" android:textColor="?oppo:C12" android:id="@id/second_phone_state" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_below="@id/second_phone_simIndicator" android:layout_alignParentRight="true" />
+                <ImageView android:id="@id/oppo_foreground_call_photo" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="0.0dip" />
+            </RelativeLayout>
+        </LinearLayout>
+    </RelativeLayout>
+</com.android.incallui.OppoMultiPhoneView>

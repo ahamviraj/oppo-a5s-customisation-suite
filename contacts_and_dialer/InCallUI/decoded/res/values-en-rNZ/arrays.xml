@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>Unmarked</item>
+        <item>Advertisement</item>
+        <item>Insurance Sales</item>
+        <item>Suspected Fraud</item>
+        <item>Harassment Calls</item>
+        <item>Real Estate Agents</item>
+        <item>Courier and Takeaways</item>
+        <item>Courier and Takeaways</item>
+        <item>Taxi Driver</item>
+        <item>Head-hunter</item>
+        <item>Financial Services</item>
+        <item>Renovation and Repairs</item>
+        <item>Frequently Called Number</item>
+        <item>Customer Service Number</item>
+        <item>Reported suspicious number</item>
+    </string-array>
+</resources>

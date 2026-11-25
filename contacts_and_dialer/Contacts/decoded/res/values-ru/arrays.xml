@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>Выбрать из контактов телефона</item>
+        <item>Внести номер вручную</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>Английский</item>
+        <item>Упрощенный китайский</item>
+        <item>Традиционный китайский</item>
+        <item>Японский</item>
+        <item>Корейский</item>
+        <item>Русский</item>
+        <item>Французский</item>
+        <item>Немецкий</item>
+        <item>Датский</item>
+        <item>Голландский</item>
+        <item>Финский</item>
+        <item>Венгерский</item>
+        <item>Итальянский</item>
+        <item>Норвежский</item>
+        <item>Португальский</item>
+        <item>Испанский</item>
+        <item>Шведский</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>Копировать одноименный контакт</item>
+        <item>Заменить имя</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>Не помечено</item>
+        <item>Оповещение</item>
+        <item>Продажа страховок</item>
+        <item>Подозрение в мошенничестве</item>
+        <item>Вызовы от нежелательных абонентов</item>
+        <item>Агенты по недвижимости</item>
+        <item>Курьерские службы и доставка на дом</item>
+        <item>Курьерские службы и доставка на дом</item>
+        <item>Водитель такси</item>
+        <item>Агент по найму персонала</item>
+        <item>Финансовые услуги</item>
+        <item>Ремонт</item>
+        <item>Часто вызываемый номер</item>
+        <item>Телефон службы поддержки</item>
+        <item>Подозрит. номер</item>
+    </string-array>
+</resources>

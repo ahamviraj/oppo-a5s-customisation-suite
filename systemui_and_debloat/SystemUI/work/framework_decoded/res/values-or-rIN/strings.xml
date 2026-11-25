@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="android_upgrading_apk">%1$d| %2$d| ନୂତନ ସିଷ୍ଟମ୍‌ ପ୍ରସ୍ତୁତ କରୁଛି, ଦୟାକରି ଅପେକ୍ଷା କରନ୍ତୁ …</string>
+    <string name="android_upgrading_complete">ColorOS ସଫଳତାପୂର୍ବକ ଅପଗ୍ରେଡ ହେଲା</string>
+    <string name="android_upgrading_starting_apps">ColorOS ସଫଳତାପୂର୍ବକ ଅପଗ୍ରେଡ ହେଲା</string>
+    <string name="android_upgrading_title">ColorOS କୁ ଅପଗ୍ରେଡ କରୁଛି …</string>
+    <string name="available_good_ssid">, ଦୟାକରି ଏକ ଅନ୍ୟ Wi-Fi କିମ୍ୱା ସେଲ୍ୟୁଲାର ନେଟୱାର୍କ ଚୟନ କରନ୍ତୁ |</string>
+    <string name="available_ssid">ଖରାପ ନେଟୱାର୍କ ଗୁଣବତ୍ତା</string>
+    <string name="ime_action_next">ପରବର୍ତ୍ତି</string>
+    <string name="know_unavailable_ssid">ପ୍ରତ୍ୟେକ ସ୍ୱିଚିଂରେ ମନ ପକାନ୍ତୁ</string>
+    <string name="lock_to_app_toast">ଏହି ସ୍କ୍ରିନ୍‍ ଅନ୍‌ପିନ୍‍ କରିବା ପାଇଁ, ଦୟାକରି ମଲ୍ଟି-ଟାସ୍କ୍ ସଟକଟ୍‍ କୀ ଦବାନ୍ତୁ ଏବଂ ଧରି ରଖନ୍ତୁ |</string>
+    <string name="lockscreen_carrier_default">ସର୍ଭିସ୍‌ ନାହିଁ.</string>
+    <string name="notification_hidden_text">ମେସେଜ ବିଷୟବସ୍ତୁ ଦେଖିବା ପାଇଁ ପ୍ରବେଶ କରନ୍ତୁ</string>
+    <string name="oppo_sla_cancel">ବାତିଲ୍‌ କରନ୍ତୁ</string>
+    <string name="oppo_sla_go_and_set">ସେଟିଂସ୍‍ କୁ ଯାଆନ୍ତୁ</string>
+    <string name="oppo_sla_reminder">ସଂପ୍ରତି Wi-Fi ଖରାପ ସ୍ଥିତିରେ ଚିହ୍ନଟ କରାଯାଇଛି। ସହଜ ଇଣ୍ଟରନେଟ୍ ଅନୁଭବ ପାଇଁ ଏକାସାଙ୍ଗରେ Wi-Fi &amp; ସେଲ୍ୟୁଲାର୍‍ ଡାଟା \"ଡବଲ୍ ଚ୍ୟାନେଲ୍‌ ନେଟୱାର୍କ୍‌ ଏକ୍ସିଲେରେସନ୍\" ଟର୍ନ୍ ଅନ୍ କରନ୍ତୁ।</string>
+    <string name="perms_new_perm_prefix">ନୁଆ:</string>
+    <string name="tethered_notification_message">ସେଟ୍‌ ଅପ୍‌ କରିବାକୁ ଟ୍ୟାପ୍‌ କରନ୍ତୁ</string>
+    <string name="type_wifi_connect_failed">Wi-Fi ସଂଯୋଗ ବିଫଳ ହେଲା</string>
+    <string name="unavailable_ssid">କୌଣସି ଡାଟା ସଂଯୋଗକରଣ ନାହିଁ</string>
+    <string name="vpn_text_long">\"%s\"କୁ ସଂଯୋଜିତ ହେଲା. ନେଟ୍‌ୱାର୍କ ପରିଚାଳନା କରିବାକୁ ଟ୍ୟାପ୍‌ କରନ୍ତୁ.</string>
+    <string name="wifi_assistant_allow">ଅନୁମତି ଦିଅନ୍ତୁ</string>
+    <string name="wifi_assistant_deny">ଅଗ୍ରାହ୍ୟ</string>
+    <string name="wifi_enhance_know">ଓକେ</string>
+    <string name="wifi_enhance_unvalid">ନେଟୱାର୍କକୁ ସଂଯୋଗ କରିବାକୁ ଅସମର୍ଥ</string>
+    <string name="wifi_p2p_connect">ସଂଯୋଗକରନ୍ତୁ</string>
+    <string name="wifi_p2p_dialog_default_title">\"%1$s\"ସହିତ ସଂଯୋଜିତ ହେବେ?</string>
+    <string name="wifi_p2p_failed_dialog_title">Wi-Fi Direct ସକ୍ଷମ କରିବାରେ ବିଫଳ ହେଲେ</string>
+    <string name="wifi_p2p_frequency_conflict_message">କନେକସନ୍‍ ମଧ୍ୟରେ Wi-Fi ବିଚ୍ଛିନ୍ନ କରାଯିବ |</string>
+    <string name="wifi_p2p_message">\"%1$s\" ସହିତ କନେକ୍ଟ ହେବାକୁ ନିମନ୍ତ୍ରଣ ସ୍ୱୀକାର କରିବେ?</string>
+    <string name="wifi_p2p_ok">ଓକେ</string>
+    <string name="wlan_assistant_select">, କଣ Wi-Fi ସହାୟକ କୁ ଏକ ଉତ୍ତମ ନେଟୱାର୍କ ପାଇଁ ସ୍ୱିଚ୍‍ କରିବାକୁ ଅନୁମତି ଦେବେ?</string>
+    <string name="wlan_switch_data">, Wi-Fi ସହାୟକ ଆପଣଙ୍କର ପାଇଁ ନେଟୱାର୍କ ସେଲ୍ୟୁଲାର କୁ ସ୍ୱିଚ୍‍ କରିଛନ୍ତି |</string>
+    <string name="wlan_switch_data_checkbox">ପୁନର୍ବାର ପଚାରନ୍ତୁ ନାହିଁ</string>
+    <string name="wlan_switch_data_message">ଆପଣ \"ସେଟିଂସ୍‍ - Wi-Fi - Wi-Fi ସହାୟକ\" ରେ ଏହି ଫିଚର ଅଫ୍‍ କରିପାରିବେ |</string>
+</resources>

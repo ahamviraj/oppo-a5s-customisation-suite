@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>ເລືອກຈາກລາຍຊື່</item>
+        <item>ໃສ່ໝາຍເລກດ້ວຍຕົນເອງ</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>ພາສາອັງກິດ</item>
+        <item>ພາສາຈີນຕົວຫຍໍ້</item>
+        <item>ພາສາຈີນດັ້ງເດີມ</item>
+        <item>ພາສາຍີ່ປຸ່ນ</item>
+        <item>​ເກົາ​ຫຼີ</item>
+        <item>ພາສາຣັດເຊຍ</item>
+        <item>ພາສາຝ​ຣັ່ງ</item>
+        <item>ເຢັຍລະມັນ</item>
+        <item>ເດັນມາກ</item>
+        <item>ດັຈ</item>
+        <item>ຟິນແລນ</item>
+        <item>ຮຸ່ງກາຣີ</item>
+        <item>ອີຕາລີ</item>
+        <item>ນໍເວ</item>
+        <item>ພາສາປັອກຕຸຍການ</item>
+        <item>ພາສາສະເປນ</item>
+        <item>ສະວີເດັນ</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>ແນວໃດກໍ່ເພີ່ມ</item>
+        <item>ປ່ຽນແທນລາຍຊື່ທີ່ມີຢູ່</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>ຖອນໝາຍ</item>
+        <item>ການໂຄສະນາ</item>
+        <item>ການຂາຍປະກັນໄພ</item>
+        <item>ການສໍ້ໂກງທີ່ໜ້າສົງໄສ</item>
+        <item>ສາຍໂທລົບກວນ</item>
+        <item>ຕົວແທນອະສັງຫາລິມະຊັບ</item>
+        <item>​ຜູ້​ຈັດ​ສົ່ງ ແລະ ເອົາ​ອອກ​ໄປ</item>
+        <item>​ຜູ້​ຈັດ​ສົ່ງ ແລະ ເອົາ​ອອກ​ໄປ</item>
+        <item>ຄົນຂັບລົດແທັກຊີ</item>
+        <item>ຜູ້ທາບທາມ</item>
+        <item>ການບໍລິການທາງການເງິນ</item>
+        <item>ການປັບປຸງ ແລະສ້ອມແປງ</item>
+        <item>ໝາຍເລກທີ່ໂທເປັນປະຈໍາ</item>
+        <item>ໝາຍເລກການບໍລິການລູກຄ້າ</item>
+        <item>ໝາຍເລກໜ້າສົງໄສທີ່ລາຍງານ</item>
+    </string-array>
+</resources>

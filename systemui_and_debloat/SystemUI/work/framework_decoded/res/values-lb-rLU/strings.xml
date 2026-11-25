@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="android_upgrading_apk">%1$d| %2$d| Neie System gëtt virbereet, waart w. e. g. …</string>
+    <string name="android_upgrading_complete">Start gëtt ofgeschloss</string>
+    <string name="android_upgrading_starting_apps">Start gëtt ofgeschloss</string>
+    <string name="android_upgrading_title">Upgrade vu ColorOS gëtt duerchgeféiert</string>
+    <string name="date_and_time" formatted="false">%b %-e, %Y, %-l:%M:%S %p</string>
+    <string name="date_time">%1$s, %2$s</string>
+    <string name="lock_to_app_toast">"Fir dëse Bildschierm lasszeléisen, dréckt an haalt w. e. g. d'Multitasktastekombinatioun."</string>
+    <string name="lockscreen_carrier_default">Kee Service</string>
+    <string name="month_day_year" formatted="false">%B %-e, %Y</string>
+    <string name="notification_hidden_text">Eragoen, fir den Inhalt vum Message unzeweisen</string>
+    <string name="oppo_sla_cancel">Ofbriechen</string>
+    <string name="oppo_sla_go_and_set">Op Astellungen wiesselen</string>
+    <string name="oppo_sla_reminder">"Den aktuelle Wi‑Fi gouf als schlecht Verbindung erkannt. Aktivéiert d'\"Zweekanal-Netzwierkbeschleunegung\" fir Wi‑Fi a Mobilfunkdate gläichzäiteg fir eng méi flësseg Interneterfarung ze benotzen."</string>
+    <string name="perms_new_perm_prefix">NEI:</string>
+    <string name="tethered_notification_message">Tippen, fir anzeriichten</string>
+    <string name="time_of_day" formatted="false">%-l:%M:%S %p</string>
+    <string name="vpn_text_long">"Verbonne mat %s, tippen, fir d'Netzwierk ze verwalten."</string>
+</resources>

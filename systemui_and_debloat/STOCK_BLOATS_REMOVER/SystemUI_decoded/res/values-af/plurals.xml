@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">Voer SIM-PIN in. %d pogings oor.</item>
+        <item quantity="one">Voer SIM-PIN in. %d poging oor. Jy moet die draer kontak om te help om die toestel te ontsluit as dit weer verkeerd is.</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">"SIM's is nou gedeaktiveer. Voer asseblief PUK-kodes in om voort te gaan.%d pogings oor. SIM sal permanent gedeaktiveer word as jy weer misluk. Kontak asseblief die draers vir meer inligting."</item>
+        <item quantity="one">SIM is nou gedeaktiveer. Voer asseblief die PUK-kode in om voort te gaan.%d poging oor. SIM sal permanent gedeaktiveer word as jy weer misluk. Kontak asseblief die draer vir meer inligting.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">Verkeerde SIM-PIN. %d pogings oor.</item>
+        <item quantity="one">Verkeerde SIM-PIN. %d poging oor. Jy moet die draer kontak om te help om die toestel te ontsluit as dit weer verkeerd is.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">"Verkeerde SIM-PUK-kode. %d pogings oor. SIM's sal permanent gedeaktiveer word as dit weer verkeerd is."</item>
+        <item quantity="one">Verkeerde SIM-PUK-kode. %d poging oor. SIM sal permanent gedeaktiveer word as dit weer verkeerd is.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">Die toestel is al vir %d ure gesluit. Bevestig asseblief die wagwoordkode.</item>
+        <item quantity="one">Die toestel is al vir %d uur gesluit. Bevestig asseblief die wagwoordkode.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">Die toestel is al vir %d ure gesluit. Bevestig asseblief die ontsluitpatroon.</item>
+        <item quantity="one">Die toestel is al vir %d uur gesluit. Bevestig asseblief die ontsluitpatroon.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">Die toestel is al vir %d ure gesluit. Bevestig asseblief die PIN.</item>
+        <item quantity="one">Die toestel is al vir %d uur gesluit. Bevestig asseblief die PIN.</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s en %3$d ander items</item>
+        <item quantity="one">%1$s, %2$s en %3$d ander items</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">Daar is nog %s kennisgewings in hierdie groep.</item>
+        <item quantity="one">Daar is nog %s kennisgewing in hierdie groep.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">1 kennisgewingkategorie gespesifiseer vir hierdie toepassing (%d in totaal)</item>
+        <item quantity="one">1 kennisgewingkategorie gespesifiseer vir hierdie toepassing (%d in totaal)</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">%d skerms in Oorsig</item>
+        <item quantity="one">Een skerm in Oorsig</item>
+    </plurals>
+</resources>

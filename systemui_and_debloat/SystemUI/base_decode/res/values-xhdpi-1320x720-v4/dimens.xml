@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="emergency_button_margin_top">133.0dip</dimen>
+    <dimen name="keyguard_compatible_layout_height">307.0dip</dimen>
+    <dimen name="keyguard_security_message_area_margin_bottom">16.0dip</dimen>
+    <dimen name="oppoedit_bg_margin_top">39.0dip</dimen>
+    <dimen name="pattern_keyboard_margin_top">1.0dip</dimen>
+    <dimen name="pictorial_online_guide_button_height">35.0dip</dimen>
+    <dimen name="pictorial_online_guide_button_min_width">280.0dip</dimen>
+    <dimen name="pictorial_online_guide_cancel_margin_bottom">81.0dip</dimen>
+    <dimen name="pictorial_online_guide_commit_margin_bottom">21.0dip</dimen>
+    <dimen name="pictorial_online_guide_info_margin_bottom">516.0dip</dimen>
+    <dimen name="pictorial_online_guide_tips_margin_bottom">9.0dip</dimen>
+    <dimen name="pin_input_margin_top">7.0dip</dimen>
+    <dimen name="keyguard_smart_lock_margin_top_exp">10.0dip</dimen>
+    <dimen name="reset_pwd_button_margin_input_top">52.0dip</dimen>
+    <dimen name="reset_pwd_button_pattern_margin_top">11.0dip</dimen>
+    <dimen name="reset_pwd_button_pattern_margin_top_screen_fingerprint">9.0dip</dimen>
+    <dimen name="reset_pwd_button_pin_margin_top">20.0dip</dimen>
+</resources>

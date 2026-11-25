@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="MissedCalls">Verpasste Anrufe</string>
+    <string name="display_contacts_photo_in_list">Kontaktprofilbild anzeigen</string>
+    <string name="display_options_sort_list_by">Sortieren nach</string>
+    <string name="display_setting">Kontakte anzeigen</string>
+    <string name="from_android_title">Von Android-Smartphone import.</string>
+    <string name="import_from_clone_phone">Benutze \"Telefon klonen\" zum Kontakte importieren</string>
+    <string name="import_from_other_handset">Importiere Kontakte von anderem Telefon</string>
+    <string name="merge_contacts">Dopp. Kontakte zusammenführen</string>
+    <string name="name_phonetic">Fonetischer</string>
+    <string name="name_prefix">Präfix</string>
+    <string name="oppo_block">Blockiert</string>
+    <string name="oppo_cmcc_network_sms_group_chat">China Mobile RCS Gruppenchat</string>
+    <string name="oppo_combine_same_number">Nummer ist in Kontakten verfügbar</string>
+    <string name="oppo_import_from_sdcard">Vom Speicher importieren</string>
+    <string name="oppo_import_sim_contacts">Importiere Kontakte von SIM Karte</string>
+    <string name="oppo_locale_title">TELEFON</string>
+    <string name="oppo_no_invalid_number">Es gibt keine Nummern mit Sonderzeichen</string>
+    <string name="oppo_option_cancellall">Rückgängig machen</string>
+    <string name="oppo_remove_long_number">Nummern mit mehr als 25 Zahlen entfernen</string>
+    <string name="oppo_select_contacts">%1$s Kontakt(e) ausgewählt</string>
+    <string name="oppo_select_phones">Nummer ausw.</string>
+    <string name="synchronise_contacts">Syncronisieren mit Kontakten von aderen Konten</string>
+    <string name="ted_cmcc_brand">Die Daten werden von China Mobile Internet bereitgestellt.</string>
+    <string name="websiteLabelsGroup">Web-Seite</string>
+</resources>

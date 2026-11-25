@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>เลือกจากรายชื่อติดต่อ</item>
+        <item>ป้อนหมายเลขด้วยตนเอง</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>อังกฤษ</item>
+        <item>จีนประยุกต์</item>
+        <item>จีนดั้งเดิม</item>
+        <item>ญี่ปุ่น</item>
+        <item>เกาหลี</item>
+        <item>รัสเซีย</item>
+        <item>ฝรั่งเศส</item>
+        <item>เยอรมัน</item>
+        <item>เดนมาร์ก</item>
+        <item>ดัตช์</item>
+        <item>ฟินแลนด์</item>
+        <item>ฮังการี</item>
+        <item>อิตาลี</item>
+        <item>นอร์เวย์</item>
+        <item>โปรตุเกส</item>
+        <item>สเปน</item>
+        <item>สวีเดน</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>เพิ่มแม้ชื่อจะซ้ำกัน</item>
+        <item>แทนที่รายชื่อที่ซ้ำกัน</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>ยกเลิกเครื่องหมาย</item>
+        <item>โฆษณา</item>
+        <item>การขายประกัน</item>
+        <item>สงสัยว่าจะเป็นการหลอกลวง</item>
+        <item>การโทรรบกวน</item>
+        <item>ตัวแทนขายอสังหาริมทรัพย์</item>
+        <item>บริการจัดส่งและสั่งกลับบ้าน</item>
+        <item>บริการจัดส่งและสั่งกลับบ้าน</item>
+        <item>คนขับแท็กซี่</item>
+        <item>การค้นหาบุคลากร</item>
+        <item>บริการด้านการเงิน</item>
+        <item>การปรับปรุงและซ่อมแซม</item>
+        <item>หมายเลขที่โทรบ่อย</item>
+        <item>หมายเลขฝ่ายบริการลูกค้า</item>
+        <item>รายงานหมายเลขที่น่าสงสัยแล้ว</item>
+    </string-array>
+</resources>

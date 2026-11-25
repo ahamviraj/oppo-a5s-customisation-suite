@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="layout" name="oppo_preference_divider">@layout/oppo_preference</item>
+    <item type="layout" name="android_transient_notification">@android:layout/recent_apps_icon</item>
+    <item type="layout" name="color_detail_preference_divider">@layout/color_detail_preference</item>
+    <item type="layout" name="color_preference_divider_without_padding">@layout/oppo_preference</item>
+    <item type="layout" name="color_detail_preference_divider_without_padding">@layout/color_detail_preference</item>
+    <item type="layout" name="color_detail_preference_divider_without_shadow">@layout/color_detail_preference</item>
+    <item type="layout" name="color_detail_preference_without_shadow">@layout/color_detail_preference</item>
+    <item type="layout" name="oppo_preference_category_layout_with_shadow">@layout/oppo_preference_category_layout</item>
+    <item type="layout" name="color_preference_mark_divider_without_padding">@layout/color_preference_mark</item>
+    <item type="layout" name="color_preference_unclickable_diver">@layout/color_preference_unclickable</item>
+    <item type="layout" name="color_preference_focus_diver">@layout/color_preference_focus</item>
+    <item type="layout" name="color_preference_mark_without_divider">@layout/color_preference_mark</item>
+    <item type="layout" name="android_screen_simple">@android:layout/notification_template_part_line1</item>
+    <item type="layout" name="android_dialog_title_icons_holo">@android:layout/chooser_az_label_row</item>
+    <item type="layout" name="android_dialog_custom_title_holo">@android:layout/choose_account_row</item>
+    <item type="layout" name="android_dialog_title_holo">@android:layout/chooser_action_button</item>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>Белгіленбеген</item>
+        <item>Жарнама</item>
+        <item>Сақтандыру сатылымдары</item>
+        <item>Күдікті алаяқтық</item>
+        <item>Мазалайтын қоңыраулар</item>
+        <item>Жылжымайтын мүлік агенттері</item>
+        <item>Курьер және үйге жіберілетіндер</item>
+        <item>Курьер және үйге жіберілетіндер</item>
+        <item>Такси жүргізушісі</item>
+        <item>Бас аңшысы</item>
+        <item>Қаржылық қызметтер</item>
+        <item>Қалпына келтіру және жөндеу</item>
+        <item>Жиі қоңырау шалынатын нөмір</item>
+        <item>Клиенттер қызметінің нөмірі</item>
+        <item>Күдікті нөмір хабарланды</item>
+    </string-array>
+</resources>

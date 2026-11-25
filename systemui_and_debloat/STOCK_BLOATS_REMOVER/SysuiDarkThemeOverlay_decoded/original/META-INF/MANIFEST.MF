@@ -1,0 +1,12 @@
+Manifest-Version: 1.0
+Created-By: 1.8.0_91 (Oracle Corporation)
+
+Name: AndroidManifest.xml
+SHA-256-Digest: qNeyEfeWt9LQFH5TjBPvW2yR+U5YbtpRN0q1OFNj9wY=
+
+Name: res/color/qs_detail_progress_track.xml
+SHA-256-Digest: eKWC5FdIHTaEyu6ETDEHob4afw58wzB6H0FVlDGpL4c=
+
+Name: resources.arsc
+SHA-256-Digest: vBXcnj/qYpJsE6JOlfSVhCcvNfdrSqeok8wBhNVpzL8=
+

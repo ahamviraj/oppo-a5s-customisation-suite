@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">پین سیم‌کارت را وارد کنید. %d بار تلاش باقی مانده است.</item>
+        <item quantity="one">پین سیم‌کارت را وارد کنید. %d بار تلاش باقی مانده است. اگر همچنان اشتباه است، برای کمک به بازکردن قفل دستگاه، باید با شرکت تلفن همراه تماس بگیرید.</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">سیم‌کارت‌ها غیرفعال شده‌اند. برای ادامه، کدهای PUK را وارد کنید.%d بار تلاش باقی مانده است. چنانچه دوباره موفق نشوید، سیم‌کارت به صورت دائم غیرفعال خواهد شد. برای اطلاعات بیشتر، لطفاً با شرکت تلفن همراه تماس بگیرید.</item>
+        <item quantity="one">سیم‌کارت اکنون غیرفعال شد. برای ادامه، لطفاً کد PUK را وارد کنید. %d بار تلاش باقی مانده است. چنانچه دوباره موفق نشوید، سیم‌کارت به صورت دائم غیرفعال خواهد شد. برای اطلاعات بیشتر، لطفاً با شرکت تلفن همراه تماس بگیرید.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">پین سیم‌کارت اشتباه است. %d تلاش باقی مانده است.</item>
+        <item quantity="one">پین سیم‌کارت اشتباه است. %d تلاش باقی مانده است. اگر همچنان اشتباه است، برای کمک به بازکردن قفل دستگاه، باید با شرکت تلفن همراه تماس بگیرید.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">کد PUK سیم‌کارت اشتباه است. %d تلاش باقی مانده است. چنانچه همچنان اشتباه باشد، سیم‌کارت‌ها به صورت دائم غیرفعال خواهند شد.</item>
+        <item quantity="one">کد PUK سیم‌کارت اشتباه است. %d تلاش باقی مانده است. چنانچه همچنان اشتباه باشد، سیم‌کارت به صورت دائم غیرفعال خواهد شد.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">دستگاه به مدت %d ساعت قفل شده است. لطفاً کد عبور را تأیید کنید.</item>
+        <item quantity="one">دستگاه به مدت %d ساعت قفل شده است. لطفاً کد عبور را تأیید کنید.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">دستگاه به مدت %d ساعت قفل شده است. لطفاً الگوی بازگشایی قفل را تأیید کنید.</item>
+        <item quantity="one">دستگاه به مدت %d ساعت قفل شده است. لطفاً الگوی بازگشایی قفل را تأیید کنید.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">دستگاه به مدت %d ساعت قفل شده است. لطفاً پین را تأیید کنید.</item>
+        <item quantity="one">دستگاه به مدت %d ساعت قفل شده است. لطفاً پین را تأیید کنید.</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s، %2$s و %3$d مورد دیگر</item>
+        <item quantity="one">%1$s، %2$s و %3$d مورد دیگر</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">هنوز %s اعلان در این گروه وجود دارد.</item>
+        <item quantity="one">هنوز %s اعلان در این گروه وجود دارد.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">۱ دسته اعلان برای این برنامه مشخص شد (%d در مجموع)</item>
+        <item quantity="one">۱ دسته اعلان برای این برنامه مشخص شد (%d در مجموع)</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">%d صفحه در نمای کلی</item>
+        <item quantity="one">یک صفحه در نمای کلی</item>
+    </plurals>
+</resources>

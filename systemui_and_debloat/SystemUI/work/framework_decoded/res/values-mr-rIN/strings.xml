@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="android_upgrading_apk">%1$d| %2$d| नवीन सिस्टीम सज्ज करीत आहे, कृपया प्रतिक्षा करा …</string>
+    <string name="android_upgrading_complete">ColorOS यशस्वीरित्या श्रेणीसुधारित केले</string>
+    <string name="android_upgrading_starting_apps">ColorOS यशस्वीरित्या श्रेणीसुधारित केले</string>
+    <string name="android_upgrading_title">ColorOS श्रेणीसुधारित करीत आहे …</string>
+    <string name="available_good_ssid">, कृपया दुसरे Wi-Fi किंवा सेल्युलर नेटवर्क निवडा.</string>
+    <string name="available_ssid">खराब नेटवर्क गुणवत्ता</string>
+    <string name="ime_action_next">पुढील</string>
+    <string name="know_unavailable_ssid">प्रत्येक स्विचवर स्मरण करून द्या</string>
+    <string name="lock_to_app_toast">स्‍क्रीन अनपिन करण्‍यासाठी, कृपया बहु-कार्य शॉर्टकट कीला स्‍पर्श करा आणि धरून ठेवा.</string>
+    <string name="lockscreen_carrier_default">कोणतीही सेवा नाही.</string>
+    <string name="notification_hidden_text">संदेश मजकूर पहाण्यासाठी प्रवेश करा</string>
+    <string name="oppo_sla_cancel">रद्द करा</string>
+    <string name="oppo_sla_go_and_set">सेटिंगवर जा</string>
+    <string name="oppo_sla_reminder">सध्याचे Wi-Fi हे खराब स्थितीत असल्याचे आढळून आले आहे. स्थिर इंटरनेट गती प्राप्त करण्यासाठी एकाचवेळी Wi-Fi &amp; सेल्युलर डेटा वापरण्याकरता \"डबल चॅनेल नेटवर्क अॅक्सलरेशन\" सुरू करा.</string>
+    <string name="perms_new_perm_prefix">नवीन:</string>
+    <string name="tethered_notification_message">सेट करण्यासाठी टॅप करा</string>
+    <string name="type_wifi_connect_failed">Wi-Fi कनेक्शन अयशस्वी झाले</string>
+    <string name="unavailable_ssid">कोणतेही डेटा कनेक्शन नाही</string>
+    <string name="vpn_text_long">\"%s\" वर कनेक्ट केले. नेटवर्क व्यवस्थापित करण्यासाठी टॅप करा.</string>
+    <string name="wifi_assistant_allow">अनुमती द्या</string>
+    <string name="wifi_assistant_deny">नाकारा</string>
+    <string name="wifi_enhance_know">ठीक</string>
+    <string name="wifi_enhance_unvalid">नेटवर्कशी कनेक्ट करण्यात अक्षम आहे</string>
+    <string name="wifi_p2p_connect">कनेक्ट करा</string>
+    <string name="wifi_p2p_dialog_default_title">\"%1$s\" शी कनेक्ट करायचे?</string>
+    <string name="wifi_p2p_failed_dialog_title">Wi-Fi Direct सक्षम करणे अयशस्वी झाले</string>
+    <string name="wifi_p2p_frequency_conflict_message">कनेक्शन दरम्यान Wi-Fi डिस्कनेक्ट केले जाईल.</string>
+    <string name="wifi_p2p_message">\"%1$s\" शी कनेक्ट करण्यासाठी आमंत्रण स्वीकारायचे?</string>
+    <string name="wifi_p2p_ok">ठीक</string>
+    <string name="wlan_assistant_select">, उत्कृष्ट नेटवर्कसाठी Wi-Fi सहाय्यकास नेटवर्क स्विच करण्याची अनुमती द्यायची?</string>
+    <string name="wlan_switch_data">, Wi-Fi सहाय्यकाने आपल्यासाठी नेटवर्कवर स्विच केले आहे.</string>
+    <string name="wlan_switch_data_checkbox">पुन्हा विचारू नका</string>
+    <string name="wlan_switch_data_message">आपण \"सेटिंग्ज - Wi-Fi - Wi-Fi सहाय्यक\" मध्ये हे वैशिष्ट्य बंद करू शकता.</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>Deselezionato</item>
+        <item>Pubblicità</item>
+        <item>Vendita prodotti assicurativi</item>
+        <item>Frode sospetta</item>
+        <item>Chiamate indesiderate</item>
+        <item>Agenti immobiliari</item>
+        <item>Corrieri e trasportatori</item>
+        <item>Corrieri e trasportatori</item>
+        <item>Tassista</item>
+        <item>Reclutatore</item>
+        <item>Servizi finanziari</item>
+        <item>Rinnovo e riparazione</item>
+        <item>Numero chiamato frequentemente</item>
+        <item>Numero servizio clienti</item>
+        <item>Numero sospetto segnalato</item>
+    </string-array>
+</resources>

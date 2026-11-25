@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">„%1$s“, „%2$s“ и още %3$d</item>
+        <item quantity="one">„%1$s“, „%2$s“ и още %3$d</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">Съдържа още %s известия.</item>
+        <item quantity="one">Съдържа още %s известие.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">1 от %d категории известия от това приложение</item>
+        <item quantity="one">1 от %d категория известия от това приложение</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">%d екрана в панела за общ преглед</item>
+        <item quantity="one">1 екран в панела за общ преглед</item>
+    </plurals>
+</resources>

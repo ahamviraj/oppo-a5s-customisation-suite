@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">SIM PIN ႐ိုက္ထည့္ပါ။ ႀကိဳးပမ္းရန္ %d ႀကိမ္ က်န္သည္။</item>
+        <item quantity="one">SIM PIN ႐ိုက္ထည့္ပါ။ ႀကိဳးပမ္းရန္ %d ႀကိမ္က်န္သည္။ ထပ္၍မွားေနလွ်င္ ဖုန္းအားေသာ့ဖြင့္ရန္ သင့္မိုဘိုင္းေအာ္ပေရတာထံ ဆက္သြယ္ရန္ လိုပါသည္။</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">ယခု SIM မ်ားကို ပိတ္လုိက္ပါၿပီ။ ဆက္လုပ္ေဆာင္ရန္ PUK ကုဒ္မ်ား ႐ိုက္ထည့္ပါ။%d ႀကိမ္ ႀကိဳးပမ္းရန္ က်န္ပါသည္။ ထပ္၍ မေအာင္ျမင္လွ်င္ SIM ကို အၿပီး ပိတ္လိုက္ပါလိမ့္မည္။ ေနာက္ထပ္ အခ်က္အလက္မ်ားအတြက္ သင့္မိုဘိုင္းေအာ္ပေရတာထံ ဆက္သြယ္ပါ။</item>
+        <item quantity="one">ယခု SIM ကို ပိတ္လုိက္ပါၿပီ။ ဆက္လုပ္ေဆာင္ရန္ PUK ကုဒ္ ႐ိုက္ထည့္ပါ။%d ႀကိမ္ ႀကိဳးပမ္းရန္ က်န္ပါသည္။ ထပ္၍ မေအာင္ျမင္လွ်င္ SIM ကို အၿပီး ပိတ္လိုက္ပါလိမ့္မည္။ ေနာက္ထပ္ အခ်က္အလက္မ်ားအတြက္ သင့္မိုဘိုင္းေအာ္ပေရတာထံ ဆက္သြယ္ပါ။</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">SIM PIN မွားေနသည္။ ႀကိဳးပမ္းရန္ %d ႀကိမ္ က်န္သည္။</item>
+        <item quantity="one">SIM PIN မွားေနသည္။ ႀကိဳးပမ္းရန္ %d ႀကိမ္က်န္သည္။ ထပ္၍မွားေနလွ်င္ ဖုန္းအားေသာ့ဖြင့္ရန္ သင့္မိုဘိုင္းေအာ္ပေရတာထံ ဆက္သြယ္ရန္ လိုပါသည္။</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">SIM PUK ကုဒ္ မွားေနသည္။ ႀကိဳးပမ္းရန္ %d ႀကိမ္ က်န္သည္။ ထပ္မွားေနလွ်င္ SIM မ်ားကို အၿပီး ပိတ္လိုက္ပါလိမ့္မည္။</item>
+        <item quantity="one">SIM PUK ကုဒ္ မွားေနသည္။ ႀကိဳးပမ္းရန္ %d ႀကိမ္က်န္သည္။ ထပ္မွားေနလွ်င္ SIM ကို အၿပီး ပိတ္လိုက္ပါလိမ့္မည္။</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">စက္ကို %d နာရီၾကာ ေသာ့ခတ္လုိက္ပါသည္။ ျဖတ္သန္းကုဒ္ကို အတည္ျပဳေပးပါ။</item>
+        <item quantity="one">စက္ကို %d နာရီၾကာ ေသာ့ခတ္လုိက္ပါသည္။ ျဖတ္သန္းကုဒ္ကို အတည္ျပဳေပးပါ။</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">စက္ကို %d နာရီၾကာ ေသာ့ခတ္လုိက္ပါသည္။ ေသာ့ဖြင့္ပတ္တန္ကို အတည္ျပဳေပးပါ။</item>
+        <item quantity="one">စက္ကို %d နာရီၾကာ ေသာ့ခတ္လုိက္ပါသည္။ ေသာ့ဖြင့္ပတ္တန္ကို အတည္ျပဳေပးပါ။</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">စက္ကို %d နာရီၾကာ ေသာ့ခတ္လုိက္ပါသည္။ PIN ကို အတည္ျပဳေပးပါ။</item>
+        <item quantity="one">စက္ကို %d နာရီၾကာ ေသာ့ခတ္လုိက္ပါသည္။ PIN ကို အတည္ျပဳေပးပါ။</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s ႏွင့္ %3$d အျခား အရာမ်ား</item>
+        <item quantity="one">%1$s, %2$s ႏွင့္ %3$d အျခား အရာမ်ား</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">ဤအုပ္စုတြင္ အသိေပးခ်က္ %s ေစာင္ ရွိေနဆဲျဖစ္သည္။</item>
+        <item quantity="one">ဤအုပ္စုတြင္ အသိေပးခ်က္ %s ေစာင္ ရွိေနဆဲျဖစ္သည္။</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">ဤအက္ပ္အတြက္ အသိေပးခ်က္ က႑ ၁ ခု သတ္မွတ္ထားသည္ (စုစုေပါင္း %d)</item>
+        <item quantity="one">ဤအက္ပ္အတြက္ အသိေပးခ်က္ က႑ ၁ ခု သတ္မွတ္ထားသည္ (စုစုေပါင္း %d)</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">စခရင္ %d ခု သည္ ျခံဳၾကည့္ျမင္ကြင္းတြင္ရွိသည္</item>
+        <item quantity="one">စခရင္ တစ္ခု သည္ ျခံဳၾကည့္ျမင္ကြင္းတြင္ရွိသည္</item>
+    </plurals>
+</resources>

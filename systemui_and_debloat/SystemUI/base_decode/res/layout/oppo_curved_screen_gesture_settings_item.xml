@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@oppo:dimen/M7" android:layout_marginBottom="@oppo:dimen/M7" android:paddingStart="@oppo:dimen/M7" android:layout_marginEnd="@oppo:dimen/M3">
+        <TextView android:textSize="@oppo:dimen/TD07" android:textColor="?oppo:C20" android:ellipsize="end" android:layout_gravity="start" android:id="@id/title_label" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="@oppo:dimen/M4" />
+        <Switch android:layout_gravity="end" android:id="@id/state_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <ImageView android:id="@id/desc_image" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@oppo:dimen/M7" android:paddingEnd="@oppo:dimen/M7" />
+</LinearLayout>

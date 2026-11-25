@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>Seleccione desde la lista de contactos</item>
+        <item>Introduzca un número manualmente</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>Inglés</item>
+        <item>Chino simplificado</item>
+        <item>Chino tradicional</item>
+        <item>Japonés</item>
+        <item>Coreano</item>
+        <item>Ruso</item>
+        <item>Francés</item>
+        <item>Alemán</item>
+        <item>Danés</item>
+        <item>Holandés</item>
+        <item>Finés</item>
+        <item>Húngaro</item>
+        <item>Italiano</item>
+        <item>Noruego</item>
+        <item>Portugués</item>
+        <item>Español</item>
+        <item>Sueco</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>Añadir de todos modos</item>
+        <item>Reemplazar contacto existente</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>Desmarcar</item>
+        <item>Anuncio</item>
+        <item>Ventas de seguros</item>
+        <item>Presunto fraude</item>
+        <item>Llamadas acosadoras</item>
+        <item>Agentes de bienes raíces</item>
+        <item>Mensajería y Comidas para llevar</item>
+        <item>Mensajería y Comidas para llevar</item>
+        <item>Conductor de taxi</item>
+        <item>Cazatalentos</item>
+        <item>Servicios financieros</item>
+        <item>Renovación y reparación</item>
+        <item>Número marcado frecuentemente</item>
+        <item>Número de atención al cliente</item>
+        <item>Número sospechoso reportado</item>
+    </string-array>
+</resources>

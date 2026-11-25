@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d miyembro</item>
+        <item quantity="one">%1$d miyembro</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d (na) miyembro</item>
+        <item quantity="one">%d miyembro</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d (na) contact</item>
+        <item quantity="one">%d contact</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d (na) Voicemail</item>
+        <item quantity="one">Voicemail</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">Ang %1$d (na) contact ay mula sa %2$s</item>
+        <item quantity="one">Ang %2$s ay mayroong %1$d (na) contact</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">Hindi na-import. %1$d (na) contact ang na-import</item>
+        <item quantity="one">Hindi na-import. %1$d (na) contact ang na-import</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">%d ang nakita</item>
+        <item quantity="one">%d ang nakita</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">NAKAKITA NG %1$d (NA) ONLINE NA CONTACT SA EXCHANGE (%2$s)</item>
+        <item quantity="one">NAKAKITA NG 1 ONLINE NA CONTACT SA EXCHANGE (%2$s)</item>
+    </plurals>
+</resources>

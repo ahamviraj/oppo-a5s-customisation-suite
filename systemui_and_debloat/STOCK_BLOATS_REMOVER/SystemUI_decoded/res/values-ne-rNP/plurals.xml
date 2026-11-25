@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">SIM को PIN प्रविष्ट गर्नुहोस्। %d वटा प्रयास बाँकी छन्।</item>
+        <item quantity="one">SIM को PIN प्रविष्ट गर्नुहोस्। %d प्रयास बाँकी छ। यो फेरि गलत भएमा, तपाईंले यस यन्त्रलाई अनलक गर्नका लागि आफ्नो वाहकलाई सम्पर्क गर्नुपर्नेछ।</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">SIM हरू अब असक्षम भएका छन्। यसलाई चलाइराख्न कृपया PUK कोड प्रविष्ट गर्नुहोस्। %d वटा प्रयास बाँकी छन्। तपाईं फेरि असफल हुनुभयो भने, SIM लाई सदाका लागि असक्षम बनाइनेछ। कृपया थप जानकारीका लागि वाहकहरूलाई सम्पर्क गर्नुहोस्।</item>
+        <item quantity="one">SIM अब असक्षम भएको छ। यसलाई चलाइराख्न कृपया PUK कोड प्रविष्ट गर्नुहोस्। %d प्रयास बाँकी छ। तपाईं फेरि असफल हुनुभयो भने, SIM लाई सदाका लागि असक्षम बनाइनेछ। कृपया थप जानकारीका लागि वाहकलाई सम्पर्क गर्नुहोस्।</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">SIM को PIN गलत छ। %d वटा प्रयासहरू बाँकी छन्।</item>
+        <item quantity="one">SIM को PIN गलत छ। %d प्रयास बाँकी छ। यो फेरि गलत भएमा, तपाईंले यस यन्त्रलाई अनलक गर्नका लागि आफ्नो वाहकलाई सम्पर्क गर्नुपर्नेछ।</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">SIM को PUK कोड गलत छ। %d वटा प्रयासहरू बाँकी छन्। यो फेरि गलत भएमा SIM हरूलाई सदाका लागि असक्षम बनाइनेछ।</item>
+        <item quantity="one">SIM को PUK कोड गलत छ। %d प्रयास बाँकी छ। यो फेरि गलत भएमा SIM लाई सदाका लागि असक्षम बनाइनेछ।</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">यो यन्त्र %d मिनेटको लागि लक भएको छ। कृपया पासकोड पुष्टि गर्नुहोस्।</item>
+        <item quantity="one">यो यन्त्र %d मिनेटको लागि लक भएको छ। कृपया पासकोड पुष्टि गर्नुहोस्।</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">यो यन्त्र %d मिनेटको लागि लक भएको छ। कृपया अनलक प्याटर्न पुष्टि गर्नुहोस्।</item>
+        <item quantity="one">यो यन्त्र %d मिनेटको लागि लक भएको छ। कृपया अनलक प्याटर्न पुष्टि गर्नुहोस्।</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">यो यन्त्र %d मिनेटको लागि लक भएको छ। कृपया PIN पुष्टि गर्नुहोस्।</item>
+        <item quantity="one">यो यन्त्र %d मिनेटको लागि लक भएको छ। कृपया PIN पुष्टि गर्नुहोस्।</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s तथा %3$d अन्य वस्तुहरू</item>
+        <item quantity="one">%1$s, %2$s तथा %3$d अन्य वस्तुहरू</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">यस समूहमा अझै %s सूचनाहरू छन्।</item>
+        <item quantity="one">यस समूहमा अझै %s सूचना छ।</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">यस एपका लागि 1 सूचना वर्ग निर्धारित (जम्मा %d)</item>
+        <item quantity="one">यस एपका लागि 1 सूचना वर्ग निर्धारित (जम्मा %d)</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">%d स्क्रिनहरू ओभरभ्यूमा छन्</item>
+        <item quantity="one">एक स्क्रिन ओभरभ्यूमा छ</item>
+    </plurals>
+</resources>

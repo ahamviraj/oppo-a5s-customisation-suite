@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:enabled="false" android:orientation="vertical" android:id="@id/vip_tips" android:paddingBottom="@oppo:dimen/M9" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:gravity="top" android:id="@id/title" android:paddingTop="@oppo:dimen/M3" android:paddingBottom="0.0dip" android:text="@string/oppo_vip_contacts_tips_for_drive_mode" android:layout_alignParentTop="true" style="@oppo:style/OppoPreferenceCategoryStyle.Title" />
+</RelativeLayout>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">Masukkan PIN SIM. %d baki percubaan.</item>
+        <item quantity="one">Masukkan PIN SIM. %d baki percubaan. Anda akan perlu menghubungi pembawa untuk membantu membuka kunci peranti jika ia tidak betul sekali lagi.</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">SIM kini dinyahdayakan. Sila masukkan kod PUK untuk meneruskan %d baki percubaan. SIM akan dinyahdayakan secara kekal jika anda gagal sekali lagi. Sila hubungi pembawa untuk mendapatkan maklumat lanjut.</item>
+        <item quantity="one">SIM kini dinyahdayakan. Sila masukkan kod PUK untuk meneruskan %d baki percubaan. SIM akan dinyahdayakan secara kekal jika anda gagal sekali lagi. Sila hubungi pembawa untuk mendapatkan maklumat lanjut.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">PIN SIM salah. %d baki percubaan.</item>
+        <item quantity="one">PIN SIM salah. %d baki percubaan. Anda akan perlu menghubungi pembawa untuk membantu membuka kunci peranti jika ia tidak betul sekali lagi.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">Kod PUK SIM salah. %d baki percubaan. SIM akan dinyahdayakan secara kekal jika tidak betul sekali lagi.</item>
+        <item quantity="one">Kod PUK SIM salah.%d baki percubaan. SIM akan dinyahdayakan secara kekal jika ia tidak betul sekali lagi.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">Peranti telah dikunci selama %d jam.Sila sahkan kod laluan.</item>
+        <item quantity="one">Peranti telah dikunci selama %d jam.Sila sahkan kod laluan.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">Peranti telah dikunci selama %d jam.Sila sahkan corak buka kunci.</item>
+        <item quantity="one">Peranti telah dikunci selama %d jam.Sila sahkan corak buka kunci.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">Peranti telah dikunci selama %d jam.Sila sahkan PIN.</item>
+        <item quantity="one">Peranti telah dikunci selama %d jam.Sila sahkan PIN.</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s dan %3$d item lain</item>
+        <item quantity="one">%1$s, %2$s dan %3$d item lain</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">Masih terdapat %s pemberitahuan dalam kumpulan ini.</item>
+        <item quantity="one">Masih %s pemberitahuan dalam kumpulan ini.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">1 kategori pemberitahuan ditetapkan untuk app ini (%d in total)</item>
+        <item quantity="one">1 kategori pemberitahuan ditetapkan untuk app ini (%d in total)</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">%d skrin di Gambaran Keseluruhan</item>
+        <item quantity="one">Satu skrin di Gambaran Keseluruhan</item>
+    </plurals>
+</resources>

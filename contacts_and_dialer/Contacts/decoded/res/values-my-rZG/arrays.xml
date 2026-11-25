@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>အဆက္အသြယ္မ်ားမွ ေရြးပါ</item>
+        <item>နံပါတ္တစ္ခုကို ကိုယ္တိုင္ ေရြးထည့္ပါ</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>အဂၤလိပ္</item>
+        <item>ရုိးရွင္း တရုတ္ဘာသာစကား</item>
+        <item>ရုိးရာ တရုတ္ဘာသာစကား</item>
+        <item>ဂ်ပန္ဘာသာ</item>
+        <item>ကိုရီးယား</item>
+        <item>ရုရွား</item>
+        <item>ျပင္သစ္</item>
+        <item>ဂ်ာမန္</item>
+        <item>ဒိန္းမတ္</item>
+        <item>ဒတ္ခ်္</item>
+        <item>ဖင္လန္</item>
+        <item>ဟန္ေဂရီ</item>
+        <item>အီတလီ</item>
+        <item>ေနာ္ေ၀း</item>
+        <item>ေပၚတူဂီ</item>
+        <item>စပိန္</item>
+        <item>ဆြီဒင္</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>ဘာပဲျဖစ္ျဖစ္ ေပါင္းထည့္ပါ</item>
+        <item>ရွိေနေသာ အဆက္အသြယ္ကို ျပန္ထားပါ</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>အမွတ္သားျဖဳတ္မည္</item>
+        <item>ေၾကာ္ျငာ</item>
+        <item>အာမခံ အေရာင္းမ်ား</item>
+        <item>သံသယရွိေသာ လိမ္လည္မႈ</item>
+        <item>ေႏွာင့္ယွက္ ဖုန္းေခၚဆိုမႈမ်ား</item>
+        <item>အိမ္ျခံေျမ အက်ိဳးေဆာင္</item>
+        <item>စာပို႔သူ ႏွင့္ ယူသြားစရာမ်ား</item>
+        <item>စာပို႔သူ ႏွင့္ ယူသြားစရာမ်ား</item>
+        <item>တကၠစီ ေမာင္းသူ</item>
+        <item>ဝန္ထမ္းရွာေဖြစုေဆာင္းသူ</item>
+        <item>ေငြေၾကး ဝန္ေဆာင္မႈမ်ား</item>
+        <item>အသစ္ျပဳျပင္ျခင္းႏွင့္ ျပင္ဆင္ျခင္း</item>
+        <item>မၾကာခဏ ဖုန္းေခၚေသာ နံပါတ္</item>
+        <item>ေဖာက္သည္ ဝန္ေဆာင္မႈနံပါတ္</item>
+        <item>သံသယရွိဟု အစီရင္ခံထားေသာ နံပါတ္</item>
+    </string-array>
+</resources>

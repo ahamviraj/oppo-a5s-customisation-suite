@@ -1,0 +1,7 @@
+.class public interface abstract Lcom/android/settingslib/core/lifecycle/events/OnAttach;
+.super Ljava/lang/Object;
+
+
+# virtual methods
+.method public abstract onAttach(Landroid/content/Context;)V
+.end method

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>無標記</item>
+        <item>廣告推銷</item>
+        <item>保險銷售</item>
+        <item>疑似詐騙</item>
+        <item>騷擾電話</item>
+        <item>房產仲介</item>
+        <item>快遞外賣</item>
+        <item>快遞外賣</item>
+        <item>計程車駕駛</item>
+        <item>人才招募</item>
+        <item>金融理財</item>
+        <item>裝修維修</item>
+        <item>頻繁撥打號碼</item>
+        <item>客服號碼</item>
+        <item>違法號碼</item>
+    </string-array>
+</resources>

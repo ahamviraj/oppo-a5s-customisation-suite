@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/oppo_navigation_bar_settings_select_combination" android:key="navigation_bar"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:key="navigation_bar_select_combination">
+        <com.color.preference.ColorMarkPreference android:persistent="false" android:layout="@layout/color_preference_mark" android:title="@string/oppo_navigation_bar_show" android:key="show_navigationbar_key" android:disableDependentsState="true" />
+        <com.color.preference.ColorMarkPreference android:persistent="false" android:layout="@layout/color_preference_mark" android:title="@string/oppo_navigation_bar_enable_hide" android:key="enable_hide_navigationbar_key" android:disableDependentsState="true" />
+        <com.color.preference.ColorMarkPreference android:persistent="false" android:layout="@layout/color_preference_mark" android:title="@string/oppo_navigation_bar_hide" android:key="hide_navigationbar_key" android:summary="@string/oppo_navigation_bar_hide_summary" android:disableDependentsState="true" />
+    </PreferenceCategory>
+</PreferenceScreen>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/menu_cancel" android:visible="true" android:title="@string/menu_doNotSave" android:showAsAction="always" />
+    <item android:icon="@oppo:drawable/color_menu_ic_add" android:id="@id/menu_add" android:visible="true" android:showAsAction="always" />
+    <item android:id="@id/menu_done" android:visible="true" android:title="@string/oppo_menu_save" android:showAsAction="always|withText" />
+    <item android:id="@id/menu_edit" android:visible="true" android:title="@string/oppo_menu_edit" android:showAsAction="always" />
+</menu>

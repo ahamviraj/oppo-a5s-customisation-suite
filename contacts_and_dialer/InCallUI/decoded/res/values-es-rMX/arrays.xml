@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>Sin marca</item>
+        <item>Anuncio</item>
+        <item>Ventas de seguros</item>
+        <item>Presunto fraude</item>
+        <item>Llamadas acosadoras</item>
+        <item>Agentes de bienes raíces</item>
+        <item>Mensajería y Comidas para llevar</item>
+        <item>Mensajería y Comidas para llevar</item>
+        <item>Conductor de taxi</item>
+        <item>Cazatalentos</item>
+        <item>Servicios financieros</item>
+        <item>Renovación y reparación</item>
+        <item>Número marcado frecuentemente</item>
+        <item>Número de atención al cliente</item>
+        <item>Número sospechoso reportado</item>
+    </string-array>
+</resources>

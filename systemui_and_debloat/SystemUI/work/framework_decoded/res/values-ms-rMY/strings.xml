@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="android_upgrading_apk">%1$d| %2$d| sedang menyediakan sistem baharu, sila tunggu …</string>
+    <string name="android_upgrading_complete">ColorOS berjaya dinaik taraf</string>
+    <string name="android_upgrading_starting_apps">ColorOS berjaya dinaik taraf</string>
+    <string name="android_upgrading_title">Menaik taraf ColorOS …</string>
+    <string name="available_good_ssid">, sila pilih Wi-Fi atau rangkaian selular lain.</string>
+    <string name="available_ssid">Kualiti rangkaian lemah</string>
+    <string name="ime_action_next">Seterusnya</string>
+    <string name="know_unavailable_ssid">Ingat pada setiap pertukaran</string>
+    <string name="lock_to_app_toast">Untuk membuka pin skrin ini, sila sentuh dan tahan kunci pintasan Berbilang Tugas.</string>
+    <string name="lockscreen_carrier_default">Tiada perkhidmatan.</string>
+    <string name="notification_hidden_text">Masuk untuk melihat kandungan mesej</string>
+    <string name="oppo_sla_cancel">Batal</string>
+    <string name="oppo_sla_go_and_set">Pergi ke Tetapan</string>
+    <string name="oppo_sla_reminder">Wi-Fi semasa Telah Dikesan Berada Dalam Keadaan Teruk. Hidupkan \"Pemecutan Rangkaian Saluran Berganda\" untuk Menggunakan Wi-Fi &amp; Data Selular Secara Serentak untuk Pengalaman Internet Yang Lebih Lancar.</string>
+    <string name="perms_new_perm_prefix">Baru:</string>
+    <string name="tethered_notification_message">Ketik untuk membuat tetapan</string>
+    <string name="type_wifi_connect_failed">Sambungan Wi-Fi gagal</string>
+    <string name="unavailable_ssid">Tiada sambungan data</string>
+    <string name="vpn_text_long">Disambungkan ke \"%s\", ketik untuk menguruskan rangkaian.</string>
+    <string name="wifi_assistant_allow">Benarkan</string>
+    <string name="wifi_assistant_deny">Tolak</string>
+    <string name="wifi_enhance_know">OK</string>
+    <string name="wifi_enhance_unvalid">Gagal Disambungkan ke Rangkaian</string>
+    <string name="wifi_p2p_connect">Sambung</string>
+    <string name="wifi_p2p_dialog_default_title">Sambung ke \"%1$s\"?</string>
+    <string name="wifi_p2p_failed_dialog_title">Gagal untuk mendayakan Wi-Fi Direct</string>
+    <string name="wifi_p2p_frequency_conflict_message">Wi-Fi akan diputuskan sambungan semasa sambungan ini.</string>
+    <string name="wifi_p2p_message">Terima jemputan untuk disambung ke \"%1$s\"?</string>
+    <string name="wifi_p2p_ok">OK</string>
+    <string name="wlan_assistant_select">, benarkan Pembantu Wi-Fi untuk tukar rangkaian yang lebih baik?</string>
+    <string name="wlan_switch_data">, Pembantu Wi-Fi telah menukar rangkaian kepada selular untuk anda.</string>
+    <string name="wlan_switch_data_checkbox">Jangan Tanya Lagi</string>
+    <string name="wlan_switch_data_message">Anda boleh matikan ciri ini pada \"Tetapan - Wi-Fi - Pembantu Wi-Fi\".</string>
+</resources>

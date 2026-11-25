@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/oppo_tab_import" android:id="@id/import_contacts" android:title="@string/color_import_contacts_to_sim" />
+    <item android:icon="@drawable/oppo_tab_export" android:id="@id/export_contacts" android:title="@string/oppo_export_contacts_from_sim" />
+</menu>

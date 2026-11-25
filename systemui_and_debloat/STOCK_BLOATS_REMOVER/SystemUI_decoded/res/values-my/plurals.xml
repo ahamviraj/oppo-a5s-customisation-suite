@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s၊ %2$s နှင့် %3$d အခြား</item>
+        <item quantity="one">%1$s၊ %2$s နှင့် %3$d အခြား</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">အတွင်းတွင် အကြောင်းကြားချက် နောက်ထပ် %s ခုရှိပါသည်။</item>
+        <item quantity="one">အတွင်းတွင် အကြောင်းကြားချက် နောက်ထပ် %s ခုရှိပါသည်။</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">ဤအက်ပ်ရှိ အကြောင်းကြားချက်အမျိုးအစား %d ခု အနက်မှ ၁ ခု</item>
+        <item quantity="one">ဤအက်ပ်ရှိ အကြောင်းကြားချက်အမျိုးအစား %d ခု အနက်မှ ၁ ခု</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">ခြုံကြည့်မှုထဲမှ မျက်နှာပြင် %d ခု</item>
+        <item quantity="one">ခြုံကြည့်မှုထဲမှ မျက်နှာပြင် 1 ခု</item>
+    </plurals>
+</resources>

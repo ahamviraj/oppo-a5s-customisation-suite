@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="android_upgrading_apk">%1$d| %2$d| புதிய சிஸ்டமை தயார்ப்படுத்துகிறது, காத்திருங்கள் …</string>
+    <string name="android_upgrading_complete">ColorOS வெற்றிகரமாக தரமுயற்த்தப்பட்டது</string>
+    <string name="android_upgrading_starting_apps">ColorOS வெற்றிகரமாக தரமுயற்த்தப்பட்டது</string>
+    <string name="android_upgrading_title">ColorOS மேம்படுத்தப்படுகிறது …</string>
+    <string name="available_good_ssid">, வேறொரு Wi-Fi அல்லது செல்லுலார் நெட்வொர்க்கை தேர்ந்தெடுக்கவும்.</string>
+    <string name="available_ssid">மோசமான நெட்வொர்க் தரம்</string>
+    <string name="ime_action_next">அடுத்து</string>
+    <string name="know_unavailable_ssid">ஒவ்வொரு மாற்றலிலும் நினைவூட்டு</string>
+    <string name="lock_to_app_toast">இத்திரையை பின்நீக்க, பலபணி குறுக்குவழி விசையை அழுத்திப் பிடிக்கவும்.</string>
+    <string name="lockscreen_carrier_default">சேவை இல்லை.</string>
+    <string name="notification_hidden_text">செய்தி உள்ளடக்கத்தைக் காண உள்ளிடு</string>
+    <string name="oppo_sla_cancel">ரத்து</string>
+    <string name="oppo_sla_go_and_set">அமைப்புக்கு செல்</string>
+    <string name="oppo_sla_reminder">நடப்பு Wi-Fi இணைய வேகம் மோசமாக உள்ளது. அதிக ஸ்மூத்தான இணைய அனுபவத்திற்கு ஒரே நேரத்தில் Wi-Fi &amp; செல்லுலார் தரவைப் பயன்படுத்த, \"இரட்டை சேனல் நெட்வொர்க் முடுக்கத்தை\" பயன்படுத்தவும்.</string>
+    <string name="perms_new_perm_prefix">புதியது:</string>
+    <string name="tethered_notification_message">அமைவுக்குத் தட்டவும்.</string>
+    <string name="type_wifi_connect_failed">Wi-Fi இணைப்பு தோல்வியுற்றது</string>
+    <string name="unavailable_ssid">தரவு இணைப்பு ஏதுமில்லை</string>
+    <string name="vpn_text_long">\"%s\"க்கு இணைக்கப்பட்டது, நெட்வொர்க்கை நிர்வகிக்க தட்டவும்.</string>
+    <string name="wifi_assistant_allow">அனுமதி</string>
+    <string name="wifi_assistant_deny">நிராகரி</string>
+    <string name="wifi_enhance_know">சரி</string>
+    <string name="wifi_enhance_unvalid">நெட்வொர்கில் இணைக்க முடியவில்லை</string>
+    <string name="wifi_p2p_connect">இணை</string>
+    <string name="wifi_p2p_dialog_default_title">\"%1$s\" -உடன் இணைக்கவா?</string>
+    <string name="wifi_p2p_failed_dialog_title">Wi-Fi Direct -ஐ இயக்குவது தோல்வியுற்றது</string>
+    <string name="wifi_p2p_frequency_conflict_message">இணைப்பின் போது Wi-Fi துண்டிக்கப்படும்.</string>
+    <string name="wifi_p2p_message">\"%1$s\" -க்கு இணைப்பதற்கான அழைப்பை ஏற்கவா?</string>
+    <string name="wifi_p2p_ok">சரி</string>
+    <string name="wlan_assistant_select">, Wi-Fi அசிஸ்டண்டை, ஒரு சிறந்த நெட்வொர்க்கிற்கு மாற அனுமதிக்கவா?</string>
+    <string name="wlan_switch_data">, Wi-Fi அசிஸ்டண்ட், உங்களுக்காக நெட்வொர்க்கை செல்லுலாருக்கு மாற்றியுள்ளது.</string>
+    <string name="wlan_switch_data_checkbox">மீண்டும் கேட்காதே</string>
+    <string name="wlan_switch_data_message">\"அமைப்புகள் - Wi-Fi - Wi-Fi அசிஸ்டண்ட்\" -இல் இந்த அம்சத்தை முடக்கலாம்.</string>
+</resources>

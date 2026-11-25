@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.widget.ColorCheckedLinearLayout android:orientation="vertical" android:background="@drawable/color_group_list_selector_item" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <CheckedTextView android:textAppearance="?android:textAppearanceLarge" android:ellipsize="marquee" android:gravity="center_vertical" android:id="@id/checkedtextview" android:paddingTop="11.0dip" android:paddingBottom="@dimen/M5" android:layout_width="fill_parent" android:layout_height="wrap_content" android:checkMark="?android:listChoiceIndicatorSingle" android:paddingStart="@dimen/M7" android:paddingEnd="@dimen/M5" />
+    <ImageView android:gravity="bottom" android:id="@id/coloritemdiver" android:background="@drawable/color_divider_preference_default" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</android.widget.ColorCheckedLinearLayout>

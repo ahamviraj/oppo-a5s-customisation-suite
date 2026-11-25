@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/screen_off_layout" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <ImageView android:id="@id/iv_lock" android:layout_width="22.0dip" android:layout_height="29.0dip" android:layout_marginBottom="15.0dip" android:src="@drawable/coloros_ep_game_hungup_lock_screen" />
+        <TextView android:textSize="@oppo:dimen/TD08" android:textColor="#ffafafaf" android:gravity="center" android:id="@id/tv_tip1" android:padding="0.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/coloros_ep_tool_game_hung_up_display1" />
+        <TextView android:textSize="@oppo:dimen/TD06" android:textColor="#ffafafaf" android:gravity="center" android:id="@id/tv_tip2" android:padding="0.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="7.0dip" android:text="@string/coloros_ep_tool_game_hung_up_display2" android:layout_centerHorizontal="true" />
+        <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/screen_off_bottom" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="57.0dip" android:layout_centerHorizontal="true" android:layoutDirection="ltr">
+            <ImageView android:id="@id/iv_lock_arrow1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/coloros_ep_game_hungup_lock_slide" />
+            <ImageView android:id="@id/iv_lock_arrow2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/coloros_ep_game_hungup_lock_slide" android:layout_marginStart="7.0dip" />
+            <ImageView android:id="@id/iv_lock_arrow3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/coloros_ep_game_hungup_lock_slide" android:layout_marginStart="7.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

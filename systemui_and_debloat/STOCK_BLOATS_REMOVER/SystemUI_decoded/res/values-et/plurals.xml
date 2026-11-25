@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s ja veel %3$d kanalit</item>
+        <item quantity="one">%1$s, %2$s ja veel %3$d kanal</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">Sees on veel %s märguannet.</item>
+        <item quantity="one">Sees on veel %s märguanne.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">1 %d-st märguannete kategooriast sellelt rakenduselt</item>
+        <item quantity="one">1 %d-st märguannete kategooriast sellelt rakenduselt</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">%d ekraani jaotises Ülevaade</item>
+        <item quantity="one">1 ekraan jaotises Ülevaade</item>
+    </plurals>
+</resources>

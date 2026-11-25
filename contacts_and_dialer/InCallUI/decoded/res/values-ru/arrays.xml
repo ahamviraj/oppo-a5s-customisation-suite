@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>Не помечено</item>
+        <item>Оповещение</item>
+        <item>Продажа страховок</item>
+        <item>Подозрение в мошенничестве</item>
+        <item>Нежелательные вызовы</item>
+        <item>Агенты по недвижимости</item>
+        <item>Курьерские службы и доставка на дом</item>
+        <item>Курьерские службы и доставка на дом</item>
+        <item>Водитель такси</item>
+        <item>Агент по найму персонала</item>
+        <item>Финансовые услуги</item>
+        <item>Ремонт</item>
+        <item>Часто звонящий номер</item>
+        <item>Телефон службы поддержки</item>
+        <item>Зарегистрир. подозрит. номер</item>
+    </string-array>
+</resources>

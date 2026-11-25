@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>Desmarcat</item>
+        <item>Anunci</item>
+        <item>"Venda d'assegurances"</item>
+        <item>Sospita de frau</item>
+        <item>"Trucades d'assetjament"</item>
+        <item>Agents immobiliaris</item>
+        <item>Servei de missatgeria i de menjar per emportar-se</item>
+        <item>Servei de missatgeria i de menjar per emportar-se</item>
+        <item>Taxista</item>
+        <item>Caçatalents</item>
+        <item>Serveis financers</item>
+        <item>Renovació i reparació</item>
+        <item>Número de trucada freqüent</item>
+        <item>"Número d'atenció al client"</item>
+        <item>Número sospitós denunciat</item>
+    </string-array>
+    <string-array name="absent_num">
+        <item>ABSENT NUMBER</item>
+        <item>ABSENTNUMBER</item>
+    </string-array>
+    <string-array name="international_idp">
+        <item>+33</item>
+    </string-array>
+    <string-array name="international_idp_values">
+        <item>0033</item>
+    </string-array>
+    <string-array name="voicemail_notification_vibrate_when_values">
+        <item>always</item>
+        <item>silent</item>
+        <item>never</item>
+    </string-array>
+</resources>

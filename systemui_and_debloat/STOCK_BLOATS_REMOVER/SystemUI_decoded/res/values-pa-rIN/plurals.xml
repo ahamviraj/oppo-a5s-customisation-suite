@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">SIM PIN ਦਰਜ ਕਰੋ। %d ਕੋਸ਼ਿਸ਼ਾਂ ਬਾਕੀ ਹਨ।</item>
+        <item quantity="one">SIM PIN ਦਰਜ ਕਰੋ। %d ਕੋਸ਼ਿਸ਼ ਬਾਕੀ ਹੈ। ਜੇਕਰ ਇਹ ਦੁਬਾਰਾ ਗਲਤ ਹੁੰਦਾ ਹੈ ਤਾਂ ਆਪਣਾ ਡਿਵਾਈਸ ਅਨਲੌਕ ਕਰਨ ਲਈ ਮਦਦ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਤੁਹਾਨੂੰ ਆਪਣੇ ਕੈਰੀਅਰ ਨਾਲ ਸੰਪਰਕ ਕਰਨਾ ਹੋਵੇਗਾ।</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">SIMs ਨੂੰ ਹੁਣ ਅਸਮਰੱਥ ਕਰ ਦਿੱਤਾ ਗਿਆ ਹੈ। ਜਾਰੀ ਰੱਖਣ ਲਈ ਕਿਰਪਾ ਕਰਕੇ PUK ਕੋਡ ਦਰਜ ਕਰੋ। %d ਕੋਸ਼ਿਸ਼ਾਂ ਬਾਕੀ ਹਨ। ਜੇਕਰ ਤੁਸੀਂ ਦੁਬਾਰਾ ਅਸਫਲ ਹੁੰਦੇ ਹੋ ਤਾਂ SIM ਨੂੰ ਸਥਾਈ ਤੌਰ ਤੇ ਅਸਮਰੱਥ ਕਰ ਦਿੱਤਾ ਜਾਵੇਗਾ। ਹੋਰ ਜਾਣਕਾਰੀ ਲਈ ਕਿਰਪਾ ਕਰਕੇ ਕੈਰੀਅਰਾਂ ਨਾਲ ਸੰਪਰਕ ਕਰੋ।</item>
+        <item quantity="one">SIM ਨੂੰ ਹੁਣ ਅਸਮਰੱਥ ਕਰ ਦਿੱਤਾ ਗਿਆ ਹੈ। ਜਾਰੀ ਰੱਖਣ ਲਈ PUK ਕੋਡ ਦਰਜ ਕਰੋ। %d ਕੋਸ਼ਿਸ਼ ਬਾਕੀ ਹੈ। ਜੇਕਰ ਤੁਸੀਂ ਦੁਬਾਰਾ ਅਸਫਲ ਹੁੰਦੇ ਹੋ ਤਾਂ SIM ਨੂੰ ਸਥਾਈ ਤੌਰ ਤੇ ਅਸਮਰੱਥ ਕਰ ਦਿੱਤਾ ਜਾਵੇਗਾ। ਹੋਰ ਜਾਣਕਾਰੀ ਲਈ ਕਿਰਪਾ ਕਰਕੇ ਕੈਰੀਅਰ ਨਾਲ ਸੰਪਰਕ ਕਰੋ।</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">SIM PIN ਗਲਤ ਹੈ। %d ਕੋਸ਼ਿਸ਼ਾਂ ਬਾਕੀ ਹਨ।</item>
+        <item quantity="one">SIM PIN ਗਲਤ ਹੈ। %d ਕੋਸ਼ਿਸ਼ ਬਾਕੀ ਹੈ। ਜੇਕਰ ਇਹ ਦੁਬਾਰਾ ਗਲਤ ਹੁੰਦਾ ਹੈ ਤਾਂ ਆਪਣਾ ਡਿਵਾਈਸ ਅਨਲੌਕ ਕਰਨ ਲਈ ਮਦਦ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਤੁਹਾਨੂੰ ਆਪਣੇ ਕੈਰੀਅਰ ਨਾਲ ਸੰਪਰਕ ਕਰਨਾ ਹੋਵੇਗਾ।</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">SIM PUK ਕੋਡ ਗਲਤ ਹੈ। %d ਕੋਸ਼ਿਸ਼ਾਂ ਬਾਕੀ ਹਨ। ਜੇਕਰ ਇਹ ਦੁਬਾਰਾ ਗਲਤ ਹੁੰਦਾ ਹੈ ਤਾਂ SIMs ਨੂੰ ਸਥਾਈ ਤੌਰ ਤੇ ਅਸਮਰੱਥ ਕਰ ਦਿੱਤਾ ਜਾਵੇਗਾ।</item>
+        <item quantity="one">SIM PUK ਕੋਡ ਗਲਤ ਹੈ। %d ਕੋਸ਼ਿਸ਼ ਬਾਕੀ ਹੈ। ਜੇਕਰ ਇਹ ਦੁਬਾਰਾ ਗਲਤ ਹੁੰਦਾ ਹੈ ਤਾਂ SIM ਨੂੰ ਸਥਾਈ ਤੌਰ ਤੇ ਅਸਮਰੱਥ ਕਰ ਦਿੱਤਾ ਜਾਵੇਗਾ।</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">ਡਿਵਾਈਸ ਨੂੰ %d ਘੰਟੇ ਲਈ ਲੌਕ ਕਰ ਦਿੱਤਾ ਗਿਆ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਪਾਸਕੋਡ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ।</item>
+        <item quantity="one">ਡਿਵਾਈਸ ਨੂੰ %d ਘੰਟੇ ਲਈ ਲੌਕ ਕਰ ਦਿੱਤਾ ਗਿਆ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਪਾਸਕੋਡ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ।</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">ਡਿਵਾਈਸ ਨੂੰ %d ਘੰਟੇ ਲਈ ਲੌਕ ਕਰ ਦਿੱਤਾ ਗਿਆ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਅਨਲੌਕ ਸ਼ੈਲੀ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ।</item>
+        <item quantity="one">ਡਿਵਾਈਸ ਨੂੰ %d ਘੰਟੇ ਲਈ ਲੌਕ ਕਰ ਦਿੱਤਾ ਗਿਆ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਅਨਲੌਕ ਸ਼ੈਲੀ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ।</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">ਡਿਵਾਈਸ ਨੂੰ %d ਘੰਟੇ ਲਈ ਲੌਕ ਕਰ ਦਿੱਤਾ ਗਿਆ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ PIN ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ।</item>
+        <item quantity="one">ਡਿਵਾਈਸ ਨੂੰ %d ਘੰਟੇ ਲਈ ਲੌਕ ਕਰ ਦਿੱਤਾ ਗਿਆ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ PIN ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ।</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s ਅਤੇ %3$d ਹੋਰ ਆਈਟਮਾਂ</item>
+        <item quantity="one">%1$s, %2$s ਅਤੇ %3$d ਹੋਰ ਆਈਟਮਾਂ</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">ਇਸ ਸਮੂਹ ਵਿੱਚ ਅਜੇ ਵੀ %s ਸੂਚਨਾਵਾਂ ਉਪਲਬਧ ਹਨ।</item>
+        <item quantity="one">ਇਸ ਸਮੂਹ ਵਿੱਚ ਅਜੇ ਵੀ %s ਸੂਚਨਾ ਉਪਲਬਧ ਹੈ।</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">ਇਸ ਐਪ ਲਈ 1 ਸੂਚਨਾ ਸ਼੍ਰੇਣੀ ਨੂੰ ਨਿਰਧਾਰਿਤ ਕੀਤਾ ਗਿਆ ਹੈ (ਕੁੱਲ %d)</item>
+        <item quantity="one">ਇਸ ਐਪ ਲਈ 1 ਸੂਚਨਾ ਸ਼੍ਰੇਣੀ ਨੂੰ ਨਿਰਧਾਰਿਤ ਕੀਤਾ ਗਿਆ ਹੈ (ਕੁੱਲ %d)</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">ਓਵਰਵਿਊ ਵਿੱਚ %d ਸਕ੍ਰੀਨਾਂ</item>
+        <item quantity="one">ਓਵਰਵਿਊ ਵਿੱਚ ਇੱਕ ਸਕ੍ਰੀਨ</item>
+    </plurals>
+</resources>

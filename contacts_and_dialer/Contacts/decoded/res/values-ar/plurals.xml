@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d من الأعضاء</item>
+        <item quantity="one">%1$d من الأعضاء</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d من الأعضاء</item>
+        <item quantity="one">%d عضو</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d جهات اتصال</item>
+        <item quantity="one">١ جهة اتصال</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d من رسائل البريد الصوتي</item>
+        <item quantity="one">البريد الصوتي</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d من جهات الاتصال من %2$s</item>
+        <item quantity="one">يحتوي %2$s على %1$d من جهات الاتصال</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">فشل الاستيراد. تم استيراد %1$d من جهات الاتصال</item>
+        <item quantity="one">فشل الاستيراد. تم استيراد %1$d من جهات الاتصال</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">تم العثور على %d من جهات الاتصال</item>
+        <item quantity="one">تم العثور على جهة اتصال واحدة</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">تم العثور على %1$d من جهات الاتصال للتبادل عبر الإنترنت (%2$s)</item>
+        <item quantity="one">تم العثور على جهة اتصال واحدة للتبادل عبر الإنترنت (%2$s)</item>
+    </plurals>
+</resources>

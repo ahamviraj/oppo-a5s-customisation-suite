@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">सिम का पिन दर्ज करें. %d प्रयास शेष.</item>
+        <item quantity="one">सिम का पिन दर्ज करें. %d प्रयास शेष. पुनः गलत होने पर आपको उपकरण अनलॉक करने के लिए मोबाइल सेवा प्रदाता से संपर्क करना पड़ेगा.</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">सिम अब अक्षम हो गए हैं. जारी रखने के लिए कृपया PUK कोड दर्ज करें.%d प्रयास शेष. यदि आप पुनः विफल रहते हैं, तो सिम स्थायी रूप से अक्षम कर दिया जाएगा. अधिक जानकारी के लिए कृपया मोबाइल सेवा प्रदाता से संपर्क करें.</item>
+        <item quantity="one">सिम अब अक्षम हो गया है. जारी रखने के लिए कृपया PUK कोड दर्ज करें.%d प्रयास शेष. यदि आप पुनः विफल रहते हैं, तो सिम स्थायी रूप से अक्षम कर दिया जाएगा. अधिक जानकारी के लिए कृपया मोबाइल सेवा प्रदाता से संपर्क करें.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">सिम का पिन गलत है. %d प्रयास शेष.</item>
+        <item quantity="one">सिम का पिन गलत है. %d प्रयास शेष. पुनः गलत होने पर आपको उपकरण अनलॉक करने के लिए मोबाइल सेवा प्रदाता से संपर्क करना पड़ेगा.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">सिम का PUK कोड गलत है. %d प्रयास शेष. पुनः गलत होने पर सिम स्थायी रूप से अक्षम कर दिए जाएंगे.</item>
+        <item quantity="one">सिम का PUK कोड गलत है. %d प्रयास शेष. पुनः गलत होने पर सिम स्थायी रूप से अक्षम कर दिया जाएगा.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">उपकरण %d घंटे के लिए लॉक हो गया है.कृपया पासवर्ड की पुष्टि करें.</item>
+        <item quantity="one">उपकरण %d घंटे के लिए लॉक हो गया है.कृपया पासवर्ड की पुष्टि करें.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">उपकरण %d घंटे के लिए लॉक हो गया है.कृपया अनलॉक पैटर्न की पुष्टि करें.</item>
+        <item quantity="one">उपकरण %d घंटे के लिए लॉक हो गया है.कृपया अनलॉक पैटर्न की पुष्टि करें.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">उपकरण %d घंटे के लिए लॉक हो गया है.कृपया पिन की पुष्टि करें.</item>
+        <item quantity="one">उपकरण %d घंटे के लिए लॉक हो गया है.कृपया पिन की पुष्टि करें.</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s और %3$d अन्य आइटम</item>
+        <item quantity="one">%1$s, %2$s और %3$d अन्य आइटम</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">इस समूह में अभी भी %s सूचनाएँ मौजूद हैं.</item>
+        <item quantity="one">इस समूह में अभी भी %s सूचना मौजूद है.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">इस ऐप के लिए 1 सूचना श्रेणी निर्दिष्ट की गई (कुल %d)</item>
+        <item quantity="one">इस ऐप के लिए 1 सूचना श्रेणी निर्दिष्ट की गई (कुल %d)</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">%d ओवरव्यू स्क्रीन करता है</item>
+        <item quantity="one">ओवरव्यू में एक स्क्रीन</item>
+    </plurals>
+</resources>

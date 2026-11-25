@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources version="10">
+    <Card title="FirstCard">
+        <Tile TileSpec="spec_feature_caption" IsApp="false" />
+        <Tile TileSpec="com.oppo.camera" IsApp="true" />
+    </Card>
+    <Card title="SecondCard">
+        <Tile TileSpec="screen_shot" IsApp="false" />
+        <Tile TileSpec="screen_record" IsApp="false" />
+        <Tile TileSpec="no_disturb" IsApp="false" />
+    </Card>
+    <Card title="ThirdCard" />
+</resources>

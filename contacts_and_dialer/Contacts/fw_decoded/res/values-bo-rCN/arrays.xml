@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_select_ringtone_new">
+        <item>ཁ་དོག་བཀྲ་བའི་འཚོ་བ་</item>
+        <item>རྩེད་ཐང་།</item>
+        <item>ཞབས་བྲོ་ལེགས་བཅོས་གཏོང་བ།</item>
+        <item>རྩེད་ཆས།</item>
+        <item>མེ་འབུ།</item>
+        <item>སྐར་མ།</item>
+        <item>ཞི་འཇམ་བག་ཕེབས།</item>
+        <item>གསོག་ཆས་དག</item>
+        <item>དྲན་གདུང།</item>
+        <item>མཚན།</item>
+        <item>མཚོ་མཐའ།</item>
+        <item>མིག་ཧུར་རེར་བལྟ་བ།</item>
+        <item>ཛོར་ཛོར།</item>
+        <item>ངལ་གསོ་</item>
+        <item>ཆུང་དུས་ལོ་རྒྱུས།</item>
+        <item>སློབ་གྲྭའི་སྒྲུང་།</item>
+        <item>འགྲོ་འོང་།</item>
+        <item>འདུ་འཛོམས།</item>
+        <item>དབྱར་ཁ།</item>
+        <item>འགྲུལ་བཞུད།</item>
+        <item>ཡུལ་ལྗོངས།</item>
+        <item>རྨི་ལམ་</item>
+        <item>བདེ་བ།</item>
+        <item>ཐག་རིང་ནས་ཁ་ཁུ་སིམ་པོ།</item>
+        <item>མཐོང་སྣང་།</item>
+        <item>དེ་མ་ཐག</item>
+        <item>དགའ་བརྩེ།</item>
+        <item>རླབས་ཕྲན།</item>
+        <item>བརྡུང་སྒྲ</item>
+        <item>རོལ་དབྱངས།</item>
+        <item>གཞུ་སྦྲེང་།</item>
+        <item>སྤྲོ་སྐྱིད་</item>
+        <item>འབྱོར་བ།</item>
+        <item>འོད་འཚེར།</item>
+        <item>ཆུ་བཤོས་པ།</item>
+        <item>བཀྲག་མདངས་</item>
+        <item>རིག་རྩལ་ཅན།</item>
+        <item>ཟེགས་མ།</item>
+        <item>རོལ་དབྱངས་ཆ་སྙོམས།</item>
+        <item>སྤྲོ་སྣང་</item>
+        <item>ཉི་ཤར།</item>
+        <item>འཇམ་པོ།</item>
+        <item>རེ་བ་</item>
+        <item>སྒྲ་རླབས།</item>
+        <item>ཞོགས་པ་བདེ་ལེགས།</item>
+        <item>དགའ་མགུ་</item>
+        <item>ཞོགས་པའི་སྨོན་ཚིག</item>
+        <item>ཁྱད་འཕགས་ཀྱི་སེམས།</item>
+    </string-array>
+    <string-array name="color_week_day_long">
+        <item>གཟའ་ཉི་མ།</item>
+        <item>གཟའ་ཟླ་བ།</item>
+        <item>གཟའ་མིག་དམར།</item>
+        <item>གཟའ་ལྷག་པ།</item>
+        <item>གཟའ་ཕུར་བུ།</item>
+        <item>གཟའ་པ་སངས།</item>
+        <item>གཟའ་སྤེན་པ།</item>
+    </string-array>
+    <string-array name="color_week_day_short">
+        <item>ཉི་མ།</item>
+        <item>ཟླ་བ།</item>
+        <item>མིག་དམར།</item>
+        <item>ལྷག་པ།</item>
+        <item>ཕུར་བུ།</item>
+        <item>པ་སངས།</item>
+        <item>སྤེན་པ།</item>
+    </string-array>
+    <string-array name="oppo_permissions_prompt">
+        <item>ཁ་པར་ཐོངས་། ཁྱེད་ཀྱིས་བྱེད་དུ་འཇུག་གམ།</item>
+        <item>ཁ་པར་གྱི་ཐོ་ཁོངས་རྣམས་ཀློགས། ཁྱེད་ཀྱིས་བྱེད་དུ་འཇུག་གམ།</item>
+        <item>འབྲེལ་གཏུག་རྣམས་ཀློགས། ཁྱེད་ཀྱིས་བྱེད་དུ་འཇུག་གམ།</item>
+        <item>འཕྲིན་ཐུང་གི་ཐོ་ཁོངས་རྣམས་ཀློགས། ཁྱེད་ཀྱིས་བྱེད་དུ་འཇུག་གམ།</item>
+        <item>འཕྲིན་ཐུང་རྣམས་ཐོངས། ཁྱེད་ཀྱིས་བྱེད་དུ་འཇུག་གམ།</item>
+        <item>MMS ཐོངས། ཁྱེད་ཀྱིས་བྱེད་དུ་འཇུག་གམ།</item>
+        <item>དཔྱད་གཞིའི་སྦྲེལ་མཐུད་གློག་སྤོར་/གསོད། ཁྱེད་ཀྱིས་བྱེད་དུ་འཇུག་གམ།</item>
+        <item>Wi-Fi གློག་སྤོར་/གསོད། ཁྱེད་ཀྱིས་བྱེད་དུ་འཇུག་གམ།</item>
+        <item>བྷི་ལུ་ཊུཐ་གློག་སྤོར་/གསོད། ཁྱེད་ཀྱིས་བྱེད་དུ་འཇུག་གམ།</item>
+        <item>GPS བེད་སྤྱོད་བྱ།(ཉེར་སྤྱོད་འདིས་ཐབས་ལམ་གཞན་བརྒྱུད་ནས་ཁྱེད་ཀྱི་ས་གནས་ཆ་འཕྲིན་ལེན་ཐུབ།) ཁྱེད་ཀྱིས་བྱེད་དུ་འཇུག་གམ།</item>
+        <item>པར་ཆས་བེད་སྤྱོད་བྱ། ཁྱེད་ཀྱིས་བྱེད་དུ་འཇུག་གམ།</item>
+        <item>བསགས་ཉར་ཡིག་ཆ་དང་ཁ་པར་བསགས་ཉར་བྱ། ཁྱེད་ཀྱིས་བྱེད་དུ་འཇུག་གམ།</item>
+        <item>NFC གློག་སྤོར་/གསོད། ཁྱེད་ཀྱིས་བྱེད་དུ་འཇུག་གམ།</item>
+        <item>ཁ་པར་གྱི་ཐོ་ཁོངས་རྣམས་འབྲི་བའམ་སུབས། ཁྱེད་ཀྱིས་བྱེད་དུ་འཇུག་གམ།</item>
+        <item>འབྲེལ་གཏུག་རྣམས་འབྲི་བའམ་སུབས། ཁྱེད་ཀྱིས་བྱེད་དུ་འཇུག་གམ།</item>
+        <item>འཕྲིན་ཐུང་ཐོ་ཁོངས་རྣམས་འབྲི་བའམ་སུབས། ཁྱེད་ཀྱིས་བྱེད་དུ་འཇུག་གམ།</item>
+        <item>MMS ཐོ་ཁོངས་རྣམས་འབྲི་བའམ་སུབས། ཁྱེད་ཀྱིས་བྱེད་དུ་འཇུག་གམ།</item>
+        <item>MMS ཐོ་ཁོངས་རྣམས་ཀློགས། ཁྱེད་ཀྱིས་བྱེད་དུ་འཇུག་གམ།</item>
+    </string-array>
+    <string-array name="oppo_time_picker_ampm">
+        <item>སྔ་དྲོ།</item>
+        <item>ཕྱི།</item>
+    </string-array>
+    <string-array name="oppo_data_not_enough_array">
+        <item>གཙང་སེལ་བྱེད་པར་བསྐྱོད།</item>
+        <item>SD བྱང་བུ་སྟེང་དུ་འཕོ་འགྱུར་བྱ།</item>
+        <item>ཕྱིར་འཐེན།</item>
+    </string-array>
+    <string-array name="oppo_data_full_array">
+        <item>ཁ་པར་གཙང་སེལ་</item>
+        <item>ཉེར་སྤྱོད་དག་ཕྱིར་ལེན་བྱ།</item>
+        <item>ཕྱིར་འཐེན།</item>
+    </string-array>
+    <string-array name="color_solor_mounth">
+        <item>ཕྱི་ཟླ་དང་པོ་</item>
+        <item>ཕྱི་ཟླ་གཉིས་པ་</item>
+        <item>ཕྱི་ཟླ་གསུམ་པ་</item>
+        <item>ཕྱི་ཟླ་བཞི་པ་</item>
+        <item>ཕྱི་ཟླ་ལྔ་པ།</item>
+        <item>ཕྱི་ཟླ་དྲུག་པ་</item>
+        <item>ཕྱི་ཟླ་བདུན་པ།</item>
+        <item>ཕྱི་ཟླ་བརྒྱད་པ་</item>
+        <item>ཕྱི་ཟླ་དགུ་པ་</item>
+        <item>ཕྱི་ཟླ་བཅུ་པ་</item>
+        <item>ཕྱི་ཟླ་བཅུ་གཅིག་པ་</item>
+        <item>ཕྱི་ཟླ་བཅུ་གཉིས་པ་</item>
+    </string-array>
+    <string-array name="color_resolver_target_pin">
+        <item>ཐོད་དུ་རྒྱག</item>
+        <item>ཉེར་སྤྱོད་ཞིབ་ཕྲ་ལྟ་ཞིབ་བྱ།</item>
+    </string-array>
+    <string-array name="color_resolver_target_unpin">
+        <item>ཁབ་གཟེར་ཚུར་འཐེན།</item>
+        <item>ཉེར་སྤྱོད་ཞིབ་ཕྲ་ལྟ་ཞིབ་བྱ།</item>
+    </string-array>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/import_and_export"
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:contacts="http://schemas.android.com/apk/res/com.android.contacts">
+    <PreferenceCategory android:title="@string/oppo_title_import_phonebook_title" android:key="pref_key_import_contacts">
+        <com.color.preference.ColorJumpPreference android:title="@string/oppo_import_from_sdcard" android:key="from_sdcard" />
+        <com.color.preference.ColorJumpPreference android:layout="@oppo:layout/color_preference" android:title="@string/oppo_import_from_bluetooth" android:key="from_bluetooth" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/oppo_title_export_phonebook_title" android:key="pref_key_export_contacts">
+        <com.color.preference.ColorJumpPreference android:layout="@oppo:layout/color_preference" android:title="@string/oppo_export_from_sdcard" android:key="export_sdcard" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/oppo_share_visibile_contacts_title" android:key="pref_key_share_contacts">
+        <com.color.preference.ColorJumpPreference android:layout="@oppo:layout/color_preference" android:title="@string/oppo_share_visibile_contacts" android:key="share_contacts" />
+    </PreferenceCategory>
+</PreferenceScreen>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coloros.edgepanel.tileimpl.CommonTileView android:id="@id/item" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/panel_item_img" android:layout_width="32.0dip" android:layout_height="32.0dip" android:layout_marginTop="10.0dip" android:scaleType="fitXY" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="@oppo:dimen/TF03" android:ellipsize="marquee" android:gravity="center_horizontal" android:id="@id/panel_item_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:maxLines="1" android:layout_below="@id/panel_item_img" android:layout_centerHorizontal="true" />
+    <ImageView android:id="@id/panel_item_freeform" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/coloros_ep_icon_freeform_margin_top" android:src="@drawable/coloros_ep_grid_item_float_flag" android:layout_marginStart="@dimen/coloros_ep_icon_freeform_margin_start" />
+    <ImageView android:id="@id/panel_item_clone" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/coloros_ep_icon_clone_margin_top" android:src="@drawable/coloros_ep_grid_item_clone_flag" android:layout_marginStart="@dimen/coloros_ep_icon_clone_margin_start" />
+    <ImageView android:id="@id/panel_item_notification" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/coloros_ep_icon_notification_margin_top" android:src="@drawable/coloros_ep_grid_item_message_dot" android:layout_marginEnd="@dimen/coloros_ep_icon_notification_margin_end" android:layout_alignParentEnd="true" />
+</com.coloros.edgepanel.tileimpl.CommonTileView>

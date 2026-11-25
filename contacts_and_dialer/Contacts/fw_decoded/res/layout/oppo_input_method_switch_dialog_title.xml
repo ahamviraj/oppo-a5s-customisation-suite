@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="0.0dip" android:layout_marginRight="10.0dip" android:layout_marginBottom="0.0dip">
+        <com.android.internal.widget.DialogTitle android:textStyle="bold" android:ellipsize="end" android:gravity="bottom|center" android:id="@android:id/KEYCODE_W" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/color_select_input_method" android:singleLine="true" style="@style/DialogWindowTitle.OPPO" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@android:id/colorType" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:ellipsize="marquee" android:gravity="center_vertical" android:orientation="vertical" android:background="?android:selectableItemBackground" android:paddingLeft="16.0dip" android:paddingTop="5.0dip" android:paddingRight="0.0dip" android:paddingBottom="5.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:minHeight="?android:listPreferredItemHeightSmall" android:layout_weight="1.0">
+                <TextView android:textAppearance="?android:textAppearanceMedium" android:textColor="?android:textColorAlertDialogListItem" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@android:string/config_mainBuiltInDisplayCutoutRectApproximation" android:singleLine="true" />
+                <TextView android:textAppearance="?android:textAppearanceSmall" android:textColor="?android:textColorAlertDialogListItem" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@android:string/mediasize_iso_c4" android:singleLine="true" />
+            </LinearLayout>
+            <Switch android:layout_gravity="center_vertical" android:id="@android:id/column" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="12.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

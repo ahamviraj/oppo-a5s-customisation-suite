@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_good_ssid">izberite drugo omrežje Wi-Fi ali mobilno omrežje.</string>
+    <string name="available_ssid">Slaba kakovost omrežja</string>
+    <string name="date_and_time" formatted="false">%b %-e, %Y, %-l:%M:%S %p</string>
+    <string name="date_time">%1$s, %2$s</string>
+    <string name="face_name_template">%d obraza</string>
+    <string name="gr_abandon">Opusti</string>
+    <string name="gr_cancel">Prekliči</string>
+    <string name="gr_do_down">Namesti...</string>
+    <string name="gr_do_down_down">Prenesi...</string>
+    <string name="gr_down_tip_content">Nameščanje ogrodja za Googlove storitve. Prosimo, počakajte...</string>
+    <string name="gr_down_tip_content_down">Prenašanje ogrodja za Googlove storitve. Sledi namestitev. Prosimo, počakajte...</string>
+    <string name="gr_exception">Napaka pri namestitvi ogrodja za Googlove storitve. Poskusite znova pozneje.</string>
+    <string name="gr_exception_down">Napaka pri prenosu in namestitvi ogrodja za Googlove storitve. Poskusite znova pozneje.</string>
+    <string name="gr_network">Prihaja do odstopanj v omrežju. Preverite stanje omrežja in poskusite znova.</string>
+    <string name="gr_never_remind">Nikoli ne opomni</string>
+    <string name="gr_no_oppo_roam_tip">Do Googlovih storitev ni mogoče dostopati zaradi omejitve omrežja operaterja. Uporabite lokalno kartico SIM ali preklopite na omrežje Wi-Fi in poskusite znova.</string>
+    <string name="gr_not_access_tip">S trenutnim omrežjem ni mogoče dostopati do Googlovih storitev.</string>
+    <string name="gr_ok">V redu</string>
+    <string name="gr_oppo_roam">ORoaming</string>
+    <string name="gr_oppo_roam_tip">Do Googlovih storitev ni mogoče dostopati zaradi omejitve omrežja operaterja. Uporabite lokalno kartico SIM, preklopite na omrežje Wi-Fi ali kupite lokalni podatkovni paket prek možnosti »Gostovanje OPPO« in poskusite znova.</string>
+    <string name="gr_reinstall_progress_tip_content">%s je treba ponovno zagnati, da lahko uporabi ogrodje za Googlove storitve. Prosimo, počakajte...</string>
+    <string name="gr_space">Na voljo ni dovolj prostora. Počistite in poskusite znova.</string>
+    <string name="gr_succ">Inicializacija se je dokončala. Kliknite »V redu«, da zaženete %s.</string>
+    <string name="gr_succ_down">Ogrodje za Googlove storitve je bilo uspešno nameščeno. Kliknite, da zaženete %s.</string>
+    <string name="gr_tip_content">%s potrebuje ogrodje za Googlove storitve. Želite namestiti ogrodje za Googlove storitve?</string>
+    <string name="gr_tip_content_down">%s potrebuje ogrodje za Googlove storitve. Za prenos je potrebna določena količina podatkov. Želite prenesti in namestiti ogrodje za Googlove storitve?</string>
+    <string name="gr_tip_installing_gr">Ogrodje za Googlove storitve se namešča, aplikacija pa trenutno ni na voljo. Poskusite znova pozneje</string>
+    <string name="gr_tip_title">Opozorilo</string>
+    <string name="know_unavailable_ssid">Opomni pri vsakem preklopu</string>
+    <string name="month_day_year" formatted="false">%B %-e, %Y</string>
+    <string name="not_allow_running_process">Varnostni pravilnik preprečuje zagon aplikacije.</string>
+    <string name="notification_hidden_text">Vnesite, da prikažete vsebino sporočila</string>
+    <string name="oppo_lockscreen_carrier_default">No service</string>
+    <string name="oppo_sla_cancel">Prekliči</string>
+    <string name="oppo_sla_go_and_set">Odpri nastavitve</string>
+    <string name="oppo_sla_reminder">Za trenutno omrežje Wi-Fi je bilo zaznano, da je v slabem stanju. Če želite istočasno uporabljati omrežje Wi-Fi in mobilne podatke za bolj gladko internetno izkušnjo, vklopite »Pospeševanje omrežja po dveh kanalih«</string>
+    <string name="time_of_day" formatted="false">%-l:%M:%S %p</string>
+    <string name="type_wifi_connect_failed">Povezave z omrežjem Wi-Fi ni bilo mogoče vzpostaviti</string>
+    <string name="unavailable_ssid">Podatkovna povezava ni na voljo</string>
+    <string name="wifi_assistant_allow">Dovoli</string>
+    <string name="wifi_assistant_deny">Zavrni</string>
+    <string name="wifi_enhance_know">Razumem</string>
+    <string name="wifi_enhance_unvalid">Povezave z omrežjem ni bilo mogoče vzpostaviti</string>
+    <string name="wifi_p2p_message">Ali želite sprejeti povabilo za vzpostavitev povezave z napravo %1$s</string>
+    <string name="wlan_assistant_select">, želite dovoliti pomočniku za Wi-Fi, da preklopi na boljše omrežje?</string>
+    <string name="wlan_switch_data">, pomočnik za Wi-Fi je namesto vas preklopil na mobilno omrežje.</string>
+    <string name="wlan_switch_data_checkbox">Ne sprašuj več</string>
+    <string name="wlan_switch_data_message">To funkcijo lahko izklopite v meniju »Nastavitve > Wi-Fi > Pomočnik za Wi-Fi«.</string>
+    <string name="zzz_engineeringmode_warning_message">Tveganje okvare sistema/neodzivnosti sistema; tapnite, da zaprete</string>
+    <string name="zzz_engineeringmode_warning_title">Omogočen je »inženirski način«</string>
+</resources>

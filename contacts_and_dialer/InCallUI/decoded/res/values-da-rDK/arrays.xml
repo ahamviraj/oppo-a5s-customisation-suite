@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>Ikke markeret</item>
+        <item>Annonce</item>
+        <item>Forsikringssalg</item>
+        <item>Mistanke om bedrageri</item>
+        <item>Chikaneopkald</item>
+        <item>Ejendomsmæglere</item>
+        <item>Kurer og fastfood</item>
+        <item>Kurer og fastfood</item>
+        <item>Taxachauffør</item>
+        <item>Headhunter</item>
+        <item>Finansielle tjenester</item>
+        <item>Renovering og reparation</item>
+        <item>Hyppigt opkaldte numre</item>
+    </string-array>
+    <string-array name="absent_num">
+        <item>ABSENT NUMBER</item>
+        <item>ABSENTNUMBER</item>
+    </string-array>
+    <string-array name="international_idp">
+        <item>+33</item>
+    </string-array>
+    <string-array name="international_idp_values">
+        <item>0033</item>
+    </string-array>
+    <string-array name="voicemail_notification_vibrate_when_values">
+        <item>always</item>
+        <item>silent</item>
+        <item>never</item>
+    </string-array>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/group_list_layout" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:oppo="http://schemas.android.com/apk/res/oppo">
+    <view android:id="@id/list" android:paddingBottom="@oppo:dimen/M5" android:fitsSystemWindows="true" android:scrollbars="vertical" android:fadingEdge="none" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" oppo:springEnabled="true" oppo:fillDivider="false" class="com.android.contacts.widget.AutoScrollListView" style="@oppo:style/Widget.OPPO.ListView" />
+    <TextView android:gravity="center" android:id="@id/empty_view" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" style="@oppo:style/Widget.OPPO.ColorNoContentStyle" />
+    <RelativeLayout android:id="@id/loading" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.color.widget.ColorLoadingView android:id="@id/loading_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="234.0dip" android:layout_centerHorizontal="true" style="?oppo:attr/colorLoadingViewLargeStyle" />
+        <TextView android:textAppearance="?android:textAppearanceLarge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/loading" android:layout_below="@id/loading_view" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</RelativeLayout>

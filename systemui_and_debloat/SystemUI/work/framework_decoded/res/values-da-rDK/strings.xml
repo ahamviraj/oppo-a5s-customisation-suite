@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_good_ssid">vælg et andet Wi-Fi- eller mobil-netværk.</string>
+    <string name="available_ssid">Dårlig netværkskvalitet</string>
+    <string name="face_name_template">Ansigt %d</string>
+    <string name="gr_abandon">Forlad</string>
+    <string name="gr_cancel">Annuller</string>
+    <string name="gr_do_down">Installerer ...</string>
+    <string name="gr_do_down_down">Henter ..</string>
+    <string name="gr_down_tip_content">Installerer Google Services Framework, vent lidt ...</string>
+    <string name="gr_down_tip_content_down">Henter Google Services Framework, installation vil ske senere, vent lidt ...</string>
+    <string name="gr_exception">Fejl ved installation af Google Services Framework, prøv igen senere.</string>
+    <string name="gr_exception_down">Fejl ved hentning og installation af Google Services Framework, prøv igen senere.</string>
+    <string name="gr_network">Netværksanomalier, tjek netværksstatus og prøv igen.</string>
+    <string name="gr_never_remind">Påmind aldrig</string>
+    <string name="gr_no_oppo_roam_tip">Kunne ikke få adgang til Googles tjenester pga. begrænsning i mobilselskabets netværk. Anvend et lokalt SIM kort eller skifte til et Wi-Fi-netværk og prøv igen.</string>
+    <string name="gr_not_access_tip">Kunne ikke få adgang til Google-tjenester med det nuværende netværk.</string>
+    <string name="gr_ok">OK</string>
+    <string name="gr_oppo_roam">ORoaming</string>
+    <string name="gr_oppo_roam_tip">Kunne ikke få adgang til Googles tjenester pga. begrænsning i mobilselskabets netværk. Anvend et lokalt SIM-kort, skift til Wi-Fi-netværk, eller køb en lokal dataabonnement via \"OPPO Roaming\" og prøv igen.</string>
+    <string name="gr_reinstall_progress_tip_content">%s skal initialiseres til at bruge Google Services Framework, vent lidt ...</string>
+    <string name="gr_space">Pladsen er tilstrækkelig, rydop og prøv igen.</string>
+    <string name="gr_succ">Initialiseringen fuldført, klik på OK tfor at starte %s.</string>
+    <string name="gr_succ_down">Google Services Framework er blevet, klik på ok for at starte %s.</string>
+    <string name="gr_tip_content">%s skal bruge Google Services Framework, vil du installere Google Service Framework med det samme?</string>
+    <string name="gr_tip_content_down">%s skal bruge Google Services Framework, det vil forbruge noget data at hente det, hent og installere Google Service Framework med det samme?</string>
+    <string name="gr_tip_installing_gr">Google service framework bliver installeret, og appen er midlertidigt utilgængelig. Prøv igen senere</string>
+    <string name="gr_tip_title">Advarsel</string>
+    <string name="know_unavailable_ssid">Påmind ved hvert skift</string>
+    <string name="not_allow_running_process">Ifølge sikkerhedspolitikken har appen forbud mod at starte.</string>
+    <string name="oppo_lockscreen_carrier_default">No service</string>
+    <string name="type_wifi_connect_failed">WiFi-forbindelse mislykkedes</string>
+    <string name="unavailable_ssid">Ingen dataforbindelse</string>
+    <string name="wifi_assistant_allow">Tillad</string>
+    <string name="wifi_assistant_deny">Afvis</string>
+    <string name="wifi_enhance_know">Forstået</string>
+    <string name="wifi_enhance_unvalid">Kunne ikke at oprette forbindelse til netværk</string>
+    <string name="wlan_assistant_select">, tillad at Wi-Fi Assistant skifter netværket til en bedre?</string>
+    <string name="wlan_switch_data">, Wi-Fi Assistant har for dig skiftet til netværket til mobildata.</string>
+    <string name="wlan_switch_data_checkbox">Påmind ikke igen</string>
+    <string name="wlan_switch_data_message">Du kan slå denne funktion fra i \"Indstillinger - Wi-Fi - Wi-Fi Assistant\".</string>
+    <string name="zzz_engineeringmode_warning_message">Risiko for systemfejl/nedbrud, tryk for at lukke</string>
+    <string name="zzz_engineeringmode_warning_title">\"Ingenørtilstand\" aktiveret</string>
+</resources>

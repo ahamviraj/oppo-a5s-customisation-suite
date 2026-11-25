@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources version="10">
+    <Card title="FirstCard">
+        <Tile TileSpec="spec_feature_block_banner" IsApp="false" />
+        <Tile TileSpec="spec_feature_block_incall" IsApp="false" />
+        <Tile TileSpec="spec_game_hung_up" IsApp="false" />
+    </Card>
+    <Card title="SecondCard">
+        <Tile TileSpec="screen_shot" IsApp="false" />
+        <Tile TileSpec="screen_record" IsApp="false" />
+    </Card>
+    <Card title="ThirdCard" />
+</resources>

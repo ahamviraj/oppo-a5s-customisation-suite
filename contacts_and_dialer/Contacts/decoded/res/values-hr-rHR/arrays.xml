@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>Odaberite iz kontakata</item>
+        <item>Unesite broj ručno</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>Engleski</item>
+        <item>Pojednostavljeni kineski</item>
+        <item>Tradicionalni kineski</item>
+        <item>Japanski</item>
+        <item>Korejski</item>
+        <item>Ruski</item>
+        <item>Francuski</item>
+        <item>Njemački</item>
+        <item>Danski</item>
+        <item>Nizozemski</item>
+        <item>Finski</item>
+        <item>Mađarski</item>
+        <item>Talijanski</item>
+        <item>Norveški</item>
+        <item>Portugalski</item>
+        <item>Španjolski</item>
+        <item>Švedski</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>Svejedno dodaj</item>
+        <item>Zamijeni postojeći kontakt</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>Odznači</item>
+        <item>Reklamna poruka</item>
+        <item>Prodaja osiguranja</item>
+        <item>Moguća prijevara</item>
+        <item>Uznemiravajući pozivi</item>
+        <item>Agenti za trgovinu nekretninama</item>
+        <item>Dostava i odvoz</item>
+        <item>Dostava i odvoz</item>
+        <item>Vozač taksija</item>
+        <item>Agent za zapošljavanje</item>
+        <item>Financijske usluge</item>
+        <item>Obnova i popravci</item>
+        <item>Često pozivani broj</item>
+        <item>Broj službe za korisnike</item>
+        <item>Prijavljen sumnjivi broj</item>
+    </string-array>
+</resources>

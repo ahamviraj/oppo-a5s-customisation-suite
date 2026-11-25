@@ -1,0 +1,1156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<iconinfo>
+
+    <icon name="ic_launcher_smarthome.png" package="com.heytap.smarthome"/>   
+	<icon name="ic_launcher_findphone.png" package="com.coloros.findphone.client"/>   
+	<icon name="ic_launcher_findphone.png" package="com.coloros.findphone.client2"/>    
+	<icon name="ic_launcher_soloop.png" package="com.coloros.videoeditor"/>   
+	<icon name="ic_launcher_sim.png" package="com.android.stk"/>   
+	<icon name="ic_launcher_whatsapp.png" package="com.whatsapp"/>   
+	<icon name="ic_launcher_instagram.png" package="com.instagram.android"/>   
+	<icon name="ic_launcher_tiktok.png" package="com.ss.android.ugc.trill"/>   
+	<icon name="ic_launcher_tiktok.png" package="com.zhiliaoapp.musically"/>   
+	<icon name="ic_launcher_ucbrowser.png" package="com.UCMobile.intl"/>  
+	
+	<icon name="ic_launcher_flipkart.png" package="com.flipkart.android"/> 
+	
+	<icon name="ic_launcher_paytm.png" package="net.one97.paytm"/>   
+	<icon name="ic_launcher_shopee.png" package="com.shopee.ph"/>   
+	<icon name="ic_launcher_shopee.png" package="com.shopee.sg"/>   
+	<icon name="ic_launcher_shopee.png" package="com.shopee.id"/>   
+	<icon name="ic_launcher_shopee.png" package="com.shopee.my"/>   
+	<icon name="ic_launcher_shopee.png" package="com.shopee.vn"/>   
+	<icon name="ic_launcher_shopee.png" package="com.shopee.th"/>   
+	<icon name="ic_launcher_shopee.png" package="com.shopee.tw"/>   
+	<icon name="ic_launcher_fbmessenger.png" package="com.facebook.orca"/>   
+	<icon name="com.gojek.app.png" package="com.gojek.app"/>   
+	<icon name="ic_launcher_line.png" package="jp.naver.line.android"/>   
+	<icon name="ic_launcher_tokopedia.png" package="com.tokopedia.tkpd"/>   
+	<icon name="ic_launcher_grab.png" package="com.grabtaxi.passenger"/>   
+	<icon name="com.twitter.android.png" package="com.twitter.android"/>  	
+	<icon name="ic_launcher_freefire.png" package="com.dts.freefireth"/>   
+	<icon name="ic_launcher_mobilelegend.png" package="com.mobile.legends"/>   
+	<icon name="ic_launcher_pubgmobile.png"	package="com.tencent.ig"/>  
+	
+	
+<icon name="ic_launcher_oppo_contacts.png" package="com.android.contacts"/> 
+<icon name="ic_launcher_oppo_contacts.png" package="com.google.android.contacts"/>     
+<icon name="ic_launcher_dialer.png" package="com.android.dialer"/>
+<icon name="ic_launcher_dialer.png" package="com.google.android.dialer"/>   
+<icon name="ic_launcher_email.png" package="com.android.email"/>   
+<icon name="ic_launcher_radio.png" package="com.android.fmradio"/>   
+<icon name="ic_launcher_radio.png" package="com.mediatek.FMRadio"/>   
+<icon name="ic_launcher_radio.png" package="com.caf.fmradio"/>   
+<icon name="ic_launcher_smsmms.png" package="com.android.mms"/> 
+<icon name="ic_launcher_smsmms.png" package="com.google.android.apps.messaging"/>    
+<icon name="ic_launcher_settings.png" package="com.android.settings"/>   
+<icon name="ic_launcher_clock.png" package="com.coloros.alarmclock"/>   
+<icon name="ic_launcher_clock.png" package="com.oppo.alarmclock"/> 
+<icon name="ic_launcher_clock.png" package="com.oneplus.deskclock"/>    
+<icon name="ic_launcher_backuprestore.png" package="com.coloros.backuprestore"/>   
+<icon name="ic_launcher_backuprestore.png" package="com.oppo.backuprestore"/> 
+<icon name="ic_launcher_backuprestore.png" package="com.oneplus.backuprestore"/>   
+<icon name="ic_launcher_calcultor.png" package="com.coloros.calculator"/>   
+<icon name="ic_launcher_calcultor.png" package="com.android.calculator2"/> 
+<icon name="ic_launcher_calcultor.png" package="com.oneplus.calculator"/>  
+<icon name="com.google.android.calendar.png" package="com.coloros.calendar"/>   
+<icon name="com.google.android.calendar.png" package="com.google.android.calendar"/>   
+<icon name="com.google.android.calendar.png" package="com.android.calendar"/>   
+<icon name="com.google.android.calendar.png" package="com.oppo.widget.calendar"/>   
+<icon name="ic_launcher_gallery3d.png" package="com.coloros.gallery3d"/>   
+<icon name="ic_launcher_gallery3d.png" package="com.oppo.gallery3d"/> 
+<icon name="ic_launcher_gallery3d.png" package="com.oneplus.gallery"/>   
+<icon name="ic_launcher_gamespace.png" package="com.coloros.gamespaceui"/>   
+<icon name="ic_launcher_gamespace.png" package="com.coloros.gamespace"/>
+<icon name="ic_launcher_gamespace.png" package="com.oplus.games"/>    
+<icon name="ic_launcher_musiclink.png" package="com.coloros.musiclink"/>   
+<icon name="ic_launcher_onekeylockscreen.png" package="com.coloros.onekeylockscreen"/>   
+<icon name="ic_launcher_recorder.png" package="com.coloros.soundrecorder"/>   
+<icon name="ic_launcher_recorder.png" package="com.android.soundrecorder"/> 
+<icon name="ic_launcher_recorder.png" package="com.oneplus.soundrecorder"/>    
+<icon name="ic_launcher_video.png" package="com.coloros.video"/>   
+<icon name="ic_launcher_video.png" package="com.oppo.video"/>   
+<icon name="ic_launcher_weather.png" package="com.coloros.weather2"/>   
+<icon name="ic_launcher_weather.png" package="com.coloros.weather"/>   
+<icon name="ic_launcher_weather.png" package="com.oppo.weather"/> 
+<icon name="ic_launcher_weather.png" package="net.oneplus.weather"/>   
+<icon name="ic_launcher_weather.png" package="com.oppo.widget.smallweather"/>   
+<icon name="ic_launcher_browser.png" package="com.heytap.browser"/>   
+<icon name="ic_launcher_browser.png" package="com.android.browser"/>   
+<icon name="ic_launcher_browser.png" package="com.coloros.browser"/>   
+<icon name="ic_launcher_nearme_market.png" package="com.heytap.market"/>   
+<icon name="ic_launcher_nearme_market.png" package="com.oppo.market"/>   				
+<icon name="ic_launcher_themespace.png"	package="com.heytap.themestore"/> 
+<icon name="ic_launcher_themespace.png"	package="com.oplus.themestore"/>     
+<icon name="ic_launcher_camera.png" package="com.oppo.camera"/> 
+<icon name="ic_launcher_camera.png" package="com.oplus.camera"/>  
+<icon name="ic_launcher_music.png" package="com.oppo.music"/>   
+<icon name="ic_launcher_redteamobile_roaming.png" package="com.redteamobile.roaming"/>   
+<icon name="cn.wps.moffice_eng.png" package="cn.wps.moffice_eng"/>   
+<icon name="com.facebook.katana.png" package="com.facebook.katana"/>   
+<icon name="com.google.android.keep.png" package="com.google.android.keep"/>   
+<icon name="com.android.chrome.png" package="com.android.chrome"/>   
+<icon name="com.android.vending.png" package="com.android.vending"/>   
+<icon name="ic_launcher_securesafe.png" package="com.coloros.phonemanager"/>   
+<icon name="ic_launcher_securesafe.png" package="com.coloros.safecenter"/>   
+<icon name="ic_launcher_tips.png" package="com.coloros.operationtips"/>  
+
+	<!--录音机-->
+   <icon name="ic_launcher_recorder.png" package="com.coloros.soundrecorder"/>  
+   <!--时钟-->
+   <icon name="ic_launcher_clock.png" package="com.coloros.alarmclock"/>  
+   <icon name="ic_launcher_clock.png" package="com.oppo.alarmclock"/>  
+   <!-- 视频 -->  
+   <icon name="ic_launcher_video.png" package="com.oppo.video"/>  
+   <icon name="ic_launcher_video.png" package="com.coloros.video"/>  
+   <icon name="ic_launcher_video.png" package="com.tencent.tvoem"/>   
+   <!-- 相册 -->  
+  <icon name="ic_launcher_gallery3d.png" package="com.oppo.gallery3d"/>  
+  <icon name="ic_launcher_gallery3d.png" package="com.coloros.gallery3d"/>  
+   <!--文件管理-->
+  <icon name="ic_launcher_filemanager.png" package="com.coloros.filemanager"/>  
+  <icon name="ic_launcher_filemanager.png" package="com.oppo.filemanager"/>  	
+  <!-- 指南针 -->  
+  <icon name="ic_launcher_compass.png" package="com.oppo.compass"/>  
+  <icon name="ic_launcher_compass.png" package="com.coloros.compass"/>  
+  <icon name="ic_launcher_compass.png" package="com.coloros.compass2"/>   
+  <!-- 天气 -->  
+  <icon name="ic_launcher_weather.png" package="com.oppo.weather"/>  
+  <icon name="ic_launcher_weather.png" package="com.coloros.weather"/>  
+  <icon name="ic_launcher_weather.png" package="com.coloros.weather2"/>  
+  <icon name="ic_launcher_weather.png" package="com.oppo.widget.smallweather"/>  
+  <!--备份与恢复-->
+  <icon name="ic_launcher_backuprestore.png" package="com.coloros.backuprestore"/>  	
+  <icon name="ic_launcher_backuprestore.png" package="com.oppo.backuprestore"/>  
+	<!--安全中心-->
+   <icon name="ic_launcher_securesafe.png" package="com.coloros.safecenter"/>  
+   <icon name="ic_launcher_securesafe.png" package="com.coloros.phonemanager"/>  
+   <icon name="ic_launcher_securesafe.png" package="com.oppo.safe"/>  
+   <icon name="ic_launcher_securesafe.png" package="com.color.safecenter"/>  	
+	<!--插件时钟-->
+	<icon name="ic_launcher_clock.png" package="com.coloros.widget.smallweather"/>  	
+	<!--书城-->
+	<icon name="ic_launcher_bookstore.png" package="com.oppo.book"/>  	
+    <icon name="ic_launcher_book_store.png"  package="com.oppo.book"/>  	
+	<!--阅读-->
+	<icon name="ic_launcher_nearme_reader.png" package="com.oppo.reader"/>  	
+	<!-- 查找手机 -->  
+   <icon name="ic_launcher_findphone_client.png" package="com.coloros.findphone.client"/>  
+   <icon name="ic_launcher_findphone_client.png" package="com.coloros.findphone.client2"/>  
+	<!--一键锁屏-->
+	<icon name="ic_launcher_onekeylockscreen.png" package="com.coloros.onekeylockscreen"/>   
+	<!--智能扫一扫-->
+	<icon name="ic_launcher_ocrscanner.png"  package="com.coloros.ocrscanner"/>  
+	<!--流量超市-->
+    <icon name="ic_launcher_flowmarket.png"  package="com.coloros.flowmarket"/>  
+	<!--游戏空间-->
+    <icon name="ic_launcher_gamespace.png"  package="com.coloros.gamespace"/>  
+	<!--使用技巧-->
+	<icon name="ic_launcher_tips.png"  package="com.coloros.operationtips"/>  
+	<!--语音助手-->
+    <icon name="ic_launcher_speechassist.png" package="com.coloros.speechassist"/>  
+    <icon name="ic_launcher_speechassist.png" package="com.coloros.speechassist.engine"/>  
+	<!--OPPO漫游-->
+	<icon name="ic_launcher_redteamobile_roaming.png" package="com.redteamobile.roaming"/>  	
+	<icon name="ic_launcher_redteamobile_roaming.png" package="com.redteamobile.oppo.roaming"/>  		
+	
+	
+  <!-- OS6.0新增系统应用(系统内置必须适配) -->  
+  <!-- OPPO小游戏 -->  
+  <icon name="ic_launcher_nearme_play.png" package="com.nearme.play"/>  
+  <!-- OPPO钱包 -->  
+  <icon name="ic_launcher_wallet.png" package="com.coloros.wallet"/>  
+  <!-- 远程守护 -->  
+  <icon name="ic_launcher_familyguard.png" package="com.coloros.familyguard"/>  
+  <!-- 智能家居 -->  
+  <icon name="ic_launcher_ohome.png" package="com.oppo.ohome"/>  
+  <!-- 短视频 -->  
+  <icon name="ic_launcher_yoli.png" package="com.coloros.yoli"/>  
+  
+     <!-- (系统内置必须适配) -->  
+  <icon name="ic_launcher_oppo_contacts.png" package="com.android.contacts"/>   <!--联系人--> 
+  <icon name="ic_launcher_im.png" package="com.oppo.im"/>  
+  <icon name="ic_launcher_aruler.png" package="com.coloros.aruler"/>  
+
+
+	
+	<!--邮件-->
+  <icon name="ic_launcher_email.png" package="com.android.email"/>  
+	<!--拨号-->
+   <icon name="ic_launcher_dialer.png" package="com.android.dialer"/>  
+   <icon name="ic_launcher_dialer.png" package="com.android.phone"/>   	
+	
+  <!-- OPPO浏览器 -->  
+  <icon name="ic_launcher_browser.png" package="com.android.browser"/>  
+  <icon name="ic_launcher_browser.png" package="com.coloros.browser"/>  
+   <!-- 主题商店 -->  
+  <icon name="ic_launcher_themespace.png" package="com.nearme.themespace"/>  
+  <icon name="ic_launcher_themespace.png" package="com.nearme.themestore"/>   
+  <!-- 便签 -->  
+  <icon name="ic_launcher_nearme_note.png" package="com.nearme.note"/>  
+  <icon name="ic_launcher_nearme_note.png" package="com.coloros.note"/>    
+  <!-- 计算器 -->  
+  <icon name="ic_launcher_calcultor.png" package="com.android.calculator2"/>  
+  <icon name="ic_launcher_calcultor.png" package="com.coloros.calculator"/>  
+
+  <!--新增图标-->
+  <icon name="ic_launcher_standardar_service.png" package="com.standardar.service"/>  
+  <icon name="ic_launcher_musiclink.png"  package="com.coloros.musiclink"/>  
+ 
+ <!--录音-->
+  <icon name="ic_launcher_recorder.png" package="com.android.soundrecorder"/>
+<icon name="ic_launcher_recorder.png" package="com.oneplus.soundrecorder"/>    
+  <icon name="ic_launcher_recorder.png" package="oppo.multimedia.soundrecorder"/>   
+ 
+  <icon name="ic_launcher_calender.png" package="com.android.calendar"/>  <!--日历-->
+  <icon name="ic_launcher_bt_share.png" package="com.android.bluetooth"/>  
+  <icon name="ic_launcher_locknow.png" package="com.android.systemui"/>  
+ 
+  <icon name="ic_launcher_roam_color.png" package="com.android.phone"/>  
+  <icon name="ic_launcher_download.png" package="com.android.providers.downloads"/>    
+	
+	
+
+
+
+
+	<icon name="ic_launcher_music.png" package="com.oppo.music"/>   <!--音乐-->
+
+	<icon name="ic_launcher_camera.png" package="com.oppo.camera"/>  <!--相机-->
+
+	<icon name="ic_launcher_locknow.png" package="com.oppo.LockNow"/>  
+	<icon name="ic_launcher_locknow.png" package="com.android.systemui"/>  
+
+
+	<icon name="ic_launcher_flash_light.png" package="com.oppo.flashlight"/>  <!--手电筒-->
+	
+	<!--收音机-->
+   <icon name="ic_launcher_radio.png" package="com.caf.fmradio"/>  
+   <icon name="ic_launcher_radio.png" package="com.mediatek.FMRadio"/>  
+   <icon name="ic_launcher_radio.png" package="com.android.fmradio"/>   
+	
+
+	<icon name="ic_launcher_roam_color.png" package="com.android.phone"/>  
+	<icon name="ic_launcher_operation_manual.png" package="com.oppo.operationManual"/>  
+	<icon name="ic_launcher_nearme_ota.png" package="com.oppo.ota"/>  
+
+
+
+
+	<icon name="ic_launcher_widget_moodalbum.png" package="com.oppo.widget.moodalbum"/>  
+	<icon name="ic_launcher_widget_musicpage.png" package="com.oppo.widget.musicpage"/>  
+	<icon name="ic_launcher_download.png" package="com.android.providers.downloads"/>  
+	<icon name="ic_launcher_home.png" package="com.oppo.launcher"/>  
+	
+	<icon name="ic_launcher_nearme_market.png" package="com.oppo.market"/>  <!--软件商店-->
+	<icon name="ic_launcher_nearme_cloudservice.png" package="com.nearme.ocloud"/>  
+	<icon name="ic_launcher_nearme_ulikebeauty.png" package="com.oppo.ubeauty"/>  <!--购物中心-->
+	<icon name="ic_launcher_nearme_reader.png" package="com.oppo.reader"/>  <!--阅读-->
+	<icon name="ic_launcher_nearme_usercenter.png" package="com.oppo.usercenter"/>  <!--会员中心-->
+	<icon name="ic_launcher_nearme_gamecenter.png" package="com.nearme.gamecenter"/>  <!--游戏中心-->
+	<icon name="ic_launcher_nearme_oppotribune.png" package="com.oppo.community"/>  <!--OPPO乐园/OPPO+-->
+	
+	<icon name="ic_launcher_feedback.png" package="com.nearme.feedback"/>  
+
+	<icon name="ic_launcher_xmgd_navigator.png" package="com.autonavi.xmgd.navigator.oppo"/>  
+	<icon name="ic_launcher_xmgd_navigator.png" package="com.autonavi.xmgd.navigator"/>  
+	<icon name="ic_launcher_xmgd_navigator.png" package="com.autonavi.xmgd.navigator.tob"/>  
+	<icon name="ic_launcher_virusscan.png" package="com.oppo.virusdetect"/>  
+	<icon name="ic_launcher_privacyprotect.png" package="com.oppo.safe"/>  
+	<icon name="ic_launcher_purebackground.png" package="com.oppo.purebackground"/>  
+	<icon name="ic_launcher_pwrmgr.png" package="com.oppo.powermanager"/>  
+	<icon name="ic_launcher_visitormode.png" package="com.oppo.vistormode"/>  
+	<icon name="ic_launcher_holidaymode.png" package="com.oppo.holidaymode"/>  
+	<icon name="ic_launcher_traffic_monitor.png" package="com.oppo.trafficmonitor"/>  
+	<icon name="ic_launcher_permission.png" package="com.oppo.safe"/>  
+
+
+	
+	
+	<!--必做第三方-->
+	<icon name="ic_launcher_tencent_mobileqq.png" package="com.tencent.mobileqq"/>  
+	<icon name="ic_launcher_sina_weibo.png" package="com.sina.weibo"/>  
+	<icon name="ic_launcher_taobao.png" package="com.taobao.taobao"/>  
+	<icon name="ic_launcher_tencent_mm.png" package="com.tencent.mm"/>  
+	<icon name="ic_launcher_qq_qzone.png" package="com.qzone"/>  
+	<icon name="ic_launcher_mt_mtxx.png" package="com.mt.mtxx.mtxx"/>  
+	<icon name="ic_launcher_baidumap.png" package="com.baidu.BaiduMap"/>  
+	<icon name="ic_launcher_sohuvideo.png" package="com.sohu.sohuvideo"/>  
+	<icon name="ic_launcher_netease_newsreader.png" package="com.netease.newsreader.activity"/>  
+	<icon name="ic_launcher_alipaygphone.png" package="com.eg.android.AlipayGphone"/>  
+	
+	<!-- Ovideo -->
+	<icon name="ic_launcher_hiscene_app_o_video.png" package="com.hiscene.app"/>  
+	<!--蓝牙小叮当2.0 -->
+	<icon name="ic_launcher_oppo_ble_accessory.png" package="oppo.wearable.oclick2"/>  
+	<icon name="ic_launcher_oppo_ble_accessory.png" package="com.oppo.wearable.oclick2"/>  
+	<icon name="ic_launcher_coloros_ve.png" package="com.coloros.ve"/>  
+	<icon name="ic_launcher_nfc_tag.png" package="com.oppo.tag"/>  
+	<icon name="ic_launcher_bt_share.png" package="com.android.bluetooth"/>  
+	<icon name="ic_launcher_splitscreen.png" package="com.coloros.SplitScreenIntelligence"/>  
+	<!-- 遥控器 -->
+	<icon name="ic_launcher_remote.png" package="com.oppo.remotectrl"/>  
+	<!-- 骚扰拦截 -->
+	<icon name="ic_launcher_blacklist.png" package="com.oppo.blacklist"/>  
+	<!-- 卡酷闪包 -->
+	<icon name="ic_launcher_nxp_wallet_oppo.png" package="com.nxp.wallet.oppo"/>  
+	<!-- O-Band -->
+	<icon name="ic_launcher_oppo_wearable.png" package="com.oppo.wearable"/>  
+
+<!-- 截止2019.07.11最新 系统图标必填代码，以下放第三方常用图标代码-->
+
+<icon name="air.tv.douyu.android.png" package="air.tv.douyu.android"/>  
+<icon name="bubei.tingshu.png" package="bubei.tingshu"/>  
+<icon name="cmb.pb.png" package="cmb.pb"/>  
+<icon name="cn.cntv.png" package="cn.cntv"/>  
+<icon name="cn.jj.png" package="cn.jj"/>  
+<icon name="cn.kuwo.player.png" package="cn.kuwo.player"/>  
+<icon name="cn.opda.a.phonoalbumshoushou.png" package="cn.opda.a.phonoalbumshoushou"/>  
+<icon name="cn.quicktv.androidpro.png" package="cn.quicktv.androidpro"/>  
+<icon name="cn.wps.moffice_eng.png" package="cn.wps.moffice_eng"/>  
+<icon name="cn.xiaochuankeji.tieba.png" package="cn.xiaochuankeji.tieba"/>  
+<icon name="com.MobileTicket.png" package="com.MobileTicket"/>  
+<icon name="com.Qunar.png" package="com.Qunar"/>  
+<icon name="com.UCMobile.intl.png" package="com.UCMobile.intl"/>  
+<icon name="com.UCMobile.png" package="com.UCMobile"/>  
+<icon name="com.UCMobile.x86.png" package="com.UCMobile.x86"/>  
+<icon name="com.achievo.vipshop.png" package="com.achievo.vipshop"/>  
+<icon name="com.ailk.ech.woxin.png" package="com.ailk.ech.woxin"/>  
+<icon name="com.alibaba.wireless.png" package="com.alibaba.wireless"/>  
+<icon name="com.alipay.mobile.quinox.LauncherActivity.png" package="com.alipay.mobile.quinox.LauncherActivity"/>  
+<icon name="com.alipay.security.mobile.authentication.huawei.png" package="com.alipay.security.mobile.authentication.huawei"/>  
+<icon name="com.alipay.security.mobile.authenticator.png" package="com.alipay.security.mobile.authenticator"/>  
+<icon name="com.android.bankabc.png" package="com.android.bankabc"/>  
+<icon name="com.android.ctrip.gs.png" package="com.android.ctrip.gs"/>  
+<icon name="com.autonavi.minimap.png" package="com.autonavi.minimap"/>  
+<icon name="com.babycloud.hanju.png" package="com.babycloud.hanju"/>  
+<icon name="com.baicizhan.dict.png" package="com.baicizhan.dict"/>  
+<icon name="com.baicizhan.ireading.png" package="com.baicizhan.ireading"/>  
+<icon name="com.baidu.BaiduMap.png" package="com.baidu.BaiduMap"/>  
+<icon name="com.baidu.baidutranslate.png" package="com.baidu.baidutranslate"/>  
+<icon name="com.baidu.browser.apps.png" package="com.baidu.browser.apps"/>  
+<icon name="com.baidu.homework.png" package="com.baidu.homework"/>  
+<icon name="com.baidu.iknow.png" package="com.baidu.iknow"/>  
+<icon name="com.baidu.input.png" package="com.baidu.input"/>  
+<icon name="com.baidu.mobilesecurity.intl.png" package="com.baidu.mobilesecurity.intl"/>  
+<icon name="com.baidu.netdisk.png" package="com.baidu.netdisk"/>  
+<icon name="com.baidu.searchbox.lite.png" package="com.baidu.searchbox.lite"/>  
+<icon name="com.baidu.searchbox.png" package="com.baidu.searchbox"/>  
+<icon name="com.baidu.tieba.png" package="com.baidu.tieba"/>  
+<icon name="com.baidu.tieba_mini.png" package="com.baidu.tieba_mini"/>  
+<icon name="com.bankcomm.Bankcomm.png" package="com.bankcomm.Bankcomm"/>  
+<icon name="com.bankcomm.maidanba.png" package="com.bankcomm.maidanba"/>  
+<icon name="com.benqu.wuta.png" package="com.benqu.wuta"/>  
+<icon name="com.bmcc.ms.ui.png" package="com.bmcc.ms.ui"/>  
+<icon name="com.by.butter.camera.png" package="com.by.butter.camera"/>  
+<icon name="com.cainiao.wireless.png" package="com.cainiao.wireless"/>  
+<icon name="com.campmobile.snow.png" package="com.campmobile.snow"/>  
+<icon name="com.campmobile.snowcamera.png" package="com.campmobile.snowcamera"/>  
+<icon name="com.changba.png" package="com.changba"/>  
+<icon name="com.chaozh.iReaderFree.png" package="com.chaozh.iReaderFree"/>  
+<icon name="com.chaozh.iReaderFree15.png" package="com.chaozh.iReaderFree15"/>  
+<icon name="com.chinamworld.bocmbci.png" package="com.chinamworld.bocmbci"/>  
+<icon name="com.chinamworld.main.png" package="com.chinamworld.main"/>  
+<icon name="com.cinema2345.png" package="com.cinema2345"/>  
+<icon name="com.cleanmaster.mguard_cn.png" package="com.cleanmaster.mguard_cn"/>  
+<icon name="com.cmbchina.ccd.pluto.cmbActivity.png" package="com.cmbchina.ccd.pluto.cmbActivity"/>  
+<icon name="com.cmcc.png" package="com.cmcc"/>  
+<icon name="com.cmplay.tiles2_cn.huawei.png" package="com.cmplay.tiles2_cn.huawei"/>  
+<icon name="com.cmplay.tiles2_cn.mi.png" package="com.cmplay.tiles2_cn.mi"/>  
+<icon name="com.cmplay.tiles2_cn.png" package="com.cmplay.tiles2_cn"/>  
+<icon name="com.cmplay.tiles2_cn.vivo.png" package="com.cmplay.tiles2_cn.vivo"/>  
+<icon name="com.cmplay.tiles2_cn.wdj.png" package="com.cmplay.tiles2_cn.wdj"/>  
+<icon name="com.cqmc.client.png" package="com.cqmc.client"/>  
+<icon name="com.ct.client.png" package="com.ct.client"/>  
+<icon name="com.cubic.autohome.png" package="com.cubic.autohome"/>  
+<icon name="com.dianping.t.png" package="com.dianping.t"/>  
+<icon name="com.dianping.v1.png" package="com.dianping.v1"/>  
+<icon name="com.dianxinos.optimizer.channel.png" package="com.dianxinos.optimizer.channel"/>  
+<icon name="com.didi.sdk.app.DidiLoadDexActivity.png" package="com.didi.sdk.app.DidiLoadDexActivity"/>  
+<icon name="com.douban.frodo.png" package="com.douban.frodo"/>  
+<icon name="com.doudizhu.huawei.png" package="com.doudizhu.huawei"/>  
+<icon name="com.doudou.ysvideo.png" package="com.doudou.ysvideo"/>  
+<icon name="com.duowan.kiwi.png" package="com.duowan.kiwi"/>  
+<icon name="com.duowan.mobile.png" package="com.duowan.mobile"/>  
+<icon name="com.eg.android.AlipayGphone.png" package="com.eg.android.AlipayGphone"/>  
+<icon name="com.example.businesshall.png" package="com.example.businesshall"/>  
+<icon name="com.fenbi.android.solar.png" package="com.fenbi.android.solar"/>  
+<icon name="com.ggeye.jiakao.api.png" package="com.ggeye.jiakao.api"/>  
+<icon name="com.gotokeep.keep.png" package="com.gotokeep.keep"/>  
+<icon name="com.greenpoint.android.mc10086.activity.png" package="com.greenpoint.android.mc10086.activity"/>  
+<icon name="com.gtgj.view.png" package="com.gtgj.view"/>  
+<icon name="com.handsgo.jiakao.android.png" package="com.handsgo.jiakao.android"/>  
+<icon name="com.happyelements.AndroidAnimal.mi.png" package="com.happyelements.AndroidAnimal.mi"/>  
+<icon name="com.happyelements.AndroidAnimal.png" package="com.happyelements.AndroidAnimal"/>  
+<icon name="com.happyelements.AndroidAnimal.qq.png" package="com.happyelements.AndroidAnimal.qq"/>  
+<icon name="com.happyelements.AndroidAnimal.wdj.png" package="com.happyelements.AndroidAnimal.wdj"/>  
+<icon name="com.happyelements.hellolua.MainActivity.png" package="com.happyelements.hellolua.MainActivity"/>  
+<icon name="com.hj.tv.png" package="com.hj.tv"/>  
+<icon name="com.huawei.mw.png" package="com.huawei.mw"/>  
+<icon name="com.hunantv.imgo.activity.png" package="com.hunantv.imgo.activity"/>  
+<icon name="com.hunantv.imgo.png" package="com.hunantv.imgo"/>  
+<icon name="com.icbc.im.png" package="com.icbc.im"/>  
+<icon name="com.icbc.png" package="com.icbc"/>  
+<icon name="com.icloud.game.yzhlddz.wdj.png" package="com.icloud.game.yzhlddz.wdj"/>  
+<icon name="com.iflytek.inputmethod.png" package="com.iflytek.inputmethod"/>  
+<icon name="com.immomo.momo.png" package="com.immomo.momo"/>  
+<icon name="com.jd.jrapp.png" package="com.jd.jrapp"/>  
+<icon name="com.jingdong.app.mall.png" package="com.jingdong.app.mall"/>  
+<icon name="com.jingyao.easybike.png" package="com.jingyao.easybike"/>  
+<icon name="com.jiongji.andriod.card.png" package="com.jiongji.andriod.card"/>  
+<icon name="com.jsmcc.png" package="com.jsmcc"/>  
+<icon name="com.kascend.chushou.png" package="com.kascend.chushou"/>  
+<icon name="com.kiloo.subwaysurf.png" package="com.kiloo.subwaysurf"/>  
+<icon name="com.kingpoint.gmcchh.png" package="com.kingpoint.gmcchh"/>  
+<icon name="com.kuaidi.daijia.driver.png" package="com.kuaidi.daijia.driver"/>  
+<icon name="com.kuaikan.comic.png" package="com.kuaikan.comic"/>  
+<icon name="com.kugou.android.png" package="com.kugou.android"/>  
+<icon name="com.lantern.launcher.ui.MainActivity.png" package="com.lantern.launcher.ui.MainActivity"/>  
+<icon name="com.le123.ysdq.png" package="com.le123.ysdq"/>  
+<icon name="com.leku.hmsq.png" package="com.leku.hmsq"/>  
+<icon name="com.lemon.faceu.png" package="com.lemon.faceu"/>  
+<icon name="com.linecorp.b612.android.png" package="com.linecorp.b612.android"/>  
+<icon name="com.lingan.seeyou.png" package="com.lingan.seeyou"/>  
+<icon name="com.liulishuo.engzo.png" package="com.liulishuo.engzo"/>  
+<icon name="com.lncmcc.sjyyt.png" package="com.lncmcc.sjyyt"/>  
+<icon name="com.meitu.meipailite.png" package="com.meitu.meipailite"/>  
+<icon name="com.meitu.meipaimv.png" package="com.meitu.meipaimv"/>  
+<icon name="com.meitu.meiyancamera.png" package="com.meitu.meiyancamera"/>  
+<icon name="com.meitu.wheecam.png" package="com.meitu.wheecam"/>  
+<icon name="com.mfp.jelly.huawei.png" package="com.mfp.jelly.huawei"/>  
+<icon name="com.mfp.jelly.oppo.png" package="com.mfp.jelly.oppo"/>  
+<icon name="com.mfp.jelly.vivo.png" package="com.mfp.jelly.vivo"/>  
+<icon name="com.mfp.jelly.wdj.png" package="com.mfp.jelly.wdj"/>  
+<icon name="com.mfp.jelly.xiaomi.png" package="com.mfp.jelly.xiaomi"/>  
+<icon name="com.mfp.jelly.yingyongbao.png" package="com.mfp.jelly.yingyongbao"/>  
+<icon name="com.microsoft.office.excel.png" package="com.microsoft.office.excel"/>  
+<icon name="com.microsoft.office.word.png" package="com.microsoft.office.word"/>  
+<icon name="com.minitech.miniworld.TMobile.mi.png" package="com.minitech.miniworld.TMobile.mi"/>  
+<icon name="com.minitech.miniworld.huawei.png" package="com.minitech.miniworld.huawei"/>  
+<icon name="com.minitech.miniworld.nearme.gamecenter.png" package="com.minitech.miniworld.nearme.gamecenter"/>  
+<icon name="com.minitech.miniworld.vivo.png" package="com.minitech.miniworld.vivo"/>  
+<icon name="com.minitech.miniworld.wdj.png" package="com.minitech.miniworld.wdj"/>  
+<icon name="com.mobike.mobikeapp.png" package="com.mobike.mobikeapp"/>  
+<icon name="com.mojang.minecraftpe.elm.png" package="com.mojang.minecraftpe.elm"/>  
+<icon name="com.mojang.minecraftpe.png" package="com.mojang.minecraftpe"/>  
+<icon name="com.moji.miweather.png" package="com.moji.miweather"/>  
+<icon name="com.moji.mjweather.light.png" package="com.moji.mjweather.light"/>  
+<icon name="com.moji.mjweather.png" package="com.moji.mjweather"/>  
+<icon name="com.mt.mtxx.mtxx.png" package="com.mt.mtxx.mtxx"/>  
+<icon name="com.mugua.mgvideo.png" package="com.mugua.mgvideo"/>  
+<icon name="com.mydream.wifi.png" package="com.mydream.wifi"/>  
+<icon name="com.netease.cloudmusic.png" package="com.netease.cloudmusic"/>  
+<icon name="com.netease.dwrg.aligames.png" package="com.netease.dwrg.aligames"/>  
+<icon name="com.netease.dwrg.huawei.png" package="com.netease.dwrg.huawei"/>  
+<icon name="com.netease.dwrg.mi.png" package="com.netease.dwrg.mi"/>  
+<icon name="com.netease.dwrg.nearme.gamecenter.png" package="com.netease.dwrg.nearme.gamecenter"/>  
+<icon name="com.netease.dwrg5.vivo.png" package="com.netease.dwrg5.vivo"/>  
+<icon name="com.netease.hyxd.aligames.png" package="com.netease.hyxd.aligames"/>  
+<icon name="com.netease.hyxd.huawei.png" package="com.netease.hyxd.huawei"/>  
+<icon name="com.netease.hyxd.nearme.gamecenter.png" package="com.netease.hyxd.nearme.gamecenter"/>  
+<icon name="com.netease.hyxd.vivo.png" package="com.netease.hyxd.vivo"/>  
+<icon name="com.netease.mail.png" package="com.netease.mail"/>  
+<icon name="com.netease.mc.aligames.png" package="com.netease.mc.aligames"/>  
+<icon name="com.netease.mc.baidu.png" package="com.netease.mc.baidu"/>  
+<icon name="com.netease.mc.huawei.png" package="com.netease.mc.huawei"/>  
+<icon name="com.netease.mc.mi.png" package="com.netease.mc.mi"/>  
+<icon name="com.netease.mc.nearme.gamecenter.png" package="com.netease.mc.nearme.gamecenter"/>  
+<icon name="com.netease.mc.vivo.png" package="com.netease.mc.vivo"/>  
+<icon name="com.netease.minecraft.flyme.png" package="com.netease.minecraft.flyme"/>  
+<icon name="com.netease.mobimail.png" package="com.netease.mobimail"/>  
+<icon name="com.netease.newsreader.activity.png" package="com.netease.newsreader.activity"/>  
+<icon name="com.netease.onmyoji.Launcher.png" package="com.netease.onmyoji.Launcher"/>  
+<icon name="com.netease.onmyoji.huawei.png" package="com.netease.onmyoji.huawei"/>  
+<icon name="com.netease.onmyoji.mi.png" package="com.netease.onmyoji.mi"/>  
+<icon name="com.netease.onmyoji.mz.png" package="com.netease.onmyoji.mz"/>  
+<icon name="com.netease.onmyoji.nearme.gamecenter.png" package="com.netease.onmyoji.nearme.gamecenter"/>  
+<icon name="com.netease.onmyoji.vivo.png" package="com.netease.onmyoji.vivo"/>  
+<icon name="com.netease.onmyoji.wdj.png" package="com.netease.onmyoji.wdj"/>  
+<icon name="com.netease.pineapple.vcr.png" package="com.netease.pineapple.vcr"/>  
+<icon name="com.netease.vopen.png" package="com.netease.vopen"/>  
+<icon name="com.netease.wdsj.yyxx.nubia.png" package="com.netease.wdsj.yyxx.nubia"/>  
+<icon name="com.netease.zjz.huawei.png" package="com.netease.zjz.huawei"/>  
+<icon name="com.netease.zjz.mi.png" package="com.netease.zjz.mi"/>  
+<icon name="com.netease.zjz.uc.png" package="com.netease.zjz.uc"/>  
+<icon name="com.netease.zjz.vivo.png" package="com.netease.zjz.vivo"/>  
+<icon name="com.netease.zjz2.nearme.gamecenter.png" package="com.netease.zjz2.nearme.gamecenter"/>  
+<icon name="com.nxyd.resource.png" package="com.nxyd.resource"/>  
+<icon name="com.og.danjiddz.huawei.png" package="com.og.danjiddz.huawei"/>  
+<icon name="com.og.danjiddz.vivo.png" package="com.og.danjiddz.vivo"/>  
+<icon name="com.outfit7.mytalkingtom.vivo.png" package="com.outfit7.mytalkingtom.vivo"/>  
+<icon name="com.outfit7.mytalkingtomfree.HUAWEI.png" package="com.outfit7.mytalkingtomfree.HUAWEI"/>  
+<icon name="com.outfit7.mytalkingtomfree.nearme.gamecenter.png" package="com.outfit7.mytalkingtomfree.nearme.gamecenter"/>  
+<icon name="com.outfit7.mytalkingtomfree.png" package="com.outfit7.mytalkingtomfree"/>  
+<icon name="com.outfit7.mytalkingtomfree.wdj.png" package="com.outfit7.mytalkingtomfree.wdj"/>  
+<icon name="com.outfit7.talkingtom2free.HUAWEI.png" package="com.outfit7.talkingtom2free.HUAWEI"/>  
+<icon name="com.outfit7.talkingtom2free.nearme.gamecenter.png" package="com.outfit7.talkingtom2free.nearme.gamecenter"/>  
+<icon name="com.outfit7.talkingtom2free.png" package="com.outfit7.talkingtom2free"/>  
+<icon name="com.outfit7.talkingtom2free.vivo.png" package="com.outfit7.talkingtom2free.vivo"/>  
+<icon name="com.outfit7.talkingtomgoldrun.HUAWEI.png" package="com.outfit7.talkingtomgoldrun.HUAWEI"/>  
+<icon name="com.outfit7.talkingtomgoldrun.mi.png" package="com.outfit7.talkingtomgoldrun.mi"/>  
+<icon name="com.outfit7.talkingtomgoldrun.nearme.gamecenter.png" package="com.outfit7.talkingtomgoldrun.nearme.gamecenter"/>  
+<icon name="com.outfit7.talkingtomgoldrun.vivo.png" package="com.outfit7.talkingtomgoldrun.vivo"/>  
+<icon name="com.p1.mobile.putong.png" package="com.p1.mobile.putong"/>  
+<icon name="com.panda.videoliveplatform.png" package="com.panda.videoliveplatform"/>  
+<icon name="com.picsart.studio.png" package="com.picsart.studio"/>  
+<icon name="com.pinguo.edit.sdk.png" package="com.pinguo.edit.sdk"/>  
+<icon name="com.pplive.androidpad.png" package="com.pplive.androidpad"/>  
+<icon name="com.pplive.androidphone.nubia.png" package="com.pplive.androidphone.nubia"/>  
+<icon name="com.pplive.androidphone.png" package="com.pplive.androidphone"/>  
+<icon name="com.qihoo.cleandroid_cn.png" package="com.qihoo.cleandroid_cn"/>  
+<icon name="com.qihoo.video.png" package="com.qihoo.video"/>  
+<icon name="com.qihoo360.mobilesafe.png" package="com.qihoo360.mobilesafe"/>  
+<icon name="com.qileyx.ddz.vivo.png" package="com.qileyx.ddz.vivo"/>  
+<icon name="com.qileyx.ddz2.vivo.png" package="com.qileyx.ddz2.vivo"/>  
+<icon name="com.qingbai.nr.mengpai.png" package="com.qingbai.nr.mengpai"/>  
+<icon name="com.qiyi.video.png" package="com.qiyi.video"/>  
+<icon name="com.qq.ac.android.png" package="com.qq.ac.android"/>  
+<icon name="com.qq.qcloud.png" package="com.qq.qcloud"/>  
+<icon name="com.qq.reader.png" package="com.qq.reader"/>  
+<icon name="com.qqgame.hlddz.png" package="com.qqgame.hlddz"/>  
+<icon name="com.qunar.travelplan.png" package="com.qunar.travelplan"/>  
+<icon name="com.qzone.png" package="com.qzone"/>  
+<icon name="com.rumtel.mobiletv.png" package="com.rumtel.mobiletv"/>  
+<icon name="com.sankuai.meituan.meituanwaimaibusiness.png" package="com.sankuai.meituan.meituanwaimaibusiness"/>  
+<icon name="com.sankuai.meituan.png" package="com.sankuai.meituan"/>  
+<icon name="com.sankuai.meituan.takeoutnew.png" package="com.sankuai.meituan.takeoutnew"/>  
+<icon name="com.sdu.didi.gsui.png" package="com.sdu.didi.gsui"/>  
+<icon name="com.sdu.didi.gui.png" package="com.sdu.didi.gui"/>  
+<icon name="com.sdu.didi.psnger.png" package="com.sdu.didi.psnger"/>  
+<icon name="com.sh.cm.busihall.png" package="com.sh.cm.busihall"/>  
+<icon name="com.shoujiduoduo.ringtone.png" package="com.shoujiduoduo.ringtone"/>  
+<icon name="com.shuqi.controller.png" package="com.shuqi.controller"/>  
+<icon name="com.sina.weibo.png" package="com.sina.weibo"/>  
+<icon name="com.sina.weibolite.png" package="com.sina.weibolite"/>  
+<icon name="com.sinovatech.gxmobile.ui.png" package="com.sinovatech.gxmobile.ui"/>  
+<icon name="com.sinovatech.unicom.ui.png" package="com.sinovatech.unicom.ui"/>  
+<icon name="com.sitech.ac.png" package="com.sitech.ac"/>  
+<icon name="com.sitech.sx.wxcs.png" package="com.sitech.sx.wxcs"/>  
+<icon name="com.smile.gifmaker.png" package="com.smile.gifmaker"/>  
+<icon name="com.snda.wifilocating.png" package="com.snda.wifilocating"/>  
+<icon name="com.sogou.zhuyininput.png" package="com.sogou.zhuyininput"/>  
+<icon name="com.sohu.infonews.png" package="com.sohu.infonews"/>  
+<icon name="com.sohu.inputmethod.sogou.SogouIMELauncher.png" package="com.sohu.inputmethod.sogou.SogouIMELauncher"/>  
+<icon name="com.sohu.inputmethod.sogou.nubia.png" package="com.sohu.inputmethod.sogou.nubia"/>  
+<icon name="com.sohu.inputmethod.sogou.png" package="com.sohu.inputmethod.sogou"/>  
+<icon name="com.sohu.inputmethod.sogouoem.png" package="com.sohu.inputmethod.sogouoem"/>  
+<icon name="com.sohu.newsclient.png" package="com.sohu.newsclient"/>  
+<icon name="com.sohu.sohuvideo.FirstNavigationActivityGroup.png" package="com.sohu.sohuvideo.FirstNavigationActivityGroup"/>  
+<icon name="com.sohu.sohuvideo.png" package="com.sohu.sohuvideo"/>  
+<icon name="com.ss.android.article.lite.png" package="com.ss.android.article.lite"/>  
+<icon name="com.ss.android.article.news.png" package="com.ss.android.article.news"/>  
+<icon name="com.ss.android.article.video.png" package="com.ss.android.article.video"/>  
+<icon name="com.ss.android.ugc.aweme.png" package="com.ss.android.ugc.aweme"/>  
+<icon name="com.ss.android.ugc.live.png" package="com.ss.android.ugc.live"/>  
+<icon name="com.suning.mobile.ebuy.png" package="com.suning.mobile.ebuy"/>  
+<icon name="com.sunrise.scmbhc.png" package="com.sunrise.scmbhc"/>  
+<icon name="com.supercell.clashofclans.GameAppKunlun.png" package="com.supercell.clashofclans.GameAppKunlun"/>  
+<icon name="com.supercell.clashofclans.huawei.png" package="com.supercell.clashofclans.huawei"/>  
+<icon name="com.supercell.clashofclans.mi.png" package="com.supercell.clashofclans.mi"/>  
+<icon name="com.supercell.clashofclans.nearme.gamecenter.png" package="com.supercell.clashofclans.nearme.gamecenter"/>  
+<icon name="com.supercell.clashofclans.png" package="com.supercell.clashofclans"/>  
+<icon name="com.supercell.clashofclans.vivo.png" package="com.supercell.clashofclans.vivo"/>  
+<icon name="com.supercell.clashofclans.wdj.png" package="com.supercell.clashofclans.wdj"/>  
+<icon name="com.supercell.clashroyale.huawei.png" package="com.supercell.clashroyale.huawei"/>  
+<icon name="com.supercell.clashroyale.mi.png" package="com.supercell.clashroyale.mi"/>  
+<icon name="com.supercell.clashroyale.nearme.gamecenter.png" package="com.supercell.clashroyale.nearme.gamecenter"/>  
+<icon name="com.supercell.clashroyale.vivo.png" package="com.supercell.clashroyale.vivo"/>  
+<icon name="com.supercell.clashroyale.wdj.png" package="com.supercell.clashroyale.wdj"/>  
+<icon name="com.taobao.fleamarket.activity.InitActivity.Round.png" package="com.taobao.fleamarket.activity.InitActivity.Round"/>  
+<icon name="com.taobao.fleamarket.home.activity.InitActivity.Round.png" package="com.taobao.fleamarket.home.activity.InitActivity.Round"/>  
+<icon name="com.taobao.fleamarket.home.activity.InitActivity.png" package="com.taobao.fleamarket.home.activity.InitActivity"/>  
+<icon name="com.taobao.fleamarket.png" package="com.taobao.fleamarket"/>  
+<icon name="com.taobao.idlefish.png" package="com.taobao.idlefish"/>  
+<icon name="com.taobao.movie.android.png" package="com.taobao.movie.android"/>  
+<icon name="com.taobao.taobao.png" package="com.taobao.taobao"/>  
+<icon name="com.taobao.trip.png" package="com.taobao.trip"/>  
+<icon name="com.taptap.png" package="com.taptap"/>  
+<icon name="com.tencent.android.qqdownloader.png" package="com.tencent.android.qqdownloader"/>  
+<icon name="com.tencent.androidqqmail.png" package="com.tencent.androidqqmail"/>  
+<icon name="com.tencent.gamehelper.smoba.png" package="com.tencent.gamehelper.smoba"/>  
+<icon name="com.tencent.karaoke.png" package="com.tencent.karaoke"/>  
+<icon name="com.tencent.map.png" package="com.tencent.map"/>  
+<icon name="com.tencent.minihd.qq.png" package="com.tencent.minihd.qq"/>  
+<icon name="com.tencent.mm.png" package="com.tencent.mm"/>  
+<icon name="com.tencent.mobileqq.png" package="com.tencent.mobileqq"/>  
+<icon name="com.tencent.mobileqqi.png" package="com.tencent.mobileqqi"/>  
+<icon name="com.tencent.mtt.png" package="com.tencent.mtt"/>  
+<icon name="com.tencent.news.png" package="com.tencent.news"/>  
+<icon name="com.tencent.pao.png" package="com.tencent.pao"/>  
+<icon name="com.tencent.qgame.png" package="com.tencent.qgame"/>  
+<icon name="com.tencent.qqlite.png" package="com.tencent.qqlite"/>  
+<icon name="com.tencent.qqlive.png" package="com.tencent.qqlive"/>  
+<icon name="com.tencent.qqmusic.png" package="com.tencent.qqmusic"/>  
+<icon name="com.tencent.qqpim.png" package="com.tencent.qqpim"/>  
+<icon name="com.tencent.qqpimsecure.png" package="com.tencent.qqpimsecure"/>  
+<icon name="com.tencent.qqpimsecureglobal.png" package="com.tencent.qqpimsecureglobal"/>  
+<icon name="com.tencent.qt.qtl.png" package="com.tencent.qt.qtl"/>  
+<icon name="com.tencent.qt.sns.png" package="com.tencent.qt.sns"/>  
+<icon name="com.tencent.reading.png" package="com.tencent.reading"/>  
+<icon name="com.tencent.readingplus.png" package="com.tencent.readingplus"/>  
+<icon name="com.tencent.tim.png" package="com.tencent.tim"/>  
+<icon name="com.tencent.tmgp.cf.png" package="com.tencent.tmgp.cf"/>  
+<icon name="com.tencent.tmgp.com.outfit7.talkingtomgoldrun.png" package="com.tencent.tmgp.com.outfit7.talkingtomgoldrun"/>  
+<icon name="com.tencent.tmgp.jnbg2.png" package="com.tencent.tmgp.jnbg2"/>  
+<icon name="com.tencent.tmgp.minitech.miniworld.png" package="com.tencent.tmgp.minitech.miniworld"/>  
+<icon name="com.tencent.tmgp.pubgm.png" package="com.tencent.tmgp.pubgm"/>  
+<icon name="com.tencent.tmgp.pubgmhd.png" package="com.tencent.tmgp.pubgmhd"/>  
+<icon name="com.tencent.tmgp.sgame.png" package="com.tencent.tmgp.sgame"/>  
+<icon name="com.tencent.tmgp.speedmobile.png" package="com.tencent.tmgp.speedmobile"/>  
+<icon name="com.tencent.tmgp.supercell.clashroyale.png" package="com.tencent.tmgp.supercell.clashroyale"/>  
+<icon name="com.tencent.tmgp.tiles2.png" package="com.tencent.tmgp.tiles2"/>  
+<icon name="com.tencent.tmgp.yys.zqb.png" package="com.tencent.tmgp.yys.zqb"/>  
+<icon name="com.tencent.token.png" package="com.tencent.token"/>  
+<icon name="com.tencent.ttpic.png" package="com.tencent.ttpic"/>  
+<icon name="com.tencent.weishi.png" package="com.tencent.weishi"/>  
+<icon name="com.tencent.weread.png" package="com.tencent.weread"/>  
+<icon name="com.tencent.wifimanager.png" package="com.tencent.wifimanager"/>  
+<icon name="com.tieyou.train.ark.png" package="com.tieyou.train.ark"/>  
+<icon name="com.tmall.wireless.png" package="com.tmall.wireless"/>  
+<icon name="com.tmri.app.main.png" package="com.tmri.app.main"/>  
+<icon name="com.tuyoo.djddz.vivo.png" package="com.tuyoo.djddz.vivo"/>  
+<icon name="com.tuyoo.doudizhu.huawei.png" package="com.tuyoo.doudizhu.huawei"/>  
+<icon name="com.uc.browser.hd.png" package="com.uc.browser.hd"/>  
+<icon name="com.uc.browser.png" package="com.uc.browser"/>  
+<icon name="com.ushaqi.zhuishushenqi.png" package="com.ushaqi.zhuishushenqi"/>  
+<icon name="com.ustwo.monumentvalleyzz.bd.png" package="com.ustwo.monumentvalleyzz.bd"/>  
+<icon name="com.ustwo.monumentvalleyzz.png" package="com.ustwo.monumentvalleyzz"/>  
+<icon name="com.voole.mobilestore.png" package="com.voole.mobilestore"/>  
+<icon name="com.vsco.cam.png" package="com.vsco.cam"/>  
+<icon name="com.wangyin.payment.png" package="com.wangyin.payment"/>  
+<icon name="com.weico.international.png" package="com.weico.international"/>  
+<icon name="com.wepie.snake.activity.StartActivity.png" package="com.wepie.snake.activity.StartActivity"/>  
+<icon name="com.wepie.snake.aligames.png" package="com.wepie.snake.aligames"/>  
+<icon name="com.wepie.snake.huawei.png" package="com.wepie.snake.huawei"/>  
+<icon name="com.wepie.snake.mz.png" package="com.wepie.snake.mz"/>  
+<icon name="com.wepie.snake.nearme.gamecenter.png" package="com.wepie.snake.nearme.gamecenter"/>  
+<icon name="com.wepie.snake.new.mi.png" package="com.wepie.snake.new.mi"/>  
+<icon name="com.wepie.snake.png" package="com.wepie.snake"/>  
+<icon name="com.wepie.snake.tencent.png" package="com.wepie.snake.tencent"/>  
+<icon name="com.wepie.snake.vivo.png" package="com.wepie.snake.vivo"/>  
+<icon name="com.wifi.key.png" package="com.wifi.key"/>  
+<icon name="com.wuba.png" package="com.wuba"/>  
+<icon name="com.wuba.zhuanzhuan.png" package="com.wuba.zhuanzhuan"/>  
+<icon name="com.wuba.zhuanzhuan.presentation.view.activity.LaunchActivity.png" package="com.wuba.zhuanzhuan.presentation.view.activity.LaunchActivity"/>  
+<icon name="com.ximalaya.ting.android.png" package="com.ximalaya.ting.android"/>  
+<icon name="com.xingin.xhs.png" package="com.xingin.xhs"/>  
+<icon name="com.xinhang.mobileclient.png" package="com.xinhang.mobileclient"/>  
+<icon name="com.xtuone.android.syllabus.png" package="com.xtuone.android.syllabus"/>  
+<icon name="com.xunlei.downloadprovider.png" package="com.xunlei.downloadprovider"/>  
+<icon name="com.xunmeng.merchant.png" package="com.xunmeng.merchant"/>  
+<icon name="com.xunmeng.pinduoduo.png" package="com.xunmeng.pinduoduo"/>  
+<icon name="com.xwtec.qhmcc.png" package="com.xwtec.qhmcc"/>  
+<icon name="com.xwtec.sd.mobileclient.png" package="com.xwtec.sd.mobileclient"/>  
+<icon name="com.yek.android.kfc.activitys.png" package="com.yek.android.kfc.activitys"/>  
+<icon name="com.ygkj.chelaile.standard.png" package="com.ygkj.chelaile.standard"/>  
+<icon name="com.yipiao.png" package="com.yipiao"/>  
+<icon name="com.yitong.mbank.psbc.png" package="com.yitong.mbank.psbc"/>  
+<icon name="com.youdao.dict.png" package="com.youdao.dict"/>  
+<icon name="com.youdao.note.png" package="com.youdao.note"/>  
+<icon name="com.youdao.translator.png" package="com.youdao.translator"/>  
+<icon name="com.youku.phone.png" package="com.youku.phone"/>  
+<icon name="com.yuedong.sport.png" package="com.yuedong.sport"/>  
+<icon name="com.yy.yylite.png" package="com.yy.yylite"/>  
+<icon name="com.zengame.djddz.vdd.png" package="com.zengame.djddz.vdd"/>  
+<icon name="com.zengame.lw0klddz.p365you.png" package="com.zengame.lw0klddz.p365you"/>  
+<icon name="com.zengame.ttddzzrb.wdj.png" package="com.zengame.ttddzzrb.wdj"/>  
+<icon name="com.zengame.waddz.p365you.png" package="com.zengame.waddz.p365you"/>  
+<icon name="com.zengame.zrttddz.HUAWEI.png" package="com.zengame.zrttddz.HUAWEI"/>  
+<icon name="com.zhihu.android.png" package="com.zhihu.android"/>  
+<icon name="com.zhongduomei.rrmj.society.png" package="com.zhongduomei.rrmj.society"/>  
+<icon name="ctrip.android.view.png" package="ctrip.android.view"/>  
+<icon name="fm.xiami.main.png" package="fm.xiami.main"/>  
+<icon name="jiakaokesi.app.good.png" package="jiakaokesi.app.good"/>  
+<icon name="jiakaokeyi.app.good.png" package="jiakaokeyi.app.good"/>  
+<icon name="me.ele.napos.png" package="me.ele.napos"/>  
+<icon name="me.ele.png" package="me.ele"/>  
+<icon name="org.keke.tv.vod.png" package="org.keke.tv.vod"/>  
+<icon name="paile.mengle.operator.huawei.png" package="paile.mengle.operator.huawei"/>  
+<icon name="so.ofo.labofo.activities.EntryActivity.png" package="so.ofo.labofo.activities.EntryActivity"/>  
+<icon name="so.ofo.labofo.png" package="so.ofo.labofo"/>  
+<icon name="tv.danmaku.bili.png" package="tv.danmaku.bili"/>  
+<icon name="tv.pps.mobile.png" package="tv.pps.mobile"/>  
+<icon name="zz.dela.cmcc.traffic.png" package="zz.dela.cmcc.traffic"/>  
+
+
+
+<!-- 以上是最新 必做版35+常规版100个+加强版40个 代码2018.07.10，以下是旧版35+100+80代码-->
+
+
+<icon name="air.tv.douyu.android.png" package="air.tv.douyu.android"/>  
+<icon name="bubei.tingshu.png" package="bubei.tingshu"/>  
+<icon name="cmb.pb.png" package="cmb.pb"/>  
+<icon name="cn.edu.zjicm.wordsnet_d.png" package="cn.edu.zjicm.wordsnet_d"/>  
+<icon name="cn.j.hers.png" package="cn.j.hers"/>  
+<icon name="cn.kuwo.player.png" package="cn.kuwo.player"/>  
+<icon name="cn.opda.a.phonoalbumshoushou.png" package="cn.opda.a.phonoalbumshoushou"/>  
+<icon name="cn.wps.moffice_eng.png" package="cn.wps.moffice_eng"/>  
+<icon name="cn.xiaochuankeji.tieba.png" package="cn.xiaochuankeji.tieba"/>  
+<icon name="com.MobileTicket.png" package="com.MobileTicket"/>  
+<icon name="com.Qunar.png" package="com.Qunar"/>  
+<icon name="com.UCMobile.intl.png" package="com.UCMobile.intl"/>  
+<icon name="com.UCMobile.png" package="com.UCMobile"/>  
+<icon name="com.UCMobile.x86.png" package="com.UCMobile.x86"/>  
+<icon name="com.achievo.vipshop.png" package="com.achievo.vipshop"/>  
+<icon name="com.alibaba.android.rimet.png" package="com.alibaba.android.rimet"/>  
+<icon name="com.alibaba.mobileim.png" package="com.alibaba.mobileim"/>  
+<icon name="com.alibaba.wireless.png" package="com.alibaba.wireless"/>  
+<icon name="com.alipay.mobile.quinox.LauncherActivity.png" package="com.alipay.mobile.quinox.LauncherActivity"/>  
+<icon name="com.alipay.security.mobile.authentication.huawei.png" package="com.alipay.security.mobile.authentication.huawei"/>  
+<icon name="com.alipay.security.mobile.authenticator.png" package="com.alipay.security.mobile.authenticator"/>  
+<icon name="com.android.bankabc.png" package="com.android.bankabc"/>  
+<icon name="com.autonavi.minimap.png" package="com.autonavi.minimap"/>  
+<icon name="com.babycloud.hanju.png" package="com.babycloud.hanju"/>  
+<icon name="com.babytree.apps.pregnancy.png" package="com.babytree.apps.pregnancy"/>  
+<icon name="com.baidu.BaiduMap.png" package="com.baidu.BaiduMap"/>  
+<icon name="com.baidu.appsearch.png" package="com.baidu.appsearch"/>  
+<icon name="com.baidu.baidutranslate.png" package="com.baidu.baidutranslate"/>  
+<icon name="com.baidu.browser.apps.png" package="com.baidu.browser.apps"/>  
+<icon name="com.baidu.homework.png" package="com.baidu.homework"/>  
+<icon name="com.baidu.iknow.png" package="com.baidu.iknow"/>  
+<icon name="com.baidu.input.png" package="com.baidu.input"/>  
+<icon name="com.baidu.lbs.waimai.png" package="com.baidu.lbs.waimai"/>  
+<icon name="com.baidu.netdisk.png" package="com.baidu.netdisk"/>  
+<icon name="com.baidu.searchbox.png" package="com.baidu.searchbox"/>  
+<icon name="com.baidu.tieba.png" package="com.baidu.tieba"/>  
+<icon name="com.baidu.tieba_mini.png" package="com.baidu.tieba_mini"/>  
+<icon name="com.baidu.video.png" package="com.baidu.video"/>  
+<icon name="com.c2vl.kgamebox.png" package="com.c2vl.kgamebox"/>  
+<icon name="com.cainiao.wireless.png" package="com.cainiao.wireless"/>  
+<icon name="com.campmobile.snow.png" package="com.campmobile.snow"/>  
+<icon name="com.campmobile.snowcamera.png" package="com.campmobile.snowcamera"/>  
+<icon name="com.changba.png" package="com.changba"/>  
+<icon name="com.chaozh.iReaderFree.png" package="com.chaozh.iReaderFree"/>  
+<icon name="com.chaozh.iReaderFree15.png" package="com.chaozh.iReaderFree15"/>  
+<icon name="com.chinamworld.bocmbci.png" package="com.chinamworld.bocmbci"/>  
+<icon name="com.chinamworld.main.png" package="com.chinamworld.main"/>  
+<icon name="com.chinatelecom.bestpayclient.png" package="com.chinatelecom.bestpayclient"/>  
+<icon name="com.cinema2345.png" package="com.cinema2345"/>  
+<icon name="com.cleanmaster.mguard_cn.png" package="com.cleanmaster.mguard_cn"/>  
+<icon name="com.cmcc.cmvideo.png" package="com.cmcc.cmvideo"/>  
+<icon name="com.cmcm.arrowio_cn.mi.png" package="com.cmcm.arrowio_cn.mi"/>  
+<icon name="com.cmcm.arrowio_cn.nearme.gamecenter.png" package="com.cmcm.arrowio_cn.nearme.gamecenter"/>  
+<icon name="com.cmcm.arrowio_cn.vivo.png" package="com.cmcm.arrowio_cn.vivo"/>  
+<icon name="com.cmplay.tiles2_cn.mi.png" package="com.cmplay.tiles2_cn.mi"/>  
+<icon name="com.cmplay.tiles2_cn.png" package="com.cmplay.tiles2_cn"/>  
+<icon name="com.cmplay.tiles2_cn.vivo.png" package="com.cmplay.tiles2_cn.vivo"/>  
+<icon name="com.com.supercell.boombeach.GameAppKunlun.png" package="com.com.supercell.boombeach.GameAppKunlun"/>  
+<icon name="com.com.supercell.clashofclans.GameAppKunlun.png" package="com.com.supercell.clashofclans.GameAppKunlun"/>  
+<icon name="com.ct.client.png" package="com.ct.client"/>  
+<icon name="com.cubic.autohome.png" package="com.cubic.autohome"/>  
+<icon name="com.dianping.t.png" package="com.dianping.t"/>  
+<icon name="com.dianping.v1.png" package="com.dianping.v1"/>  
+<icon name="com.didi.sdk.app.DidiLoadDexActivity.png" package="com.didi.sdk.app.DidiLoadDexActivity"/>  
+<icon name="com.doudou.ysvideo.png" package="com.doudou.ysvideo"/>  
+<icon name="com.duowan.bi.png" package="com.duowan.bi"/>  
+<icon name="com.duowan.kiwi.png" package="com.duowan.kiwi"/>  
+<icon name="com.duowan.makefriends.png" package="com.duowan.makefriends"/>  
+<icon name="com.duowan.mobile.png" package="com.duowan.mobile"/>  
+<icon name="com.eg.android.AlipayGphone.png" package="com.eg.android.AlipayGphone"/>  
+<icon name="com.esbook.reader.png" package="com.esbook.reader"/>  
+<icon name="com.fenbi.android.solar.png" package="com.fenbi.android.solar"/>  
+<icon name="com.ganji.android.png" package="com.ganji.android"/>  
+<icon name="com.gotokeep.keep.png" package="com.gotokeep.keep"/>  
+<icon name="com.greenpoint.android.mc10086.activity.png" package="com.greenpoint.android.mc10086.activity"/>  
+<icon name="com.handsgo.jiakao.android.png" package="com.handsgo.jiakao.android"/>  
+<icon name="com.happyelements.AndroidAnimal.mi.png" package="com.happyelements.AndroidAnimal.mi"/>  
+<icon name="com.happyelements.AndroidAnimal.png" package="com.happyelements.AndroidAnimal"/>  
+<icon name="com.happyelements.AndroidAnimal.qq.png" package="com.happyelements.AndroidAnimal.qq"/>  
+<icon name="com.happyelements.AndroidAnimal.wdj.png" package="com.happyelements.AndroidAnimal.wdj"/>  
+<icon name="com.happyelements.hellolua.MainActivity.png" package="com.happyelements.hellolua.MainActivity"/>  
+<icon name="com.huawei.mw.png" package="com.huawei.mw"/>  
+<icon name="com.hunantv.imgo.activity.png" package="com.hunantv.imgo.activity"/>  
+<icon name="com.hunantv.imgo.png" package="com.hunantv.imgo"/>  
+<icon name="com.icbc.im.png" package="com.icbc.im"/>  
+<icon name="com.icbc.png" package="com.icbc"/>  
+<icon name="com.ifeng.news1.png" package="com.ifeng.news1"/>  
+<icon name="com.ifeng.news2.png" package="com.ifeng.news2"/>  
+<icon name="com.iflytek.inputmethod.png" package="com.iflytek.inputmethod"/>  
+<icon name="com.ifreetalk.ftalk.png" package="com.ifreetalk.ftalk"/>  
+<icon name="com.imangi.templerun2.png" package="com.imangi.templerun2"/>  
+<icon name="com.immomo.momo.png" package="com.immomo.momo"/>  
+<icon name="com.jd.jrapp.png" package="com.jd.jrapp"/>  
+<icon name="com.jingdong.app.mall.png" package="com.jingdong.app.mall"/>  
+<icon name="com.jiongji.andriod.card.png" package="com.jiongji.andriod.card"/>  
+<icon name="com.kascend.chushou.png" package="com.kascend.chushou"/>  
+<icon name="com.kiloo.subwaysurf.png" package="com.kiloo.subwaysurf"/>  
+<icon name="com.kingsoft.png" package="com.kingsoft"/>  
+<icon name="com.kuaikan.comic.png" package="com.kuaikan.comic"/>  
+<icon name="com.kugou.android.png" package="com.kugou.android"/>  
+<icon name="com.lantern.launcher.ui.MainActivity.png" package="com.lantern.launcher.ui.MainActivity"/>  
+<icon name="com.le123.ysdq.png" package="com.le123.ysdq"/>  
+<icon name="com.lemon.faceu.png" package="com.lemon.faceu"/>  
+<icon name="com.letv.android.client.png" package="com.letv.android.client"/>  
+<icon name="com.linecorp.b612.android.png" package="com.linecorp.b612.android"/>  
+<icon name="com.lingan.seeyou.png" package="com.lingan.seeyou"/>  
+<icon name="com.liulishuo.engzo.png" package="com.liulishuo.engzo"/>  
+<icon name="com.ludashi.benchmark.png" package="com.ludashi.benchmark"/>  
+<icon name="com.meelive.ingkee.png" package="com.meelive.ingkee"/>  
+<icon name="com.meitu.meipaimv.png" package="com.meitu.meipaimv"/>  
+<icon name="com.meitu.meiyancamera.png" package="com.meitu.meiyancamera"/>  
+<icon name="com.meitu.wheecam.png" package="com.meitu.wheecam"/>  
+<icon name="com.mfp.jelly.huawei.png" package="com.mfp.jelly.huawei"/>  
+<icon name="com.mfp.jelly.oppo.png" package="com.mfp.jelly.oppo"/>  
+<icon name="com.mfp.jelly.wdj.png" package="com.mfp.jelly.wdj"/>  
+<icon name="com.mfp.jelly.xiaomi.png" package="com.mfp.jelly.xiaomi"/>  
+<icon name="com.minitech.miniworld.TMobile.mi.png" package="com.minitech.miniworld.TMobile.mi"/>  
+<icon name="com.minitech.miniworld.nearme.gamecenter.png" package="com.minitech.miniworld.nearme.gamecenter"/>  
+<icon name="com.minitech.miniworld.vivo.png" package="com.minitech.miniworld.vivo"/>  
+<icon name="com.mobike.mobikeapp.png" package="com.mobike.mobikeapp"/>  
+<icon name="com.mogujie.png" package="com.mogujie"/>  
+<icon name="com.mojang.minecraftpe.elm.png" package="com.mojang.minecraftpe.elm"/>  
+<icon name="com.mojang.minecraftpe.png" package="com.mojang.minecraftpe"/>  
+<icon name="com.moji.mjweather.png" package="com.moji.mjweather"/>  
+<icon name="com.mt.mtxx.mtxx.png" package="com.mt.mtxx.mtxx"/>  
+<icon name="com.mymoney.png" package="com.mymoney"/>  
+<icon name="com.myzaker.ZAKER_Phone.png" package="com.myzaker.ZAKER_Phone"/>  
+<icon name="com.netease.cloudmusic.png" package="com.netease.cloudmusic"/>  
+<icon name="com.netease.l10.huawei.png" package="com.netease.l10.huawei"/>  
+<icon name="com.netease.l10.mi.png" package="com.netease.l10.mi"/>  
+<icon name="com.netease.l10.nearme.gamecenter.png" package="com.netease.l10.nearme.gamecenter"/>  
+<icon name="com.netease.l10.wdj.png" package="com.netease.l10.wdj"/>  
+<icon name="com.netease.mail.png" package="com.netease.mail"/>  
+<icon name="com.netease.mc.baidu.png" package="com.netease.mc.baidu"/>  
+<icon name="com.netease.mc.huawei.png" package="com.netease.mc.huawei"/>  
+<icon name="com.netease.mc.mi.png" package="com.netease.mc.mi"/>  
+<icon name="com.netease.mc.nearme.gamecenter.png" package="com.netease.mc.nearme.gamecenter"/>  
+<icon name="com.netease.mc.vivo.png" package="com.netease.mc.vivo"/>  
+<icon name="com.netease.minecraft.flyme.png" package="com.netease.minecraft.flyme"/>  
+<icon name="com.netease.mobimail.png" package="com.netease.mobimail"/>  
+<icon name="com.netease.my.huawei.png" package="com.netease.my.huawei"/>  
+<icon name="com.netease.my.mi.png" package="com.netease.my.mi"/>  
+<icon name="com.netease.my.nearme.gamecenter.png" package="com.netease.my.nearme.gamecenter"/>  
+<icon name="com.netease.my.wdj.png" package="com.netease.my.wdj"/>  
+<icon name="com.netease.newsreader.activity.png" package="com.netease.newsreader.activity"/>  
+<icon name="com.netease.onmyoji.Launcher.png" package="com.netease.onmyoji.Launcher"/>  
+<icon name="com.netease.onmyoji.huawei.png" package="com.netease.onmyoji.huawei"/>  
+<icon name="com.netease.onmyoji.mi.png" package="com.netease.onmyoji.mi"/>  
+<icon name="com.netease.onmyoji.mz.png" package="com.netease.onmyoji.mz"/>  
+<icon name="com.netease.onmyoji.nearme.gamecenter.png" package="com.netease.onmyoji.nearme.gamecenter"/>  
+<icon name="com.netease.onmyoji.vivo.png" package="com.netease.onmyoji.vivo"/>  
+<icon name="com.netease.onmyoji.wdj.png" package="com.netease.onmyoji.wdj"/>  
+<icon name="com.netease.vopen.png" package="com.netease.vopen"/>  
+<icon name="com.niksoftware.snapseed.png" package="com.niksoftware.snapseed"/>  
+<icon name="com.nuomi.png" package="com.nuomi"/>  
+<icon name="com.ophone.reader.ui.png" package="com.ophone.reader.ui"/>  
+<icon name="com.outfit7.mytalkingtom.vivo.png" package="com.outfit7.mytalkingtom.vivo"/>  
+<icon name="com.outfit7.mytalkingtomfree.nearme.gamecenter.png" package="com.outfit7.mytalkingtomfree.nearme.gamecenter"/>  
+<icon name="com.outfit7.mytalkingtomfree.png" package="com.outfit7.mytalkingtomfree"/>  
+<icon name="com.outfit7.talkingtom.png" package="com.outfit7.talkingtom"/>  
+<icon name="com.outfit7.talkingtom2.png" package="com.outfit7.talkingtom2"/>  
+<icon name="com.outfit7.talkingtom2free.png" package="com.outfit7.talkingtom2free"/>  
+<icon name="com.outfit7.talkingtomgoldrun.mi.png" package="com.outfit7.talkingtomgoldrun.mi"/>  
+<icon name="com.outfit7.talkingtomgoldrun.nearme.gamecenter.png" package="com.outfit7.talkingtomgoldrun.nearme.gamecenter"/>  
+<icon name="com.outfit7.talkingtomgoldrun.vivo.png" package="com.outfit7.talkingtomgoldrun.vivo"/>  
+<icon name="com.outfit7.talkingtomgoldrun.wdj.png" package="com.outfit7.talkingtomgoldrun.wdj"/>  
+<icon name="com.p1.mobile.putong.png" package="com.p1.mobile.putong"/>  
+<icon name="com.panda.videoliveplatform.png" package="com.panda.videoliveplatform"/>  
+<icon name="com.picsart.studio.png" package="com.picsart.studio"/>  
+<icon name="com.pinguo.edit.sdk.png" package="com.pinguo.edit.sdk"/>  
+<icon name="com.pplive.androidphone.nubia.png" package="com.pplive.androidphone.nubia"/>  
+<icon name="com.pplive.androidphone.png" package="com.pplive.androidphone"/>  
+<icon name="com.qihoo.browser.png" package="com.qihoo.browser"/>  
+<icon name="com.qihoo.cleandroid_cn.png" package="com.qihoo.cleandroid_cn"/>  
+<icon name="com.qihoo.haosou.subscribe.vertical.book.png" package="com.qihoo.haosou.subscribe.vertical.book"/>  
+<icon name="com.qihoo.video.png" package="com.qihoo.video"/>  
+<icon name="com.qihoo360.mobilesafe.png" package="com.qihoo360.mobilesafe"/>  
+<icon name="com.qiyi.video.png" package="com.qiyi.video"/>  
+<icon name="com.qq.ac.android.png" package="com.qq.ac.android"/>  
+<icon name="com.qq.reader.png" package="com.qq.reader"/>  
+<icon name="com.qqgame.hlddz.png" package="com.qqgame.hlddz"/>  
+<icon name="com.quark.browser.png" package="com.quark.browser"/>  
+<icon name="com.quvideo.xiaoying.png" package="com.quvideo.xiaoying"/>  
+<icon name="com.qzone.png" package="com.qzone"/>  
+<icon name="com.rytong.bankps.png" package="com.rytong.bankps"/>  
+<icon name="com.sankuai.meituan.png" package="com.sankuai.meituan"/>  
+<icon name="com.sankuai.meituan.takeoutnew.png" package="com.sankuai.meituan.takeoutnew"/>  
+<icon name="com.sdu.didi.psnger.png" package="com.sdu.didi.psnger"/>  
+<icon name="com.shanbay.words.png" package="com.shanbay.words"/>  
+<icon name="com.shoujiduoduo.ringtone.png" package="com.shoujiduoduo.ringtone"/>  
+<icon name="com.shuqi.controller.png" package="com.shuqi.controller"/>  
+<icon name="com.sina.news.png" package="com.sina.news"/>  
+<icon name="com.sina.weibo.png" package="com.sina.weibo"/>  
+<icon name="com.sinovatech.unicom.ui.png" package="com.sinovatech.unicom.ui"/>  
+<icon name="com.smile.gifmaker.png" package="com.smile.gifmaker"/>  
+<icon name="com.snda.wifilocating.png" package="com.snda.wifilocating"/>  
+<icon name="com.sohu.inputmethod.sogou.SogouIMELauncher.png" package="com.sohu.inputmethod.sogou.SogouIMELauncher"/>  
+<icon name="com.sohu.inputmethod.sogou.png" package="com.sohu.inputmethod.sogou"/>  
+<icon name="com.sohu.inputmethod.sogouoem.png" package="com.sohu.inputmethod.sogouoem"/>  
+<icon name="com.sohu.newsclient.png" package="com.sohu.newsclient"/>  
+<icon name="com.sohu.sohuvideo.FirstNavigationActivityGroup.png" package="com.sohu.sohuvideo.FirstNavigationActivityGroup"/>  
+<icon name="com.sohu.sohuvideo.png" package="com.sohu.sohuvideo"/>  
+<icon name="com.ss.android.article.lite.png" package="com.ss.android.article.lite"/>  
+<icon name="com.ss.android.article.news.MainActivityBadge0.png" package="com.ss.android.article.news.MainActivityBadge0"/>  
+<icon name="com.ss.android.article.news.png" package="com.ss.android.article.news"/>  
+<icon name="com.ss.android.article.video.png" package="com.ss.android.article.video"/>  
+<icon name="com.ss.android.essay.joke.png" package="com.ss.android.essay.joke"/>  
+<icon name="com.ss.android.ugc.aweme.png" package="com.ss.android.ugc.aweme"/>  
+<icon name="com.ss.android.ugc.live.png" package="com.ss.android.ugc.live"/>  
+<icon name="com.storm.smart.png" package="com.storm.smart"/>  
+<icon name="com.suning.mobile.ebuy.png" package="com.suning.mobile.ebuy"/>  
+<icon name="com.supercell.boombeach.HUAWEI.png" package="com.supercell.boombeach.HUAWEI"/>  
+<icon name="com.supercell.boombeach.mi.png" package="com.supercell.boombeach.mi"/>  
+<icon name="com.supercell.boombeach.nearme.gamecenter.png" package="com.supercell.boombeach.nearme.gamecenter"/>  
+<icon name="com.supercell.boombeach.vivo.png" package="com.supercell.boombeach.vivo"/>  
+<icon name="com.supercell.boombeach.wdj.png" package="com.supercell.boombeach.wdj"/>  
+<icon name="com.supercell.clashofclans.huawei.png" package="com.supercell.clashofclans.huawei"/>  
+<icon name="com.supercell.clashofclans.mi.png" package="com.supercell.clashofclans.mi"/>  
+<icon name="com.supercell.clashofclans.nearme.gamecenter.png" package="com.supercell.clashofclans.nearme.gamecenter"/>  
+<icon name="com.supercell.clashofclans.png" package="com.supercell.clashofclans"/>  
+<icon name="com.supercell.clashofclans.vivo.png" package="com.supercell.clashofclans.vivo"/>  
+<icon name="com.supercell.clashofclans.wdj.png" package="com.supercell.clashofclans.wdj"/>  
+<icon name="com.supercell.clashroyale.huawei.png" package="com.supercell.clashroyale.huawei"/>  
+<icon name="com.supercell.clashroyale.mi.png" package="com.supercell.clashroyale.mi"/>  
+<icon name="com.supercell.clashroyale.nearme.gamecenter.png" package="com.supercell.clashroyale.nearme.gamecenter"/>  
+<icon name="com.supercell.clashroyale.wdj.png" package="com.supercell.clashroyale.wdj"/>  
+<icon name="com.taobao.fleamarket.activity.InitActivity.Round.png" package="com.taobao.fleamarket.activity.InitActivity.Round"/>  
+<icon name="com.taobao.fleamarket.home.activity.InitActivity.Round.png" package="com.taobao.fleamarket.home.activity.InitActivity.Round"/>  
+<icon name="com.taobao.fleamarket.home.activity.InitActivity.png" package="com.taobao.fleamarket.home.activity.InitActivity"/>  
+<icon name="com.taobao.fleamarket.png" package="com.taobao.fleamarket"/>  
+<icon name="com.taobao.idlefish.png" package="com.taobao.idlefish"/>  
+<icon name="com.taobao.movie.android.png" package="com.taobao.movie.android"/>  
+<icon name="com.taobao.taobao.png" package="com.taobao.taobao"/>  
+<icon name="com.taobao.trip.png" package="com.taobao.trip"/>  
+<icon name="com.taptap.png" package="com.taptap"/>  
+<icon name="com.tencent.android.qqdownloader.png" package="com.tencent.android.qqdownloader"/>  
+<icon name="com.tencent.androidqqmail.png" package="com.tencent.androidqqmail"/>  
+<icon name="com.tencent.feiji.png" package="com.tencent.feiji"/>  
+<icon name="com.tencent.gamehelper.smoba.png" package="com.tencent.gamehelper.smoba"/>  
+<icon name="com.tencent.karaoke.png" package="com.tencent.karaoke"/>  
+<icon name="com.tencent.minihd.qq.png" package="com.tencent.minihd.qq"/>  
+<icon name="com.tencent.mm.png" package="com.tencent.mm"/>  
+<icon name="com.tencent.mobileqq.png" package="com.tencent.mobileqq"/>  
+<icon name="com.tencent.mtt.png" package="com.tencent.mtt"/>  
+<icon name="com.tencent.news.png" package="com.tencent.news"/>  
+<icon name="com.tencent.pao.png" package="com.tencent.pao"/>  
+<icon name="com.tencent.qgame.png" package="com.tencent.qgame"/>  
+<icon name="com.tencent.qqlite.png" package="com.tencent.qqlite"/>  
+<icon name="com.tencent.qqlive.png" package="com.tencent.qqlive"/>  
+<icon name="com.tencent.qqmusic.png" package="com.tencent.qqmusic"/>  
+<icon name="com.tencent.qqpim.png" package="com.tencent.qqpim"/>  
+<icon name="com.tencent.qqpimsecure.png" package="com.tencent.qqpimsecure"/>  
+<icon name="com.tencent.qqsports.png" package="com.tencent.qqsports"/>  
+<icon name="com.tencent.qt.qtl.png" package="com.tencent.qt.qtl"/>  
+<icon name="com.tencent.reading.png" package="com.tencent.reading"/>  
+<icon name="com.tencent.shootgame.png" package="com.tencent.shootgame"/>  
+<icon name="com.tencent.tim.png" package="com.tencent.tim"/>  
+<icon name="com.tencent.tmgp.cf.png" package="com.tencent.tmgp.cf"/>  
+<icon name="com.tencent.tmgp.sgame.png" package="com.tencent.tmgp.sgame"/>  
+<icon name="com.tencent.tmgp.yys.zqb.png" package="com.tencent.tmgp.yys.zqb"/>  
+<icon name="com.tencent.token.png" package="com.tencent.token"/>  
+<icon name="com.tencent.ttpic.png" package="com.tencent.ttpic"/>  
+<icon name="com.tencent.wifimanager.png" package="com.tencent.wifimanager"/>  
+<icon name="com.tmall.wireless.png" package="com.tmall.wireless"/>  
+<icon name="com.tmri.app.main.png" package="com.tmri.app.main"/>  
+<icon name="com.tudou.android.png" package="com.tudou.android"/>  
+<icon name="com.uc.browser.hd.png" package="com.uc.browser.hd"/>  
+<icon name="com.uc.browser.png" package="com.uc.browser"/>  
+<icon name="com.ushaqi.zhuishushenqi.png" package="com.ushaqi.zhuishushenqi"/>  
+<icon name="com.ustwo.monumentvalleyzz.png" package="com.ustwo.monumentvalleyzz"/>  
+<icon name="com.v.study.png" package="com.v.study"/>  
+<icon name="com.wanmei.zhuxian.huawei.png" package="com.wanmei.zhuxian.huawei"/>  
+<icon name="com.wanmei.zhuxian.mi.png" package="com.wanmei.zhuxian.mi"/>  
+<icon name="com.wanmei.zhuxian.nearme.gamecenter.png" package="com.wanmei.zhuxian.nearme.gamecenter"/>  
+<icon name="com.wanmei.zhuxian.wdj.png" package="com.wanmei.zhuxian.wdj"/>  
+<icon name="com.wepie.snake.activity.StartActivity.png" package="com.wepie.snake.activity.StartActivity"/>  
+<icon name="com.wepie.snake.aligames.png" package="com.wepie.snake.aligames"/>  
+<icon name="com.wepie.snake.huawei.png" package="com.wepie.snake.huawei"/>  
+<icon name="com.wepie.snake.mz.png" package="com.wepie.snake.mz"/>  
+<icon name="com.wepie.snake.nearme.gamecenter.png" package="com.wepie.snake.nearme.gamecenter"/>  
+<icon name="com.wepie.snake.new.mi.png" package="com.wepie.snake.new.mi"/>  
+<icon name="com.wepie.snake.png" package="com.wepie.snake"/>  
+<icon name="com.wepie.snake.tencent.png" package="com.wepie.snake.tencent"/>  
+<icon name="com.wepie.snake.vivo.png" package="com.wepie.snake.vivo"/>  
+<icon name="com.wochacha.png" package="com.wochacha"/>  
+<icon name="com.wuba.png" package="com.wuba"/>  
+<icon name="com.wuba.zhuanzhuan.png" package="com.wuba.zhuanzhuan"/>  
+<icon name="com.wuba.zhuanzhuan.presentation.view.activity.LaunchActivity.png" package="com.wuba.zhuanzhuan.presentation.view.activity.LaunchActivity"/>  
+<icon name="com.xiachufang.png" package="com.xiachufang"/>  
+<icon name="com.xiaobanlong.main.png" package="com.xiaobanlong.main"/>  
+<icon name="com.ximalaya.ting.android.png" package="com.ximalaya.ting.android"/>  
+<icon name="com.xingin.xhs.png" package="com.xingin.xhs"/>  
+<icon name="com.xtuone.android.syllabus.png" package="com.xtuone.android.syllabus"/>  
+<icon name="com.xunlei.downloadprovider.png" package="com.xunlei.downloadprovider"/>  
+<icon name="com.xunmeng.pinduoduo.png" package="com.xunmeng.pinduoduo"/>  
+<icon name="com.yipiao.png" package="com.yipiao"/>  
+<icon name="com.yitong.mbank.psbc.png" package="com.yitong.mbank.psbc"/>  
+<icon name="com.yixia.videoeditor.png" package="com.yixia.videoeditor"/>  
+<icon name="com.youdao.dict.png" package="com.youdao.dict"/>  
+<icon name="com.youdao.translator.png" package="com.youdao.translator"/>  
+<icon name="com.youku.phone.png" package="com.youku.phone"/>  
+<icon name="com.yuedong.sport.png" package="com.yuedong.sport"/>  
+<icon name="com.zhihu.android.png" package="com.zhihu.android"/>  
+<icon name="com.ztgame.bob.png" package="com.ztgame.bob"/>  
+<icon name="ctrip.android.view.png" package="ctrip.android.view"/>  
+<icon name="fm.qingting.qtradio.png" package="fm.qingting.qtradio"/>  
+<icon name="fm.xiami.main.png" package="fm.xiami.main"/>  
+<icon name="me.ele.png" package="me.ele"/>  
+<icon name="paile.mengle.operator.huawei.png" package="paile.mengle.operator.huawei"/>  
+<icon name="qsbk.app.png" package="qsbk.app"/>  
+<icon name="so.ofo.labofo.activities.EntryActivity.png" package="so.ofo.labofo.activities.EntryActivity"/>  
+<icon name="so.ofo.labofo.png" package="so.ofo.labofo"/>  
+<icon name="tc.everphoto.png" package="tc.everphoto"/>  
+<icon name="tv.acfundanmaku.video.png" package="tv.acfundanmaku.video"/>  
+<icon name="tv.danmaku.bili.png" package="tv.danmaku.bili"/>  
+<icon name="tv.xiaoka.live.png" package="tv.xiaoka.live"/>  
+
+<!-- 以上 35+100+80 旧版-->
+
+<!-- 外销版增补图标 弘睿 生成-->
+<icon name="cn.wps.moffice_eng.png" package="cn.wps.moffice_eng"/>  
+<icon name="com.amazon.aa.png" package="com.amazon.aa"/>  
+<icon name="com.android.chrome.png" package="com.android.chrome"/>  
+<icon name="com.android.vending.png" package="com.android.vending"/>  
+<icon name="com.booking.png" package="com.booking"/>  
+<icon name="com.facebook.katana.LoginActivity.png" package="com.facebook.katana.LoginActivity"/>  
+<icon name="com.facebook.katana.png" package="com.facebook.katana"/>  
+<icon name="com.google.android.apps.docs.editors.docs.png" package="com.google.android.apps.docs.editors.docs"/>  
+<icon name="com.google.android.apps.docs.editors.sheets.png" package="com.google.android.apps.docs.editors.sheets"/>  
+<icon name="com.google.android.apps.docs.editors.slides.png" package="com.google.android.apps.docs.editors.slides"/>  
+<icon name="com.google.android.apps.docs.png" package="com.google.android.apps.docs"/>  
+<icon name="com.google.android.apps.maps.png" package="com.google.android.apps.maps"/>  
+<icon name="com.google.android.apps.photos.png" package="com.google.android.apps.photos"/>  
+<icon name="com.google.android.apps.tachyon.png" package="com.google.android.apps.tachyon"/>  
+<icon name="com.google.android.calendar.png" package="com.google.android.calendar"/>  
+<icon name="com.google.android.gm.png" package="com.google.android.gm"/>  
+<icon name="com.google.android.googlequicksearchbox.png" package="com.google.android.googlequicksearchbox"/>  
+<icon name="com.google.android.keep.png" package="com.google.android.keep"/>  
+<icon name="com.google.android.music.png" package="com.google.android.music"/>  
+<icon name="com.google.android.videos.png" package="com.google.android.videos"/>  
+<icon name="com.google.android.youtube.png" package="com.google.android.youtube"/>  
+<icon name="com.instagram.android.activity.MainTabActivity.png" package="com.instagram.android.activity.MainTabActivity"/>  
+<icon name="com.instagram.android.png" package="com.instagram.android"/>  
+<icon name="com.microsoft.translator.png" package="com.microsoft.translator"/>  
+<icon name="com.stupeflix.replay.png" package="com.stupeflix.replay"/>  
+<icon name="ic_launcher_musiclink.png" package="ic_launcher_musiclink"/>  
+
+   <!-- 以下是官方的外销版内置内容，可能与上文重复 -->
+   
+   <!-- 外销 -->
+    <icon name="com.android.vending.png" package="com.android.vending"/>  
+    <icon name="com.google.android.calendar.png" package="com.google.android.calendar"/>   
+	<icon name="com.google.android.keep.png" package="com.google.android.keep"/>   
+    <icon name="com.android.chrome.png" package="com.android.chrome"/>   	
+	<icon name="com.facebook.katana.png"  package="com.facebook.katana"/>  
+	<icon name="com.handsgo.jiakao.android.png"  package="com.handsgo.jiakao.android"/>  
+	<icon name="cn.wps.moffice_eng.png"  package="cn.wps.moffice_eng"/>  
+    <icon name="ic_launcher_musiclink.png"  package="com.coloros.musiclink"/>  
+    <icon name="ic_launcher_gamespace.png"  package="com.coloros.gamespace"/>  
+    <icon name="ic_launcher_onekeylockscreen.png"  package="com.coloros.onekeylockscreen"/>  
+    
+    <icon name="ic_launcher_radio.png" package="com.caf.fmradio"/>  
+    <icon name="ic_launcher_radio.png" package="com.android.fmradio"/>  	
+
+    <!-- 系统图标 -->
+    <icon name="ic_launcher_tips.png" package="com.coloros.operationtips"/>  
+   	<icon name="ic_launcher_speechassist.png" package="com.coloros.speechassist"/>  
+	<icon name="ic_launcher_speechassist.png" package="com.coloros.speechassist.engine"/>  
+    <icon name="ic_launcher_speechassist.png" package="com.oppo.speechassist"/>  
+	<icon name="ic_launcher_speechassist.png" package="com.oppo.speechassist.engine"/>  
+	<icon name="ic_launcher_redteamobile_roaming.png" package="com.redteamobile.roaming"/>  
+	<!-- 手机管家 -->
+	<!--<icon name="ic_launcher_virusscan.png" package="com.oppo.safe"/>  -->
+    <!-- <icon name="ic_launcher_securesafe.png" package="com.color.safecenter"/>   -->
+    <!-- <icon name="ic_launcher_securesafe.png" package="com.oppo.safe"/>   -->
+	<icon name="ic_launcher_securesafe.png" package="com.coloros.safecenter"/>  
+	<icon name="ic_launcher_privacyprotect.png" package="com.oppo.safe"/>  
+	<icon name="ic_launcher_permission.png" package="com.oppo.safe"/>  
+	<icon name="ic_launcher_securesafe.png" package="com.coloros.phonemanager"/>  
+	
+    <!-- 书城 -->
+	<icon name="ic_launcher_bookstore.png" package="com.oppo.book"/>  
+	<!-- 查找手机 -->
+	<icon name="ic_launcher_findphone_client.png" package="com.coloros.findphone.client"/>  	    
+	<icon name="com.baidu.searchbox.png"  package="com.baidu.searchbox"/>  
+    <icon name="ic_launcher_camera.png"  package="com.oppo.camera"/>  
+	<icon name="ic_launcher_dialer.png"  package="com.android.dialer"/>  
+	<icon name="ic_launcher_dialer.png"  package="com.android.phone"/>  
+	<icon name="ic_launcher_clock.png" package="com.coloros.widget.smallweather"/>  
+    <icon name="ic_launcher_clock.png" package="com.oppo.widget.digitalclock"/>  
+	<icon name="ic_launcher_clock.png" package="com.oppo.alarmclock"/>  
+	<icon name="ic_launcher_clock.png" package="com.coloros.alarmclock"/>  
+	<icon name="ic_launcher_clock.png" package="com.coloros.widget.smallweather"/>  
+	<icon name="ic_launcher_oppo_contacts.png"  package="com.android.contacts"/>  
+	<icon name="ic_launcher_music.png"  package="com.oppo.music"/>  
+	<icon name="ic_launcher_gallery3d.png" package="com.coloros.gallery3d"/>  
+	<icon name="ic_launcher_gallery3d.png" package="com.oppo.gallery3d"/>  
+	<icon name="ic_launcher_weather.png"  package="com.coloros.weather"/>  
+	<icon name="ic_launcher_weather.png"  package="com.oppo.weather"/>  
+	<icon name="ic_launcher_weather.png"  package="com.oppo.widget.smallweather"/>  
+	<icon name="ic_launcher_video.png"  package="com.coloros.video"/>  
+	<icon name="ic_launcher_video.png"  package="com.oppo.video"/>  
+	<icon name="ic_launcher_video.png"  package="com.tencent.tvoem"/>  
+	<icon name="ic_launcher_email.png"  package="com.android.email"/>  
+	<icon name="ic_launcher_nearme_market.png" package="com.oppo.market"/>  
+	<icon name="ic_launcher_nearme_note.png" package="com.nearme.note"/>  
+	<icon name="ic_launcher_themespace.png" package="com.nearme.themespace"/>  
+	<icon name="ic_launcher_themespace.png" package="com.heytap.themestore"/>  
+	<icon name="ic_launcher_browser.png" package="com.android.browser"/>  
+	<icon name="ic_launcher_download.png" package="com.android.browser"/>  
+	<icon name="ic_launcher_download.png" package="com.android.providers.downloads"/>  
+	<icon name="ic_launcher_backuprestore.png" package="com.coloros.backuprestore"/>  
+	<icon name="ic_launcher_backuprestore.png" package="com.oppo.backuprestore"/>  
+	<icon name="ic_launcher_flash_light.png" package="com.coloros.flashlight"/>  
+	<icon name="ic_launcher_flash_light.png" package="com.oppo.flashlight"/>  
+	<icon name="ic_launcher_calcultor.png"  package="com.android.calculator2"/>  
+	<icon name="ic_launcher_recorder.png" package="com.android.soundrecorder"/>  
+	<icon name="ic_launcher_recorder.png" package="com.coloros.soundrecorder"/>  
+	<icon name="ic_launcher_recorder.png" package="oppo.multimedia.soundrecorder"/>  
+	<icon name="ic_launcher_compass.png" package="com.coloros.compass"/>  
+	<icon name="ic_launcher_compass.png" package="com.oppo.compass"/>  
+	<icon name="ic_launcher_filemanager.png" package="com.coloros.filemanager"/>  
+	<icon name="ic_launcher_filemanager.png" package="com.oppo.filemanager"/> 
+    <icon name="ic_launcher_filemanager.png" package="com.oneplus.filemanager"/> 	
+    <icon name="ic_launcher_drivemode.png" package="com.oppo.drivemode"/>  
+	<icon name="ic_launcher_securesafe.png" package="com.color.safecenter"/>  
+    <icon name="ic_launcher_securesafe.png" package="com.oppo.safe"/>  
+	<icon name="ic_launcher_nearme_ota.png" package="com.coloros.ota"/>  
+	<icon name="ic_launcher_nearme_ota.png" package="com.oppo.ota"/>  
+	<icon name="ic_launcher_locknow.png" package="com.oppo.LockNow"/>  
+    <icon name="ic_launcher_locknow.png" package="com.android.systemui"/>  
+	<icon name="ic_launcher_nearme_cloudservice.png" package="com.nearme.ocloud"/>  
+	<icon name="ic_launcher_nearme_gamecenter.png" package="com.nearme.gamecenter"/>  
+	<icon name="ic_launcher_nearme_ulikebeauty.png" package="com.oppo.ubeauty"/>  
+    <icon name="ic_launcher_operation_manual.png" package="com.oppo.operationManual"/>  
+	<icon name="ic_launcher_operation_manual.png" package="com.coloros.operationManual"/>  
+	<icon name="ic_launcher_operation_manual.png" package="com.oppo.operationManual"/>  
+	<icon name="ic_launcher_nearme_reader.png" package="com.oppo.reader"/>  
+	<icon name="ic_launcher_nearme_oppotribune.png" package="com.oppo.community"/>  
+	<icon name="ic_launcher_calender.png" package="com.oppo.widget.calendar"/>  
+	<icon name="ic_launcher_calender.png" package="com.android.calendar"/>  
+	<icon name="ic_launcher_nearme_usercenter.png" package="com.oppo.usercenter"/>  
+	<icon name="ic_launcher_nearme_usercenter.png" package="com.oppo.usercenter"/>  
+    <icon name="ic_launcher_tencent_mm.png" package="com.tencent.mm"/>  
+	<icon name="ic_launcher_tencent_mobileqq.png" package="com.tencent.mobileqq"/>  
+	<icon name="ic_launcher_sina_weibo.png" package="com.sina.weibo"/>  
+	<icon name="ic_launcher_alipaygphone.png" package="com.eg.android.AlipayGphone"/>  
+	<icon name="ic_launcher_taobao.png" package="com.taobao.taobao"/>  
+	<icon name="ic_launcher_qq_qzone.png" package="com.qzone"/>
+
+    <icon name="ic_youtube_music.png" package="com.google.android.apps.youtube.music"/>
+    <icon name="com_oneplus_note.png" package="com.oneplus.note"/> 
+    <icon name="net_oneplus_forum.png" package="net.oneplus.forum"/>  	
+
+
+
+    <icon name="com.maxistar.textpad.png" package="com.maxistar.textpad"/>
+    <icon name="ru.zdevs.zarchiver.png" package="ru.zdevs.zarchiver"/>
+    <icon name="org.mozilla.fennec_fdroid.png" package="org.mozilla.fennec_fdroid"/>
+    <icon name="com.sosauce.cinnamon.png" package="com.sosauce.cinnamon"/>
+    <icon name="org.torproject.vpn.png" package="org.torproject.vpn"/>
+    <icon name="org.fdroid.fdroid.png" package="org.fdroid.fdroid"/>
+    <icon name="com.termux.png" package="com.termux"/>
+    <icon name="org.kde.kdeconnect_tp.png" package="org.kde.kdeconnect_tp"/>
+    <icon name="com.termux.x11.png" package="com.termux.x11"/>
+    <icon name="org.kustom.widget.png" package="org.kustom.widget"/>
+    <icon name="com.snapchat.android.png" package="com.snapchat.android"/>
+    <icon name="com.whereismytrain.android.png" package="com.whereismytrain.android"/>
+    <icon name="com.jetstartgames.chess.png" package="com.jetstartgames.chess"/>
+    <icon name="com.JindoBlu.OfflineGames.png" package="com.JindoBlu.OfflineGames"/>
+    <icon name="com.openai.chatgpt.png" package="com.openai.chatgpt"/>
+    <icon name="com.anthropic.claude.png" package="com.anthropic.claude"/>
+    <icon name="com.discord.png" package="com.discord"/>
+    <icon name="com.google.android.apps.authenticator2.png" package="com.google.android.apps.authenticator2"/>
+    <icon name="com.garena.game.ffi.png" package="com.garena.game.ffi"/>
+    <icon name="com.google.android.apps.tasks.png" package="com.google.android.apps.tasks"/>
+</iconinfo>

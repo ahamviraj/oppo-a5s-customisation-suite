@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_select_ringtone_new">
+        <item>ରଙ୍ଗୀନ ଜୀବନ</item>
+        <item>ପ୍ଲେଗ୍ରାଉଣ୍ଡ</item>
+        <item>ଉନ୍ନତ ନୃତ୍ୟ</item>
+        <item>ଖେଳଣାଗୁଡ଼ିକ</item>
+        <item>ଜୁଳଜୁଲିଆ ପୋକ</item>
+        <item>ଷ୍ଟାର୍‌ଗୁଡ଼ିକ</item>
+        <item>ସେରିନିଟି</item>
+        <item>ମେମୋରୀଜ୍‍</item>
+        <item>ଉଦାସୀନ</item>
+        <item>ରାତ୍ରି</item>
+        <item>ଲେକ୍‌ସାଇଡ୍‌</item>
+        <item>ଗେଜ୍‌</item>
+        <item>ମେସି</item>
+        <item>ଅବିଚଳିତ</item>
+        <item>ପିଲାଦିନ ବିବରଣ</item>
+        <item>ସ୍କୁଲ କାହାଣୀ</item>
+        <item>ବିନିମୟ ଯୋଗ୍ୟ</item>
+        <item>ସଭା</item>
+        <item>ଗ୍ରୀଷ୍ମକାଳ</item>
+        <item>ଭ୍ରମଣ</item>
+        <item>ଦୃଶ୍ୟ</item>
+        <item>ସ୍ୱପ୍ନ</item>
+        <item>ବ୍ଲିସ୍‌</item>
+        <item>ଅଫର୍‌ ରୁ ନୀରବତା</item>
+        <item>ଇମ୍ପ୍ରେସନ୍‌</item>
+        <item>ତୁରନ୍ତ</item>
+        <item>ହାର୍ଦ୍ଦିକ</item>
+        <item>ରିପେଲ୍‌</item>
+        <item>ପରକ୍ୟୁଜନ</item>
+        <item>ମ୍ୟୁଜିକ୍‌</item>
+        <item>ହାର୍ପ୍‌</item>
+        <item>ଆନନ୍ଦ</item>
+        <item>ପ୍ରାପ୍ତ କରିବା</item>
+        <item>ଚକ୍‌ଚକ୍‌</item>
+        <item>ସ୍ପ୍ଲାସ୍‌</item>
+        <item>ଉଜ୍ଜ୍ୱଳ</item>
+        <item>ସରଳ</item>
+        <item>ଗ୍ରାନ୍ୟୁଲ୍ସ</item>
+        <item>ଓଭର୍‌ଟୋନ୍‌</item>
+        <item>ଫନ୍‌</item>
+        <item>ସୁର୍ଯ୍ୟୋଦୟ</item>
+        <item>ମସୃଣ</item>
+        <item>ଆଶା</item>
+        <item>ଧ୍ୱନି ତରଙ୍ଗଗୁଡିକ</item>
+        <item>ସୁପ୍ରଭାତ</item>
+        <item>ଆନନ୍ଦ</item>
+        <item>ସକାଳର ଇଚ୍ଛାଗୁଡ଼ିକ</item>
+        <item>ଅସାଧାରଣ ହୃଦୟ</item>
+    </string-array>
+    <string-array name="color_week_day_long">
+        <item>ରବିବାର</item>
+        <item>ସୋମବାର</item>
+        <item>ମଙ୍ଗଳବାର</item>
+        <item>ବୁଧବାର</item>
+        <item>ଗୁରୁବାର</item>
+        <item>ଶୁକ୍ରବାର</item>
+        <item>ଶନିବାର</item>
+    </string-array>
+    <string-array name="color_week_day_short">
+        <item>ରବି</item>
+        <item>ସୋମବାର</item>
+        <item>ମଙ୍ଗଳବାର</item>
+        <item>ବୁଧବାର</item>
+        <item>ଗୁରୁବାର</item>
+        <item>ଶୁକ୍ରବାର</item>
+        <item>ଶନିବାର</item>
+    </string-array>
+    <string-array name="oppo_permissions_prompt">
+        <item>କଲ୍, ଆପଣ ଅନୁମତି କରିବେ?</item>
+        <item>କଲ୍ ଲଗ୍ ପଢନ୍ତୁ, ଆପଣ ଅନୁମତି କରିବେ?</item>
+        <item>ଯୋଗାଯୋଗ ଗୁଡିକ ପଢନ୍ତୁ, ଆପଣ ଅନୁମତି କରିବେ?</item>
+        <item>SMS ଲଗ୍ ପଢନ୍ତୁ, ଆପଣ ଅନୁମତି କରିବେ?</item>
+        <item>SMS ପଠାନ୍ତୁ, ଆପଣ ଅନୁମତି କରିବେ?</item>
+        <item>MMS ପଠାନ୍ତୁ, ଆପଣ ଅନୁମତି କରିବେ?</item>
+        <item>ଡାଟା ସଂଯୋଗକରଣ ଟର୍ନ୍ ଅନ୍/ଅଫ୍ କରନ୍ତୁ, ଆପଣ ଅନୁମତି କରିବେ?</item>
+        <item>Wi-Fi ଟର୍ନ୍ ଅନ୍/ଅଫ୍ କରନ୍ତୁ, ଆପଣ ଅନୁମତି କରିବେ?</item>
+        <item>bluetooth ଟର୍ନ୍ ଅନ୍/ଅଫ୍ କରନ୍ତୁ, ଆପଣ ଅନୁମତି କରିବେ?</item>
+        <item>GPS ବ୍ୟବହାର କରନ୍ତୁ (ଅନ୍ୟ ଭାବରେ ଆପ୍ଲିକେସନ୍ ଆପଣଙ୍କର ଅବସ୍ଥାନ ସୂଚନା ଧାରଣ କରିପାରେ), ଆପଣ ଅନୁମତି କରିବେ?</item>
+        <item>କ୍ୟାମେରା ବ୍ୟବହାର କରନ୍ତୁ, ଆପଣ ଅନୁମତି କରିବେ?</item>
+        <item>ରେକର୍ଡ୍ ଏବଂ କଲ୍ ରେକର୍ଡ୍, ଆପଣ ଅନୁମତି କରିବେ?</item>
+        <item>NFC ଟର୍ନ୍ ଅନ୍/ଅଫ୍ କରନ୍ତୁ, ଆପଣ ଅନୁମତି କରିବେ?</item>
+        <item>କଲ୍ ଲଗ୍ ଲେଖନ୍ତୁ କିମ୍ବା ବିଲୋପ କରନ୍ତୁ, ଆପଣ ଅନୁମତି କରିବେ?</item>
+        <item>ସମ୍ପର୍କଗୁଡିକ ଲେଖନ୍ତୁ ଏବଂ ବିଲୋପ କରନ୍ତୁ, ଆପଣ ଅନୁମତି କରିବେ?</item>
+        <item>SMS ଲଗ୍ ଲେଖନ୍ତୁ କିମ୍ବା ବିଲୋପ କରନ୍ତୁ, ଆପଣ ଅନୁମତି କରିବେ?</item>
+        <item>MMS ଲଗ୍ ଲେଖନ୍ତୁ କିମ୍ବା ବିଲୋପ କରନ୍ତୁ, ଆପଣ ଅନୁମତି କରିବେ?</item>
+        <item>MMS ଲଗ୍ ପଢନ୍ତୁ, ଆପଣ ଅନୁମତି କରିବେ?</item>
+    </string-array>
+    <string-array name="oppo_time_picker_ampm">
+        <item>ଏ‌ଏମ୍‌</item>
+        <item>ପିଏମ୍‌</item>
+    </string-array>
+    <string-array name="oppo_data_not_enough_array">
+        <item>କ୍ଲିନ୍‌ଅପ୍‌ ପାଇଁ ଅଗ୍ରଗତି କରନ୍ତୁ</item>
+        <item>SD କାର୍ଡ୍‍ରେ ସ୍ଥାନାନ୍ତର କରନ୍ତୁ</item>
+        <item>ବାତିଲ୍‌ କରନ୍ତୁ</item>
+    </string-array>
+    <string-array name="oppo_data_full_array">
+        <item>ଫୋନ୍ କ୍ଲିନଅପ୍</item>
+        <item>ଅଣସ୍ଥାପିତ ଆପ୍ ଗୁଡ଼ିକ</item>
+        <item>ବାତିଲ</item>
+    </string-array>
+    <string-array name="color_solor_mounth">
+        <item>ଜାନୁଆରି</item>
+        <item>ଫେବୃଆରି</item>
+        <item>ମାର୍ଚ୍ଚ</item>
+        <item>ଏପ୍ରିଲ୍‌</item>
+        <item>ମ‌ଇ</item>
+        <item>ଜୁନ</item>
+        <item>ଜୁଲାଇ</item>
+        <item>ଅଗଷ୍ଟ</item>
+        <item>ସେପ୍ଟେମ୍ବର</item>
+        <item>ଅକ୍ଟୋବର</item>
+        <item>ନଭେମ୍ବର</item>
+        <item>ଡିସେମ୍ବର</item>
+    </string-array>
+    <string-array name="color_resolver_target_pin">
+        <item>ଶୀର୍ଷରେ ପିନ୍‌ କରନ୍ତୁ</item>
+        <item>ଆପ୍‌ ବିବରଣୀ ଦେଖନ୍ତୁ</item>
+    </string-array>
+    <string-array name="color_resolver_target_unpin">
+        <item>ଅନ୍‌ପିନ୍‌</item>
+        <item>ଆପ୍‌ ବିବରଣୀ ଦେଖନ୍ତୁ</item>
+    </string-array>
+</resources>

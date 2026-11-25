@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_width="fill_parent" android:layout_height="@dimen/oppo_list_item_normal_height" android:layout_marginStart="@oppo:dimen/M9" android:layout_marginEnd="@oppo:dimen/M3">
+        <TextView android:layout_gravity="center_vertical" android:id="@id/type" android:focusable="true" android:layout_width="@dimen/oppo_edit_label_width" android:layout_height="fill_parent" android:singleLine="true" style="@style/oppo_contact_data_spinner" />
+        <ImageView android:layout_gravity="center_vertical" android:background="@drawable/editor_vertical_divider" android:layout_width="wrap_content" android:layout_height="21.0dip" />
+        <TextView android:gravity="start|center" android:layout_gravity="center_vertical" android:id="@id/data" android:layout_width="fill_parent" android:layout_height="@dimen/editor_min_line_item_height" android:minHeight="@dimen/editor_min_line_item_height" android:singleLine="true" android:paddingEnd="@oppo:dimen/M3" style="@style/oppo_contact_data" />
+    </LinearLayout>
+    <ImageView android:gravity="bottom" android:id="@id/divider" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" style="@style/LeftPaddingDividerStyle" />
+</LinearLayout>

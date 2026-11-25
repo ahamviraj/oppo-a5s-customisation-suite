@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set android:shareInterpolator="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <alpha android:interpolator="@android:interpolator/decelerate_cubic" android:duration="@android:integer/autofill_max_visible_datasets" android:fromAlpha="1.0" android:toAlpha="0.75" />
+    <translate android:duration="@android:integer/auto_data_switch_validation_max_retry" android:fromYDelta="0.0" android:toYDelta="100.0%" />
+</set>

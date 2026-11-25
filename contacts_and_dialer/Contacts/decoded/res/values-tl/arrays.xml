@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>Pumili mula sa mga contact</item>
+        <item>Magpasok ng numero nang manu-mano</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>English</item>
+        <item>Simplified Chinese</item>
+        <item>Traditional Chinese</item>
+        <item>Japanese</item>
+        <item>Korean</item>
+        <item>Russian</item>
+        <item>French</item>
+        <item>German</item>
+        <item>Danish</item>
+        <item>Dutch</item>
+        <item>Finnish</item>
+        <item>Hungarian</item>
+        <item>Italian</item>
+        <item>Norwegian</item>
+        <item>Portuguese</item>
+        <item>Spanish</item>
+        <item>Swedish</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>Idagdag pa rin</item>
+        <item>Palitan ang kasalukuyang contact</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>Alisan ng marka</item>
+        <item>Advertisement</item>
+        <item>Mga Benta sa Insurance</item>
+        <item>Pinaghihinalaang Panloloko</item>
+        <item>Mga Nanliligalig na Tawag</item>
+        <item>Mga Real Estate Agent</item>
+        <item>Courier at Mga Takeaway</item>
+        <item>Courier at Mga Takeaway</item>
+        <item>Taxi Driver</item>
+        <item>Headhunter</item>
+        <item>Mga Serbisyong Pampinansyal</item>
+        <item>Pag-renovate at Pagkukumpuni</item>
+        <item>Madalas Tawagang Numero</item>
+        <item>Numero ng Serbisyo sa Customer</item>
+        <item>Nag-ulat ng Kahina-hinalang Numero</item>
+    </string-array>
+</resources>

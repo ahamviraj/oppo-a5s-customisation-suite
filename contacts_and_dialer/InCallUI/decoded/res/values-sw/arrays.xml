@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>Haijawekwa alama</item>
+        <item>Matangazo</item>
+        <item>Mauzo ya Bima</item>
+        <item>Ulaghai Unaoshukiwa</item>
+        <item>Simu Sumbufu</item>
+        <item>Maajenti wa Mali Isiyohamishika</item>
+        <item>Tarishi na Kuchukua</item>
+        <item>Tarishi na Kuchukua</item>
+        <item>Dereva wa Teksi</item>
+        <item>Mtafutaji wa wafanyakazi wanaofaa</item>
+        <item>Huduma za Kifedha</item>
+        <item>Ukarabati na Marekebisho</item>
+        <item>Nambari Inayopigwa Mara kwa Mara</item>
+        <item>Nambari ya Huduma kwa Wateja</item>
+        <item>Imeripoti Nambari Isiyoaminika</item>
+    </string-array>
+</resources>

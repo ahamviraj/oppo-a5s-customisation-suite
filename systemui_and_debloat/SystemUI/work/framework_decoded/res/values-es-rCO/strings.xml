@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="android_upgrading_apk">%1$d| %2$d| preparando sistema nuevo, por favor espere …</string>
+    <string name="android_upgrading_complete">ColorOS se actualizó exitosamente</string>
+    <string name="android_upgrading_starting_apps">ColorOS se actualizó exitosamente</string>
+    <string name="android_upgrading_title">Actualizando ColorOS …</string>
+    <string name="available_good_ssid">, por favor seleccione otra red Wi-Fi o celular.</string>
+    <string name="available_ssid">Calidad de red deficiente</string>
+    <string name="ime_action_next">Siguiente</string>
+    <string name="know_unavailable_ssid">Recordar cada vez que se cambie</string>
+    <string name="lock_to_app_toast">Para dejar de fijar la pantalla, mantenga presionada la tecla de acceso directo multifunciones.</string>
+    <string name="lockscreen_carrier_default">Sin servicio</string>
+    <string name="notification_hidden_text">Ingresar para ver contenido del mensaje</string>
+    <string name="oppo_sla_cancel">Cancelar</string>
+    <string name="oppo_sla_go_and_set">Ir a Configuración</string>
+    <string name="oppo_sla_reminder">Se detectó que el Wi-Fi actual está en condiciones deficientes. Active \"Aceleración de red de doble canal\" para usar datos de Wi-Fi y celulares simultáneamente para lograr una experiencia de Internet más fluida.</string>
+    <string name="perms_new_perm_prefix">Nuevo:</string>
+    <string name="tethered_notification_message">Pulse para configurar.</string>
+    <string name="type_wifi_connect_failed">Falló la conexión Wi-Fi.</string>
+    <string name="unavailable_ssid">No hay conexión de datos</string>
+    <string name="vpn_text_long">Conectado a \"%s\", toque para administrar la red.</string>
+    <string name="wifi_assistant_allow">Permitir</string>
+    <string name="wifi_assistant_deny">Declinar</string>
+    <string name="wifi_enhance_know">OK</string>
+    <string name="wifi_enhance_unvalid">No se puede conectar a la red</string>
+    <string name="wifi_p2p_connect">Conectar</string>
+    <string name="wifi_p2p_dialog_default_title">¿Conectar a \"%1$s\"?</string>
+    <string name="wifi_p2p_failed_dialog_title">No se pudo habilitar Wi-Fi Direct</string>
+    <string name="wifi_p2p_frequency_conflict_message">Se desconectará el Wi-Fi durante la conexión.</string>
+    <string name="wifi_p2p_message">¿Aceptar la invitación a conectarse con \"%1$s\"?</string>
+    <string name="wifi_p2p_ok">OK</string>
+    <string name="wlan_assistant_select">, ¿permitir que el Asistente de Wi-Fi cambie la red a una mejor?</string>
+    <string name="wlan_switch_data">, Asistente de Wi-Fi ha cambiado la red a celular.</string>
+    <string name="wlan_switch_data_checkbox">No preguntar de nuevo</string>
+    <string name="wlan_switch_data_message">Puede desactivar esta característica en \"Configuración - Wi-Fi - Asistente de Wi-Fi\".</string>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:background="@color/qs_panel_customizer_title_bg_color" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@oppo:dimen/TF04" android:textColor="@color/qs_panel_text_color" android:gravity="center_vertical" android:id="@id/texttitle" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/oppo_shortcuts_dragsort_list_header_height" android:text="@string/shortcuts_draglist_switch_enabled" android:layout_marginStart="@oppo:dimen/color_list_item_default_left_margin" />
+</LinearLayout>

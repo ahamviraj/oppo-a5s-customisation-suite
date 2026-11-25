@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>ਸੰਪਰਕਾਂ ਵਿੱਚੋਂ ਚੁਣੋ</item>
+        <item>ਇੱਕ ਨੰਬਰ ਮੈਨੂਅਲੀ ਦਰਜ ਕਰੋ</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>ਅੰਗਰੇਜ਼ੀ</item>
+        <item>ਸਰਲੀਕ੍ਰਿਤ ਚੀਨੀ</item>
+        <item>ਪਰੰਪਰਾਗਤ ਚੀਨੀ</item>
+        <item>ਜਾਪਾਨੀ</item>
+        <item>ਕੋਰੀਆਈ</item>
+        <item>ਰੂਸੀ</item>
+        <item>ਫਰੈਂਚ</item>
+        <item>ਜਰਮਨ</item>
+        <item>ਡੈਨਿਸ਼</item>
+        <item>ਡੱਚ</item>
+        <item>ਫਿਨਿਸ਼</item>
+        <item>ਹੰਗਰੀਆਈ</item>
+        <item>ਇਤਾਲਵੀ</item>
+        <item>ਪੁਰਤਗਾਲੀ</item>
+        <item>ਸਪੈਨਿਸ਼</item>
+        <item>ਸਵੀਡਿਸ਼</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>ਫਿਰ ਵੀ ਜੋੜ੍ਹੋ</item>
+        <item>ਮੌਜ਼ੂਦਾ ਸੰਪਰਕ ਬਦਲੋ</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>ਅਚਿੰਨ੍ਹਿਤ ਕਰੋ</item>
+        <item>ਐਡਵਰਟਾਈਜ਼ਮੈਂਟ</item>
+        <item>ਬੀਮਾ ਵਿਕਰੀ</item>
+        <item>ਸ਼ੱਕੀ ਧੋਖਾਧੜੀ</item>
+        <item>ਪਰੇਸ਼ਾਨ ਕਰਨ ਵਾਲੀਆਂ ਕਾਲਾਂ</item>
+        <item>ਰੀਅਲ ਇਸਟੇਟ ਏਜੰਟ</item>
+        <item>ਕੂਰੀਅਰ ਅਤੇ ਟੇਕ-ਅਵੇ</item>
+        <item>ਕੂਰੀਅਰ ਅਤੇ ਟੇਕ-ਅਵੇ</item>
+        <item>ਟੈਕਸੀ ਡ੍ਰਾਈਵਰ</item>
+        <item>ਹੈੱਡਹੰਟਰ</item>
+        <item>ਵਿੱਤੀ ਸੇਵਾਵਾਂ</item>
+        <item>ਸੁਧਾਰ ਅਤੇ ਮੁਰੰਮਤ</item>
+        <item>ਅਕਸਰ ਕਾਲ ਕੀਤਾ ਜਾਂਦਾ ਨੰਬਰ</item>
+        <item>ਗਾਹਕ ਸੇਵਾ ਨੰਬਰ</item>
+        <item>ਰਿਪੋਰਟ ਕੀਤਾ ਸ਼ੱਕੀ ਨੰਬਰ</item>
+    </string-array>
+</resources>

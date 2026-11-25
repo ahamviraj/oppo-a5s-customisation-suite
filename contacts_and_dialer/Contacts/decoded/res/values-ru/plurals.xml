@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">Членов: %1$d</item>
+        <item quantity="one">Членов: %1$d</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">Членов:%d</item>
+        <item quantity="one">Членов:%d</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">Контактов: %d</item>
+        <item quantity="one">Контакт: 1</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">Голосовых сообщений: %1$d</item>
+        <item quantity="one">Голосовое сообщение</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d контактов типа %2$s</item>
+        <item quantity="one">%2$s содержит %1$d контакт(ов)</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">Импорт отменен. Импортировано контактов: %1$d</item>
+        <item quantity="one">Импорт отменен. Импортировано контактов: %1$d</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">Найдено контактов:%d</item>
+        <item quantity="one">Найден 1 контакт</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">НАЙДЕНО %1$d ОНЛАЙНОВЫХ КОНТАКТОВ EXCHANGE (%2$s)</item>
+        <item quantity="one">НАЙДЕН 1 ОНЛАЙНОВЫЙ КОНТАКТ EXCHANGE (%2$s)</item>
+    </plurals>
+</resources>

@@ -1,0 +1,7 @@
+.class public interface abstract Lcom/android/systemui/statusbar/notification/VisibilityLocationProvider;
+.super Ljava/lang/Object;
+
+
+# virtual methods
+.method public abstract isInVisibleLocation(Lcom/android/systemui/statusbar/ExpandableNotificationRow;)Z
+.end method

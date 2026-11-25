@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>Omarkerad</item>
+        <item>Annons</item>
+        <item>Försäkringsförsäljning</item>
+        <item>Misstänkt bedrägeri</item>
+        <item>Skräpsamtal</item>
+        <item>Fastighetsmäklare</item>
+        <item>Budtjänst och utkörningar</item>
+        <item>Budtjänst och utkörningar</item>
+        <item>Taxichaufför</item>
+        <item>Headhunter</item>
+        <item>Finansiella tjänster</item>
+        <item>Renovering och reparation</item>
+        <item>Ofta ringda nummer</item>
+        <item>Kundtjänstnummer</item>
+        <item>Rapporterade misstänkta nummer</item>
+    </string-array>
+</resources>

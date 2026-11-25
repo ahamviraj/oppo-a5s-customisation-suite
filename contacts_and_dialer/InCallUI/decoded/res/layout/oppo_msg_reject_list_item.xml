@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="?android:listPreferredItemHeightSmall" android:paddingStart="@oppo:dimen/oppo_list_item_divider_left_margin"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/oppo_msg_reject_list_text_size" android:textColor="?oppo:C12" android:gravity="center_vertical" android:id="@id/oppo_item_msg_body" android:layout_width="wrap_content" android:layout_height="?android:listPreferredItemHeightSmall" android:singleLine="true" />
+    <ImageView android:id="@id/sms_refuse_list_divider_top" android:background="@drawable/oppo_listview_line" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" />
+</RelativeLayout>

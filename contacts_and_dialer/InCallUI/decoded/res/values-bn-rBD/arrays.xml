@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>অচিহ্নিত</item>
+        <item>বিজ্ঞাপন</item>
+        <item>বীমা বিক্রয়</item>
+        <item>সন্দেহজনক জালিয়াতি</item>
+        <item>হয়রানিমূলক কল</item>
+        <item>রিয়েল স্টেট অ্যাজেন্ট</item>
+        <item>কুরিয়ার এবং টেকয়াওয়ে</item>
+        <item>কুরিয়ার এবং টেকয়াওয়ে</item>
+        <item>ট্যাক্সি ড্রাইভার</item>
+        <item>হেডহান্টার</item>
+        <item>আর্থিক সেবা</item>
+        <item>সংস্কার ও মেরামত</item>
+        <item>প্রায়ই কল করা নম্বর</item>
+        <item>গ্রাহক সেবা নম্বর</item>
+        <item>রিপোর্টকৃত সন্দেহজনক নম্বর</item>
+    </string-array>
+</resources>

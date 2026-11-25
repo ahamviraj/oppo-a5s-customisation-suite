@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/manage_conference_fragment_container" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:oppo="http://schemas.android.com/apk/res/oppo">
+    <Chronometer android:textAppearance="?android:textAppearanceLarge" android:textSize="@oppo:dimen/color_font_size_5" android:gravity="center_horizontal" android:id="@id/manageConferencePanelHeader" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:layout_marginBottom="5.0dip" android:layout_alignParentTop="true" />
+    <ImageView android:id="@id/manageConferencePanelDivider" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:scaleType="fitXY" android:layout_below="@id/manageConferencePanelHeader" />
+    <RelativeLayout android:id="@id/oppo_returncall" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/oppo_caller_returncall_margin_top">
+        <Button android:id="@id/oppo_caller_manage_done_shourt_cut_button" android:background="@drawable/oppo_conference_return_btn" android:layout_width="@dimen/oppo_caller_manage_button_width" android:layout_height="@dimen/oppo_caller_manage_button_height" android:layout_marginLeft="10.0dip" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" android:contentDescription="@string/oppo_back_description" />
+        <TextView android:textAppearance="?android:textAppearanceLarge" android:textSize="@oppo:dimen/color_font_size_7" android:textColor="?oppo:C12" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/conferenceCallerName" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/card_title_conf_call" android:singleLine="true" android:layout_alignParentTop="true" />
+        <View android:background="#33ffffff" android:layout_width="fill_parent" android:layout_height="0.6dip" android:layout_marginTop="10.0dip" android:layout_below="@id/conferenceCallerName" />
+    </RelativeLayout>
+    <ScrollView android:id="@id/conferenceList" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/oppo_returncall">
+        <LinearLayout android:orientation="vertical" android:id="@id/caller_container" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <include android:id="@id/caller0" layout="@layout/oppo_caller_in_conference" />
+            <include android:id="@id/caller1" layout="@layout/oppo_caller_in_conference" />
+            <include android:id="@id/caller2" layout="@layout/oppo_caller_in_conference" />
+            <include android:id="@id/caller3" layout="@layout/oppo_caller_in_conference" />
+            <include android:id="@id/caller4" layout="@layout/oppo_caller_in_conference" />
+            <include android:id="@id/caller5" layout="@layout/oppo_caller_in_conference" />
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

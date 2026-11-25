@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.keyguard.sliding.supervooc.KeyguardSuperVoocTextAndLogoView android:layout_gravity="center_horizontal" android:id="@id/supervooc_logo_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/keyguard_supervooc_text_margin_top"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="@dimen/keyguard_supervooc_text_height">
+        <TextView android:textSize="@dimen/keyguard_supervooc_text_font_size" android:textColor="@android:color/white" android:gravity="center" android:id="@id/supervooc_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/keyguard_supervooc_text_margin_bottom" android:layout_alignParentBottom="true" android:layout_marginStart="@dimen/keyguard_supervooc_text_margin_start" android:layout_alignParentStart="true" />
+        <TextView android:textSize="@dimen/keyguard_supervooc_text_percent_font_size" android:textColor="@android:color/white" android:gravity="center" android:id="@id/supervooc_percent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/keyguard_supervooc_text_percent_margin_top" android:text="%" android:layout_toEndOf="@id/supervooc_text" />
+    </RelativeLayout>
+    <ImageView android:id="@id/supervooc_image" android:background="@drawable/supervooc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/keyguard_supervooc_picture_margin_top" android:layout_marginStart="@dimen/keyguard_supervooc_picture_margin_start" />
+</com.android.keyguard.sliding.supervooc.KeyguardSuperVoocTextAndLogoView>

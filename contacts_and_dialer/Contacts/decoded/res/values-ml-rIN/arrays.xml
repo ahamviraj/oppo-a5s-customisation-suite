@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>കോൺടാക്‌റ്റുകളിൽ നിന്ന് തിരഞ്ഞെടുക്കുക</item>
+        <item>സ്വയമേവ നമ്പർ നൽകുക</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>ഇംഗ്ലീഷ്</item>
+        <item>ലളിതവൽക്കരിച്ച ചൈനീസ്</item>
+        <item>പരമ്പരാഗത ചൈനീസ്</item>
+        <item>ജാപ്പനീസ്</item>
+        <item>കൊറിയൻ</item>
+        <item>റഷ്യൻ</item>
+        <item>ഫ്രഞ്ച്</item>
+        <item>ജർമ്മൻ</item>
+        <item>ഡാനിഷ്</item>
+        <item>ഡച്ച്</item>
+        <item>ഫിന്നിഷ്</item>
+        <item>ഹംഗേറിയൻ</item>
+        <item>ഇറ്റാലിയൻ</item>
+        <item>നോർവീജിയൻ</item>
+        <item>പോർച്ചുഗീസ്</item>
+        <item>സ്പാനിഷ്</item>
+        <item>സ്വീഡിഷ്</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>എത് തരത്തിലെങ്കിലും ചേർക്കുക</item>
+        <item>നിലവിലെ കോണ്ടാക്ട് മാറ്റി പകരം വയ്ക്കുക</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>അടയാളപ്പെടുത്തിയത് മാറ്റുക</item>
+        <item>പരസ്യം</item>
+        <item>ഇൻഷൂറൻസ് സെയിൽസ്</item>
+        <item>വഞ്ചന സംശയിക്കപ്പെടുന്നു</item>
+        <item>ശല്യപ്പെടുത്തുന്ന കോളുകൾ</item>
+        <item>റിയൽ എസ്റ്റേറ്റ് ഏജന്റുകൾ</item>
+        <item>കുറിയറും, ടേക്ക്എവേകളും</item>
+        <item>കുറിയറും, ടേക്ക്എവേകളും</item>
+        <item>ടാക്‌സി ഡ്രൈവർ</item>
+        <item>ഹെഡ്‌ഹണ്ടർ</item>
+        <item>ധനകാര്യ സേവനങ്ങൾ</item>
+        <item>നവീകരണവും അറ്റകുറ്റപ്പണിയും</item>
+        <item>പതിവായി വിളിച്ച നമ്പർ</item>
+        <item>കസ്റ്റമർ സേവന നമ്പർ</item>
+        <item>റിപ്പോർട്ട് ചെയ്തിട്ടുള്ള സംശയകരമായ നമ്പർ</item>
+    </string-array>
+</resources>

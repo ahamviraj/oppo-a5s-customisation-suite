@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@oppo:drawable/color_menu_ic_add" android:id="@id/add" android:visible="true" android:showAsAction="always" />
+    <item android:icon="@oppo:drawable/color_menu_ic_edit" android:id="@id/mark" android:title="@string/cancel_description" />
+</menu>

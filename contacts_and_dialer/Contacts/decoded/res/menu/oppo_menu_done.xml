@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/select" android:visible="true" android:title="@string/oppo_option_selectall" android:showAsAction="always|withText" />
+    <item android:id="@id/cancel" android:visible="true" android:title="@string/cancel" android:showAsAction="always|withText" />
+    <item android:icon="@oppo:drawable/color_menu_ic_delete" android:id="@id/delete" android:visible="true" android:title="@string/delete_button" android:showAsAction="ifRoom" />
+</menu>

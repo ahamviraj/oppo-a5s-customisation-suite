@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s, និង %3$d ផ្សេងទៀត</item>
+        <item quantity="one">%1$s, %2$s, និង %3$d ផ្សេងទៀត</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">មានការជូនដំណឹង %s ទៀតនៅខាងក្នុង</item>
+        <item quantity="one">មានការជូនដំណឹង %s ទៀតនៅខាងក្នុង</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">ប្រភេទនៃការ​ជូនដំណឹង 1 ក្នុង​ចំណោម %d ដែលបានពី​កម្មវិធី​នេះ</item>
+        <item quantity="one">ប្រភេទនៃការ​ជូនដំណឹង 1 ក្នុង​ចំណោម %d ដែលបានពី​កម្មវិធី​នេះ</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">អេក្រង់ %d ក្នុងទិដ្ឋភាព</item>
+        <item quantity="one">អេក្រង់ 1 ក្នុងទិដ្ឋភាព</item>
+    </plurals>
+</resources>

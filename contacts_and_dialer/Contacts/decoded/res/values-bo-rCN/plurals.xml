@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">ཚོགས་མི་ %1$d དག</item>
+        <item quantity="one">"ཚོགས་མི་ %1$d "</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">ཚོགས་མི་ %d</item>
+        <item quantity="one">ཚོགས་མི་ %d</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d འབྲེལ་གཏུག</item>
+        <item quantity="one">འབྲེལ་ཡུལ་ 1</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">སྒྲ་འཕྲིན། %1$d</item>
+        <item quantity="one">སྒྲ་འཕྲིན།</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">འབྲེལ་གཏུག་ %1$d ནི་ %2$s ནས་བྱུང་།</item>
+        <item quantity="one">%2$s ནང་འབྲེལ་གཏུག་ %1$d འདུས།</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">ནང་འདྲེན་མ་ཐུབ། འབྲེལ་གཏུག་%1$dདག་ནང་འདྲེན་ཟིན།</item>
+        <item quantity="one">ནང་འདྲེན་མ་ཐུབ། འབྲེལ་གཏུག་%1$dདག་ནང་འདྲེན་ཟིན།</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">འབྲེལ་གཏུག་ %d རྙེད།</item>
+        <item quantity="one">འབྲེལ་གཏུག་ 1 རྙེད།</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">དྲ་སྟེང་ Exchange འབྲེལ་ཡུལ་ %1$d བརྙེད་ཡོད། (%2$s)</item>
+        <item quantity="one">དྲ་སྟེང་ Exchange འབྲེལ་ཡུལ་ 1 བརྙེད་ཡོད། (%2$s)</item>
+    </plurals>
+</resources>

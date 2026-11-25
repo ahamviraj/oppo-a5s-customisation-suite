@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>Izberite iz stikov</item>
+        <item>Ročno vnesite številko</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>angleščina</item>
+        <item>poenostavljena Kitajščina</item>
+        <item>tradicionalna Kitajščina</item>
+        <item>japonščina</item>
+        <item>korejščina</item>
+        <item>ruščina</item>
+        <item>francoščina</item>
+        <item>nemščina</item>
+        <item>danščina</item>
+        <item>nizozemščina</item>
+        <item>finščina</item>
+        <item>madžarščina</item>
+        <item>italijanščina</item>
+        <item>norveščina</item>
+        <item>portugalščina</item>
+        <item>španščina</item>
+        <item>švedščina</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>Vseeno dodaj</item>
+        <item>Nadomesti obstoječi stik</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>Odznači</item>
+        <item>Oglas</item>
+        <item>Prodaja zavarovanj</item>
+        <item>Sum goljufije</item>
+        <item>Nadležni klici</item>
+        <item>Nepremičninski posredniki</item>
+        <item>Kurirske službe in obrati s hitro hrano</item>
+        <item>Kurirske službe in obrati s hitro hrano</item>
+        <item>Voznik taksija</item>
+        <item>Lovec na glave</item>
+        <item>Finančne storitve</item>
+        <item>Renovacije in popravila</item>
+        <item>Pogosto klicana številka</item>
+        <item>Številka storitev za stranke</item>
+        <item>Prijavljena sumljiva številka</item>
+    </string-array>
+</resources>

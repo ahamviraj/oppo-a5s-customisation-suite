@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">SIM ‌പിൻ നൽകുക. %d ശ്രമങ്ങൾ ശേഷിക്കുന്നു.</item>
+        <item quantity="one">SIM ‌പിൻ നൽകുക. %d ശ്രമങ്ങൾ ശേഷിക്കുന്നു. ഇത് വീണ്ടും തെറ്റുകയാണെങ്കിൽ, ഉപകരണം അൺലോക്കുചെയ്യാൻ നിങ്ങൾ കാരിയറെ ബന്ധപ്പെടേണ്ടി വരും.</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">SIM-കൾ ഇപ്പോൾ പ്രവർത്തനരഹിതമാണ്. തുടരാൻ PUK കോഡുകൾ നൽകുക. %d ശ്രമങ്ങൾ ശേഷിക്കുന്നു. ഒരു ശ്രമം കൂടി പരാജയപ്പെടൂകയാണെങ്കിൽ SIM ശാശ്വതമായി ഇല്ലാതാക്കും. കൂടുതൽ വിവരങ്ങൾക്കായി കാരിയറെ ബന്ധപ്പെടുക.</item>
+        <item quantity="one">SIM ഇപ്പോൾ പ്രവർത്തനരഹിതമാണ്. തുടരാൻ PUK കോഡ് നൽകുക. %d ശ്രമങ്ങൾ ശേഷിക്കുന്നു. ഒരു ശ്രമം കൂടി പരാജയപ്പെടുകയാണെങ്കിൽ SIM ശാശ്വതമായി ഇല്ലാതാക്കും. കൂടുതൽ വിവരങ്ങൾക്കായി കാരിയറെ ബന്ധപ്പെടുക.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">തെറ്റായ SIM ‌PIN. %d പരിശ്രമങ്ങൾ അവശേഷിക്കുന്നു.</item>
+        <item quantity="one">തെറ്റായ SIM ‌PIN. %d പരിശ്രമങ്ങൾ അവശേഷിക്കുന്നു. ഇത് വീണ്ടും തെറ്റുകയാണെങ്കിൽ, ഉപകരണം അൺലോക്കുചെയ്യാൻ നിങ്ങൾ കാരിയറെ ബന്ധപ്പെടേണ്ടി വരും.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">‌തെറ്റായ SIM PUK ‌കോഡ്. %d പരിശ്രമങ്ങൾ അവശേഷിക്കുന്നു. ഇത് വീണ്ടും തെറ്റുകയാണെങ്കിൽ, SIM-കൾ ശാശ്വതമായി പ്രവർത്തനരഹിതമാക്കും.</item>
+        <item quantity="one">‌തെറ്റായ SIM PUK ‌കോഡ്. %d പരിശ്രമങ്ങൾ അവശേഷിക്കുന്നു. ഇത് വീണ്ടും തെറ്റുകയാണെങ്കിൽ, SIM ശാശ്വതമായി പ്രവർത്തനരഹിതമാക്കും.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">ഉപകരണം %d മണിക്കൂർ ‌ലോക്കുചെയ്തിരിക്കുന്നു.‌പാസ്‌കോഡ് ‌സ്ഥിരീകരിക്കുക.</item>
+        <item quantity="one">ഉപകരണം %d മണിക്കൂർ ‌ലോക്കുചെയ്തിരിക്കുന്നു.‌പാസ്‌കോഡ് ‌സ്ഥിരീകരിക്കുക.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">ഉപകരണം %d മണിക്കൂർ ‌ലോക്കുചെയ്തിരിക്കുന്നു.‌അണ്‍‍ലോക്ക് പാറ്റേണ്‍ ‌സ്ഥിരീകരിക്കുക.</item>
+        <item quantity="one">ഉപകരണം %d മണിക്കൂർ ‌ലോക്കുചെയ്തിരിക്കുന്നു.‌അണ്‍‍ലോക്ക് പാറ്റേണ്‍ ‌സ്ഥിരീകരിക്കുക.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">ഉപകരണം %d മണിക്കൂർ ‌ലോക്കുചെയ്തിരിക്കുന്നു.PIN ‌സ്ഥിരീകരിക്കുക.</item>
+        <item quantity="one">ഉപകരണം %d മണിക്കൂർ ‌ലോക്കുചെയ്തിരിക്കുന്നു.PIN ‌സ്ഥിരീകരിക്കുക.</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s എന്നിവയും മറ്റ് %3$d ഇനങ്ങളും</item>
+        <item quantity="one">%1$s, %2$s എന്നിവയും മറ്റ് %3$d ഇനങ്ങളും</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">ഈ ഗ്രൂപ്പിൽ ഇപ്പോഴും %s അറിയിപ്പുകളുണ്ട്.</item>
+        <item quantity="one">ഈ ഗ്രൂപ്പിൽ ഇപ്പോഴും %s അറിയിപ്പുണ്ട്.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">ഈ ആപ്പിനുള്ള 1 നിർദ്ദിഷ്‌ട അറിയിപ്പ് വിഭാഗം (മൊത്തം %d)</item>
+        <item quantity="one">ഈ ആപ്പിനുള്ള 1 നിർദ്ദിഷ്‌ട അറിയിപ്പ് വിഭാഗം (മൊത്തം %d)</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">വിഹഗവീക്ഷണത്തിൽ %d സ്ക്രീനുകൾ</item>
+        <item quantity="one">ഒരു സ്‌ക്രീൻ ചുരുക്കത്തിൽ</item>
+    </plurals>
+</resources>

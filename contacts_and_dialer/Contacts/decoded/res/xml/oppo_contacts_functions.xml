@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/oppo_app_name"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <android.preference.PreferenceCategory android:layout="@oppo:layout/color_preference_category_layout_without_shadow" android:key="pref_contact_setting">
+        <com.color.preference.ColorJumpPreference android:title="@string/oppo_card_recognize_name" android:key="business_card_recognize" />
+        <com.color.preference.ColorJumpPreference android:title="@string/import_and_export_contacts" android:key="import_and_export_contacts" />
+        <com.color.preference.ColorJumpPreference android:title="@string/adn_dialog_title_funtion" android:key="sim_contacts" />
+        <SwitchPreference android:title="@string/display_contacts_photo_in_list" android:key="contacts_photo_switch" />
+        <SwitchPreference android:title="@string/contacts_kana_sort_enable" android:key="contacts_kana_sort_switch" />
+    </android.preference.PreferenceCategory>
+    <Preference android:layout="@oppo:layout/color_detail_preference" android:selectable="false" android:key="contacts_kana_sort_detail" android:summary="@string/contacts_kana_sort_info" />
+    <android.preference.PreferenceCategory android:title="@string/contact_manage" android:key="pref_contact_manage">
+        <com.color.preference.ColorJumpPreference android:title="@string/display_setting" android:key="contacts_display" />
+        <com.android.contacts.preference.SortOrderPreference android:title="@string/display_options_sort_list_by" android:key="sortOrder" android:dialogTitle="@string/display_options_sort_list_by" />
+        <com.android.contacts.preference.DisplayOrderPreference android:title="@string/display_options_view_names_as" android:key="displayOrder" android:dialogTitle="@string/display_options_view_names_as" />
+        <com.color.preference.ColorJumpPreference android:title="@string/merge_contacts" android:key="merge_contacts" />
+        <com.color.preference.ColorJumpPreference android:title="@string/oppo_fix_contacts" android:key="fix_contacts_number" />
+        <com.color.preference.ColorJumpPreference android:title="@string/menu_copy_contact" android:key="copy_contacts" />
+    </android.preference.PreferenceCategory>
+</PreferenceScreen>

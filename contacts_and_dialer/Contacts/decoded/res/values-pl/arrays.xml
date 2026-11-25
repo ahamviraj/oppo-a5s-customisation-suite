@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>Wybierz z kontaktów</item>
+        <item>Wprowadź numer ręcznie</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>Angielski</item>
+        <item>Chiński uproszczony</item>
+        <item>Chiński tradycyjny</item>
+        <item>Japoński</item>
+        <item>Koreański</item>
+        <item>Rosyjski</item>
+        <item>Francuski</item>
+        <item>niemiecki</item>
+        <item>duński</item>
+        <item>holenderski</item>
+        <item>fiński</item>
+        <item>węgierski</item>
+        <item>Włoski</item>
+        <item>norweski</item>
+        <item>portugalski</item>
+        <item>Hiszpański</item>
+        <item>szwedzki</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>Dodaj mimo wszystko</item>
+        <item>Zastąp istniejący kontakt</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>Odznaczyć</item>
+        <item>Reklama</item>
+        <item>Sprzedaż ubezpieczeń</item>
+        <item>Podejrzenie oszustwa</item>
+        <item>Niechciane połączenia</item>
+        <item>Pracownicy agencji handlu nieruchomościami</item>
+        <item>Kurier i dania na wynos</item>
+        <item>Kurier i dania na wynos</item>
+        <item>Taksówkarz</item>
+        <item>Headhunter</item>
+        <item>Usługi finansowe</item>
+        <item>Renowacja i naprawa</item>
+        <item>Często wybierany numer</item>
+        <item>Numeru obsługi klienta</item>
+        <item>Numer zgłoszony jako podejrzany</item>
+    </string-array>
+</resources>

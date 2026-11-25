@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">Narių: %1$d</item>
+        <item quantity="one">%1$d narys</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">Narių: %d</item>
+        <item quantity="one">%d narys</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d adresatai</item>
+        <item quantity="one">1 adresatas</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">Balso pašto pranešimų: %1$d</item>
+        <item quantity="one">Balso paštas</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d adresatai yra iš paskyros „%2$s“</item>
+        <item quantity="one">Paskyroje „%2$s“ yra %1$d adresatas</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">Importuoti nepavyko. Importuota adresatų: %1$d</item>
+        <item quantity="one">Importuoti nepavyko. Importuotas %1$d adresatas</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">RASTA ADRESATŲ: %d</item>
+        <item quantity="one">RASTAS 1 ADRESATAS</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">RASTA INTERNETINIŲ ADRESATŲ, KURIUOS GALIMA SUKEISTI: %1$d (%2$s)</item>
+        <item quantity="one">RASTAS 1 INTERNETINIS ADRESATAS, KURĮ GALIMA SUKEISTI (%2$s)</item>
+    </plurals>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="bool" name="android_config_use_strict_phone_number_comparation">@android:^attr-private/materialColorOutlineVariant</item>
+    <item type="bool" name="android_config_voice_capable">@android:^attr-private/materialColorPrimaryFixed</item>
+    <item type="bool" name="android_config_automatic_brightness_available">@android:^attr-private/borderRight</item>
+    <bool name="android_config_enableDreams">false</bool>
+    <item type="bool" name="android_config_wimaxEnabled">@android:^attr-private/materialColorSurfaceDim</item>
+    <item type="bool" name="android_config_intrusiveNotificationLed">@android:^attr-private/fromLeft</item>
+    <item type="bool" name="android_config_alwaysUseCdmaRssi">@android:^attr-private/autofillDatasetPickerMaxWidth</item>
+    <item type="bool" name="android_config_dreamsEnabledByDefault">@android:^attr-private/customColorUnderSurface</item>
+    <item type="bool" name="android_config_dreamsActivatedOnDockByDefault">@android:^attr-private/customColorThemeAppRing</item>
+    <item type="bool" name="android_config_dreamsActivatedOnSleepByDefault">@android:^attr-private/customColorThemeNotif</item>
+    <bool name="config_lidControlsSleep">false</bool>
+    <bool name="color_config_actionMenuItemAllCaps">false</bool>
+    <bool name="color_switch_show_text">false</bool>
+    <bool name="oppo_texture_resize">true</bool>
+    <bool name="oppo_scene_preview_tap_scroll_fast_mode">false</bool>
+    <item type="bool" name="android_config_enable_puk_unlock_screen">@android:^attr-private/findOnPagePreviousDrawable</item>
+    <item type="bool" name="android_config_enable_emergency_call_while_sim_locked">@android:^attr-private/findOnPageNextDrawable</item>
+    <bool name="oppo_actionbar_animatetab_transparent">false</bool>
+    <item type="bool" name="android_config_useMasterVolume">@android:^attr-private/materialColorOnTertiary</item>
+    <item type="bool" name="android_config_useVolumeKeySounds">@android:^attr-private/materialColorOnTertiaryFixedVariant</item>
+    <item type="bool" name="android_config_safe_media_volume_enabled">@android:^attr-private/itemColor</item>
+    <item type="bool" name="android_config_closeDialogWhenTouchOutside">@android:^attr-private/colorSwitchThumbNormal</item>
+    <item type="bool" name="android_action_bar_expanded_action_views_exclusive">@android:^attr-private/__removed2</item>
+    <bool name="color_listview_background_use_png">false</bool>
+    <bool name="color_longshot_use_sys_classloader">true</bool>
+    <bool name="color_longshot_use_post_animation">true</bool>
+    <bool name="color_longshot_use_multi_pointer">false</bool>
+</resources>

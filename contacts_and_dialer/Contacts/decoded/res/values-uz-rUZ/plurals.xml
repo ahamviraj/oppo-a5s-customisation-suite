@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">Kontaktlar: %1$d</item>
+        <item quantity="one">"Kontaktlar: %1$d "</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d ta a’zo</item>
+        <item quantity="one">%d ta a’zo</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d kontaktlar</item>
+        <item quantity="one">1 kontakt</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d Ovozli pochta</item>
+        <item quantity="one">Ovozli pochta</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d ta kontakt %2$s hisobidan</item>
+        <item quantity="one">%2$s tarkibida %1$d ta kontakt bor</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">Import qilib bo‘lmadi. %1$d ta kontakt import qilindi</item>
+        <item quantity="one">Import qilib bo‘lmadi. %1$d ta kontakt import qilindi</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">%d 1 ta kontakt topildi</item>
+        <item quantity="one">1 ta kontakt topildi</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">%1$d TA ONLAYN EXCHANGE KONTAKT TOPILDI (%2$s)</item>
+        <item quantity="one">1 TA ONLAYN EXCHANGE KONTAKT TOPILDI (%2$s)</item>
+    </plurals>
+</resources>

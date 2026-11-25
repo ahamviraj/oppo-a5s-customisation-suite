@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>Onmarkéiert</item>
+        <item>Reklamm</item>
+        <item>Versécherungsverkeef</item>
+        <item>Vermute Bedruch</item>
+        <item>Belästegungsuriff</item>
+        <item>Immobilienagenten</item>
+        <item>Coursier an Takeaways</item>
+        <item>Coursier an Takeaways</item>
+        <item>Taxichauffer</item>
+        <item>Headhunter</item>
+        <item>Finanzell Zerwisser</item>
+        <item>Renovatioun a Reparatur</item>
+        <item>Dacks Gewielten Nummer</item>
+        <item>Clientszerwiss-Nummer</item>
+        <item>Bericht Verdächteg Nummer</item>
+    </string-array>
+</resources>

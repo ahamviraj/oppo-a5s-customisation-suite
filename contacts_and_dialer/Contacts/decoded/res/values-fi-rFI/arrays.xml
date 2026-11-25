@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>Valitse yhteystiedoista</item>
+        <item>Anna numero manuaalisesti</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>Englanti</item>
+        <item>Yksinkertaistettu kiina</item>
+        <item>Perinteinen kiina</item>
+        <item>Japani</item>
+        <item>Korea</item>
+        <item>Venäjä</item>
+        <item>Ranska</item>
+        <item>Saksa</item>
+        <item>Tanska</item>
+        <item>Hollanti</item>
+        <item>Suomi</item>
+        <item>Unkari</item>
+        <item>Italia</item>
+        <item>Norja</item>
+        <item>Portugali</item>
+        <item>Espanja</item>
+        <item>Ruotsi</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>Lisää silti</item>
+        <item>Korvaa olemassa oleva yhteystieto</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>Poista merkintä</item>
+        <item>Mainos</item>
+        <item>Vakuutusmyynti</item>
+        <item>Epäilty petos</item>
+        <item>Häirintäpuhelut</item>
+        <item>Kiinteistövälittäjät</item>
+        <item>Kuriirit ja noutoruoat</item>
+        <item>Kuriirit ja noutoruoat</item>
+        <item>Taksikuskit</item>
+        <item>Kykyjenmetsästäjät</item>
+        <item>Talouspalvelut</item>
+        <item>Remontti ja korjaus</item>
+        <item>Usein soitetut numerot</item>
+        <item>Asiakaspalvelun puhelinnumero</item>
+        <item>Raportoitu epäilyttävä puhelinnumero</item>
+    </string-array>
+</resources>

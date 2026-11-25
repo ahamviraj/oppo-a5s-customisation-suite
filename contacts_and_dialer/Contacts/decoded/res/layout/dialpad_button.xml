@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center" android:id="@id/dialpad_key_num" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <View android:id="@id/place_holder" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/oppo_dialpad_place_holder_height" />
+    <TextView android:textSize="@oppo:dimen/TF05" android:textColor="@color/co_oppo_dial_text" android:gravity="center" android:id="@id/dialpad_key_letter" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/oppo_dialpad_letter_margin_top" />
+    <com.android.contacts.dialpad.DialpadTextView android:textSize="@oppo:dimen/TF06" android:textColor="@color/co_oppo_dial_text" android:gravity="center" android:id="@id/dialpad_key_letter_ex" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="@oppo:dimen/M5" />
+</LinearLayout>

@@ -1,0 +1,887 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:sharedUserId="android.uid.shared" package="com.android.contacts" platformBuildVersionCode="27" platformBuildVersionName="8.1.0">
+    <original-package android:name="com.android.contacts"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.WRITE_APN_SETTINGS"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.CALL_PRIVILEGED"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+    <uses-permission android:name="android.permission.READ_CALL_LOG"/>
+    <uses-permission android:name="android.permission.WRITE_CONTACTS"/>
+    <uses-permission android:name="android.permission.WRITE_CALL_LOG"/>
+    <uses-permission android:name="android.permission.MANAGE_ACCOUNTS"/>
+    <uses-permission android:name="android.permission.GET_ACCOUNTS"/>
+    <uses-permission android:name="android.permission.READ_PROFILE"/>
+    <uses-permission android:name="android.permission.WRITE_PROFILE"/>
+    <uses-permission android:name="android.permission.READ_SOCIAL_STREAM"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.NFC"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="android.permission.MODIFY_PHONE_STATE"/>
+    <uses-permission android:name="com.google.android.googleapps.permission.GOOGLE_AUTH.mail"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.WRITE_MEDIA_STORAGE"/>
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="android.permission.USE_CREDENTIALS"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.READ_SYNC_SETTINGS"/>
+    <uses-permission android:name="com.android.voicemail.permission.ADD_VOICEMAIL"/>
+    <uses-permission android:name="com.android.voicemail.permission.READ_WRITE_ALL_VOICEMAIL"/>
+    <uses-permission android:name="android.permission.ALLOW_ANY_CODEC_FOR_PLAYBACK"/>
+    <uses-permission android:name="android.permission.REBOOT"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.CHANGE_CONFIGURATION"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.GET_TASKS"/>
+    <uses-permission android:name="com.android.voicemail.permission.ADD_VOICEMAIL"/>
+    <uses-permission android:name="com.android.voicemail.permission.WRITE_VOICEMAIL"/>
+    <uses-permission android:name="com.android.voicemail.permission.READ_VOICEMAIL"/>
+    <uses-permission android:name="android.permission.CALL_PHONE"/>
+    <uses-permission android:name="android.Manifest.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="oppo.permission.APP_SETTING"/>
+    <uses-permission android:name="android.permission.ACCESS_BLUETOOTH_SHARE"/>
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="oppo.permission.OPPO_COMPONENT_SAFE"/>
+    <uses-permission android:name="com.ted.sdk.yellow.provider.permission.WRITE"/>
+    <uses-permission android:name="com.ted.sdk.yellow.provider.permission.READ"/>
+    <uses-permission android:name="com.nearme.permission.OCLOUD_OPERATION"/>
+    <uses-permission android:name="android.permission.READ_PRIVILEGED_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.SEND_SMS"/>
+    <application android:configChanges="locale" android:directBootAware="true" android:hardwareAccelerated="true" android:icon="@drawable/ic_launcher_contacts" android:label="@string/contactsList" android:name="com.android.contacts.ContactsApplication" android:persistent="false" android:process="android.process.contacts" android:supportsRtl="true" android:taskAffinity="android.task.contacts" android:theme="@oppo:style/Theme.OPPO.ColorTheme1">
+        <meta-data android:name="AppCode" android:value="20003"/>
+        <meta-data android:name="versionDate" android:value="200717"/>
+        <meta-data android:name="versionCommit" android:value="_26497d3"/>
+        <meta-data android:name="android.nfc.disable_beam_default" android:value="true"/>
+        <activity android:name="com.android.contacts.activities.NonPhoneActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:theme="@oppo:style/Theme.OPPO.Translucent.NoTitleBar">
+            <intent-filter android:priority="-1">
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter android:priority="-1">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="tel"/>
+            </intent-filter>
+            <intent-filter android:priority="-1">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:mimeType="vnd.android.cursor.dir/calls"/>
+            </intent-filter>
+        </activity>
+        <activity android:clearTaskOnLaunch="true" android:configChanges="keyboardHidden|mcc|mnc|orientation|screenSize" android:exported="true" android:launchMode="singleTask" android:name="com.oppo.contacts.activities.OppoContactsTabActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:theme="@style/PeopleThemeTab" android:windowSoftInputMode="adjustNothing|stateAlwaysHidden"/>
+        <activity-alias android:exported="true" android:icon="@drawable/ic_launcher_dialer" android:label="@string/launcherDialer" android:launchMode="singleInstance" android:name="com.android.contacts.DialtactsActivityAlias" android:targetActivity="com.oppo.contacts.activities.OppoContactsTabActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.DIAL"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:mimeType="vnd.android.cursor.item/phone"/>
+                <data android:mimeType="vnd.android.cursor.item/person"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.DIAL"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="voicemail"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.DIAL"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <action android:name="android.intent.action.DIAL"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="tel"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:mimeType="vnd.android.cursor.dir/calls"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.CALL_BUTTON"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.phone.action.TOUCH_DIALER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.TAB"/>
+            </intent-filter>
+            <intent-filter android:label="@string/recentCallsIconLabel">
+                <action android:name="com.android.phone.action.RECENT_CALLS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.TAB"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="oppo.intent.action.DIAL"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="tel"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="oppo.intent.action.BLOCK_CALLS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data android:name="oldComponentName" android:resource="@array/dialtactsOldComponentName"/>
+            <meta-data android:name="oldComponentNameVersion" android:value="1"/>
+            <meta-data android:name="com.android.settings.PRIMARY_PROFILE_CONTROLLED" android:value="true"/>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>
+        </activity-alias>
+        <activity-alias android:exported="true" android:launchMode="singleInstance" android:name="com.android.contacts.PeopleActivityAlias" android:targetActivity="com.oppo.contacts.activities.OppoContactsTabActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.APP_CONTACTS"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.oppo.contacts.ui.LIST_DEFAULT_CONTACTS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.contacts.action.LIST_DEFAULT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.TAB"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.contacts.action.LIST_CONTACTS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.TAB"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.contacts.action.LIST_ALL_CONTACTS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.TAB"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.contacts.action.LIST_CONTACTS_WITH_PHONES"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.TAB"/>
+            </intent-filter>
+            <intent-filter android:label="@string/starredList">
+                <action android:name="com.android.contacts.action.LIST_STARRED"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.TAB"/>
+            </intent-filter>
+            <intent-filter android:label="@string/frequentList">
+                <action android:name="com.android.contacts.action.LIST_FREQUENT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.TAB"/>
+            </intent-filter>
+            <intent-filter android:label="@string/strequentList">
+                <action android:name="com.android.contacts.action.LIST_STREQUENT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.TAB"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEARCH"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.dir/contact"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEARCH"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.contacts.action.FILTER_CONTACTS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.dir/contact"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.dir/person"/>
+                <data android:mimeType="vnd.android.cursor.dir/contact"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="oppo.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.dir/person"/>
+                <data android:mimeType="vnd.android.cursor.dir/contact"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.oppo.contacts.action.LIST_ALL_CONTACTS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.TAB"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.oppo.contacts.action.START_YELLOWPAGE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data android:name="android.app.searchable" android:resource="@xml/searchable"/>
+            <meta-data android:name="oldComponentName" android:resource="@array/peopleActivityOldComponentName"/>
+            <meta-data android:name="oldComponentNameVersion" android:value="1"/>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>
+        </activity-alias>
+        <activity android:clearTaskOnLaunch="true" android:configChanges="keyboardHidden|mcc|mnc|orientation|screenLayout" android:label="@string/contactsList" android:launchMode="singleTop" android:name="com.android.contacts.activities.ContactSelectionActivity" android:resizeableActivity="true" android:screenOrientation="nosensor" android:taskAffinity="" android:theme="@style/SelectContactTheme" android:uiOptions="splitActionBarWhenNarrow" android:visibleToInstantApps="true">
+            <intent-filter>
+                <action android:name="android.intent.action.INSERT_OR_EDIT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.item/person"/>
+                <data android:mimeType="vnd.android.cursor.item/contact"/>
+                <data android:mimeType="vnd.android.cursor.item/raw_contact"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.PICK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.dir/contact"/>
+                <data android:mimeType="vnd.android.cursor.dir/phone_v2"/>
+                <data android:mimeType="vnd.android.cursor.dir/person"/>
+                <data android:mimeType="vnd.android.cursor.dir/phone"/>
+                <data android:mimeType="vnd.android.cursor.dir/postal-address_v2"/>
+                <data android:mimeType="vnd.android.cursor.dir/postal-address"/>
+                <data android:mimeType="vnd.android.cursor.dir/email_v2"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.oppo.contacts.ui.OPPO_SELECT_CONTACTS_SET_RINGTONE"/>
+                <action android:name="com.oppo.contacts.ui.LIST_RELATION_CONTACTS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.GET_CONTENT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.item/contact"/>
+                <data android:host="com.android.contacts" android:mimeType="vnd.android.cursor.item/phone_v2"/>
+                <data android:mimeType="vnd.android.cursor.item/person"/>
+                <data android:mimeType="vnd.android.cursor.item/phone"/>
+                <data android:mimeType="vnd.android.cursor.item/postal-address_v2"/>
+                <data android:mimeType="vnd.android.cursor.item/postal-address"/>
+            </intent-filter>
+        </activity>
+        <activity-alias android:name="com.android.contacts.ContactsListActivity" android:targetActivity="com.oppo.contacts.activities.OppoContactsTabActivity"/>
+        <activity-alias android:exported="true" android:name="com.android.contacts.activities.ContactsFrontDoor" android:targetActivity="com.oppo.contacts.activities.OppoContactsTabActivity"/>
+        <activity-alias android:exported="true" android:name="com.android.contacts.DialtactsContactsEntryActivity" android:targetActivity="com.oppo.contacts.activities.OppoContactsTabActivity"/>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation" android:label="@string/display_setting" android:name="com.android.contacts.list.AccountFilterActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:theme="@style/ActivityBaseThemeUpDone">
+            <intent-filter>
+                <action android:name="com.oppo.contacts.action.DISPLAY_CONTACTS_SETTING"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/list_filter_custom" android:name="com.android.contacts.list.CustomContactListFilterActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:theme="@style/ContactListFilterThemeUpDone"/>
+        <activity android:name="com.android.contacts.activities.ShowOrCreateActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:theme="@oppo:style/Theme.OPPO.Translucent.NoTitleBar">
+            <intent-filter>
+                <action android:name="com.android.contacts.action.SHOW_OR_CREATE_CONTACT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="mailto"/>
+                <data android:scheme="tel"/>
+            </intent-filter>
+        </activity>
+        <activity android:clearTaskOnLaunch="true" android:configChanges="keyboardHidden|mcc|mnc|orientation" android:label="@string/oppo_my_groups" android:launchMode="singleTop" android:name="com.android.contacts.activities.GroupBrowserActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:theme="@style/ActivityBaseTheme" android:windowSoftInputMode="adjustPan"/>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation" android:excludeFromRecents="true" android:launchMode="singleInstance" android:name="com.android.contacts.quickcontact.QuickContactActivity" android:noHistory="true" android:resizeableActivity="false" android:screenOrientation="nosensor" android:taskAffinity="android.task.quickcontact" android:theme="@style/Theme.QuickContact" android:windowSoftInputMode="stateUnchanged">
+            <intent-filter>
+                <action android:name="com.android.contacts.action.QUICK_CONTACT"/>
+                <action android:name="android.provider.action.QUICK_CONTACT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.item/contact"/>
+                <data android:mimeType="vnd.android.cursor.item/person"/>
+            </intent-filter>
+        </activity>
+        <activity-alias android:icon="@mipmap/ic_launcher_shortcut_contact" android:label="@string/shortcutContact" android:name="com.android.contacts.ContactShortcut" android:targetActivity="com.android.contacts.activities.ContactSelectionActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.CREATE_SHORTCUT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:icon="@mipmap/ic_launcher_shortcut_directdial" android:label="@string/shortcutDialContact" android:name="alias.DialShortcut" android:targetActivity="com.android.contacts.activities.ContactSelectionActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.CREATE_SHORTCUT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.CAR_MODE"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:icon="@mipmap/ic_launcher_shortcut_directmessage" android:label="@string/shortcutMessageContact" android:name="alias.MessageShortcut" android:targetActivity="com.android.contacts.activities.ContactSelectionActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.CREATE_SHORTCUT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity-alias>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation" android:label="@string/viewContactTitle" android:name="com.android.contacts.activities.ContactDetailActivity" android:resizeableActivity="true" android:screenOrientation="nosensor" android:taskAffinity="android.task.viewcontact" android:theme="@style/OppoDetailActivityTheme" android:windowSoftInputMode="adjustNothing|stateAlwaysHidden">
+            <intent-filter android:label="@string/viewContactDesription">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.item/person"/>
+                <data android:mimeType="vnd.android.cursor.item/contact"/>
+                <data android:mimeType="vnd.android.cursor.item/raw_contact"/>
+            </intent-filter>
+            <intent-filter android:label="@string/viewContactDesription">
+                <action android:name="com.oppo.contacts.VIEW_CONTACTS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.item/person"/>
+                <data android:mimeType="vnd.android.cursor.item/contact"/>
+                <data android:mimeType="vnd.android.cursor.item/raw_contact"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation" android:hardwareAccelerated="true" android:name="com.android.contacts.activities.ContactEditorActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:taskAffinity="" android:theme="@style/EditorActivityTheme" android:windowSoftInputMode="adjustResize">
+            <intent-filter android:label="@string/editContactDescription">
+                <action android:name="android.intent.action.EDIT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.item/person"/>
+                <data android:mimeType="vnd.android.cursor.item/contact"/>
+                <data android:mimeType="vnd.android.cursor.item/raw_contact"/>
+            </intent-filter>
+            <intent-filter android:label="@string/insertContactDescription">
+                <action android:name="android.intent.action.INSERT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.dir/person"/>
+                <data android:mimeType="vnd.android.cursor.dir/contact"/>
+                <data android:mimeType="vnd.android.cursor.dir/raw_contact"/>
+            </intent-filter>
+            <intent-filter android:label="@string/insertContactDescription">
+                <action android:name="com.oppo.contacts.INSERT_CONTACTS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.dir/person"/>
+                <data android:mimeType="vnd.android.cursor.dir/contact"/>
+                <data android:mimeType="vnd.android.cursor.dir/raw_contact"/>
+            </intent-filter>
+            <intent-filter android:label="@string/editContactDescription">
+                <action android:name="com.oppo.contacts.EDIT_CONTACTS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.item/person"/>
+                <data android:mimeType="vnd.android.cursor.item/contact"/>
+                <data android:mimeType="vnd.android.cursor.item/raw_contact"/>
+            </intent-filter>
+        </activity>
+        <service android:exported="false" android:name="com.android.contacts.util.EmptyService"/>
+        <service android:exported="false" android:name="com.android.contacts.ContactSaveService"/>
+        <activity android:label="@string/attach_photo_dialog_title" android:name="com.android.contacts.activities.AttachPhotoActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:taskAffinity="" android:theme="@style/NonPhoneActivityTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.ATTACH_DATA"/>
+                <data android:mimeType="image/*"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation|screenSize" android:name="com.android.contacts.vcard.ImportVCardActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:theme="@style/BackgroundOnlyTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <data android:mimeType="text/directory"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation|screenSize" android:name="com.android.contacts.vcard.NfcImportVCardActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:theme="@style/BackgroundOnlyTheme">
+            <intent-filter>
+                <action android:name="android.nfc.action.NDEF_DISCOVERED"/>
+                <data android:mimeType="text/vcard"/>
+                <data android:mimeType="text/x-vcard"/>
+                <data android:mimeType="text/x-vCard"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="com.android.contacts.vcard.CancelActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:theme="@style/BackgroundOnlyTheme"/>
+        <activity android:name="com.android.contacts.vcard.SelectAccountActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:theme="@style/BackgroundOnlyTheme"/>
+        <activity android:name="com.android.contacts.vcard.ExportVCardActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:theme="@style/BackgroundOnlyTheme"/>
+        <service android:exported="false" android:name="com.android.contacts.vcard.VCardService"/>
+        <activity android:name="com.android.contacts.socialwidget.SocialWidgetConfigureActivity" android:resizeableActivity="false" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <intent-filter>
+                <action android:name="oppo.intent.action.APPWIDGET_PICK"/>
+            </intent-filter>
+        </activity>
+        <service android:exported="true" android:name="com.android.contacts.ViewNotificationService" android:permission="android.permission.WRITE_CONTACTS" android:resizeableActivity="false">
+            <intent-filter>
+                <action android:name="com.android.contacts.VIEW_NOTIFICATION"/>
+                <data android:mimeType="vnd.android.cursor.item/contact"/>
+            </intent-filter>
+        </service>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation" android:excludeFromRecents="true" android:name="com.oppo.contacts.activities.OppoSendVcardActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:taskAffinity="" android:theme="@style/DialogTheme"/>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation|screenLayout" android:excludeFromRecents="true" android:name="com.oppo.contacts.activities.OppoImportContactsActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:taskAffinity="" android:theme="@style/BackgroundOnly">
+            <intent-filter>
+                <action android:name="oppo.intent.action.receive_vacrd"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="text/directory"/>
+                <data android:mimeType="text/x-vcard"/>
+                <data android:mimeType="text/comma-separated-values"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="oppo.intent.action.receive_vacrd"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <data android:mimeType="text/directory"/>
+                <data android:mimeType="text/vcard"/>
+                <data android:mimeType="text/x-vcard"/>
+                <data android:mimeType="text/x-vCard"/>
+                <data android:mimeType="text/comma-separated-values"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation|screenLayout" android:name="com.oppo.contacts.activities.OppoExportContactsActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:theme="@style/DialogTheme">
+            <intent-filter>
+                <action android:name="com.oppo.contacts.ui.NOTIFIY_EXPORT_COTACTS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation" android:label="@string/import_and_export" android:name="com.oppo.contacts.activities.OppoContactsImportExportActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:theme="@style/ActivityBaseTheme">
+            <intent-filter>
+                <action android:name="com.oppo.contacts.ui.IMPORT_EXPORT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <service android:exported="false" android:name="com.oppo.contacts.importcontact.OppoImportContactsService" android:screenOrientation="nosensor"/>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation|screenLayout" android:name="com.oppo.contacts.io.OppoContactsProcessActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:theme="@style/BackgroundOnly">
+            <intent-filter>
+                <action android:name="com.oppo.contacts.ui.OPPO_DELELE_GROUP"/>
+                <action android:name="com.oppo.contacts.ui.OPPO_DELELE_AND_REMOVE_GROUP"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.oppo.contacts.proc.ADD_CONTACTS_TO_STARRED"/>
+                <action android:name="com.oppo.contacts.proc.COPY_CONTACTS_BETWEEN_ACCOUNTS"/>
+                <action android:name="com.oppo.contacts.proc.COPY_CONTACTS_TO_SIM"/>
+                <action android:name="com.oppo.contacts.proc.MOVE_CONTACTS_BETWEEN_ACCOUNTS"/>
+                <action android:name="com.oppo.contacts.proc.DELETE_SELECTED_PHONE_SIM_CONTACTS"/>
+                <action android:name="com.oppo.contacts.proc.DELETE_USER_DEFINED_GROUP"/>
+                <action android:name="com.oppo.contacts.proc.SET_RINGTONE_TO_CONTACTS"/>
+                <action android:name="com.oppo.contacts.proc.DELETE_SELECTED_SIM_CONTACTS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|locale|mcc|mnc|orientation" android:name="com.oppo.contacts.activities.OppoViewGroupActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:theme="@style/ActivityBaseTheme" android:windowSoftInputMode="adjustPan">
+            <intent-filter android:label="@string/oppo_view_group">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.item/group"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.oppo.contacts.activities.OppoEditGroupActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:theme="@style/BackgroundOnlyTheme">
+            <intent-filter android:label="@string/oppo_title_insert_group">
+                <action android:name="android.intent.action.INSERT"/>
+                <data android:mimeType="vnd.android.cursor.dir/group"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter android:label="@string/oppo_title_edit_group">
+                <action android:name="android.intent.action.EDIT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.item/group"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation" android:name="com.oppo.contacts.activities.OppoMultiContactsSendSmsActivity" android:resizeableActivity="true" android:screenOrientation="nosensor" android:theme="@style/BackgroundOnlyTheme">
+            <intent-filter>
+                <action android:name="com.oppo.contacts.ui.OPPO_GET_CONTACTS_PHONES_FOR_SMS_2"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.oppo.contacts.ui.OPPO_GET_CONTACTS_EMAILS_FOR_EMAIL"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.oppo.contacts.ui.OPPO_GET_GROUPS_CONTACTS_PHONES_FOR_SMS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation" android:excludeFromRecents="true" android:launchMode="singleTop" android:name="com.oppo.contacts.activities.OppoInsertContactResolverActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:taskAffinity="android.task.insertresolver" android:theme="@style/BackgroundOnlyTheme">
+            <intent-filter>
+                <action android:name="oppo.intent.action.INSERT_OR_EDIT_IN_MMS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.item/person"/>
+                <data android:mimeType="vnd.android.cursor.item/contact"/>
+                <data android:mimeType="vnd.android.cursor.item/raw_contact"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="oppo.intent.insertcontact_resolver"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.dir/person"/>
+                <data android:mimeType="vnd.android.cursor.dir/contact"/>
+                <data android:mimeType="vnd.android.cursor.dir/raw_contact"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation" android:name="com.oppo.contacts.activities.OppoMultiContactPickActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:theme="@style/ContactPickerTheme_UpDown" android:windowSoftInputMode="adjustPan">
+            <intent-filter>
+                <action android:name="com.oppo.contacts.ui.OPPO_SELECT_CONTACTS_ADD_TO_GROUP"/>
+                <action android:name="com.oppo.contacts.ui.OPPO_SELECT_CONTACTS_ADD_TO_STARRED"/>
+                <action android:name="com.oppo.contacts.ui.OPPO_SELECT_CONTACTS_ADD_TO_SPECIAL"/>
+                <action android:name="com.oppo.contacts.ui.OPPO_SELECT_CONTACTS_COPY_TO_SIM"/>
+                <action android:name="com.oppo.contacts.ui.OPPO_SELECT_CONTACTS_RETURN_IDS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation" android:name="com.oppo.contacts.activities.OppoCopyContacsActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:theme="@style/ContactPickerTheme_UpDown" android:windowSoftInputMode="adjustPan">
+            <intent-filter>
+                <action android:name="com.oppo.contacts.activities.COPY_CONTACTS_TO_ACCOUNT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation" android:excludeFromRecents="true" android:launchMode="singleTask" android:name="com.oppo.contacts.importcontact.OppoImportProgressActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:taskAffinity="" android:theme="@style/BackgroundOnly"/>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation" android:icon="@drawable/ic_oppo_phone_book" android:label="@string/contactsList" android:name="com.oppo.contacts.activities.OppoFunctionsActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:taskAffinity="" android:theme="@style/ActivityBaseTheme">
+            <intent-filter>
+                <action android:name="oppo.intent.action.APP_SETTINGS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.oppo.contacts.activities.OppoFunctionsActivity"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data android:name="com.android.settings.APP_PRIORITY" android:value="10020"/>
+        </activity>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation" android:label="@string/oppo_fix_contacts" android:name="com.oppo.contacts.activities.OppoFixContactsNumberActivity" android:permission="oppo.permission.OPPO_COMPONENT_SAFE" android:resizeableActivity="false" android:screenOrientation="nosensor" android:theme="@style/ActivityBaseTheme">
+            <intent-filter>
+                <action android:name="com.oppo.contacts.activities.OppoFixContactsNumberActivity"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation" android:label="@string/merge_contacts" android:launchMode="singleInstance" android:name="com.oppo.contacts.combine.MergeSameInfoContactsActivity" android:resizeableActivity="false" android:screenOrientation="nosensor">
+            <intent-filter>
+                <action android:name="com.oppo.contacts.combine.MergeSameInfoContactsActivity"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation" android:excludeFromRecents="true" android:exported="false" android:label="@string/manual_merge_detail" android:launchMode="singleTop" android:name="com.oppo.contacts.combine.MergeSameNumberActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:taskAffinity="android.task.contacts" android:theme="@style/ActivityBaseTheme">
+            <intent-filter>
+                <action android:name="com.oppo.contacts.combine.MergeSameNumberActivity"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation" android:excludeFromRecents="true" android:launchMode="singleInstance" android:name="com.oppo.contacts.combine.ColorMergeSameNameContactsActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:theme="@style/BackgroundOnly">
+            <intent-filter>
+                <action android:name="com.oppo.contacts.combine.ColorMergeSameNameContactsActivity"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation|screenLayout|screenSize" android:name="com.oppo.contacts.activities.OppoContactsForSmsActivity" android:resizeableActivity="true" android:screenOrientation="nosensor" android:taskAffinity="" android:theme="@style/MarkedActivityTheme" android:windowSoftInputMode="adjustNothing|stateAlwaysHidden">
+            <intent-filter>
+                <action android:name="oppo.intent.action.OPPO_FOR_SMS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="oppo.intent.action.OPPO_FOR_BLACK_LIST"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="oppo.intent.action.OPPO_BLACK_LIST_CONTACTS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <receiver android:exported="false" android:label="Restore Default Settings Receiver" android:name="com.oppo.contacts.receiver.RestoreDefaultSettingsReceiver">
+            <intent-filter>
+                <action android:name="oppo.intent.action.RESTORE_DEFAULT_SETTINGS"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:label="Build the vCard of all contact at background and send it by MMS" android:name="com.oppo.contacts.findmyphone.OppoFindMyPhoneReceiver" android:permission="oppo.permission.OPPO_COMPONENT_SAFE">
+            <intent-filter>
+                <action android:name="com.oppo.findmyphone.intent.SEND_MMS"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:label="Build vCard service" android:name="com.oppo.contacts.findmyphone.OppoExportContactService" android:screenOrientation="nosensor">
+            <intent-filter>
+                <action android:name="oppo.intent.startexportcontact.service"/>
+            </intent-filter>
+        </service>
+        <activity-alias android:exported="true" android:name="com.android.contacts.DialtactsActivity" android:targetActivity="com.oppo.contacts.activities.OppoContactsTabActivity"/>
+        <activity-alias android:exported="true" android:name="com.android.contacts.RecentCallsListActivity" android:targetActivity="com.oppo.contacts.activities.OppoContactsTabActivity"/>
+        <activity-alias android:exported="true" android:name="com.android.contacts.activities.CallLogActivity" android:targetActivity="com.oppo.contacts.activities.OppoContactsTabActivity"/>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation" android:icon="@drawable/ic_launcher_dialer" android:label="@string/dialog_detail_title" android:name="com.android.contacts.activities.CallDetailActivity" android:screenOrientation="nosensor" android:taskAffinity="" android:theme="@style/OppoCallDetailActivityTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.item/calls"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.oppo.dialer.VIEW_CALLS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.item/person"/>
+                <data android:mimeType="vnd.android.cursor.item/contact"/>
+                <data android:mimeType="vnd.android.cursor.item/raw_contact"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEARCH"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data android:name="android.app.searchable" android:resource="@xml/calllog_searchable"/>
+        </activity>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation" android:icon="@drawable/ic_launcher_dialer" android:label="@string/more_calllog_tile" android:name="com.oppo.contacts.activities.OppoMoreCallLogActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:taskAffinity="" android:theme="@oppo:style/Theme.OPPO.ColorTheme1">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <receiver android:name="com.android.contacts.calllog.CallLogReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.NEW_VOICEMAIL"/>
+                <data android:host="com.android.voicemail" android:mimeType="vnd.android.cursor.item/voicemail" android:scheme="content"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="oppo.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.PACKAGE_DATA_CLEARED"/>
+                <data android:scheme="package"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.settings.OPPO_REGION_CHANGED"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="oppo.intent.action.NEW_BLOCK_CALL_LOG"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:name="com.android.contacts.calllog.CallLogNotificationsService"/>
+        <service android:exported="true" android:name="com.android.contacts.ColorAppServicesManagerClient" android:permission="oppo.permission.OPPO_COMPONENT_SAFE">
+            <intent-filter>
+                <action android:name="com.android.contacts.ColorAppServicesManagerClient"/>
+            </intent-filter>
+        </service>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation" android:label="@string/emergencyDialerIconLabel" android:name="com.android.contacts.dialpad.EmergencyCall" android:resizeableActivity="false" android:screenOrientation="nosensor" android:showWhenLocked="true" android:taskAffinity="android.task.emergency" android:theme="@style/EmergencyActivityTheme" android:windowSoftInputMode="stateAlwaysHidden">
+            <intent-filter>
+                <action android:name="com.android.phone.EmergencyDialer.DIAL"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.phone.EmergencyDialer.DIAL"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="tel"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation" android:label="@string/oppo_speed_dial" android:name="com.android.contacts.dialpad.SpeedDialManageActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:taskAffinity="" android:theme="@oppo:style/Theme.OPPO">
+            <intent-filter>
+                <action android:name="com.android.contacts.dialpad.SpeedDialManageActivity"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:label="@string/oppo_log_switch" android:name="com.android.contacts.Engineer.OppoCommonLogSwitchActivity" android:resizeableActivity="false" android:screenOrientation="portrait" android:theme="@oppo:style/Theme.OPPO">
+            <intent-filter>
+                <action android:name="com.oppo.log.switch.common"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:clearTaskOnLaunch="true" android:configChanges="keyboardHidden|mcc|mnc|orientation" android:label="@string/simContacts_title" android:launchMode="singleTop" android:name="com.oppo.contacts.activities.OppoSimContactsListActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:theme="@style/ContactPickerTheme">
+            <intent-filter>
+                <action android:name="com.oppo.contacts.ui.LIST_SIM_CONTACTS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:clearTaskOnLaunch="true" android:configChanges="keyboardHidden|mcc|mnc|orientation" android:label="@string/simContacts_title" android:launchMode="singleTop" android:name="com.oppo.contacts.activities.OppoSimAccountsListActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:theme="@style/ActivityBaseTheme">
+            <intent-filter>
+                <action android:name="com.oppo.contacts.ui.LIST_SIM_ACCOUNTS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <service android:exported="true" android:name="com.oppo.contacts.backupandrestore.ContactBRPluginService" android:permission="oppo.permission.OPPO_COMPONENT_SAFE">
+            <meta-data android:name="uniqueID" android:value="1"/>
+            <meta-data android:name="version" android:value="1"/>
+            <meta-data android:name="backup_name_resId" android:value="@string/oppo_contacts_label"/>
+            <meta-data android:name="backup_icon_resId" android:value="@drawable/ic_launcher_contacts"/>
+            <meta-data android:name="isColorOSSupport" android:value="true"/>
+            <intent-filter>
+                <action android:name="com.coloros.br.service"/>
+                <category android:name="android.intent.category.default"/>
+            </intent-filter>
+        </service>
+        <service android:exported="true" android:name="com.oppo.contacts.backupandrestore.CallLogBRPluginService" android:permission="oppo.permission.OPPO_COMPONENT_SAFE">
+            <meta-data android:name="uniqueID" android:value="272"/>
+            <meta-data android:name="version" android:value="1"/>
+            <meta-data android:name="backup_name_resId" android:value="@string/recentCallsIconLabel"/>
+            <meta-data android:name="backup_icon_resId" android:value="@drawable/ic_launcher_contacts"/>
+            <meta-data android:name="isColorOSSupport" android:value="true"/>
+            <intent-filter>
+                <action android:name="com.coloros.br.service"/>
+                <category android:name="android.intent.category.default"/>
+            </intent-filter>
+        </service>
+        <service android:exported="false" android:name="com.oppo.contacts.OppoQuerySimContactsService"/>
+        <activity android:name="com.ted.number.ui.RelevantNumberActivity" android:resizeableActivity="false" android:screenOrientation="nosensor">
+            <intent-filter>
+                <action android:name="com.mms.ted.relevant_num"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="com.ted.number.ui.YellowDetailSubActivity" android:resizeableActivity="false" android:screenOrientation="nosensor">
+            <intent-filter>
+                <action android:name="com.mms.ted.sub_yellow"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation|screenSize" android:name="com.ted.number.ui.ErrorRecoveryActivity" android:resizeableActivity="false" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize|stateVisible">
+            <intent-filter>
+                <action android:name="com.mms.ted.error_recovery"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation" android:name="com.oppo.contacts.activities.OppoMultiPhonesSelectActivity" android:resizeableActivity="true" android:screenOrientation="nosensor" android:theme="@style/ContactPickerTheme_UpDown" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation|screenLayout" android:label="@string/oppo_fix_unnamed_contacts" android:name="com.oppo.contacts.activities.OppoFixContactsListActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:theme="@style/ActivityBaseTheme" android:uiOptions="splitActionBarWhenNarrow">
+            <intent-filter>
+                <action android:name="com.oppo.contacts.activities.OppoFixContactsListActivity_noname"/>
+                <action android:name="com.oppo.contacts.activities.OppoFixContactsListActivity_nonumber"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation|screenLayout" android:label="@string/oppo_fix_unnamed_contacts" android:name="com.oppo.contacts.activities.OppoShowFixNumbersActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:theme="@style/ActivityBaseTheme" android:uiOptions="splitActionBarWhenNarrow">
+            <intent-filter>
+                <action android:name="com.oppo.contacts.proc.FIX_INVALID_NUMBERS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <receiver android:name="com.oppo.contacts.receiver.OppoStatisticsReceiver" android:permission="oppo.permission.OPPO_COMPONENT_SAFE">
+            <intent-filter>
+                <action android:name="oppo.intent.action.OPPO_DCS_PERIOD_UPLOAD"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:name="com.oppo.contacts.OppoStatisticsService"/>
+        <service android:name="com.oppo.contacts.combine.ColorProcessDuplicateContactsService" android:permission="oppo.permission.OPPO_COMPONENT_SAFE">
+            <intent-filter>
+                <action android:name="com.oppo.contacts.ProcessDuplicateContacts"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </service>
+        <provider android:authorities="com.android.contacts.SettingsSearchIndexablesProvider" android:exported="true" android:grantUriPermissions="true" android:multiprocess="false" android:name="com.settings.search.SettingsSearchIndexablesProvider" android:permission="android.permission.READ_SEARCH_INDEXABLES">
+            <intent-filter>
+                <action android:name="android.content.action.SEARCH_INDEXABLES_PROVIDER"/>
+            </intent-filter>
+        </provider>
+        <activity android:clearTaskOnLaunch="true" android:configChanges="keyboardHidden|mcc|mnc|orientation" android:label="@string/oppo_smart_group_company_title" android:launchMode="singleTop" android:name="com.oppo.contacts.activities.OppoSmartGroupActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:theme="@style/PeopleTheme" android:windowSoftInputMode="adjustPan"/>
+        <service android:exported="true" android:name="com.coloros.cloud.agent.contacts.ContactsSyncAgent" android:permission="oppo.permission.OPPO_COMPONENT_SAFE">
+            <meta-data android:name="module" android:value="contact"/>
+            <meta-data android:name="hasSmallBinaryFiles" android:value="true"/>
+            <intent-filter>
+                <action android:name="com.coloros.cloud.OPPO_SYNC_MODULE"/>
+                <category android:name="android.intent.category.default"/>
+            </intent-filter>
+        </service>
+        <service android:exported="true" android:name="com.coloros.cloud.agent.calllogs.CalllogsSyncAgent" android:permission="oppo.permission.OPPO_COMPONENT_SAFE">
+            <meta-data android:name="module" android:value="calllogs"/>
+            <meta-data android:name="hasSmallBinaryFiles" android:value="false"/>
+            <intent-filter>
+                <action android:name="com.coloros.cloud.OPPO_SYNC_MODULE"/>
+                <category android:name="android.intent.category.default"/>
+            </intent-filter>
+        </service>
+        <activity android:clearTaskOnLaunch="true" android:configChanges="keyboardHidden|mcc|mnc|orientation|screenSize" android:exported="true" android:launchMode="singleTop" android:name="com.ted.number.ui.MarkDialogActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:theme="@style/MarkActivityTheme">
+            <intent-filter>
+                <action android:name="oppo.intent.action.contacts.MARK_NUMBER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation" android:excludeFromRecents="true" android:label="@string/select_phone_title" android:name="com.oppo.pbap.bluetooth.pbapclient.DeviceListActivity" android:resizeableActivity="false" android:screenOrientation="portrait" android:uiOptions="splitActionBarWhenNarrow">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.pbap.action.transport_success"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.pbap.action.do_import"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation|screenSize" android:excludeFromRecents="true" android:label="@string/from_other_device" android:name="com.oppo.pbap.bluetooth.pbapclient.OppoSelectDeviceActivity" android:resizeableActivity="false" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="com.pbap.action.OppoSelectDeviceActivity"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation" android:excludeFromRecents="true" android:label="@string/app_name" android:name="com.oppo.pbap.bluetooth.pbapclient.OppoFromDeviceActivity" android:screenOrientation="portrait" android:uiOptions="splitActionBarWhenNarrow"/>
+        <service android:exported="true" android:name="com.android.contacts.ContactsJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <activity android:exported="false" android:name="com.android.contacts.activities.RequestPermissionsActivity" android:theme="@style/PeopleThemeTab"/>
+        <activity android:clearTaskOnLaunch="true" android:configChanges="keyboardHidden|mcc|mnc|orientation" android:label="@string/oppo_business_card" android:launchMode="singleTop" android:name="com.oppo.contacts.activities.OppoBusinessCardContactsActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:theme="@style/PeopleTheme" android:windowSoftInputMode="adjustPan">
+            <intent-filter>
+                <action android:name="oppo.intent.action.BUSINESS_CARD_CONTACTS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:clearTaskOnLaunch="true" android:configChanges="keyboard|keyboardHidden|mcc|mnc|orientation|screenSize" android:label="@string/oppo_card_recognize_name" android:launchMode="singleTop" android:name="com.oppo.contacts.activities.OppoBusinessCardCaptureActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:taskAffinity="" android:theme="@style/NoTitleBarTheme" android:uiOptions="splitActionBarWhenNarrow" android:windowSoftInputMode="adjustPan">
+            <intent-filter>
+                <action android:name="oppo.intent.action.SCAN_BUSINESS_CARD"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation" android:label="@string/oppo_card_recognize_name" android:name="com.oppo.contacts.activities.OppoBusinessCardSettingsActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:theme="@style/ActivityBaseTheme">
+            <intent-filter>
+                <action android:name="oppo.intent.action.BUSINESS_CARD_SETTINGS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|mcc|mnc|orientation" android:label="@string/oppo_card_template_update" android:name="com.oppo.contacts.activities.OppoBusinessCardSubSettingActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:theme="@style/ActivityBaseTheme">
+            <intent-filter>
+                <action android:name="oppo.intent.action.BUSINESS_CARD_LANGUAGE_SETTINGS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="oppo.intent.action.BUSINESS_CARD_UPDATE_SETTINGS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:clearTaskOnLaunch="true" android:configChanges="keyboardHidden|mcc|mnc|orientation" android:label="@string/oppo_sdn_serviceNumber" android:launchMode="singleTop" android:name="com.oppo.contacts.activities.OppoServiceNumberActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:theme="@style/PeopleTheme" android:windowSoftInputMode="adjustPan">
+            <intent-filter>
+                <action android:name="oppo.intent.action.SERVICE_NUMBER_CONTACTS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <receiver android:exported="false" android:name="com.android.contacts.voicemail.impl.scheduling.TaskReceiver"/>
+        <service android:exported="false" android:name="com.android.contacts.voicemail.impl.scheduling.TaskSchedulerJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:exported="false" android:name="com.android.contacts.voicemail.impl.StatusCheckJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:exported="false" android:name="com.android.contacts.voicemail.impl.DeviceProvisionedJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:directBootAware="true" android:exported="true" android:name="com.android.contacts.voicemail.impl.OmtpService" android:permission="android.permission.BIND_VISUAL_VOICEMAIL_SERVICE">
+            <intent-filter>
+                <action android:name="android.telephony.VisualVoicemailService"/>
+            </intent-filter>
+        </service>
+        <receiver android:directBootAware="true" android:name="com.android.contacts.voicemail.LegacyVoicemailNotificationReceiver">
+            <intent-filter>
+                <action android:name="android.telephony.action.SHOW_VOICEMAIL_NOTIFICATION"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.android.voicemail.VoicemailClient.ACTION_SHOW_LEGACY_VOICEMAIL"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.android.contacts.voicemail.impl.fetch.FetchVoicemailReceiver" android:permission="com.android.voicemail.permission.READ_VOICEMAIL">
+            <intent-filter>
+                <action android:name="android.intent.action.FETCH_VOICEMAIL"/>
+                <data android:host="com.android.voicemail" android:mimeType="vnd.android.cursor.item/voicemail" android:scheme="content"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.android.contacts.voicemail.impl.sync.OmtpVvmSyncReceiver" android:permission="com.android.voicemail.permission.READ_VOICEMAIL">
+            <intent-filter>
+                <action android:name="android.provider.action.SYNC_VOICEMAIL"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.android.contacts.voicemail.impl.sync.VoicemailProviderChangeReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.PROVIDER_CHANGED"/>
+                <data android:host="com.android.voicemail" android:mimeType="vnd.android.cursor.dir/voicemails" android:scheme="content"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="true" android:exported="false" android:name="com.android.contacts.voicemail.impl.sms.OmtpMessageReceiver">
+            <intent-filter>
+                <action android:name="com.android.vociemailomtp.sms.sms_received"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.android.contacts.voicemail.impl.CarrierVvmPackageInstalledReceiver" android:permission="android.permission.BIND_VISUAL_VOICEMAIL_SERVICE">
+            <intent-filter>
+                <action android:name="com.android.internal.telephony.CARRIER_VVM_PACKAGE_INSTALLED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.android.contacts.voicemail.impl.VoicemailClientReceiver">
+            <intent-filter>
+                <action android:name="com.android.voicemail.VoicemailClient.ACTION_UPLOAD"/>
+            </intent-filter>
+        </receiver>
+        <service android:name="com.android.contacts.voicemail.impl.LegacyVoicemailService"/>
+        <activity android:name="com.android.contacts.voicemail.VoicemailDetailActivity" android:resizeableActivity="false" android:screenOrientation="nosensor" android:theme="@style/ActivityBaseTheme"/>
+        <receiver android:name="com.android.contacts.voicemail.VvmStatusReceiver" android:permission="oppo.permission.OPPO_COMPONENT_SAFE">
+            <intent-filter>
+                <action android:name="oppo.intent.action.vvm_switch_status"/>
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

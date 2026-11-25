@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>ជ្រើសពីទំនាក់ទំនង</item>
+        <item>បញ្ចូលលេខដោយដៃ</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>ភាសាអង់គ្លេស</item>
+        <item>ភាសាចិនទំនើប</item>
+        <item>ភាសាចិនប្រពៃណី</item>
+        <item>ភាសាជប៉ុន</item>
+        <item>ភាសាកូរ៉េ</item>
+        <item>ភាសារុស្ស៊ី</item>
+        <item>ភាសាបារាំង</item>
+        <item>ភាសាអាល្លឺម៉ង់</item>
+        <item>ដាណឺម៉ាក</item>
+        <item>ភាសាហុលឡង់</item>
+        <item>ហ្វាំងឡង់</item>
+        <item>ហុងគ្រី</item>
+        <item>ភាសាអ៊ីតាលី</item>
+        <item>ន័រវែស</item>
+        <item>ព័រទុយហ្គាល់</item>
+        <item>ភាសាអេស្ប៉ាញ</item>
+        <item>ស៊ុយអែដ</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>បន្ថែមទោះជាយ៉ាង</item>
+        <item>ជំនួសឈ្មោះទំនាក់ទំនងមានស្រាប់</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>មិនគូសសម្គាល់</item>
+        <item>ការផ្សាយពាណិជ្ជកម្ម</item>
+        <item>ការលក់ការធានារ៉ាប់រង</item>
+        <item>ការបន្លំដែលគួរសង្ស័យ</item>
+        <item>ការហៅដែលរំខាន</item>
+        <item>ភ្នាក់ងារអចលនទ្រព្យ</item>
+        <item>អ្នកនាំសារ និងការខ្ចប់អាហារទៅញ៉ាំក្រៅ</item>
+        <item>អ្នកនាំសារ និងការខ្ចប់អាហារទៅញ៉ាំក្រៅ</item>
+        <item>អ្នកបើកឡានតាក់ស៊ី</item>
+        <item>ក្រុមហ៊ុនស្វែងរកអ្នកគ្រប់គ្រងអោយក្រុមហ៊ុនផ្សេងៗ</item>
+        <item>សេវាកម្មហិរញ្ញវត្ថុ</item>
+        <item>ការកែកុនឡើងវិញ និងការជួសជុល</item>
+        <item>លេខដែលបានហៅជាញឹកញាប់</item>
+        <item>លេខសេវាអតិថិជន</item>
+        <item>លេខសង្ស័យដែលបានរាយការណ៍</item>
+    </string-array>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="color_week_day_long">
+        <item>Нед.</item>
+        <item>Пон.</item>
+        <item>Вівт.</item>
+        <item>Сер.</item>
+        <item>Четв.</item>
+        <item>П`ят.</item>
+        <item>Суб.</item>
+    </string-array>
+    <string-array name="color_week_day_short">
+        <item>Нд</item>
+        <item>Пн</item>
+        <item>Вт</item>
+        <item>Ср</item>
+        <item>Чт</item>
+        <item>Пт</item>
+        <item>Сб</item>
+    </string-array>
+    <string-array name="oppo_time_picker_ampm">
+        <item>AM</item>
+        <item>PM</item>
+    </string-array>
+</resources>

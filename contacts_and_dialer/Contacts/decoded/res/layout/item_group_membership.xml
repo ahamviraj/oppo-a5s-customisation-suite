@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.contacts.editor.GroupMembershipView android:orientation="vertical" android:id="@id/edit_group_view" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:ellipsize="end" android:id="@id/label" android:paddingTop="@dimen/oppo_padding_top" android:paddingBottom="@dimen/oppo_padding_bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/oppo_groups_label" android:singleLine="true" android:layout_centerVertical="true" android:textAlignment="viewStart" android:paddingStart="@oppo:dimen/M7" android:layout_toStartOf="@id/group_list" android:layout_alignParentStart="true" style="@style/oppo_contact_data_spinner" />
+        <TextView android:ellipsize="end" android:gravity="end" android:id="@id/group_list" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/item_subtitle_max_width" android:text="@string/oppo_contact_edit_unjoin_group" android:singleLine="true" android:layout_centerVertical="true" android:paddingEnd="@oppo:dimen/M4" android:layout_toStartOf="@id/group_icon" style="@style/oppo_contact_small_text" />
+        <ImageView android:id="@id/group_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="?oppo:colorButtonNextStyle" android:layout_centerVertical="true" android:layout_marginEnd="@oppo:dimen/M7" android:layout_alignParentEnd="true" />
+        <ImageView android:id="@id/editor_group_divider" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" style="@style/LeftPaddingDividerStyle" />
+    </RelativeLayout>
+</com.android.contacts.editor.GroupMembershipView>

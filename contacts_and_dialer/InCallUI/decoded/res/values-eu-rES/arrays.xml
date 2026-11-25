@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>Markatu gabe</item>
+        <item>Iragarkia</item>
+        <item>Aseguru-salmenta</item>
+        <item>Ustezko iruzurra</item>
+        <item>Jazarpen-deiak</item>
+        <item>Higiezinen agentziak</item>
+        <item>Banatzaileak</item>
+        <item>Banatzaileak</item>
+        <item>Taxi-gidaria</item>
+        <item>Talentu-bilatzaileak</item>
+        <item>Finantza-zerbitzuak</item>
+        <item>Zaharberritzeak eta konponketak</item>
+        <item>Maiz deitutako zenbakia</item>
+        <item>Bezeroaren zerbitzu-zenbakia</item>
+        <item>Salatutako zenbaki susmagarria</item>
+    </string-array>
+    <string-array name="absent_num">
+        <item>ABSENT NUMBER</item>
+        <item>ABSENTNUMBER</item>
+    </string-array>
+    <string-array name="international_idp">
+        <item>+33</item>
+    </string-array>
+    <string-array name="international_idp_values">
+        <item>0033</item>
+    </string-array>
+    <string-array name="voicemail_notification_vibrate_when_values">
+        <item>always</item>
+        <item>silent</item>
+        <item>never</item>
+    </string-array>
+</resources>

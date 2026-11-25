@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="available_good_ssid">valitse toinen Wi-Fi-verkko tai mobiiliverkko.</string>
+    <string name="available_ssid">Huono verkon laatu</string>
+    <string name="date_and_time" formatted="false">%b %-e, %Y, %-l:%M:%S %p</string>
+    <string name="date_time">%1$s, %2$s</string>
+    <string name="face_name_template">Kasvot %d</string>
+    <string name="gr_abandon">Hylkää</string>
+    <string name="gr_cancel">Peruuta</string>
+    <string name="gr_do_down">Asenna...</string>
+    <string name="gr_do_down_down">Lataa...</string>
+    <string name="gr_down_tip_content">Google Services Framework asennetaan, odota hetki...</string>
+    <string name="gr_down_tip_content_down">Google Services Framework ladataan, asennus suoritetaan myöhemmin, odota hetki...</string>
+    <string name="gr_exception">Google Services Frameworkin asennusvirhe, yritä uudelleen myöhemmin.</string>
+    <string name="gr_exception_down">Google Services Frameworkin lataus- ja asennusvirhe, yritä uudelleen myöhemmin.</string>
+    <string name="gr_network">Verkkopoikkeamia, tarkista verkon tila ja yritä uudelleen.</string>
+    <string name="gr_never_remind">Älä muistuta koskaan</string>
+    <string name="gr_no_oppo_roam_tip">Google-palveluita ei voi käyttää operaattorin verkon rajoitusten takia. Käytä paikallista SIM-korttia tai siirry Wi-Fi-verkkoon ja yritä uudelleen.</string>
+    <string name="gr_not_access_tip">Google-palveluita ei voi käyttää nykyisellä verkolla.</string>
+    <string name="gr_ok">OK</string>
+    <string name="gr_oppo_roam">ORoaming</string>
+    <string name="gr_oppo_roam_tip">Google-palveluita ei voi käyttää operaattorin verkon rajoitusten takia. Käytä paikallista SIM-korttia, siirry Wi-Fi-verkkoon tai hanki paikallinen datasopimus OPPO Roaming -palvelusta ja yritä uudelleen.</string>
+    <string name="gr_reinstall_progress_tip_content">%s on alustettava, jotta Google Services Frameworkia voidaan käyttää, odota hetki...</string>
+    <string name="gr_space">Tila ei riitä, siivoa ja yritä uudelleen.</string>
+    <string name="gr_succ">Alustus valmis, käynnistä %s napsauttamalla OK.</string>
+    <string name="gr_succ_down">Google Services Framework on asennettu, käynnistä %s napsauttamalla ok.</string>
+    <string name="gr_tip_content">%s tarvitsee Google Services Frameworkin, asennetaanko Google Service Framework heti?</string>
+    <string name="gr_tip_content_down">%s tarvitsee Google Services Frameworkin, lataus kuluttaa dataa, ladataanko ja asennetaanko Google Service Framework välittömästi?</string>
+    <string name="gr_tip_installing_gr">Google Services Frameworkia asennetaan, eikä sovellus ole tilapäisesti käytettävissä. Yritä uudelleen myöhemmin</string>
+    <string name="gr_tip_title">Varoitus</string>
+    <string name="know_unavailable_ssid">Muistuta aina vaihdettaessa</string>
+    <string name="month_day_year" formatted="false">%B %-e, %Y</string>
+    <string name="not_allow_running_process">Tietoturvakäytännön mukaan sovelluksen käynnistyminen on kielletty.</string>
+    <string name="notification_hidden_text">Syötä nähdäksesi viestin sisällön</string>
+    <string name="oppo_lockscreen_carrier_default">No service</string>
+    <string name="oppo_sla_cancel">Peruuta</string>
+    <string name="oppo_sla_go_and_set">Siirry Asetuksiin</string>
+    <string name="oppo_sla_reminder">Tämän hetkisen Wi-Fin on havaittu olevan huonossa kunnossa. Kytke Kahden kanavan verkkokiihdytys päälle käyttääksesi Wi-Fi- ja mobiilidatayhteyttä samanaikaisesti tehdäksesi Internet-kokemuksesta entistä sujuvamman.</string>
+    <string name="time_of_day" formatted="false">%-l:%M:%S %p</string>
+    <string name="type_wifi_connect_failed">Wi-Fi-yhteys epäonnistui</string>
+    <string name="unavailable_ssid">Ei datayhteyttä</string>
+    <string name="wifi_assistant_allow">Salli</string>
+    <string name="wifi_assistant_deny">Hylkää</string>
+    <string name="wifi_enhance_know">Selvä</string>
+    <string name="wifi_enhance_unvalid">Verkkoon ei voi muodostaa yhteyttä</string>
+    <string name="wifi_p2p_message">\"%1$s\" on lähettänyt yhteyspyynnön. Hyväksytäänkö yhteys?</string>
+    <string name="wlan_assistant_select">, sallitaanko Wi-Fi Assistantin vaihtaa parempaan verkkoon?</string>
+    <string name="wlan_switch_data">, Wi-Fi Assistant on vaihtanut mobiiliverkkoon.</string>
+    <string name="wlan_switch_data_checkbox">Älä kysy uudelleen</string>
+    <string name="wlan_switch_data_message">Voit poistaa tämän ominaisuuden käytöstä kohdasta Asetukset - Wi-Fi - Wi-Fi Assistant.</string>
+    <string name="zzz_engineeringmode_warning_message">Järjestelmän vikatoiminnan/kaatumisen vaara, sulje napauttamalla</string>
+    <string name="zzz_engineeringmode_warning_title">Insinööritila käytössä</string>
+</resources>

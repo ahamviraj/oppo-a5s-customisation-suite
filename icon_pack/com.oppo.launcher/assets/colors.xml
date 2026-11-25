@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<resources>
+<color name="oppo_launcher_mainmenu_default_text_color">#ffffffff</color>
+<color name="oplus_launcher_mainmenu_default_text_color">#ffffffff</color>
+<color name="oppo_launcher_default_text_color">#ffffffff</color>
+
+<color name="oppo_launcher_folder_edittext_background">#ffffffff</color>
+<color name="oppo_launcher_default_text_shadow_color">#ffffffff</color>
+<color name="oppo_launcher_mainmenu_default_text_shadow_color">#ffffffff</color>
+</resources>
+

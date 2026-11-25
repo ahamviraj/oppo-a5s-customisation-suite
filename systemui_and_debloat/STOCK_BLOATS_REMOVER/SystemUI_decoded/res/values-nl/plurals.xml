@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">Voer de simpincode in. Nog %d pogingen.</item>
+        <item quantity="one">Voer de simpincode in. Nog %d poging. U moet contact opnemen met uw provider om u te helpen uw toestel te ontgrendelen als het opnieuw fout gaat.</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">De sims zijn nu gedeactiveerd. Voer de pukcodes in om door te gaan. Nog %d pogingen. De sim wordt definitief gedeactiveerd als het opnieuw mislukt. Neem voor nadere informatie contact op met de provider.</item>
+        <item quantity="one">De sim is nu gedeactiveerd. Voer de pukcode in om door te gaan. Nog %d poging. De sim wordt definitief gedeactiveerd als het u opnieuw niet lukt. Neem contact op met de provider voor meer informatie.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">Onjuiste simpincode. Nog %d pogingen.</item>
+        <item quantity="one">Onjuiste simpincode. Nog %d poging. U moet contact opnemen met uw provider om u te helpen uw toestel te ontgrendelen als het opnieuw fout gaat.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">Onjuiste simpukcode. Nog %d pogingen. De sims worden definitief gedeactiveerd als het weer onjuist is.</item>
+        <item quantity="one">Onjuiste simpukcode. Nog %d poging. Als het opnieuw fout is, wordt de sim definitief gedeactiveerd.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">Het apparaat is gedurende %d uren vergrendeld geweest. Bevestig de toegangscode.</item>
+        <item quantity="one">Het apparaat is gedurende %d uur vergrendeld geweest. Bevestig de toegangscode.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">Het apparaat is gedurende %d uren vergrendeld geweest. Bevestig het ontgrendelpatroon.</item>
+        <item quantity="one">Het apparaat is gedurende %d uur vergrendeld geweest. Bevestig het ontgrendelpatroon.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">Het apparaat is gedurende %d uren vergrendeld geweest. Bevestig de pincode.</item>
+        <item quantity="one">Het apparaat is gedurende %d uur vergrendeld geweest. Bevestig de pincode.</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s en %3$d andere items</item>
+        <item quantity="one">%1$s, %2$s en %3$d andere items</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">Er zijn nog %s meldingen in deze groep.</item>
+        <item quantity="one">Er is nog %s melding in deze groep.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">1 meldingcategorie gespecificeerd voor deze app (%d totaal)</item>
+        <item quantity="one">1 meldingcategorie gespecificeerd voor deze app (%d totaal)</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">%d schermen in het overzicht</item>
+        <item quantity="one">Eén scherm in het overzicht</item>
+    </plurals>
+</resources>

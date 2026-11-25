@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/top" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@oppo:dimen/TD09" android:textColor="?oppo:C20" android:gravity="center" android:id="@id/location_display" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/emergency_enable_radio_dialog_title" android:layout_above="@id/dialpad_container" />
+    <RelativeLayout android:orientation="vertical" android:id="@id/dialpad_container" android:background="@drawable/dial_background_empty" android:layout_width="fill_parent" android:layout_height="@dimen/dialpad_container_height" android:layout_alignParentBottom="true">
+        <include android:gravity="center" android:layout_gravity="top" android:id="@id/additionalButton" android:layout_width="fill_parent" android:layout_height="@dimen/oppo_dialpad_menubar_height" android:layout_alignParentBottom="true" layout="@layout/dialpad_call_buttons" />
+        <LinearLayout android:orientation="vertical" android:id="@id/dialpad" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_above="@id/additionalButton" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/digits_container" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/oppo_dialpad_digits_height" android:layout_above="@id/dialpad" android:layoutDirection="ltr">
+            <com.android.contacts.dialpad.DialEditText android:textSize="@dimen/dialpad_digits_text_size" android:textColor="?oppo:C20" android:gravity="center" android:id="@id/digits" android:background="@null" android:focusableInTouchMode="true" android:layout_width="0.0dip" android:layout_height="fill_parent" android:cursorVisible="true" android:singleLine="true" android:layout_weight="311.0" android:lineSpacingMultiplier="1.0" android:textAlignment="gravity" android:paddingStart="1.0dip" android:layout_marginStart="@dimen/oppo_dial_edittext_padding_left" />
+            <ImageButton android:gravity="center" android:id="@id/dial_del" android:background="@null" android:layout_width="0.0dip" android:layout_height="@dimen/oppo_dialpad_digits_height" android:src="@drawable/btn_dial_delete" android:layout_weight="49.0" android:contentDescription="@string/delete_description" android:paddingEnd="@oppo:dimen/M5" />
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

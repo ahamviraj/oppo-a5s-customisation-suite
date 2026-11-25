@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/group_list_layout" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:oppo="http://schemas.android.com/apk/res/oppo">
+    <com.oppo.contacts.widget.OppoMultiChoiceListview android:id="@id/list" android:layout_width="fill_parent" android:layout_height="fill_parent" android:divider="@null" oppo:springEnabled="true" oppo:fillDivider="false" />
+    <TextView android:gravity="center" android:id="@id/empty_view" android:layout_width="fill_parent" android:layout_height="fill_parent" style="@oppo:style/Widget.OPPO.ColorNoContentStyle" />
+</LinearLayout>

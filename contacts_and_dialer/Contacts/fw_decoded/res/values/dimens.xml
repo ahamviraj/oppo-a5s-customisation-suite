@@ -1,0 +1,771 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="oppo_title_bar_height">48.0dip</dimen>
+    <dimen name="oppo_dialog_hint_text_size">16.0sp</dimen>
+    <item type="dimen" name="android_status_bar_height">@android:dimen/edit_text_inset_horizontal_material</item>
+    <item type="dimen" name="android_preference_item_padding_side">@android:dimen/default_app_widget_padding_left</item>
+    <item type="dimen" name="android_preference_fragment_padding_side">@android:dimen/datepicker_year_label_height</item>
+    <item type="dimen" name="android_preference_fragment_padding_bottom">@android:dimen/datepicker_view_animator_height</item>
+    <item type="dimen" name="android_toast_y_offset">@android:dimen/importance_ring_stroke_width</item>
+    <item type="dimen" name="oppo_action_bar_title_text_size">@dimen/TD08</item>
+    <dimen name="oppo_actionbar_switch_padding_right">3.0dip</dimen>
+    <item type="dimen" name="oppo_action_bar_subtitle_text_size">@dimen/TD05</item>
+    <dimen name="oppo_dialog_customview_padding_left">18.0dip</dimen>
+    <dimen name="oppo_dialog_customview_padding_right">18.0dip</dimen>
+    <dimen name="oppo_dialog_customview_padding_top">15.0dip</dimen>
+    <dimen name="oppo_dialog_customview_padding_bottom">15.0dip</dimen>
+    <dimen name="oppo_shortcutbutton_text_size">17.0sp</dimen>
+    <item type="dimen" name="oppo_actionbar_tab_textsize">@dimen/TD08</item>
+    <dimen name="oppo_actionbar_button_padding_right">12.0dip</dimen>
+    <dimen name="oppo_title_text_size_large">18.0dip</dimen>
+    <dimen name="oppo_title_text_size_small">12.0dip</dimen>
+    <item type="dimen" name="oppo_list_text_size_large">@dimen/TD09</item>
+    <item type="dimen" name="oppo_list_text_size_small">@dimen/TD05</item>
+    <item type="dimen" name="oppo_dialog_title_text_size">@dimen/TD09</item>
+    <item type="dimen" name="oppo_dialog_content_text_size_large">@dimen/color_font_size_12</item>
+    <item type="dimen" name="oppo_dialog_content_text_size_small">@dimen/color_font_size_15</item>
+    <item type="dimen" name="oppo_edittext_text_size">@dimen/color_font_size_12</item>
+    <dimen name="oppo_list_item_divider_left_margin">18.0dip</dimen>
+    <dimen name="oppo_list_item_divider_right_margin">18.0dip</dimen>
+    <dimen name="oppo_list_item_text_left_margin">18.0dip</dimen>
+    <dimen name="oppo_list_item_text_category_left_margin">15.0dip</dimen>
+    <dimen name="oppo_list_item_text_category_padding_bottom">3.0dip</dimen>
+    <dimen name="oppo_list_item_text_category_height">24.0dip</dimen>
+    <dimen name="oppo_list_item_small_icon_left_margin">18.0dip</dimen>
+    <dimen name="oppo_list_item_small_icon_category_left_margin">15.0dip</dimen>
+    <item type="dimen" name="oppo_list_item_small_icon_between_text_margin">@dimen/M5</item>
+    <dimen name="oppo_list_item_small_icon_category_height">33.0dip</dimen>
+    <dimen name="oppo_list_item_small_icon_category_padding_bottom">8.0dip</dimen>
+    <dimen name="oppo_list_item_large_icon_left_margin">18.0dip</dimen>
+    <dimen name="oppo_list_item_title_and_content_margin">15.0dip</dimen>
+    <item type="dimen" name="oppo_list_item_content_and_icon_margin">@dimen/M5</item>
+    <dimen name="oppo_list_item_large_icon_category_height">19.0dip</dimen>
+    <item type="dimen" name="oppo_list_item_large_icon_between_text_margin">@dimen/M5</item>
+    <dimen name="oppo_list_item_large_icon_padding_bottom">7.0dip</dimen>
+    <dimen name="oppo_list_item_large_icon_padding_top">7.0dip</dimen>
+    <item type="dimen" name="android_navigation_bar_height">@android:dimen/config_progressBarCornerRadius</item>
+    <dimen name="color_font_size_1">74.0dip</dimen>
+    <dimen name="color_font_size_2">35.0dip</dimen>
+    <dimen name="color_font_size_3">30.0dip</dimen>
+    <item type="dimen" name="color_alpha_pressed">0.3</item>
+    <dimen name="color_font_size_4">25.0dip</dimen>
+    <dimen name="color_font_size_5">22.0dip</dimen>
+    <dimen name="color_font_size_6">20.0sp</dimen>
+    <dimen name="color_font_size_7">17.0dip</dimen>
+    <dimen name="color_font_size_8">17.0sp</dimen>
+    <dimen name="color_font_size_9">16.0sp</dimen>
+    <dimen name="color_font_size_10">16.0dip</dimen>
+    <dimen name="color_font_size_11">15.0dip</dimen>
+    <dimen name="color_font_size_12">15.0sp</dimen>
+    <dimen name="color_font_size_13">14.0dip</dimen>
+    <dimen name="color_font_size_14">14.0sp</dimen>
+    <dimen name="color_font_size_15">12.0sp</dimen>
+    <dimen name="color_font_size_16">12.0dip</dimen>
+    <dimen name="color_font_size_17">11.0dip</dimen>
+    <dimen name="color_font_size_18">11.0sp</dimen>
+    <item type="dimen" name="color_global_action_cancel_text_size">@dimen/TD06</item>
+    <dimen name="color_font_size_19">10.0dip</dimen>
+    <dimen name="color_font_size_20">9.0dip</dimen>
+    <dimen name="color_font_size_21">100.0dip</dimen>
+    <dimen name="color_font_size_22">70.0dip</dimen>
+    <dimen name="color_unread_mark_size">10.0dip</dimen>
+    <dimen name="oppo_list_item_text_right_margin">18.0dip</dimen>
+    <item type="dimen" name="oppo_list_item_small_icons_margin">@dimen/M3</item>
+    <item type="dimen" name="oppo_list_item_function_icon_margin_right">@dimen/M6</item>
+    <item type="dimen" name="oppo_list_item_function_icon_both_side_margin_left">@dimen/M7</item>
+    <dimen name="oppo_list_item_jump_margin_right">14.0dip</dimen>
+    <dimen name="color_large_btn_in_bar_btn_padding_side">16.0dip</dimen>
+    <dimen name="color_large_btn_in_bar_bar_height">51.0dip</dimen>
+    <dimen name="color_large_btn_in_bar_sigle_btn_width">230.0dip</dimen>
+    <dimen name="color_large_btn_in_bar_two_btn_width">153.0dip</dimen>
+    <item type="dimen" name="color_no_content_large_text_size">@dimen/color_font_size_6</item>
+    <item type="dimen" name="color_no_content_small_text_size">@dimen/color_font_size_15</item>
+    <dimen name="color_large_btn_in_bar_three_btn_width">100.0dip</dimen>
+    <dimen name="color_large_btn_in_content_horizontal_padding_top">20.0dip</dimen>
+    <dimen name="color_large_btn_in_content_horizontal_two_btn_width">153.0dip</dimen>
+    <dimen name="color_large_btn_in_content_multi_btn_margin">8.0dip</dimen>
+    <dimen name="color_large_btn_in_content_vertical_padding_top">29.0dip</dimen>
+    <dimen name="color_large_btn_in_content_vertical_margin">10.0dip</dimen>
+    <dimen name="color_large_btn_in_content_vertical_btn_width">300.0dip</dimen>
+    <dimen name="color_notification_icon_size">36.0dip</dimen>
+    <dimen name="color_notification_icon_marginLeft">18.0dip</dimen>
+    <dimen name="color_notification_icon_marginTop">14.0dip</dimen>
+    <dimen name="color_notification_icon_marginRight">16.0dip</dimen>
+    <dimen name="color_notification_icon_marginBottom">14.0dip</dimen>
+    <dimen name="color_notification_title_size">15.0dip</dimen>
+    <dimen name="color_notification_summary_size">11.0dip</dimen>
+    <dimen name="color_large_btn_in_bar_multi_btn_margin">8.0dip</dimen>
+    <dimen name="color_notification_height">64.0dip</dimen>
+    <dimen name="color_notification_time_size">11.0dip</dimen>
+    <dimen name="color_notification_time_padding_right">18.0dip</dimen>
+    <dimen name="color_notification_content_size">10.0dip</dimen>
+    <dimen name="color_notification_content_padding_right">18.0dip</dimen>
+    <dimen name="color_font_size_23">66.0dip</dimen>
+    <dimen name="color_option_dialog_text_margin">1.0dip</dimen>
+    <item type="dimen" name="color_alert_dialog_top_panel_padding_top">@dimen/M8</item>
+    <dimen name="color_alert_dialog_content_panel_padding_top">0.0dip</dimen>
+    <item type="dimen" name="color_alert_dialog_content_panel_padding_bottom">@dimen/M10</item>
+    <item type="dimen" name="color_alert_dialog_checkbox_margin_left">@dimen/M9</item>
+    <item type="dimen" name="color_alert_dialog_checkbox_margin_top">@dimen/M5</item>
+    <item type="dimen" name="color_alert_dialog_editext_padding_bottom">@dimen/M10</item>
+    <item type="dimen" name="color_alert_dialog_editext_margin">@dimen/M5</item>
+    <item type="dimen" name="color_alert_dialog_large_text_margin">@dimen/M4</item>
+    <item type="dimen" name="color_alert_dialog_large_small_text_margin">@dimen/M5</item>
+    <item type="dimen" name="color_alert_dialog_small_text_margin">@dimen/M3</item>
+    <item type="dimen" name="color_option_dialog_illustrate_text_padding">@dimen/M5</item>
+    <item type="dimen" name="oppo_list_item_function_both_side_icon_between_text_margin">@dimen/M5</item>
+    <item type="dimen" name="oppo_list_item_margin_between_widget_and_title">@dimen/M4</item>
+    <item type="dimen" name="color_list_item_default_left_margin">@dimen/M9</item>
+    <item type="dimen" name="color_list_item_default_right_margin">@dimen/M8</item>
+    <item type="dimen" name="color_list_item_margin_between_title_and_subtitle">@dimen/M1</item>
+    <item type="dimen" name="oppo_list_item_margin_between_declare_and_jump">@dimen/M3</item>
+    <item type="dimen" name="color_plain_text_padding_side">@dimen/M9</item>
+    <item type="dimen" name="color_plain_text_padding_top">@dimen/M10</item>
+    <item type="dimen" name="color_plain_text_content_margin_top">@dimen/M2</item>
+    <item type="dimen" name="color_plain_text_title_margin_top">@dimen/M5</item>
+    <dimen name="color_no_content_distance_button">10.0dip</dimen>
+    <dimen name="color_no_content_distance_notes_message">6.0dip</dimen>
+    <dimen name="color_no_network_distance_button">12.0dip</dimen>
+    <dimen name="color_systemui_ticker_panel_height">60.0dip</dimen>
+    <dimen name="oppo_preference_category_min_height">12.0dip</dimen>
+    <dimen name="TD01">8.0sp</dimen>
+    <dimen name="TF01">8.0dip</dimen>
+    <dimen name="TD02">9.0sp</dimen>
+    <dimen name="TF02">9.0dip</dimen>
+    <dimen name="TD03">10.0sp</dimen>
+    <dimen name="TF03">10.0dip</dimen>
+    <dimen name="TD04">11.0sp</dimen>
+    <dimen name="TF04">11.0dip</dimen>
+    <dimen name="TD05">12.0sp</dimen>
+    <dimen name="TF05">12.0dip</dimen>
+    <dimen name="TD06">13.0sp</dimen>
+    <dimen name="TF06">13.0dip</dimen>
+    <dimen name="TD07">14.0sp</dimen>
+    <dimen name="TF07">14.0dip</dimen>
+    <dimen name="TD08">15.0sp</dimen>
+    <dimen name="TF08">15.0dip</dimen>
+    <dimen name="TD09">16.0sp</dimen>
+    <dimen name="TF09">16.0dip</dimen>
+    <dimen name="TD10">17.0sp</dimen>
+    <dimen name="TF10">17.0dip</dimen>
+    <dimen name="TD11">18.0sp</dimen>
+    <dimen name="TF11">18.0dip</dimen>
+    <dimen name="TD12">19.0sp</dimen>
+    <dimen name="TF12">19.0dip</dimen>
+    <dimen name="TD13">20.0sp</dimen>
+    <dimen name="TF13">20.0dip</dimen>
+    <dimen name="TD14">22.0sp</dimen>
+    <dimen name="TF14">22.0dip</dimen>
+    <dimen name="TD15">25.0sp</dimen>
+    <dimen name="TF15">25.0dip</dimen>
+    <dimen name="TD16">27.0sp</dimen>
+    <dimen name="TF16">27.0dip</dimen>
+    <dimen name="TD17">30.0sp</dimen>
+    <dimen name="TF17">30.0dip</dimen>
+    <dimen name="TD18">35.0sp</dimen>
+    <dimen name="TF18">35.0dip</dimen>
+    <dimen name="TD19">38.0sp</dimen>
+    <dimen name="TF19">38.0dip</dimen>
+    <dimen name="TD20">40.0sp</dimen>
+    <dimen name="TF20">40.0dip</dimen>
+    <dimen name="TD21">50.0sp</dimen>
+    <dimen name="TF21">50.0dip</dimen>
+    <dimen name="TD22">60.0sp</dimen>
+    <dimen name="TF22">60.0dip</dimen>
+    <dimen name="TD23">64.0sp</dimen>
+    <dimen name="TF23">64.0dip</dimen>
+    <dimen name="TD24">67.0sp</dimen>
+    <dimen name="TF24">67.0dip</dimen>
+    <dimen name="TD25">70.0sp</dimen>
+    <dimen name="TF25">70.0dip</dimen>
+    <dimen name="TD26">80.0sp</dimen>
+    <dimen name="TF26">80.0dip</dimen>
+    <dimen name="TD27">100.0sp</dimen>
+    <dimen name="TF27">100.0dip</dimen>
+    <dimen name="M1">1.0dip</dimen>
+    <dimen name="M2">3.0dip</dimen>
+    <dimen name="M3">6.0dip</dimen>
+    <dimen name="M4">8.0dip</dimen>
+    <dimen name="M5">12.0dip</dimen>
+    <dimen name="M6">14.0dip</dimen>
+    <dimen name="M7">16.0dip</dimen>
+    <dimen name="M8">18.0dip</dimen>
+    <dimen name="M9">20.0dip</dimen>
+    <dimen name="M10">24.0dip</dimen>
+    <dimen name="color_list_item_jump_width">162.0dip</dimen>
+    <dimen name="color_numeric_keyboard_width">282.0dip</dimen>
+    <dimen name="color_numeric_keyboard_height">302.0dip</dimen>
+    <dimen name="M11">10.0dip</dimen>
+    <dimen name="M12">54.0dip</dimen>
+    <dimen name="M13">62.0dip</dimen>
+    <dimen name="M14">72.0dip</dimen>
+    <dimen name="TD28">21.0sp</dimen>
+    <dimen name="TF28">21.0dip</dimen>
+    <dimen name="TD29">24.0sp</dimen>
+    <dimen name="TF29">24.0dip</dimen>
+    <dimen name="TD30">28.0sp</dimen>
+    <dimen name="TF30">28.0dip</dimen>
+    <dimen name="TD31">37.0sp</dimen>
+    <dimen name="TF31">37.0dip</dimen>
+    <dimen name="TD32">44.0dip</dimen>
+    <dimen name="TF32">44.0dip</dimen>
+    <dimen name="TD33">53.0sp</dimen>
+    <dimen name="TF33">53.0dip</dimen>
+    <dimen name="TD34">57.0sp</dimen>
+    <dimen name="TF34">57.0dip</dimen>
+    <dimen name="M15">11.0dip</dimen>
+    <dimen name="color_systemui_gesture_bar_height">45.0px</dimen>
+    <item type="dimen" name="color_no_network_text_size">@dimen/color_font_size_9</item>
+    <dimen name="color_no_network_max_height">57.0dip</dimen>
+    <dimen name="color_no_content_padding_left">18.0dip</dimen>
+    <dimen name="color_no_content_padding_right">18.0dip</dimen>
+    <dimen name="color_no_network_small_text_size">13.0sp</dimen>
+    <dimen name="color_no_network_small_text_max_height">48.0dip</dimen>
+    <dimen name="color_numeric_keyboard_circle_diametor">74.0dip</dimen>
+    <dimen name="color_numeric_keyboard_level_space">30.0dip</dimen>
+    <dimen name="color_numeric_keyboard_vertical_space">2.0dip</dimen>
+    <dimen name="cardview_default_radius">2.0dip</dimen>
+    <dimen name="cardview_default_elevation">2.0dip</dimen>
+    <dimen name="cardview_compat_inset_shadow">1.0dip</dimen>
+    <dimen name="color_palette_size">60.0dip</dimen>
+    <dimen name="touch_item_min_height">60.0dip</dimen>
+    <dimen name="color_sau_dialog_content_marginleft">18.0dip</dimen>
+    <dimen name="color_font_size_progress_height">50.0dip</dimen>
+    <dimen name="color_subtitle_view_height">40.0dip</dimen>
+    <dimen name="color_subtitle_view_left_text_width">219.0dip</dimen>
+    <dimen name="color_subtitle_view_margin_left">18.0dip</dimen>
+    <dimen name="color_subtitle_view_margin_right">18.0dip</dimen>
+    <dimen name="color_subtitle_view_text_margin_bottom">8.0dip</dimen>
+    <item type="dimen" name="color_subtitle_view_text_size">@dimen/color_font_size_18</item>
+    <dimen name="color_subtitle_view_right_text_width">96.0dip</dimen>
+    <dimen name="color_actionbar_spinner_expandicon_margin">0.0dip</dimen>
+    <item type="dimen" name="color_actionbar_back_title_text_size">@dimen/TD08</item>
+    <dimen name="color_actionbar_doubleline_height">58.0dip</dimen>
+    <dimen name="color_actionbar_title_with_subtitle_height">48.0dip</dimen>
+    <item type="dimen" name="color_actionbar_hint_text_size">@dimen/TD05</item>
+    <item type="dimen" name="color_actionbar_hint_text_margin_top">@dimen/M4</item>
+    <dimen name="color_actionbar_subtitle_margin_bottom">7.0dip</dimen>
+    <item type="dimen" name="color_alert_dialog_top_panel_padding_bottom">@dimen/M8</item>
+    <dimen name="color_alert_dialog_button_panel_padding_top">14.0dip</dimen>
+    <item type="dimen" name="color_delete_alert_dialog_button_text_size">@dimen/color_font_size_12</item>
+    <dimen name="color_delete_alert_dialog_button_height">48.0dip</dimen>
+    <item type="dimen" name="color_progress_dialog_text_size">@dimen/color_font_size_13</item>
+    <dimen name="color_option_dialog_listview_min_height">48.0dip</dimen>
+    <dimen name="color_option_dialog_listview_padding_top">12.0dip</dimen>
+    <dimen name="color_option_dialog_listview_padding_bottom">12.0dip</dimen>
+    <dimen name="color_option_dialog_listview_text2_padding_top">1.0dip</dimen>
+    <item type="dimen" name="color_empty_text_size">@dimen/color_font_size_14</item>
+    <dimen name="color_empty_text_margin_top">1.0dip</dimen>
+    <dimen name="color_empty_bottle_padding_top">185.0dip</dimen>
+    <dimen name="color_cloud_service_margin_top">24.0dip</dimen>
+    <item type="dimen" name="color_cloud_service_text_size">@dimen/color_font_size_14</item>
+    <dimen name="color_cloud_service_padding_top">56.0dip</dimen>
+    <dimen name="color_blank_page_horizontal_padding">18.0dip</dimen>
+    <dimen name="color_blank_page_height">110.0dip</dimen>
+    <dimen name="color_blank_page_btn_margin_top">11.0dip</dimen>
+    <dimen name="color_no_network_btn_width">74.0dip</dimen>
+    <dimen name="color_no_network_btn_height">24.0dip</dimen>
+    <dimen name="color_no_network_btn_text_size">12.0dip</dimen>
+    <dimen name="color_no_network_btn_margin_top">11.0dip</dimen>
+    <dimen name="color_global_action_view_paddingtop">357.0dip</dimen>
+    <dimen name="color_loading_view_default_width">12.0dip</dimen>
+    <dimen name="color_loading_view_default_height">12.0dip</dimen>
+    <dimen name="color_loading_view_medium_width">28.0dip</dimen>
+    <dimen name="color_loading_view_medium_height">28.0dip</dimen>
+    <dimen name="color_loading_view_large_width">44.0dip</dimen>
+    <dimen name="color_loading_view_large_height">44.0dip</dimen>
+    <dimen name="color_loading_view_refresh_height">19.0dip</dimen>
+    <dimen name="color_loading_view_refresh_width">19.0dip</dimen>
+    <dimen name="color_loading_view_in_actionbar_height">15.0dip</dimen>
+    <dimen name="color_loading_view_in_actionbar_width">15.0dip</dimen>
+    <dimen name="color_numberpicker_padding_min">9.0dip</dimen>
+    <dimen name="color_numberpicker_text_min_marginleft">60.0dip</dimen>
+    <dimen name="color_numberpicker_text_min_margintop">80.0dip</dimen>
+    <dimen name="color_time_picker_paddingSide">30.0dip</dimen>
+    <dimen name="color_time_picker_height">160.0dip</dimen>
+    <item type="dimen" name="color_time_picker_date_width">@dimen/oppo_numberPicker_width_bigger</item>
+    <dimen name="color_time_picker_ampm_width">54.0dip</dimen>
+    <dimen name="color_time_picker_hour_min_width">50.0dip</dimen>
+    <dimen name="color_keybord_view_top_height">42.0dip</dimen>
+    <item type="dimen" name="color_keyboard_view_top_textsize">@dimen/TF08</item>
+    <dimen name="color_keyboard_view_top_close_padding_left">16.0dip</dimen>
+    <dimen name="color_keyboard_view_top_close_padding_right">16.0dip</dimen>
+    <dimen name="color_keyboard_view_top_close_padding_top">12.0dip</dimen>
+    <dimen name="color_keyboard_view_top_close_padding_bottom">12.0dip</dimen>
+    <dimen name="color_keyboard_view_top_detail_padding_left">9.0dip</dimen>
+    <dimen name="color_keyboard_view_top_detail_padding_right">12.0dip</dimen>
+    <dimen name="color_keyboard_view_top_detail_padding_top">7.0dip</dimen>
+    <dimen name="color_keyboard_view_top_detail_padding_bottom">7.0dip</dimen>
+    <dimen name="color_security_password_numeric_middle_verticalGap">2.0dip</dimen>
+    <dimen name="color_security_password_numeric_keyHeight">58.0dip</dimen>
+    <dimen name="color_unlock_password_numeric_middle_verticalGap">2.0dip</dimen>
+    <dimen name="color_unlock_password_numeric_keyHeight">58.0dip</dimen>
+    <dimen name="color_preference_divider_ex_icon">59.0dip</dimen>
+    <dimen name="color_preference_divider_inset_right">6.0dip</dimen>
+    <dimen name="android_preference_switch_margin_left">0.0dip</dimen>
+    <dimen name="android_preference_switch_margin_right">-4.0dip</dimen>
+    <dimen name="color_preference_status_text_max_width">162.0dip</dimen>
+    <item type="dimen" name="color_search_view_text_size">@dimen/TD08</item>
+    <item type="dimen" name="color_search_view_margin_left">@dimen/M7</item>
+    <dimen name="color_switch_min_width">48.0dip</dimen>
+    <item type="dimen" name="color_btn_colorful_text_size">@dimen/color_font_size_12</item>
+    <item type="dimen" name="color_btn_colorful_large_text_size">@dimen/color_font_size_12</item>
+    <dimen name="color_btn_colorful_min_height">35.0dip</dimen>
+    <dimen name="color_btn_colorful_large_min_height">38.0dip</dimen>
+    <dimen name="color_text_cursor_width">1.0dip</dimen>
+    <dimen name="color_textview_floatpanel_margin_bottom">5.0dip</dimen>
+    <dimen name="color_install_download_progress_textsize_large">15.0sp</dimen>
+    <item type="dimen" name="color_install_download_progress_height">@dimen/M10</item>
+    <dimen name="color_install_download_progress_height_large">35.0dip</dimen>
+    <dimen name="color_install_download_progress_width">54.0dip</dimen>
+    <dimen name="color_install_download_progress_width_large">230.0dip</dimen>
+    <dimen name="color_actionbar_menuitemview_padding_vertical">0.0dip</dimen>
+    <dimen name="color_actionbar_menuitemview_padding_horizontal">0.0dip</dimen>
+    <dimen name="oppo_dialog_max_height">488.0dip</dimen>
+    <dimen name="oppo_touchsearch_popupwin_default_width">48.0dip</dimen>
+    <dimen name="oppo_touchsearch_popupwin_default_height">48.0dip</dimen>
+    <dimen name="oppo_tabwidget_default_text_size">15.0sp</dimen>
+    <dimen name="oppo_touchsearch_right_margin">5.0dip</dimen>
+    <dimen name="oppo_touchsearch_popupwin_right_margin">102.0dip</dimen>
+    <dimen name="oppo_touchsearch_popupwin_top_margin">144.0dip</dimen>
+    <dimen name="oppo_tabwidget_default_text_size_landscape">15.0sp</dimen>
+    <dimen name="oppo_tabwidget_top_shadow_height">0.0dip</dimen>
+    <dimen name="oppo_tabwidget_only_text_size">18.0sp</dimen>
+    <dimen name="oppo_float_panel_arrow_top_offset">2.0dip</dimen>
+    <dimen name="oppo_float_panel_arrow_bottom_offset">6.0dip</dimen>
+    <dimen name="oppo_text_handle_visible_height">13.0dip</dimen>
+    <dimen name="oppo_magnifier_finger_offset">70.0dip</dimen>
+    <dimen name="oppo_magnifier_paint_border_width">4.0dip</dimen>
+    <dimen name="color_longshot_scroll_edge_min">15.0dip</dimen>
+    <dimen name="color_longshot_scroll_edge_max">20.0dip</dimen>
+    <dimen name="color_longshot_scroll_step">8.0dip</dimen>
+    <dimen name="color_longshot_scroll_header">50.0dip</dimen>
+    <dimen name="color_longshot_cover_footer">30.0dip</dimen>
+    <item type="dimen" name="android_search_view_preferred_width">@android:dimen/disabled_alpha_leanback_formwizard</item>
+    <item type="dimen" name="android_dropdownitem_icon_width">@android:dimen/car_button_min_width</item>
+    <item type="dimen" name="android_dropdownitem_text_padding_left">@android:dimen/car_button_radius</item>
+    <item type="dimen" name="android_password_keyboard_spacebar_vertical_correction">@android:dimen/date_picker_month_text_size</item>
+    <item type="dimen" name="oppo_actionbar_title_padding_left">@dimen/M7</item>
+    <dimen name="oppo_actionbar_animatetab_offset">0.0dip</dimen>
+    <dimen name="oppo_actionbar_animatetab_out_length">0.0dip</dimen>
+    <dimen name="oppo_optionmenubar_height">68.0dip</dimen>
+    <dimen name="oppo_optionmenubar_major_operation_height">68.0dip</dimen>
+    <dimen name="oppo_optionmenubar_more_operation_height">65.0dip</dimen>
+    <dimen name="oppo_optionmenubar_major_operation_real_height">57.0dip</dimen>
+    <dimen name="oppo_optionmenubar_more_operation_item_margin_left">5.0dip</dimen>
+    <dimen name="oppo_optionmenubar_more_operation_item_margin_right">5.0dip</dimen>
+    <dimen name="oppo_optionmenubar_more_operation_item_margin_top">2.0dip</dimen>
+    <dimen name="oppo_optionmenubar_more_operation_item_margin_bottom">2.0dip</dimen>
+    <dimen name="oppo_optionmenubar_more_operation_item_padding_top">6.0dip</dimen>
+    <dimen name="oppo_optionmenubar_major_operation_item_padding">0.0dip</dimen>
+    <dimen name="oppo_optionmenubar_major_operation_item_top_margin">0.0dip</dimen>
+    <dimen name="oppo_optionmenubar_major_operation_group_padding">8.0dip</dimen>
+    <dimen name="oppo_optionmenubar_more_operation_icon_height">29.0dip</dimen>
+    <dimen name="oppo_optionmenubar_more_operation_icon_width">29.0dip</dimen>
+    <dimen name="oppo_optionmenubar_icon_more_height">28.0dip</dimen>
+    <dimen name="oppo_optionmenubar_icon_more_width">40.0dip</dimen>
+    <dimen name="oppo_search_margin_right">-8.0dip</dimen>
+    <dimen name="oppo_action_bar_default_height">48.0dip</dimen>
+    <dimen name="oppo_action_bar_icon_vertical_padding">9.0dip</dimen>
+    <dimen name="oppo_resolve_app_icon_size">63.0dip</dimen>
+    <dimen name="oppo_textview_cursorOffset">1.0dip</dimen>
+    <item type="dimen" name="oppo_action_bar_action_mode_title_text_size">@dimen/TD08</item>
+    <dimen name="oppo_touchsearch_char_offset">0.0dip</dimen>
+    <dimen name="oppo_actionbar_tab_text_padding_left">0.0dip</dimen>
+    <dimen name="oppo_actionbar_tab_text_padding_right">0.0dip</dimen>
+    <dimen name="oppo_touchsearch_popupwin_sub_height">48.0dip</dimen>
+    <dimen name="oppo_listview_scrollchoice_left_offset">17.0dip</dimen>
+    <dimen name="oppo_listview_scrollchoice_right_offset">43.0dip</dimen>
+    <item type="dimen" name="android_config_viewConfigurationTouchSlop">@android:dimen/autofill_dataset_picker_max_width</item>
+    <item type="dimen" name="oppo_searchview_text_hint_size">@dimen/TD06</item>
+    <item type="dimen" name="oppo_searchview_text_size">@dimen/TD07</item>
+    <item type="dimen" name="oppo_actionbar_tab_textsize_selected">@dimen/TD08</item>
+    <dimen name="oppo_action_bar_subtitle_top_margin">-2.0dip</dimen>
+    <dimen name="oppo_actionbar_tab_view_padding_start">0.0dip</dimen>
+    <dimen name="oppo_actionbar_tab_view_padding_end">0.0dip</dimen>
+    <dimen name="oppo_list_item_normal_height">60.0dip</dimen>
+    <dimen name="color_scrollbar_padding">2.0dip</dimen>
+    <dimen name="color_scrollbar_min_height_overscroll">4.0dip</dimen>
+    <dimen name="color_scrollbar_min_height_normal">48.0dip</dimen>
+    <dimen name="oppo_actionbar_tab_view_min_width">0.0dip</dimen>
+    <dimen name="oppo_title_text_size">20.0sp</dimen>
+    <dimen name="oppo_autocomplete_text_size">14.0sp</dimen>
+    <dimen name="oppo_bootmessage_message_text_size">12.0sp</dimen>
+    <dimen name="oppo_bootmessage_percent_text_size">15.0sp</dimen>
+    <dimen name="oppo_bootmessage_container_padding_bottom">165.0dip</dimen>
+    <dimen name="oppo_bootmessage_container_padding_top">154.0dip</dimen>
+    <dimen name="oppo_dialog_max_height_landscape">488.0dip</dimen>
+    <dimen name="oppo_searchview_voice_padding_right">0.0dip</dimen>
+    <dimen name="oppo_bootmessage_icon_margin_bottom">261.0dip</dimen>
+    <dimen name="oppo_bootmessage_icon_margin_top">0.0dip</dimen>
+    <dimen name="oppo_bootmessage_progressbar_margin_horizontal">60.0dip</dimen>
+    <dimen name="oppo_bootmessage_progressbar_margin_bottom">13.0dip</dimen>
+    <dimen name="oppo_bootmessage_progressbar_margin_top">2.0dip</dimen>
+    <dimen name="oppo_compoundbutton_text_size">12.0sp</dimen>
+    <dimen name="oppo_dialog_title_min_height">36.0dip</dimen>
+    <dimen name="oppo_dialog_content_text_size">16.0dip</dimen>
+    <dimen name="oppo_switchpreference_paddingleft">18.0dip</dimen>
+    <dimen name="oppo_dialog_content_min_height">66.0dip</dimen>
+    <item type="dimen" name="oppo_dialog_button_text_size">@dimen/TD08</item>
+    <dimen name="oppo_optionmenubar_major_text_size">19.0dip</dimen>
+    <item type="dimen" name="oppo_actionbar_bottom_tab_textsize">@dimen/TD04</item>
+    <dimen name="oppo_actionbar_tab_background_height">50.0dip</dimen>
+    <dimen name="oppo_actionbar_tab_icon_item_marginTop">4.0dip</dimen>
+    <dimen name="oppo_actionbar_tab_text_item_marginTop">-2.0dip</dimen>
+    <dimen name="oppo_actionbar_tab_different_size">0.0dip</dimen>
+    <dimen name="oppo_actionbar_tab_double_lines_icon_item_marginTop">2.0dip</dimen>
+    <dimen name="oppo_actionbar_tab_double_lines_text_item_marginTop">2.0dip</dimen>
+    <dimen name="oppo_actionbar_tab_double_lines_different_size">0.0dip</dimen>
+    <dimen name="color_circle_loading_strokewidth">1.0dip</dimen>
+    <item type="dimen" name="color_install_download_progress_textsize">@dimen/TD06</item>
+    <dimen name="color_upload_or_download_strokewidth">2.0dip</dimen>
+    <dimen name="color_loading_view_default_length">20.0dip</dimen>
+    <dimen name="color_longshot_min_list_height">130.0dip</dimen>
+    <dimen name="color_longshot_cover_height">100.0dip</dimen>
+    <dimen name="resolve_dialog_select_height">84.0dip</dimen>
+    <dimen name="resolve_dialog_select_width">59.0dip</dimen>
+    <dimen name="resolve_dialog_dot_radius">2.0dip</dimen>
+    <dimen name="oppo_dialog_button_height">50.0dip</dimen>
+    <item type="dimen" name="oppo_progress_dialog_text_size">@dimen/color_font_size_19</item>
+    <dimen name="oppo_spinner_progress_dialog_height">51.0dip</dimen>
+    <dimen name="oppo_list_popupwindow_vertical_off">3.0dip</dimen>
+    <dimen name="resolve_dialog_dot_view_height">6.0dip</dimen>
+    <item type="dimen" name="resolve_dialog_item_textsize">@dimen/TF04</item>
+    <dimen name="resolve_dialog_item_height">84.0dip</dimen>
+    <dimen name="resolve_dialog_left_padding">17.0dip</dimen>
+    <dimen name="resolve_dialog_top_padding">6.0dip</dimen>
+    <dimen name="resolve_dialog_icon_height">50.0dip</dimen>
+    <dimen name="resolve_dialog_icon_width">50.0dip</dimen>
+    <dimen name="resolve_dialog_dot_margin_bottom">5.0dip</dimen>
+    <dimen name="resolve_dialog_button_width">30.0dip</dimen>
+    <dimen name="resolve_dialog_button_height">30.0dip</dimen>
+    <dimen name="oppo_list_popupwindow_horizontal_off">0.0dip</dimen>
+    <dimen name="oppo_loading_height">44.0dip</dimen>
+    <dimen name="oppo_loading_text_size">16.0dip</dimen>
+    <dimen name="oppo_loading_text_space">12.0dip</dimen>
+    <dimen name="oppo_numberpicker_button_width">80.0dip</dimen>
+    <dimen name="resolve_dialog_menu_padding_left">24.0dip</dimen>
+    <dimen name="resolve_dialog_menu_padding_top">7.0dip</dimen>
+    <dimen name="resolve_dialog_menu_item_height">24.0dip</dimen>
+    <dimen name="resolve_dialog_menu_item_width">24.0dip</dimen>
+    <dimen name="resolve_dialog_menu_icon_text_distance">5.0dip</dimen>
+    <dimen name="resolve_dialog_menu_view_height">50.0dip</dimen>
+    <dimen name="color_search_view_up_margin_left">38.0dip</dimen>
+    <dimen name="color_textview_select_start_offset_y">5.0dip</dimen>
+    <dimen name="color_font_progress_default_width">252.0dip</dimen>
+    <dimen name="color_font_progress_default_height">1.0dip</dimen>
+    <dimen name="color_font_cut_drawable_height">8.0dip</dimen>
+    <dimen name="color_textview_floatpanel_up_offset_y">12.0dip</dimen>
+    <dimen name="color_bottom_menuview_max_icon_size">28.0dip</dimen>
+    <item type="dimen" name="oppo_touchsearch_key_textsize">@dimen/TF03</item>
+    <dimen name="color_roundimageview_default_radius">42.0dip</dimen>
+    <item type="dimen" name="color_toast_text_size">@dimen/TD07</item>
+    <item type="dimen" name="color_toast_padding_left">@dimen/M5</item>
+    <item type="dimen" name="color_toast_padding_top">@dimen/M3</item>
+    <item type="dimen" name="color_toast_padding_right">@dimen/M5</item>
+    <item type="dimen" name="color_toast_padding_bottom">@dimen/M3</item>
+    <dimen name="color_cloud_service_line_distance">9.0dip</dimen>
+    <dimen name="oppo_action_bar_title_max_width">176.0dip</dimen>
+    <dimen name="oppo_lock_pattern_view_width">282.0dip</dimen>
+    <dimen name="oppo_lock_pattern_view_height">276.0dip</dimen>
+    <dimen name="color_navigation_key_width">108.0dip</dimen>
+    <dimen name="color_navigation_extra_key_width">40.0dip</dimen>
+    <dimen name="color_textview_floatpanel_down_offset_y">0.0dip</dimen>
+    <dimen name="color_textview_select_end_offset_y">5.0dip</dimen>
+    <dimen name="color_slideview_menuitem_width">64.0dip</dimen>
+    <item type="dimen" name="color_slideview_textsize">@dimen/color_font_size_11</item>
+    <dimen name="item_touch_helper_max_drag_scroll_per_frame">20.0dip</dimen>
+    <dimen name="color_actionbar_stacked_tab_bar_height">34.0dip</dimen>
+    <dimen name="oppo_touchsearch_background_width">19.0dip</dimen>
+    <item type="dimen" name="color_actionbar_menuview_padding">@dimen/M7</item>
+    <dimen name="oppo_search_margin_left">12.0dip</dimen>
+    <dimen name="color_slideview_text_padding">6.0dip</dimen>
+    <dimen name="color_numberpicker_padding">50.0dip</dimen>
+    <dimen name="oppo_finger_print_default_diameter">10.0dip</dimen>
+    <dimen name="oppo_finger_print_large_diameter">12.0dip</dimen>
+    <dimen name="color_alert_dialog_button_padding">0.0dip</dimen>
+    <dimen name="color_actionbar_progressbar_margin_right">18.0dip</dimen>
+    <dimen name="color_resolve_dialog_itembg_paddingright">4.0dip</dimen>
+    <dimen name="color_resolve_dialog_text_paddingbottom">15.0dip</dimen>
+    <dimen name="color_resolve_dialog_text_line_distance">11.0dip</dimen>
+    <dimen name="color_actionbar_bottom_tab_offsetx">6.0dip</dimen>
+    <dimen name="color_actionbar_tab_view_max_width">99.0dip</dimen>
+    <dimen name="color_actionbar_tabscrollview_max_width">270.0dip</dimen>
+    <dimen name="color_search_bar_height">30.0dip</dimen>
+    <dimen name="color_search_edit_frame_margin">0.0dip</dimen>
+    <item type="dimen" name="color_close_btn_padding_start">@dimen/M5</item>
+    <item type="dimen" name="color_close_btn_padding_end">@dimen/M5</item>
+    <dimen name="color_actionbar_tab_view_margin">15.0dip</dimen>
+    <dimen name="oppo_numberpicker_button_height">57.0dip</dimen>
+    <dimen name="oppo_numberpicker_height">160.0dip</dimen>
+    <dimen name="oppo_numberpicker_width_big">66.0dip</dimen>
+    <dimen name="color_numberpicker_changeindex_distance">7.0dip</dimen>
+    <item type="dimen" name="color_simple_lock_circle_padding">@dimen/M9</item>
+    <dimen name="oppo_numberpicker_width_middle">58.0dip</dimen>
+    <dimen name="oppo_numberpicker_width_small">22.0dip</dimen>
+    <item type="dimen" name="oppo_numberpicker_textSize_small">@dimen/TF11</item>
+    <dimen name="color_floating_toolbar_height">40.0dip</dimen>
+    <dimen name="color_lock_pattern_view_line_start_width">2.0dip</dimen>
+    <dimen name="color_lock_pattern_view_path_width">2.0dip</dimen>
+    <dimen name="color_lock_pattern_view_large_ring_diameter">12.0dip</dimen>
+    <dimen name="color_lock_pattern_view_small_ring_diameter">4.0dip</dimen>
+    <dimen name="color_lock_pattern_view_small_ring_width">2.0dip</dimen>
+    <dimen name="color_lock_pattern_view_large_ring_width">6.0dip</dimen>
+    <dimen name="color_lock_pattern_view_large_circle_diameter">14.0dip</dimen>
+    <dimen name="color_list_ignore_left">10.0dip</dimen>
+    <dimen name="color_list_ignore_right">10.0dip</dimen>
+    <dimen name="color_resolve_dialog_chinese_text_length">56.0dip</dimen>
+    <dimen name="color_resolve_dialog_english_text_length">78.0dip</dimen>
+    <dimen name="color_itemtouchhelper_swipe_escape_velocity">120.0dip</dimen>
+    <dimen name="color_itemtouchhelper_swipe_escape_max_velocity">800.0dip</dimen>
+    <item type="dimen" name="color_actionbar_menuitemview_item_spacing">@dimen/M6</item>
+    <item type="dimen" name="color_split_menu_view_min_point_radius">@dimen/M2</item>
+    <item type="dimen" name="color_split_menu_view_normal_point_radius">@dimen/M3</item>
+    <dimen name="color_split_menu_view_max_rect_width">20.0dip</dimen>
+    <dimen name="color_split_menu_view_min_rect_width">16.0dip</dimen>
+    <item type="dimen" name="color_hint_red_dot_text_size">@dimen/TF02</item>
+    <item type="dimen" name="oppo_actionbar_bottom_tab_button_textsize">@dimen/TD11</item>
+    <dimen name="color_bottom_menuview_max_text_width">68.0dip</dimen>
+    <item type="dimen" name="color_search_view_margin_right">@dimen/M7</item>
+    <item type="dimen" name="color_actionbar_title_padding">@dimen/M6</item>
+    <dimen name="color_font_cut_drawable_width">1.0dip</dimen>
+    <item type="dimen" name="oppo_numberpicker_textSize_middle">@dimen/TF11</item>
+    <item type="dimen" name="color_search_view_limit_padding_right">@dimen/M5</item>
+    <item type="dimen" name="color_search_view_cancel_btn_margin">@dimen/M6</item>
+    <dimen name="color_search_view_icon_width">30.0dip</dimen>
+    <item type="dimen" name="color_search_view_hint_text_paddding_right">@dimen/M5</item>
+    <dimen name="oppo_edit_text_drawable_padding">13.0dip</dimen>
+    <item type="dimen" name="oppo_actionbar_bottom_tab_button_middle_textsize">@dimen/TD08</item>
+    <item type="dimen" name="oppo_actionbar_bottom_tab_button_small_textsize">@dimen/TD05</item>
+    <item type="dimen" name="oppo_actionbar_bottom_tab_button_large_textsize">@dimen/TD11</item>
+    <item type="dimen" name="color_hint_red_dot_normal_point_radius">@dimen/M4</item>
+    <dimen name="color_hint_red_dot_min_point_radius">4.0dip</dimen>
+    <item type="dimen" name="color_hint_red_dot_max_rect_width">@dimen/M9</item>
+    <item type="dimen" name="color_hint_red_dot_min_rect_width">@dimen/M8</item>
+    <dimen name="oppo_float_panel_arrow_min_padding_left">21.0dip</dimen>
+    <dimen name="color_slideview_group_round_radius">6.0dip</dimen>
+    <item type="dimen" name="color_global_action_shutdown_text_size">@dimen/TD09</item>
+    <dimen name="color_global_action_paint_width">3.0dip</dimen>
+    <dimen name="color_global_action_small_arc_radius">13.0dip</dimen>
+    <dimen name="color_global_action_autodown_rebounce_up">4.0dip</dimen>
+    <dimen name="color_global_action_autodown_rebounce_down">2.0dip</dimen>
+    <dimen name="color_global_action_autodown_rect_height">276.0dip</dimen>
+    <dimen name="color_global_action_large_arc_radius">51.0dip</dimen>
+    <dimen name="color_global_action_shutdown_text_start">15.0dip</dimen>
+    <dimen name="color_global_action_shutdown_text_end">75.0dip</dimen>
+    <dimen name="color_global_action_shutdown_bg_start">12.0dip</dimen>
+    <dimen name="color_global_action_shutdown_bg_end">74.0dip</dimen>
+    <dimen name="color_global_action_cancel_text_end">44.0dip</dimen>
+    <dimen name="color_global_action_cancel_bg_start">3.0dip</dimen>
+    <dimen name="color_global_action_cancel_bg_end">47.0dip</dimen>
+    <dimen name="color_roundimageView_src_width">60.0dip</dimen>
+    <dimen name="color_security_password_bg_height">248.0dip</dimen>
+    <dimen name="color_password_kbd_popup_window_width">48.0dip</dimen>
+    <dimen name="color_password_kbd_popup_window_height">65.0dip</dimen>
+    <dimen name="color_circle_loading_large_strokewidth">2.0dip</dimen>
+    <dimen name="oppo_dialog_width">360.0dip</dimen>
+    <item type="dimen" name="color_security_keyboard_lower_letter_text_size">@dimen/TF14</item>
+    <item type="dimen" name="color_security_keyboard_space_label_text_size">@dimen/TF11</item>
+    <item type="dimen" name="color_security_keyboard_end_label_text_size">@dimen/TF09</item>
+    <dimen name="color_security_password_top_offset1">1.0dip</dimen>
+    <dimen name="color_security_password_top_offset2">2.0dip</dimen>
+    <dimen name="color_unlock_password_bg_height">248.0dip</dimen>
+    <dimen name="color_unlock_password_top_offset1">1.0dip</dimen>
+    <dimen name="color_unlock_password_top_offset2">3.0dip</dimen>
+    <item type="dimen" name="oppo_numberpicker_textSize_big">@dimen/TF11</item>
+    <dimen name="color_default_minimal_size_resizable_task">200.0dip</dimen>
+    <dimen name="color_bottom_menuview_text_padding">2.0dip</dimen>
+    <dimen name="color_actionbar_tab_text_max_width">67.0dip</dimen>
+    <dimen name="color_actionbar_hint_text_padding">76.0dip</dimen>
+    <dimen name="oppo_action_bar_menu_max_width">78.0dip</dimen>
+    <dimen name="oppo_dialog_buttonPanel_height">46.0dip</dimen>
+    <dimen name="color_option_dialog_listview_padding">12.0dip</dimen>
+    <dimen name="color_magnification_tips_textsize">16.0dip</dimen>
+    <dimen name="color_magnification_tips_height">7.0dip</dimen>
+    <dimen name="color_global_action_cancel_text_start">0.0dip</dimen>
+    <dimen name="color_resolve_expand_height">350.0dip</dimen>
+    <dimen name="oppo_preference_group_padding">4.0dip</dimen>
+    <dimen name="color_tabwidget_maxwidth_first_level">111.0dip</dimen>
+    <dimen name="color_tabwidget_maxwidth_second_level">131.0dip</dimen>
+    <dimen name="color_tabwidget_min_width">72.0dip</dimen>
+    <dimen name="oppo_password_numeric_keyboard_width">360.0dip</dimen>
+    <dimen name="oppo_password_numeric_keyboard_height">232.0dip</dimen>
+    <dimen name="oppo_password_numeric_keyboard_line_width">1.0px</dimen>
+    <dimen name="oppo_password_numeric_keyboard_topoff_oneline">27.0dip</dimen>
+    <dimen name="oppo_password_numeric_keyboard_topoff_twoline">22.0dip</dimen>
+    <dimen name="oppo_password_numeric_keyboard_topoff_threeline">18.0dip</dimen>
+    <dimen name="oppo_password_numeric_keyboard_text_overlap">6.0dip</dimen>
+    <item type="dimen" name="color_install_download_progress_text_padding">@dimen/M3</item>
+    <dimen name="color_global_action_shut_down_text_padding">24.0dip</dimen>
+    <dimen name="color_global_action_shut_down_text_gap">3.0dip</dimen>
+    <dimen name="color_security_password_popupwindow_vertical_offset">8.0dip</dimen>
+    <dimen name="color_numeric_keyboard_line_width">270.0dip</dimen>
+    <dimen name="color_numeric_keyboard_vertical_offset">7.0dip</dimen>
+    <dimen name="color_security_password_numeric_top_verticalGap">5.0dip</dimen>
+    <item type="dimen" name="color_security_password_numeric_left_dimen_horizontalGap">0.83340406%p</item>
+    <item type="dimen" name="color_security_password_numeric_delete_dimen_keyWidth">15.555596%p</item>
+    <dimen name="color_security_password_numeric_special_height">178.0dip</dimen>
+    <dimen name="color_unlock_password_numeric_top_verticalGap">5.0dip</dimen>
+    <item type="dimen" name="color_unlock_password_numeric_left_dimen_horizontalGap">0.83340406%p</item>
+    <item type="dimen" name="color_unlock_password_numeric_delete_dimen_keyWidth">15.555596%p</item>
+    <dimen name="color_unlock_password_numeric_special_height">178.0dip</dimen>
+    <dimen name="oppo_password_numeric_keyboard_line_offset">5.0dip</dimen>
+    <item type="dimen" name="color_security_numeric_keyboard_special_text_size">@dimen/TF13</item>
+    <dimen name="color_banner_view_top_layout_width">332.0dip</dimen>
+    <dimen name="color_banner_view_top_layout_height">50.0dip</dimen>
+    <dimen name="color_banner_view_bottom_layout_height">32.0dip</dimen>
+    <dimen name="color_banner_view_send_button_size">28.0dip</dimen>
+    <dimen name="color_banner_view_icon_size">28.0dip</dimen>
+    <dimen name="color_banner_view_divider_padding">16.0dip</dimen>
+    <dimen name="color_banner_view_btn_max_width">88.0dip</dimen>
+    <dimen name="color_longshot_min_scroll_height">210.0dip</dimen>
+    <dimen name="color_longshot_min_scroll_distance">30.0dip</dimen>
+    <dimen name="color_banner_view_content_min_width">200.0dip</dimen>
+    <dimen name="color_banner_view_content_max_width">400.0dip</dimen>
+    <dimen name="color_screen_fingerprint_toast_y_offset">148.0dip</dimen>
+    <dimen name="color_inputmethod_padding_bottom_20">20.0dip</dimen>
+    <dimen name="color_inputmethod_padding_bottom_25">25.0dip</dimen>
+    <dimen name="color_inputmethod_padding_bottom_30">30.0dip</dimen>
+    <dimen name="color_inputmethod_radius_20_threshold">22.0dip</dimen>
+    <dimen name="color_inputmethod_radius_25_threshold">40.0dip</dimen>
+    <dimen name="color_inputmethod_radius_30_threshold">50.0dip</dimen>
+    <dimen name="color_systemui_inputmethod_padding_bottom">20.0dip</dimen>
+    <dimen name="oppo_numberPicker_width_bigger">126.0dip</dimen>
+    <dimen name="oppo_numberPicker_width_biggest">156.0dip</dimen>
+    <dimen name="oppo_timepicker_width">308.0dip</dimen>
+    <dimen name="oppo_timepicker_height">160.0dip</dimen>
+    <dimen name="oppo_timepicker_text_size">16.0dip</dimen>
+    <dimen name="oppo_datepicker_paddingSide">55.0dip</dimen>
+    <dimen name="oppo_datepicker_width">308.0dip</dimen>
+    <dimen name="oppo_datepicker_height">160.0dip</dimen>
+    <dimen name="oppo_datepicker_button_height">60.0dip</dimen>
+    <item type="dimen" name="oppo_datepicker_width_year">@dimen/oppo_numberpicker_width_big</item>
+    <item type="dimen" name="oppo_datepicker_width_month">@dimen/oppo_numberPicker_width_bigger</item>
+    <item type="dimen" name="oppo_datepicker_width_day">@dimen/oppo_numberpicker_width_middle</item>
+    <dimen name="oppo_optionmenubar_more_operation_item_padding_bottom">0.0dip</dimen>
+    <dimen name="color_bar_width">90.0dip</dimen>
+    <dimen name="color_bar_height">396.0dip</dimen>
+    <dimen name="color_bar_radius">45.0dip</dimen>
+    <dimen name="oppo_optionmenubar_more_operation_item_drawable_padding">-2.0dip</dimen>
+    <dimen name="oppo_optionmenubar_more_text_size">11.0dip</dimen>
+    <dimen name="oppo_optionmenubar_more_operation_arrow_margin">4.0dip</dimen>
+    <dimen name="oppo_optionmenubar_more_operation_arrow_width">9.0dip</dimen>
+    <dimen name="oppo_optionmenubar_more_operation_arrow_height">11.0dip</dimen>
+    <dimen name="color_reboot_width">30.0dip</dimen>
+    <dimen name="color_reboot_line_width">2.0dip</dimen>
+    <dimen name="color_reboot_line_height">8.0dip</dimen>
+    <dimen name="color_reboot_offset">30.0dip</dimen>
+    <dimen name="color_shutdown_line_width">2.0dip</dimen>
+    <dimen name="color_handler_width">66.0dip</dimen>
+    <dimen name="color_road_line_width">1.0dip</dimen>
+    <dimen name="color_road_width">10.0dip</dimen>
+    <dimen name="color_road_offset">68.0dip</dimen>
+    <dimen name="color_road_phase">8.0dip</dimen>
+    <dimen name="oppo_password_keyboard_key_height_alpha">51.0dip</dimen>
+    <dimen name="oppo_passwork_kbd_numeric_keyheight">57.0dip</dimen>
+    <dimen name="color_shutdown_text_size">20.0dip</dimen>
+    <dimen name="color_shutdown_text_offset">86.0dip</dimen>
+    <dimen name="color_cancel_width">40.0dip</dimen>
+    <dimen name="color_cancel_margin_bottom">44.0dip</dimen>
+    <dimen name="color_cancel_drawable_margin">7.0dip</dimen>
+    <dimen name="color_cancel_margin_right">70.0dip</dimen>
+    <dimen name="color_cancel_text_size">12.0dip</dimen>
+    <dimen name="oppo_password_keyboard_horizontalGap">1.0dip</dimen>
+    <dimen name="oppo_password_keyboard_verticalGap">1.0dip</dimen>
+    <dimen name="oppo_password_keyboard_qwerty_verticalGap">4.0dip</dimen>
+    <item type="dimen" name="oppo_btn_keyboard_key_textsize">@dimen/color_font_size_3</item>
+    <dimen name="oppo_password_kbd_qwerty_keyHeight">44.0dip</dimen>
+    <dimen name="oppo_password_kbd_qwerty_top_verticalGap">6.0dip</dimen>
+    <dimen name="oppo_password_kbd_qwerty_middle_verticalGap">5.0dip</dimen>
+    <dimen name="oppo_password_kbd_qwerty_end_keyHeight">41.0dip</dimen>
+    <item type="dimen" name="oppo_password_kbd_qwerty_security_key_text_size">@dimen/TF13</item>
+    <dimen name="oppo_unlock_kbd_qwerty_keyHeight">44.0dip</dimen>
+    <dimen name="oppo_unlock_kbd_qwerty_top_verticalGap">6.0dip</dimen>
+    <dimen name="oppo_unlock_kbd_qwerty_middle_verticalGap">5.0dip</dimen>
+    <dimen name="oppo_unlock_kbd_qwerty_end_keyHeight">41.0dip</dimen>
+    <dimen name="oppo_preference_fragment_padding_side">0.0dip</dimen>
+    <dimen name="oppo_preference_fragment_item_padding_side">18.0dip</dimen>
+    <item type="dimen" name="oppo_preference_category_text_size">@dimen/color_font_size_18</item>
+    <dimen name="oppo_preference_category_text_height">25.0dip</dimen>
+    <dimen name="oppo_preference_category_text_padding_left">0.0dip</dimen>
+    <dimen name="oppo_common_category_text_padding_top">9.0dip</dimen>
+    <dimen name="oppo_common_category_text_padding_bottom">3.0dip</dimen>
+    <dimen name="oppo_preference_icon_margin_left">0.0dip</dimen>
+    <item type="dimen" name="oppo_preference_icon_margin_right">@dimen/M11</item>
+    <dimen name="oppo_preference_text_margin_left">0.0dip</dimen>
+    <item type="dimen" name="oppo_preference_text_margin_right">@dimen/M4</item>
+    <dimen name="oppo_preference_widget_padding_right">8.0dip</dimen>
+    <item type="dimen" name="oppo_preference_detail_margin_top">@dimen/M3</item>
+    <item type="dimen" name="oppo_preference_detail_margin_bottom">@dimen/M9</item>
+    <item type="dimen" name="oppo_preference_foot_notation_margin_top">@dimen/M10</item>
+    <dimen name="oppo_preference_switch_margin_left">0.0dip</dimen>
+    <dimen name="oppo_preference_switch_margin_right">-4.0dip</dimen>
+    <dimen name="oppo_preference_switch_padding_right">7.0dip</dimen>
+    <dimen name="oppo_preference_toggle_margin_left">0.0dip</dimen>
+    <dimen name="oppo_preference_toggle_margin_right">0.0dip</dimen>
+    <dimen name="oppo_preference_checkbox_margin_left">0.0dip</dimen>
+    <dimen name="oppo_preference_checkbox_margin_right">-10.0dip</dimen>
+    <dimen name="oppo_preference_framelayout_border_top">0.0dip</dimen>
+    <dimen name="oppo_preference_framelayout_border_bottom">0.0dip</dimen>
+    <dimen name="oppo_preference_framelayout_border_left">0.0dip</dimen>
+    <dimen name="oppo_preference_framelayout_border_right">0.0dip</dimen>
+    <dimen name="oppo_homeback_margin_left">-24.0dip</dimen>
+    <dimen name="oppo_switch_thumb_outer">8.0dip</dimen>
+    <dimen name="oppo_switch_thumb_inner">25.0dip</dimen>
+    <dimen name="oppo_switch_thumb_cross">6.0dip</dimen>
+    <dimen name="oppo_switch_thumb_padding">1.0dip</dimen>
+    <dimen name="oppo_switch_padding">16.0dip</dimen>
+    <dimen name="oppo_switch_min_width">34.0dip</dimen>
+    <dimen name="oppo_tabwidget_textsize">16.0sp</dimen>
+    <item type="dimen" name="oppo_textview_text_size">@dimen/TD04</item>
+    <item type="dimen" name="oppo_textview_content_text_size">@dimen/color_font_size_15</item>
+    <dimen name="oppo_edit_text_paddingleft">0.0dip</dimen>
+    <dimen name="oppo_edit_text_height_min">36.0dip</dimen>
+    <dimen name="oppo_btn_text_size">18.0sp</dimen>
+    <item type="dimen" name="oppo_btn_text_size_small">@dimen/color_font_size_15</item>
+    <dimen name="oppo_btn_height_min">23.0dip</dimen>
+    <dimen name="oppo_btn_width_min">54.0dip</dimen>
+    <dimen name="oppo_btn_height_min_small">23.0dip</dimen>
+    <dimen name="oppo_btn_width_min_small">54.0dip</dimen>
+    <dimen name="oppo_btn_width_min_big">132.0dip</dimen>
+    <dimen name="oppo_btn_checkbox_paddingleft">8.0dip</dimen>
+    <dimen name="oppo_textview_floatpanel_button_height">33.0dip</dimen>
+    <dimen name="oppo_textview_floatpanel_button_text_size">12.0sp</dimen>
+    <dimen name="oppo_textview_floatpanel_button_padding">0.0dip</dimen>
+    <dimen name="oppo_textview_floatpanel_button_width">62.0dip</dimen>
+    <dimen name="oppo_text_translate_content_min_height">100.0dip</dimen>
+    <dimen name="oppo_text_translate_panel_width">284.0dip</dimen>
+    <dimen name="oppo_text_translate_panel_height">240.0dip</dimen>
+    <dimen name="oppo_text_translate_panel_margin_bottom">10.0dip</dimen>
+    <dimen name="oppo_text_translate_panel_padding_top">0.0dip</dimen>
+    <dimen name="oppo_text_translate_panel_padding_start">0.0dip</dimen>
+    <dimen name="oppo_text_translate_panel_padding_end">0.0dip</dimen>
+    <dimen name="oppo_text_translate_down_arrow_offset">4.0dip</dimen>
+    <dimen name="oppo_text_translate_up_arrow_top_offset">3.0dip</dimen>
+    <dimen name="oppo_text_translate_up_arrow_bottom_offset">10.0dip</dimen>
+    <dimen name="oppo_text_translate_down_arrow_top_offset">2.0dip</dimen>
+    <dimen name="oppo_text_translate_down_arrow_bottom_offset">12.0dip</dimen>
+    <dimen name="oppo_text_translate_panel_padding_round">27.0dip</dimen>
+    <dimen name="oppo_text_translate_content_padding_horizontal">6.0dip</dimen>
+    <dimen name="oppo_text_translate_content_padding_vertical">13.0dip</dimen>
+    <dimen name="oppo_text_translate_divider_padding_top">0.0dip</dimen>
+    <dimen name="oppo_text_translate_titlebar_height">36.0dip</dimen>
+    <dimen name="oppo_text_translate_titlebar_padding_left">10.0dip</dimen>
+    <dimen name="oppo_text_translate_titlebar_padding_right">10.0dip</dimen>
+    <dimen name="oppo_text_translate_title_padding_right">6.0dip</dimen>
+    <dimen name="oppo_text_translate_means_padding_horizontal">17.0dip</dimen>
+    <dimen name="oppo_text_translate_dict_padding_top">13.0dip</dimen>
+    <dimen name="oppo_text_translate_dict_padding_horizontal">17.0dip</dimen>
+    <dimen name="oppo_text_translate_pronounce_padding_left">1.0dip</dimen>
+    <dimen name="oppo_text_translate_pronounce_padding_right">10.0dip</dimen>
+    <dimen name="oppo_text_translate_pronounce_ellipsis_margin">-6.0dip</dimen>
+    <dimen name="oppo_text_translate_copy_padding_right">3.0dip</dimen>
+    <dimen name="oppo_text_translate_logo_padding_left">12.0dip</dimen>
+    <dimen name="oppo_text_translate_logo_padding_top">5.0dip</dimen>
+    <dimen name="oppo_text_translate_title_text_size">15.0sp</dimen>
+    <dimen name="oppo_text_translate_more_text_size">13.0sp</dimen>
+    <dimen name="oppo_text_translate_means_text_size">15.0sp</dimen>
+    <dimen name="oppo_text_translate_dict_text_size">13.0sp</dimen>
+    <dimen name="oppo_text_translate_error_text_size">15.0sp</dimen>
+    <item type="dimen" name="oppo_touchsearch_popupwin_default_textsize">@dimen/TD13</item>
+</resources>

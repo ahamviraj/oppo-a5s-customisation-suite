@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">Ange SIM PIN. %d försök återstår.</item>
+        <item quantity="one">Ange SIM PIN. %d försök återstår. Du måste kontakta operatören för att få hjälp att låsa upp enheten om den är felaktig igen.</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">SIM-korten är nu avaktiverade. Ange PUK-koder för att fortsätta.%d försök återstår. SIM-kortet kommer att avaktiveras permanent om du misslyckas igen. Kontakta operatörerna för mer information.</item>
+        <item quantity="one">SIM är nu avaktiverat. Ange PUK-koden för att fortsätta.%d försök återstår. SIM-kortet kommer att avaktiveras om du misslyckas igen. Kontakta operatören för mer information.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">Fel SIM PIN. %d försök återstår.</item>
+        <item quantity="one">Fel SIM PIN. %d försök återstår. Du måste kontakta operatören för att få hjälp att låsa upp enheten om den är felaktig igen.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">Fel SIM PUK-kod. %d försök återstår. SIM-korten kommer att avaktiveras permanent om den är felaktig igen.</item>
+        <item quantity="one">Fel SIM PUK-kod. %d försök återstår. SIM-kortet kommer att avaktiveras om den är felaktig igen.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">Enheten har låsts under %d timmar. Bekräfta lösenkoden.</item>
+        <item quantity="one">Enheten har låsts under %d timme. Bekräfta lösenkoden.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">Enheten har låsts under %d timmar. Bekräfta det grafiska lösenordet.</item>
+        <item quantity="one">Enheten har låsts under %d timme. Bekräfta det grafiska lösenordet.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">Enheten har låsts under %d timmar. Bekräfta PIN.</item>
+        <item quantity="one">Enheten har låsts under %d timme. Bekräfta PIN.</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s och %3$d andra objekt</item>
+        <item quantity="one">%1$s, %2$s och %3$d andra objekt</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">Det finns fortfarande %s aviseringar i den här gruppen.</item>
+        <item quantity="one">Det finns fortfarande %s avisering i den här gruppen.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">1 aviseringskategori angiven för den här appen (%d totalt)</item>
+        <item quantity="one">1 aviseringskategori angiven för den här appen (%d totalt)</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">%d skärmar i Översikt</item>
+        <item quantity="one">En skärm i Översikt</item>
+    </plurals>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/ted_phone_num_item" android:background="@oppo:drawable/oppo_list_selector_background" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center_vertical" android:id="@id/number_info" android:background="@oppo:drawable/oppo_list_selector_background" android:paddingTop="@dimen/oppo_padding_top" android:paddingBottom="@dimen/oppo_padding_bottom" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:paddingStart="@oppo:dimen/M7">
+        <TextView android:textAppearance="@oppo:style/TextAppearance.OPPO.FocusTitle" android:ellipsize="end" android:id="@id/main_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAlignment="viewStart" android:layout_toStartOf="@id/call" android:layout_alignParentStart="true" />
+        <TextView android:textAppearance="?android:textAppearanceSmall" android:id="@id/sub_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/main_text" android:textAlignment="viewStart" android:layout_toStartOf="@id/call" android:layout_alignStart="@id/main_text" />
+        <ImageView android:gravity="center_vertical" android:id="@id/call" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/color_ic_call" android:layout_centerVertical="true" android:layout_marginStart="@oppo:dimen/M5" android:layout_marginEnd="@oppo:dimen/M3" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center_vertical" android:id="@id/call_and_sms_container" android:layout_width="wrap_content" android:layout_height="fill_parent" android:paddingStart="@oppo:dimen/M3">
+        <ImageButton android:gravity="center_vertical" android:id="@id/sms" android:background="@null" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_mms_comment" android:layout_marginEnd="@oppo:dimen/M5" />
+    </LinearLayout>
+</LinearLayout>

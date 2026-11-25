@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/list_background_holo" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/container" android:background="@drawable/list_background_holo" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/bottom_tab" />
+    <com.color.widget.ColorSplitMenuView android:id="@id/bottom_tab" android:background="#ff121c38" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+</RelativeLayout>

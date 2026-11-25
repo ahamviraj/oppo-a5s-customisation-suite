@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>Add anyway</item>
+        <item>Replace existing contact</item>
+    </string-array>
+</resources>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ဘလူးတုသ္္မွ တဆင့္ ကို ပို႔ပါ</string>
+    <string name="bluetooth_no_devices_found">အနီးမွာ ဘလူးတုရွ္ ကိရိယာမ်ား ရွာမေတြ႔</string>
+    <string name="choose_phone">တင္သြင္းရန္ ဖုန္းကိုေရြးခ်ယ္ပါ</string>
+    <string name="connecting">ခ်ိတ္ဆက္ေနသည္...</string>
+    <string name="first_page_notice">"1. ပင္မ ခလုတ္ > ဆက္တင္မ်ား မီႏူးကို ဖြင့္ပါ ကို တို႔ပါ
+2. ဘလူးတုသ္ကို ေရြးခ်ယ္၍ ဖြင့္ပါ"</string>
+    <string name="first_page_notice_2">ဘလူးတုသ္ကို ဖြင့္လုိက္ၿပီးေနာက္၊ ေရွ႕သို႔ ကိုႏွိပ္ပါ။</string>
+    <string name="first_page_notice_middle">"(သင္သည္ iPhone တစ္ခုမွ အဆက္အသြယ္မ်ားကို ယူထည့္လိုပါက ေက်းဇူးျပဳ၍ ဘလူးတုသ္ဆက္တင္မ်ား အင္တာေဖ့စ္တြင္ ဆက္ရွိေနပါ)
+"</string>
+    <string name="importing">အဆက္အသြယ္မ်ားတင္သြင္းေနသည္...</string>
+    <string name="next_step">ေနာက္ထပ္</string>
+    <string name="notify_import_canceled">ထည့္သြင္းျခင္းကို ပယ္ဖ်က္ျပီးပါျပီ</string>
+    <string name="notify_import_finished">သြင္းျခင္းၿပီးပါၿပီ</string>
+    <string name="notify_transport">အဆက္အသြယ္မ်ား လႊဲေျပာင္းပါ</string>
+    <string name="oppo_background_import">ေနာက္ခံ တြင္ လုပ္ေဆာင္မည္</string>
+    <string name="pbap_size_zero">%1$sအဆက္အသြယ္သည္ စာရင္းဗလာျဖစ္သည္ တင္သြင္းရန္ အဆက္အသြယ္ မရွိပါ။</string>
+    <string name="scanning">စကင္လုပ္ေန...</string>
+    <string name="transport_success_notice_text">\"%1$s\" ဖုန္းမွ အဆက္အသြယ္ %2$d ဦးကို သင့္မိုဘိုင္းဖုန္းသို႔ ေအာင္ျမင္စြာ ယူထည့္လိုက္ပါၿပီ။</string>
+    <string name="transporting">အဆက္အသြယ္မ်ားကို လႊဲေျပာင္းေနပါသည္...</string>
+    <string name="transporting_contact_list_title">အဆက္အသြယ္မ်ားကို လႊဲေျပာင္းေနပါသည္</string>
+    <string name="authorization">အဆက္အသြယ္မ်ားကို ၀င္သံုးရန္ တြဲဖက္မႈ သို႔မဟုတ္ ခြင့္ျပဳခ်က္ရယူမႈ မေအာင္ျမင္ပါ။ ေက်းဇူးျပဳ၍ ေနာက္မွထပ္ႀကိဳးစားပါ သို႔မဟုတ္ ထြက္ရန္ ပယ္ဖ်က္ပါ</string>
+    <string name="bluetooth_preference_summary">ဘလူးတုသ္မွတဆင့္ အျခားဖုန္းမ်ားမွ အဆက္အသြယ္မ်ားကို တင္သြင္းပါ</string>
+    <string name="bluetooth_preference_title">ဘလူးတုသ္္မွ တဆင့္ အဆက္အသြယ္မ်ားကို ပို႔ပါ</string>
+    <string name="check_phone_type">ဖုန္းေမာ္ဒယ္ကို စစ္ေဆးေနပါသည္</string>
+    <string name="connect_failed">ထည့္သြင္းျခင္း မေအာင္ျမင္ပါ</string>
+    <string name="connect_failed_reboot">သင္သည္ %1$s ကို ျပန္စဖြင့္ရပါမည္။ ေက်းဇူးျပဳ၍ ေနာက္မွ ထပ္ႀကိဳးစားပါ</string>
+    <string name="connect_failed_text">ထပ္ႀကိဳးစားရန္ ဆက္လုပ္ပါ ကို တို႔ပါ သို႔မဟုတ္ ထြက္ရန္ ပယ္ဖ်က္ပါကို ႏွိပ္ပါ။</string>
+    <string name="ensoure_out">ထြက္မည္?</string>
+    <string name="finish">ၿပီးပါၿပီ</string>
+    <string name="linkman">လိပ္စာမ်ား (%1$d/%2$d)</string>
+    <string name="ok">အိုေက</string>
+    <string name="pre_step">ေနာက္သို႔</string>
+    <string name="rescan">စစ္ေဆးမည္</string>
+    <string name="retry">ထပ္မံႀကိဳးစားမည္လား</string>
+    <string name="sync_phone_book">အဆက္အသြယ္မ်ားကို စင္ခရာႏိုက္ဇင္း လုပ္ေနပါသည္... ေက်းဇူးျပဳ၍ ေစာင့္ပါ.</string>
+    <string name="transport_iphone_pb">ဘလူးတုသ္္မွ တဆင့္ အဆက္အသြယ္မ်ားကို ပို႔ပါ</string>
+    <string name="transport_my_info">ကြ်ႏ္ုပ္၏ ပရိုဖိုင္ကို လႊဲေျပာင္းပါ</string>
+    <string name="transport_success">ဂုဏ္ျပဳပါသည္</string>
+    <string name="transport_success_notice">ရၿပီ</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="TextAppearance.StatusBar.Expanded.Clock" parent="@*com.android.systemui:style/TextAppearance.StatusBar.Expanded">
+        <item name="android:textSize">@oppo:dimen/TF17</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">#fff0f4ff</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+    <style name="TextAppearance.StatusBar.Expanded.Date" parent="@*com.android.systemui:style/TextAppearance.StatusBar.Expanded">
+        <item name="android:textSize">@oppo:dimen/TF03</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">#ffc8d4f0</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d人のメンバー</item>
+        <item quantity="one">%1$d人のメンバー</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d人のﾒﾝﾊﾞｰ</item>
+        <item quantity="one">%d人のﾒﾝﾊﾞｰ</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d 件の連絡先</item>
+        <item quantity="one">1件の連絡先</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d件のボイスメール</item>
+        <item quantity="one">ボイスメール</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$dの連絡先は%2$sのものです</item>
+        <item quantity="one">%2$sには%1$dの連絡先があります</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">インポートに失敗しました。%1$d個の連絡先がインポートされました</item>
+        <item quantity="one">インポートに失敗しました。%1$d個の連絡先がインポートされました</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">%d件の連絡先が見つかりました</item>
+        <item quantity="one">1件の連絡先が見つかりました</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">%1$dのOnline Exchangeでの連絡先が見つかりました (%2$s)</item>
+        <item quantity="one">1つのOnline Exchangeの連絡先が見つかりました (%2$s)</item>
+    </plurals>
+</resources>

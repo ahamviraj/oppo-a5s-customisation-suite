@@ -1,0 +1,224 @@
+root          1248     1   17984   2496 hrtimer_nanosleep   0 S volte_imsm_93
+system        1249     1   25208   6828 hrtimer_nanosleep   0 S volte_stack
+root          1250     1   21724   3556 hrtimer_nanosleep   0 S volte_ua
+system        1251     1   26588  10468 futex_wait_queue_me 0 S volte_imcb
+radio         2245  1002 5624076 120640 SyS_epoll_wait      0 S com.mediatek.ims
+radio         2425  1002 5391508  96936 SyS_epoll_wait      0 S com.android.ims.rcsservice
+== IMS APP LOG
+11-01 14:02:20.154  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:20.158  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:21.160  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:21.160  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:21.164  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:22.165  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:22.165  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:22.169  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:23.170  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:23.171  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:23.175  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:24.176  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:24.176  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:24.180  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:25.182  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:25.182  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:25.186  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:26.187  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:26.187  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:26.191  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:27.192  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:27.193  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:27.197  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:28.197  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:28.197  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:28.201  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:29.203  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:29.203  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:29.207  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:30.208  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:30.208  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:30.212  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:31.213  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:31.213  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:31.217  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:32.217  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:32.217  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:32.221  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:33.222  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:33.222  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:33.226  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:34.228  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:34.228  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:34.232  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:35.232  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:35.233  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:35.237  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:36.238  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:36.238  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:36.242  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:37.244  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:37.244  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:37.248  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:38.249  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:38.249  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:38.253  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:39.254  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:39.254  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:39.259  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:40.260  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:40.260  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:40.264  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:41.265  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:41.265  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:41.269  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:42.271  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:42.271  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:42.275  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:43.275  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:43.276  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:43.280  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:44.280  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:44.281  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:44.284  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:45.285  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:45.285  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:45.289  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:46.290  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:46.290  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:46.293  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:47.295  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:47.295  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:47.299  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:48.300  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:48.300  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:48.304  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:49.304  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:49.305  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:49.309  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:50.310  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:50.310  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:50.314  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:51.316  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:51.316  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:51.320  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:52.321  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:52.322  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:52.326  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:53.327  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:53.327  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:53.331  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:54.332  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:54.332  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:54.336  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:55.338  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:55.338  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:55.342  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:56.343  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:56.344  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:56.347  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:57.348  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:57.348  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:57.353  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:58.354  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:58.354  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:58.358  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:02:59.359  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:02:59.359  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:02:59.362  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:03:00.363  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:03:00.364  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:03:00.366  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:03:01.367  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:03:01.368  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:03:01.371  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:03:02.372  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:03:02.372  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:03:02.374  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:03:03.375  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:03:03.376  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:03:03.377  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:03:04.378  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:03:04.378  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:03:04.380  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:03:05.380  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:03:05.381  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:03:05.384  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:03:06.386  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:03:06.386  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:03:06.390  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:03:07.391  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:03:07.391  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:03:07.393  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:03:08.395  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:03:08.395  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:03:08.397  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:03:09.398  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:03:09.398  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:03:09.402  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:03:10.404  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:03:10.404  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:03:10.408  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:03:11.409  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:03:11.409  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:03:11.413  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:03:12.414  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:03:12.415  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:03:12.418  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:03:13.420  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:03:13.420  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:03:13.423  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:03:14.424  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:03:14.425  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:03:14.428  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:03:15.429  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:03:15.429  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:03:15.433  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:03:16.433  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:03:16.433  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:03:16.438  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:03:17.438  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:03:17.438  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:03:17.441  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:03:18.442  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:03:18.442  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:03:18.445  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:03:19.445  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:03:19.446  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:03:19.448  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:03:20.450  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:03:20.450  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:03:20.460  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:03:21.462  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:03:21.462  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:03:21.466  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:03:22.468  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:03:22.468  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:03:22.472  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:03:23.474  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:03:23.474  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:03:23.478  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:03:24.479  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:03:24.479  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:03:24.481  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:03:25.483  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:03:25.483  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:03:25.487  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+11-01 14:03:26.489  2245  2245 D @M_[ImsAdapter]: MSG_IMSA_EVENT_PROXY_DEAD
+11-01 14:03:26.489  2245  2245 D @M_[ImsAdapter]: VaSocketIO(): clearImsaProxy
+11-01 14:03:26.493  2245  2245 D @M_[ImsAdapter]: ImsaProxy getService/setResponseFunctions: java.util.NoSuchElementException
+== RIL / IMS TAGS
+11-01 14:03:19.450  1251  1296 I VoLTE IMCB-CM: receive the nessage from IMC #72
+11-01 14:03:19.451  1251  1251 I VoLTE IMCB: {{{{[process_msg] msg_id=100035(0x000186C3), dst=IMCB[2], IMCB_IMC_HEADER_FILE_VERNO=6c, MSG_ID_IMC_IN_BEGIN=100000, IMC_FEATURE_BITMAP=0x3 @0#187
+11-01 14:03:19.451  1251  1251 I VoLTE IMCB: ENTER imcb_imc_imsvops_notification_ind_handler()@0#5256
+11-01 14:03:19.451  1251  1251 I VoLTE IMCB: Pure Mesage Send dest=UA[3], msg_id=12045(0x00002F0D), len=8, IMCB_IMC_HEADER_FILE_VERNO=6c, MSG_ID_IMC_IN_BEGIN=100000, IMC_FEATURE_BITMAP=0x3 imcb_send_to_COMM()@0#248
+11-01 14:03:19.451  1251  1251 I VoLTE IMCB: EndofMessage process_msg()@0#236}}}}
+11-01 14:03:19.485  1248  1304 I VoLTE IMSMx: IMSMMD -> IMSM : [0] UNKNOWN
+11-01 14:03:19.486  1248  1304 D VoLTE IMSM: XXX AP_ID_D2CM_RESET_RETRY_TMR_IND 124/124 (module/mdagent/volte_imsm_93/src/imsmmd.c:2334)
+11-01 14:03:19.486  1248  1262 D VoLTE IMSM: ===> event queue = 0xebe23000, sim_id = 0, request_id = 800005 (module/mdagent/volte_imsm_93/src/imsm_handler.c:5035)
+11-01 14:03:19.486  1248  1262 I VoLTE IMSMx: IMSM -> IMCB : [0] UNKNOWN
+11-01 14:03:19.486  1248  1262 I VoLTE IMSMx: IMSM -> IMCB : [0] UNKNOWN
+11-01 14:03:19.487  1251  1251 I VoLTE IMCB: {{{{[process_msg] msg_id=100551(0x000188C7), dst=IMSA1[5], IMCB_IMC_HEADER_FILE_VERNO=6c, MSG_ID_IMC_IN_BEGIN=100000, IMC_FEATURE_BITMAP=0x3 @0#187
+11-01 14:03:19.487  1251  1251 I VoLTE IMCB: ENTER imsa_imcb_reset_suggestion_timer_req_handler()@0#1244
+11-01 14:03:19.487  1251  1251 I VoLTE IMCB: EndofMessage process_msg()@0#236}}}}
+11-01 14:03:19.487  1251  1251 I VoLTE IMCB: {{{{[process_msg] msg_id=100551(0x000188C7), dst=IMSA1[5], IMCB_IMC_HEADER_FILE_VERNO=6c, MSG_ID_IMC_IN_BEGIN=100000, IMC_FEATURE_BITMAP=0x3 @0#187
+11-01 14:03:19.487  1251  1251 I VoLTE IMCB: ENTER imsa_imcb_reset_suggestion_timer_req_handler()@0#1244
+11-01 14:03:19.487  1251  1251 I VoLTE IMCB: EndofMessage process_msg()@0#236}}}}

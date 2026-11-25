@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="battery_options">
+        <item>Doim foizda ko‘rsatilsin</item>
+        <item>Quvvatlanayotganda batareya quvvatini foizda ko‘rsatish (birlamchi)</item>
+        <item>Bu ikonka ko‘rsatilmasin</item>
+    </string-array>
+    <string-array name="clock_options">
+        <item>Soat, daqiqa va soniyalarni ko‘rsatish</item>
+        <item>Soat va daqiqalarni ko‘rsatish (birlamchi)</item>
+        <item>Bu ikonka ko‘rsatilmasin</item>
+    </string-array>
+    <string-array name="nav_bar_buttons">
+        <item>Almashinuv buferi</item>
+        <item>Tugma kodi</item>
+        <item>Klaviatura almashtirgich</item>
+        <item>Hech biri</item>
+    </string-array>
+    <string-array name="nav_bar_layouts">
+        <item>Odatiy</item>
+        <item>Qulay</item>
+        <item>Chapda qoldirish</item>
+        <item>O‘ngda qoldirish</item>
+    </string-array>
+</resources>

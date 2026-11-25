@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@oppo:dimen/M7" android:paddingEnd="@oppo:dimen/M7"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/stream_item_content" android:background="?android:selectableItemBackground" android:paddingTop="@oppo:dimen/M7" android:paddingBottom="@oppo:dimen/M7" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@oppo:dimen/M4" android:paddingEnd="@oppo:dimen/M4" />
+    <View android:layout_gravity="bottom" android:id="@id/horizontal_divider" android:background="?android:dividerHorizontal" android:layout_width="fill_parent" android:layout_height="@dimen/oppo_one_px" />
+</LinearLayout>

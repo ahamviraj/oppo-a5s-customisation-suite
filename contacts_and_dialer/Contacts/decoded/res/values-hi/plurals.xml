@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d सदस्य</item>
+        <item quantity="one">%1$d सदस्य</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d सदस्य</item>
+        <item quantity="one">%d सदस्य</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d संपर्क</item>
+        <item quantity="one">1 संपर्क</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d ध्‍वनिमेल</item>
+        <item quantity="one">ध्वनिमेल</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d संपर्क %2$s से लिए गए हैं</item>
+        <item quantity="one">%2$s में %1$d संपर्क मौजूद हैं</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">आयात विफल. %1$d संपर्क आयात किए गए</item>
+        <item quantity="one">आयात विफल. %1$d संपर्क आयात किए गए</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">%d मिले</item>
+        <item quantity="one">1 मिला</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">%1$d ऑनलाइन विनिमय संपर्क (%2$s) मिले</item>
+        <item quantity="one">1 ऑनलाइन विनिमय संपर्क (%2$s) मिला</item>
+    </plurals>
+</resources>

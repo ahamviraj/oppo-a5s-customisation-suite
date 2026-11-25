@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d명의 구성원</item>
+        <item quantity="one">%1$d명의 구성원</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">구성원 %d명</item>
+        <item quantity="one">구성원%d명</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d개의 연락처</item>
+        <item quantity="one">연락처 1개</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d개의 음성사서함</item>
+        <item quantity="one">음성사서함</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%2$s의 연락처는 %1$d개입니다.</item>
+        <item quantity="one">%2$s에 %1$d개의 연락처가 담겨 있습니다.</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">가져오기 실패. %1$d개의 연락처를 가져왔습니다.</item>
+        <item quantity="one">가져오기 실패. %1$d개의 연락처를 가져왔습니다.</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">%d개의 연락처 찾음.</item>
+        <item quantity="one">1개를 찾았습니다.</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">%1$d개의 온라인 교환 연락처 (%2$s) 찾음</item>
+        <item quantity="one">1개의 온라인 교환 연락처 (%2$s) 찾음</item>
+    </plurals>
+</resources>

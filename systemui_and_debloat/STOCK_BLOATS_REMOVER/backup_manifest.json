@@ -1,0 +1,867 @@
+{
+  "timestamp": "2026-11-14T06:40:05.728393",
+  "device_model": "CPH1909",
+  "device_serial": "99ONIBYPIV494LSG",
+  "android_version": "8.1.0",
+  "coloros_version": "V5.2.1",
+  "total_packages": 94,
+  "total_backup_mb": 817.37,
+  "packages": [
+    {
+      "package": "com.mediatek.mtklogger",
+      "name": "MediaTek MTK Logger",
+      "tier": "HIGH",
+      "apk_remote_path": "/system/app/MTKLogger/MTKLogger.apk",
+      "apk_local_path": "backup_apks/com.mediatek.mtklogger.apk",
+      "size_bytes": 278325,
+      "uninstalled": true
+    },
+    {
+      "package": "com.mediatek.mtklogger.proxy",
+      "name": "MTK Logger Proxy",
+      "tier": "HIGH",
+      "apk_remote_path": "/vendor/app/MTKLoggerProxy/MTKLoggerProxy.apk",
+      "apk_local_path": "backup_apks/com.mediatek.mtklogger.proxy.apk",
+      "size_bytes": 0,
+      "uninstalled": true
+    },
+    {
+      "package": "com.mediatek.mdmlsample",
+      "name": "Modem Logger Sample",
+      "tier": "HIGH",
+      "apk_remote_path": "/system/app/MDMLSample/MDMLSample.apk",
+      "apk_local_path": "backup_apks/com.mediatek.mdmlsample.apk",
+      "size_bytes": 27417,
+      "uninstalled": true
+    },
+    {
+      "package": "com.mediatek.gnssdebugreport",
+      "name": "GNSS Debug Report",
+      "tier": "HIGH",
+      "apk_remote_path": "/system/app/GnssDebugReport/GnssDebugReport.apk",
+      "apk_local_path": "backup_apks/com.mediatek.gnssdebugreport.apk",
+      "size_bytes": 43736,
+      "uninstalled": true
+    },
+    {
+      "package": "com.oppo.logkit",
+      "name": "OPPO LogKit",
+      "tier": "HIGH",
+      "apk_remote_path": "/system/app/OppoLogKit/OppoLogKit.apk",
+      "apk_local_path": "backup_apks/com.oppo.logkit.apk",
+      "size_bytes": 2118809,
+      "uninstalled": true
+    },
+    {
+      "package": "com.oppo.criticallog",
+      "name": "Critical Log Service",
+      "tier": "HIGH",
+      "apk_remote_path": "/system/app/OppoCriticalLogService/OppoCriticalLogService.apk",
+      "apk_local_path": "backup_apks/com.oppo.criticallog.apk",
+      "size_bytes": 48259,
+      "uninstalled": true
+    },
+    {
+      "package": "com.oppo.lfeh",
+      "name": "Log & Feedback Error Handler",
+      "tier": "HIGH",
+      "apk_remote_path": "/system/app/OppoLFEHer/OppoLFEHer.apk",
+      "apk_local_path": "backup_apks/com.oppo.lfeh.apk",
+      "size_bytes": 86893,
+      "uninstalled": true
+    },
+    {
+      "package": "com.oppo.oppopowermonitor",
+      "name": "Power Monitor Daemon",
+      "tier": "HIGH",
+      "apk_remote_path": "/system/app/OppoPowerMonitor/OppoPowerMonitor.apk",
+      "apk_local_path": "backup_apks/com.oppo.oppopowermonitor.apk",
+      "size_bytes": 55141,
+      "uninstalled": true
+    },
+    {
+      "package": "com.oppo.qualityprotect",
+      "name": "Quality Protection Telemetry",
+      "tier": "HIGH",
+      "apk_remote_path": "/system/app/OppoQualityProtect/OppoQualityProtect.apk",
+      "apk_local_path": "backup_apks/com.oppo.qualityprotect.apk",
+      "size_bytes": 6978,
+      "uninstalled": true
+    },
+    {
+      "package": "com.nearme.statistics.rom",
+      "name": "ROM Statistics & Analytics",
+      "tier": "HIGH",
+      "apk_remote_path": "/system/app/OppoDCS/OppoDCS.apk",
+      "apk_local_path": "backup_apks/com.nearme.statistics.rom.apk",
+      "size_bytes": 21173,
+      "uninstalled": true
+    },
+    {
+      "package": "com.coloros.healthcheck",
+      "name": "Device Health Check",
+      "tier": "HIGH",
+      "apk_remote_path": "/system/app/HealthCheck/HealthCheck.apk",
+      "apk_local_path": "backup_apks/com.coloros.healthcheck.apk",
+      "size_bytes": 2650623,
+      "uninstalled": true
+    },
+    {
+      "package": "com.coloros.bootreg",
+      "name": "Boot Registration",
+      "tier": "HIGH",
+      "apk_remote_path": "/system/app/OppoBootReg/OppoBootReg.apk",
+      "apk_local_path": "backup_apks/com.coloros.bootreg.apk",
+      "size_bytes": 15510296,
+      "uninstalled": true
+    },
+    {
+      "package": "com.coloros.activation",
+      "name": "OPPO Activation Service",
+      "tier": "HIGH",
+      "apk_remote_path": "/system/app/OppoPhoneActivationExp/OppoPhoneActivationExp.apk",
+      "apk_local_path": "backup_apks/com.coloros.activation.apk",
+      "size_bytes": 294408,
+      "uninstalled": true
+    },
+    {
+      "package": "com.coloros.pictorial",
+      "name": "Lockscreen Magazine",
+      "tier": "HIGH",
+      "apk_remote_path": "/system/app/Pictorial/Pictorial.apk",
+      "apk_local_path": "backup_apks/com.coloros.pictorial.apk",
+      "size_bytes": 4212146,
+      "uninstalled": true
+    },
+    {
+      "package": "com.coloros.assistantscreen",
+      "name": "Smart Assistant Screen",
+      "tier": "HIGH",
+      "apk_remote_path": "/system/app/AssistantScreen/AssistantScreen.apk",
+      "apk_local_path": "backup_apks/com.coloros.assistantscreen.apk",
+      "size_bytes": 18976877,
+      "uninstalled": true
+    },
+    {
+      "package": "com.coloros.avastofferwall",
+      "name": "Avast Offerwall Stub",
+      "tier": "HIGH",
+      "apk_remote_path": "/system/app/AvastOfferWall/AvastOfferWall.apk",
+      "apk_local_path": "backup_apks/com.coloros.avastofferwall.apk",
+      "size_bytes": 206991,
+      "uninstalled": true
+    },
+    {
+      "package": "com.coloros.lockassistant",
+      "name": "Lockscreen Assistant",
+      "tier": "HIGH",
+      "apk_remote_path": "/system/app/LockAssistant/LockAssistant.apk",
+      "apk_local_path": "backup_apks/com.coloros.lockassistant.apk",
+      "size_bytes": 345288,
+      "uninstalled": false
+    },
+    {
+      "package": "com.coloros.mcs",
+      "name": "Message Cloud Service",
+      "tier": "HIGH",
+      "apk_remote_path": "/data/app/com.coloros.mcs-BJ-uq5RYt5AgBmgMlMDMdQ==/base.apk",
+      "apk_local_path": "backup_apks/com.coloros.mcs.apk",
+      "size_bytes": 7259999,
+      "uninstalled": true
+    },
+    {
+      "package": "com.oppo.quicksearchbox",
+      "name": "OPPO Quick Search Box",
+      "tier": "HIGH",
+      "apk_remote_path": "/system/priv-app/GlobalSearch/GlobalSearch.apk",
+      "apk_local_path": "backup_apks/com.oppo.quicksearchbox.apk",
+      "size_bytes": 3635524,
+      "uninstalled": true
+    },
+    {
+      "package": "com.facebook.appmanager",
+      "name": "Facebook App Manager",
+      "tier": "HIGH",
+      "apk_remote_path": "/system/app/com.facebook.appmanager/com.facebook.appmanager.apk",
+      "apk_local_path": "backup_apks/com.facebook.appmanager.apk",
+      "size_bytes": 3133527,
+      "uninstalled": true
+    },
+    {
+      "package": "com.facebook.services",
+      "name": "Facebook Services",
+      "tier": "HIGH",
+      "apk_remote_path": "/system/priv-app/com.facebook.services/com.facebook.services.apk",
+      "apk_local_path": "backup_apks/com.facebook.services.apk",
+      "size_bytes": 645563,
+      "uninstalled": true
+    },
+    {
+      "package": "com.facebook.system",
+      "name": "Facebook App Installer",
+      "tier": "HIGH",
+      "apk_remote_path": "/system/priv-app/com.facebook.system/com.facebook.system.apk",
+      "apk_local_path": "backup_apks/com.facebook.system.apk",
+      "size_bytes": 102876,
+      "uninstalled": true
+    },
+    {
+      "package": "com.oppo.market",
+      "name": "OPPO App Market (+ APPS & GAMES shortcuts)",
+      "tier": "HIGH",
+      "apk_remote_path": "/system/app/KeKeMarket/KeKeMarket.apk",
+      "apk_local_path": "backup_apks/com.oppo.market.apk",
+      "size_bytes": 18685651,
+      "uninstalled": true,
+      "removal_method": "root: pm disable + rm -rf /system/app/KeKeMarket",
+      "notes": "Rooted via Magisk. System APK deleted."
+    },
+    {
+      "package": "com.nearme.gamecenter",
+      "name": "HeyTap Game Center",
+      "tier": "HIGH",
+      "apk_remote_path": "/system/app/Gamecenter/Gamecenter.apk",
+      "apk_local_path": "backup_apks/com.nearme.gamecenter.apk",
+      "size_bytes": 9790329,
+      "uninstalled": true,
+      "removal_method": "root: pm uninstall --user 0 + rm -rf /system/app/Gamecenter",
+      "notes": "Rooted via Magisk."
+    },
+    {
+      "package": "com.nearme.themespace",
+      "name": "OPPO Theme Store",
+      "tier": "HIGH",
+      "apk_remote_path": "/system/app/KeKeThemeSpace/KeKeThemeSpace.apk",
+      "apk_local_path": "backup_apks/com.nearme.themespace.apk",
+      "size_bytes": 21920605,
+      "uninstalled": false,
+      "removal_method": "root: pm disable + rm -rf /system/app/KeKeThemeSpace",
+      "notes": "Rooted via Magisk. System APK deleted."
+    },
+    {
+      "package": "com.coloros.sau",
+      "name": "Software Auto-Update",
+      "tier": "HIGH",
+      "apk_remote_path": "/system/app/SystemAppUpdateService/SystemAppUpdateService.apk",
+      "apk_local_path": "backup_apks/com.coloros.sau.apk",
+      "size_bytes": 281477,
+      "uninstalled": true
+    },
+    {
+      "package": "com.coloros.sauhelper",
+      "name": "SAU Helper",
+      "tier": "HIGH",
+      "apk_remote_path": "/data/app/com.coloros.sauhelper-GoW_2koZI4FxtUHLSO2F1Q==/base.apk",
+      "apk_local_path": "backup_apks/com.coloros.sauhelper.apk",
+      "size_bytes": 119868,
+      "uninstalled": false
+    },
+    {
+      "package": "com.nearme.romupdate",
+      "name": "NearMe ROM Update Service",
+      "tier": "HIGH",
+      "apk_remote_path": "/system/app/RomUpdate/RomUpdate.apk",
+      "apk_local_path": "backup_apks/com.nearme.romupdate.apk",
+      "size_bytes": 17673,
+      "uninstalled": true
+    },
+    {
+      "package": "android.autoinstalls.config.oppo",
+      "name": "OEM Auto-Install Config",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/priv-app/PlayAutoInstallConfig/PlayAutoInstallConfig.apk",
+      "apk_local_path": "backup_apks/android.autoinstalls.config.oppo.apk",
+      "size_bytes": 6066,
+      "uninstalled": true
+    },
+    {
+      "package": "com.android.cts.ctsshim",
+      "name": "CTS Shim Stub",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/app/CtsShimPrebuilt/CtsShimPrebuilt.apk",
+      "apk_local_path": "backup_apks/com.android.cts.ctsshim.apk",
+      "size_bytes": 4817,
+      "uninstalled": true
+    },
+    {
+      "package": "com.android.cts.priv.ctsshim",
+      "name": "CTS Privileged Shim Stub",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/priv-app/CtsShimPrivPrebuilt/CtsShimPrivPrebuilt.apk",
+      "apk_local_path": "backup_apks/com.android.cts.priv.ctsshim.apk",
+      "size_bytes": 22744,
+      "uninstalled": true
+    },
+    {
+      "package": "com.android.email.partnerprovider",
+      "name": "Email Partner Provider",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/app/EmailPartnerProvider/EmailPartnerProvider.apk",
+      "apk_local_path": "backup_apks/com.android.email.partnerprovider.apk",
+      "size_bytes": 7931,
+      "uninstalled": true
+    },
+    {
+      "package": "com.android.providers.partnerbookmarks",
+      "name": "Browser Partner Bookmarks",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/app/PartnerBookmarksProvider/PartnerBookmarksProvider.apk",
+      "apk_local_path": "backup_apks/com.android.providers.partnerbookmarks.apk",
+      "size_bytes": 15570,
+      "uninstalled": true
+    },
+    {
+      "package": "com.android.smspush",
+      "name": "WAP SMS Push Service",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/app/WAPPushManager/WAPPushManager.apk",
+      "apk_local_path": "backup_apks/com.android.smspush.apk",
+      "size_bytes": 4596,
+      "uninstalled": true
+    },
+    {
+      "package": "com.android.vendors.bridge.softsim",
+      "name": "SoftSIM Vendor Bridge",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/priv-app/SoftsimRedteaBridge/SoftsimRedteaBridge.apk",
+      "apk_local_path": "backup_apks/com.android.vendors.bridge.softsim.apk",
+      "size_bytes": 4446,
+      "uninstalled": true
+    },
+    {
+      "package": "com.coloros.backuprestore",
+      "name": "OPPO Cloud/Local Backup",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/app/BackupAndRestore/BackupAndRestore.apk",
+      "apk_local_path": "backup_apks/com.coloros.backuprestore.apk",
+      "size_bytes": 8022286,
+      "uninstalled": true
+    },
+    {
+      "package": "com.coloros.backuprestore.remoteservice",
+      "name": "OPPO Backup Remote Service",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/app/BackupRestoreRemoteService/BackupRestoreRemoteService.apk",
+      "apk_local_path": "backup_apks/com.coloros.backuprestore.remoteservice.apk",
+      "size_bytes": 6685,
+      "uninstalled": true
+    },
+    {
+      "package": "com.coloros.childrenspace",
+      "name": "Kid Space Mode",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/app/ChildrenSpace/ChildrenSpace.apk",
+      "apk_local_path": "backup_apks/com.coloros.childrenspace.apk",
+      "size_bytes": 756097,
+      "uninstalled": true
+    },
+    {
+      "package": "com.coloros.cloud",
+      "name": "HeyTap / OPPO Cloud",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/app/CloudServiceExp/CloudServiceExp.apk",
+      "apk_local_path": "backup_apks/com.coloros.cloud.apk",
+      "size_bytes": 4920428,
+      "uninstalled": true
+    },
+    {
+      "package": "com.coloros.colorfilestand",
+      "name": "Store Display Stand",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/app/ColorFileStand/ColorFileStand.apk",
+      "apk_local_path": "backup_apks/com.coloros.colorfilestand.apk",
+      "size_bytes": 4759417,
+      "uninstalled": true
+    },
+    {
+      "package": "com.coloros.gamespace",
+      "name": "Game Space",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/app/GameSpace/GameSpace.apk",
+      "apk_local_path": "backup_apks/com.coloros.gamespace.apk",
+      "size_bytes": 3000014,
+      "uninstalled": true
+    },
+    {
+      "package": "com.coloros.musiclink",
+      "name": "Music Link Integration",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/app/MusicLink/MusicLink.apk",
+      "apk_local_path": "backup_apks/com.coloros.musiclink.apk",
+      "size_bytes": 9732116,
+      "uninstalled": true
+    },
+    {
+      "package": "com.coloros.ocrscanner",
+      "name": "OCR Scanner App",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/app/OcrScanner/OcrScanner.apk",
+      "apk_local_path": "backup_apks/com.coloros.ocrscanner.apk",
+      "size_bytes": 14211234,
+      "uninstalled": true
+    },
+    {
+      "package": "com.coloros.ocrservice",
+      "name": "OCR Service Daemon",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/app/OcrService/OcrService.apk",
+      "apk_local_path": "backup_apks/com.coloros.ocrservice.apk",
+      "size_bytes": 53561129,
+      "uninstalled": true
+    },
+    {
+      "package": "com.coloros.operationtips",
+      "name": "Operation Tips",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/app/OperationTips/OperationTips.apk",
+      "apk_local_path": "backup_apks/com.coloros.operationtips.apk",
+      "size_bytes": 1324459,
+      "uninstalled": true
+    },
+    {
+      "package": "com.coloros.oppomultiapp",
+      "name": "App Cloner",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/app/OppoMultiApp/OppoMultiApp.apk",
+      "apk_local_path": "backup_apks/com.coloros.oppomultiapp.apk",
+      "size_bytes": 248472,
+      "uninstalled": true
+    },
+    {
+      "package": "com.coloros.oshare",
+      "name": "OPPO Share",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/app/OShare/OShare.apk",
+      "apk_local_path": "backup_apks/com.coloros.oshare.apk",
+      "size_bytes": 276054,
+      "uninstalled": true
+    },
+    {
+      "package": "com.coloros.sceneservice",
+      "name": "Scene Service",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/priv-app/SceneService/SceneService.apk",
+      "apk_local_path": "backup_apks/com.coloros.sceneservice.apk",
+      "size_bytes": 164842,
+      "uninstalled": true
+    },
+    {
+      "package": "com.coloros.securepay",
+      "name": "Secure Payment Check",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/app/SecurePay/SecurePay.apk",
+      "apk_local_path": "backup_apks/com.coloros.securepay.apk",
+      "size_bytes": 764412,
+      "uninstalled": true
+    },
+    {
+      "package": "com.coloros.smartdrive",
+      "name": "Smart Driving / Riding Mode",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/priv-app/SmartDrive/SmartDrive.apk",
+      "apk_local_path": "backup_apks/com.coloros.smartdrive.apk",
+      "size_bytes": 1150802,
+      "uninstalled": true
+    },
+    {
+      "package": "com.coloros.wifibackuprestore",
+      "name": "Wi-Fi Cloud Backup",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/app/WifiBackupAndRestore/WifiBackupAndRestore.apk",
+      "apk_local_path": "backup_apks/com.coloros.wifibackuprestore.apk",
+      "size_bytes": 15281,
+      "uninstalled": true
+    },
+    {
+      "package": "com.daemon.shelper",
+      "name": "Security Helper Daemon",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/app/Shelper/Shelper.apk",
+      "apk_local_path": "backup_apks/com.daemon.shelper.apk",
+      "size_bytes": 100154,
+      "uninstalled": true
+    },
+    {
+      "package": "com.dropboxchmod",
+      "name": "Dropbox Chmod Script Stub",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/app/OppoDropboxChmodService/OppoDropboxChmodService.apk",
+      "apk_local_path": "backup_apks/com.dropboxchmod.apk",
+      "size_bytes": 398959,
+      "uninstalled": true
+    },
+    {
+      "package": "com.factory.mmigroup",
+      "name": "MMI Factory Hardware Test",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/vendor/app/MMIGroup/MMIGroup.apk",
+      "apk_local_path": "backup_apks/com.factory.mmigroup.apk",
+      "size_bytes": 0,
+      "uninstalled": true
+    },
+    {
+      "package": "com.google.android.feedback",
+      "name": "Google Feedback",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/priv-app/GoogleFeedback/GoogleFeedback.apk",
+      "apk_local_path": "backup_apks/com.google.android.feedback.apk",
+      "size_bytes": 516117,
+      "uninstalled": true
+    },
+    {
+      "package": "com.google.android.marvin.talkback",
+      "name": "Android Accessibility Suite",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/app/talkback/talkback.apk",
+      "apk_local_path": "backup_apks/com.google.android.marvin.talkback.apk",
+      "size_bytes": 10591498,
+      "uninstalled": true
+    },
+    {
+      "package": "com.google.android.onetimeinitializer",
+      "name": "Google One-Time Initializer",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/priv-app/GoogleOneTimeInitializer/GoogleOneTimeInitializer.apk",
+      "apk_local_path": "backup_apks/com.google.android.onetimeinitializer.apk",
+      "size_bytes": 59640,
+      "uninstalled": true
+    },
+    {
+      "package": "com.google.android.partnersetup",
+      "name": "Google Partner Setup",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/data/app/com.google.android.partnersetup-pcNJaGtyPxVeJEnJRy1xKw==/base.apk",
+      "apk_local_path": "backup_apks/com.google.android.partnersetup.apk",
+      "size_bytes": 1501451,
+      "uninstalled": true
+    },
+    {
+      "package": "com.google.android.printservice.recommendation",
+      "name": "Print Recommendation Service",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/app/GooglePrintRecommendationService/GooglePrintRecommendationService.apk",
+      "apk_local_path": "backup_apks/com.google.android.printservice.recommendation.apk",
+      "size_bytes": 31538,
+      "uninstalled": true
+    },
+    {
+      "package": "com.google.android.setupwizard",
+      "name": "Android Setup Wizard",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/priv-app/SetupWizard/SetupWizard.apk",
+      "apk_local_path": "backup_apks/com.google.android.setupwizard.apk",
+      "size_bytes": 7842796,
+      "uninstalled": true
+    },
+    {
+      "package": "com.google.android.tag",
+      "name": "Google NFC Tag",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/priv-app/TagGoogle/TagGoogle.apk",
+      "apk_local_path": "backup_apks/com.google.android.tag.apk",
+      "size_bytes": 394684,
+      "uninstalled": true
+    },
+    {
+      "package": "com.mediatek.atci.service",
+      "name": "AT Command Interface",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/app/AtciService/AtciService.apk",
+      "apk_local_path": "backup_apks/com.mediatek.atci.service.apk",
+      "size_bytes": 5094,
+      "uninstalled": true
+    },
+    {
+      "package": "com.mediatek.emcamera",
+      "name": "EM Camera Test",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/vendor/app/EmCamera/EmCamera.apk",
+      "apk_local_path": "backup_apks/com.mediatek.emcamera.apk",
+      "size_bytes": 0,
+      "uninstalled": true
+    },
+    {
+      "package": "com.mediatek.lbs.em2.ui",
+      "name": "LBS EngineerMode UI",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/vendor/app/LocationEM2/LocationEM2.apk",
+      "apk_local_path": "backup_apks/com.mediatek.lbs.em2.ui.apk",
+      "size_bytes": 0,
+      "uninstalled": true
+    },
+    {
+      "package": "com.mediatek.mdmconfig",
+      "name": "Modem Config Tool",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/app/MDMConfig/MDMConfig.apk",
+      "apk_local_path": "backup_apks/com.mediatek.mdmconfig.apk",
+      "size_bytes": 25831,
+      "uninstalled": true
+    },
+    {
+      "package": "com.mediatek.omacp",
+      "name": "OMA Client Provisioning",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/priv-app/Omacp/Omacp.apk",
+      "apk_local_path": "backup_apks/com.mediatek.omacp.apk",
+      "size_bytes": 396586,
+      "uninstalled": true
+    },
+    {
+      "package": "com.mediatek.sensorhub.ui",
+      "name": "SensorHub UI",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/app/SensorHub/SensorHub.apk",
+      "apk_local_path": "backup_apks/com.mediatek.sensorhub.ui.apk",
+      "size_bytes": 41986,
+      "uninstalled": true
+    },
+    {
+      "package": "com.mediatek.ygps",
+      "name": "YGPS Satellite Tool",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/app/YGPS/YGPS.apk",
+      "apk_local_path": "backup_apks/com.mediatek.ygps.apk",
+      "size_bytes": 29270,
+      "uninstalled": true
+    },
+    {
+      "package": "com.nearme.atlas",
+      "name": "NearMe Atlas SDK",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/data/app/com.nearme.atlas-LcTN-CIa6SoEnPJx98dZnQ==/base.apk",
+      "apk_local_path": "backup_apks/com.nearme.atlas.apk",
+      "size_bytes": 22177574,
+      "uninstalled": false
+    },
+    {
+      "package": "com.oppo.aod",
+      "name": "Always On Display Stub",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/app/OppoAod/OppoAod.apk",
+      "apk_local_path": "backup_apks/com.oppo.aod.apk",
+      "size_bytes": 18574,
+      "uninstalled": true
+    },
+    {
+      "package": "com.oppo.fingerprints.fingerprintsensortest",
+      "name": "Fingerprint Factory Test",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/app/ImageTool/ImageTool.apk",
+      "apk_local_path": "backup_apks/com.oppo.fingerprints.fingerprintsensortest.apk",
+      "size_bytes": 55206,
+      "uninstalled": true
+    },
+    {
+      "package": "com.oppo.localservice",
+      "name": "Local Services / Yellow Pages",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/app/MultimediaLocalService/MultimediaLocalService.apk",
+      "apk_local_path": "backup_apks/com.oppo.localservice.apk",
+      "size_bytes": 169462,
+      "uninstalled": true
+    },
+    {
+      "package": "com.oppo.locationpicker",
+      "name": "Location Picker",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/app/Locationpicker/Locationpicker.apk",
+      "apk_local_path": "backup_apks/com.oppo.locationpicker.apk",
+      "size_bytes": 322843,
+      "uninstalled": true
+    },
+    {
+      "package": "com.oppo.operationManual",
+      "name": "User Manual",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/app/OppoOperationManualExp/OppoOperationManualExp.apk",
+      "apk_local_path": "backup_apks/com.oppo.operationManual.apk",
+      "size_bytes": 3953934,
+      "uninstalled": true
+    },
+    {
+      "package": "com.oppo.rftoolkit",
+      "name": "RF Test Toolkit",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/app/RfToolkit/RfToolkit.apk",
+      "apk_local_path": "backup_apks/com.oppo.rftoolkit.apk",
+      "size_bytes": 57202,
+      "uninstalled": true
+    },
+    {
+      "package": "com.oppo.tzupdate",
+      "name": "Time Zone Updater",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/app/OppoTZUpdate/OppoTZUpdate.apk",
+      "apk_local_path": "backup_apks/com.oppo.tzupdate.apk",
+      "size_bytes": 24142,
+      "uninstalled": true
+    },
+    {
+      "package": "com.oppo.usercenter",
+      "name": "HeyTap Account / User Center",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/data/app/com.oppo.usercenter-KhZ0juFhV5ObcjppjGu05w==/base.apk",
+      "apk_local_path": "backup_apks/com.oppo.usercenter.apk",
+      "size_bytes": 66273250,
+      "uninstalled": true
+    },
+    {
+      "package": "com.oppoex.afterservice",
+      "name": "OPPO After-Sales Service",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/app/AfterSalesService/AfterSalesService.apk",
+      "apk_local_path": "backup_apks/com.oppoex.afterservice.apk",
+      "size_bytes": 739173,
+      "uninstalled": true
+    },
+    {
+      "package": "com.redteamobile.roaming",
+      "name": "Redtea Mobile Roaming",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/priv-app/SoftsimRedteaRoaming/SoftsimRedteaRoaming.apk",
+      "apk_local_path": "backup_apks/com.redteamobile.roaming.apk",
+      "size_bytes": 32943640,
+      "uninstalled": true
+    },
+    {
+      "package": "com.redteamobile.roaming.deamon",
+      "name": "Redtea Roaming Daemon",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/priv-app/SoftsimRedteaRoamingDeamon/SoftsimRedteaRoamingDeamon.apk",
+      "apk_local_path": "backup_apks/com.redteamobile.roaming.deamon.apk",
+      "size_bytes": 5116,
+      "uninstalled": true
+    },
+    {
+      "package": "com.ted.number",
+      "name": "Yellow Pages Number DB",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/priv-app/NumberRecognition/NumberRecognition.apk",
+      "apk_local_path": "backup_apks/com.ted.number.apk",
+      "size_bytes": 2973005,
+      "uninstalled": true
+    },
+    {
+      "package": "com.tencent.soter.soterserver",
+      "name": "Tencent SOTER Server",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/system/app/SoterService/SoterService.apk",
+      "apk_local_path": "backup_apks/com.tencent.soter.soterserver.apk",
+      "size_bytes": 5587,
+      "uninstalled": true
+    },
+    {
+      "package": "com.wapi.wapicertmanager",
+      "name": "WAPI Certificate Manager",
+      "tier": "MEDIUM",
+      "apk_remote_path": "/vendor/app/WapiCertManager/WapiCertManager.apk",
+      "apk_local_path": "backup_apks/com.wapi.wapicertmanager.apk",
+      "size_bytes": 0,
+      "uninstalled": true
+    },
+    {
+      "package": "com.android.browser",
+      "name": "Stock Browser",
+      "tier": "LOW",
+      "apk_remote_path": "/system/priv-app/Browser/Browser.apk",
+      "apk_local_path": "backup_apks/com.android.browser.apk",
+      "size_bytes": 57609586,
+      "uninstalled": true
+    },
+    {
+      "package": "com.coloros.video",
+      "name": "ColorOS Video Player",
+      "tier": "LOW",
+      "apk_remote_path": "/data/app/com.coloros.video-ZCqnCNsODui_UK3SoyJwSQ==/base.apk",
+      "apk_local_path": "backup_apks/com.coloros.video.apk",
+      "size_bytes": 63255552,
+      "uninstalled": true
+    },
+    {
+      "package": "com.android.wallpaper.livepicker",
+      "name": "Live Wallpaper Picker",
+      "tier": "LOW",
+      "apk_remote_path": "/system/app/WallpaperChooser/WallpaperChooser.apk",
+      "apk_local_path": "backup_apks/com.android.wallpaper.livepicker.apk",
+      "size_bytes": 160199,
+      "uninstalled": true
+    },
+    {
+      "package": "com.coloros.translate.engine",
+      "name": "OPPO Translation Engine",
+      "tier": "LOW",
+      "apk_remote_path": "/system/app/OppoTranslationService/OppoTranslationService.apk",
+      "apk_local_path": "backup_apks/com.coloros.translate.engine.apk",
+      "size_bytes": 49452330,
+      "uninstalled": true
+    },
+    {
+      "package": "com.coloros.phonenoareainquire",
+      "name": "Number Location Lookup",
+      "tier": "LOW",
+      "apk_remote_path": "/system/app/PhoneNOAreaInquireProvider/PhoneNOAreaInquireProvider.apk",
+      "apk_local_path": "backup_apks/com.coloros.phonenoareainquire.apk",
+      "size_bytes": 2055206,
+      "uninstalled": true
+    },
+    {
+      "package": "com.coloros.prome.smsservice",
+      "name": "Smart SMS Service",
+      "tier": "LOW",
+      "apk_remote_path": "/system/app/PromeSms/PromeSms.apk",
+      "apk_local_path": "backup_apks/com.coloros.prome.smsservice.apk",
+      "size_bytes": 8894832,
+      "uninstalled": true
+    },
+    {
+      "package": "com.google.android.googlequicksearchbox",
+      "name": "Google Search App & Assistant",
+      "tier": "LOW",
+      "apk_remote_path": "/data/app/com.google.android.googlequicksearchbox-RmlJKm1qj8IoSdD0wWg11Q==/base.apk",
+      "apk_local_path": "backup_apks/com.google.android.googlequicksearchbox.apk",
+      "size_bytes": 207030572,
+      "uninstalled": true
+    },
+    {
+      "package": "com.google.android.apps.maps",
+      "name": "Google Maps",
+      "tier": "LOW",
+      "apk_remote_path": "",
+      "apk_local_path": "backup_apks/com.google.android.apps.maps.apk",
+      "size_bytes": 42371100,
+      "uninstalled": true
+    },
+    {
+      "package": "com.android.fmradio",
+      "name": "FM Radio",
+      "tier": "LOW",
+      "apk_remote_path": "",
+      "apk_local_path": "backup_apks/com.android.fmradio.apk",
+      "size_bytes": 509335,
+      "uninstalled": true
+    },
+    {
+      "package": "com.coloros.phonemanager",
+      "name": "ColorOS Phone Manager",
+      "tier": "RISKY",
+      "apk_remote_path": "",
+      "apk_local_path": "backup_apks/com.coloros.phonemanager.apk",
+      "size_bytes": 8521733,
+      "uninstalled": true
+    },
+    {
+      "package": "com.coloros.compass",
+      "name": "ColorOS Compass",
+      "tier": "HIGH",
+      "apk_remote_path": "/system/app/OppoCompass/OppoCompass.apk",
+      "apk_local_path": "backup_apks/com.coloros.compass.apk",
+      "size_bytes": 1847421,
+      "uninstalled": true,
+      "removal_method": "root: pm uninstall --user 0 + rm -rf /system/app/OppoCompass",
+      "notes": "Rooted via Magisk."
+    }
+  ],
+  "uninstalled_count": 90,
+  "failed_count": 5
+}

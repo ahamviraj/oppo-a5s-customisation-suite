@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<view android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" class="com.android.contacts.list.ContactListFilterView"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/account_container" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@oppo:dimen/M7" android:paddingEnd="@oppo:dimen/M5">
+        <View android:id="@id/indent" android:layout_width="32.0dip" android:layout_height="fill_parent" />
+        <RelativeLayout android:layout_gravity="center_vertical" android:id="@id/accountItem" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <com.color.widget.ColorRoundImageView android:layout_gravity="center_vertical" android:id="@id/icon" android:visibility="gone" android:layout_width="@dimen/contact_filter_icon_size" android:layout_height="@dimen/contact_filter_icon_size" android:scaleType="fitCenter" android:layout_centerVertical="true" android:layout_marginEnd="@oppo:dimen/M3" />
+            <LinearLayout android:orientation="vertical" android:paddingTop="@dimen/oppo_padding_top" android:paddingBottom="@dimen/oppo_padding_bottom" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_toEndOf="@id/icon">
+                <TextView android:textAppearance="?android:textAppearanceLarge" android:id="@id/label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" />
+                <TextView android:textAppearance="?android:textAppearanceSmall" android:id="@id/account_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" />
+                <TextView android:textAppearance="?android:textAppearanceSmall" android:id="@id/count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" />
+            </LinearLayout>
+        </RelativeLayout>
+        <RadioButton android:layout_gravity="center_vertical" android:id="@id/radioBtn" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <ImageView android:gravity="bottom" android:id="@id/left_padding_divider" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" style="@style/LeftPaddingDividerStyle" />
+    <ImageView android:gravity="bottom" android:id="@id/no_padding_divider" android:background="@oppo:drawable/color_divider_horizontal_without_padding" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+</view>

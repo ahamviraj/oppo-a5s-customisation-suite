@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/faceunlock_light_picture" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@oppo:dimen/TF20" android:textStyle="bold" android:textColor="#ff8a8a8a" android:gravity="center" android:layout_gravity="center|top" android:id="@id/keyguard_fill_light_title" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/face_unlock_light_margin_top" android:text="@string/keyguard_faceunlock_litght_title" />
+    <Button android:textSize="@oppo:dimen/TF11" android:textColor="?oppo:C05" android:gravity="center" android:layout_gravity="bottom|center" android:id="@id/keyguard_fill_light_dismiss" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/face_unlock_light_margin_bottom" android:text="@string/keyguard_faceunlock_litght_cancel" android:maxLines="1" android:textAllCaps="false" />
+    <ImageView android:id="@id/keyguard_fill_light_inner_dim" android:background="#ff000000" android:layout_width="fill_parent" android:layout_height="fill_parent" android:alpha="0.0" />
+</FrameLayout>

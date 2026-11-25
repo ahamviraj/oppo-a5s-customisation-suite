@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">SIM картаның PIN кодын енгізіңіз. %d әрекет қалды.</item>
+        <item quantity="one">SIM картаның PIN кодын енгізіңіз. %d әрекет қалды. Ол қайтадан қате болса, құрылғы бекітпесін ашу бойынша көмек алу үшін операторға хабарласуыңыз қажет болады.</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">SIM карталар ажыратылып тұр. Жалғастыру үшін PUK кодтарды енгізіңіз.%d әрекет қалды. Тағы қате істесеңіз, SIM біржолата ажыратылады. Қосымша ақпаратты операторға хабарласып алыңыз.</item>
+        <item quantity="one">SIM ажыратылып тұр. Жалғастыру үшін PUK код енгізіңіз.%d әрекет қалды. Тағы қате істесеңіз, SIM біржолата ажыратылады. Қосымша ақпаратты операторға хабарласып алыңыз.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">SIM PIN қате. %d әрекет қалды.</item>
+        <item quantity="one">SIM PIN қате. %d әрекет қалды. Ол қайтадан қате болса, құрылғы бекітпесін ашу бойынша көмек алу үшін операторға хабарласуыңыз қажет болады.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">SIM PUK коды қате. %d әрекет қалды. Ол қайтадан қате болса, SIM карталар біржолата ажыратылады.</item>
+        <item quantity="one">SIM PUK коды қате. %d әрекет қалды. Ол қайтадан қате болса, SIM біржолата ажыратылады.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">Құрылғы %d сағат бойы бекітіліп тұр.Құпия кодты растаңыз.</item>
+        <item quantity="one">Құрылғы %d сағат бойы бекітіліп тұр.Құпия кодты растаңыз.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">Құрылғы %d сағат бойы бекітіліп тұр.Бекітпені ашу өрнегін растаңыз.</item>
+        <item quantity="one">Құрылғы %d сағат бойы бекітіліп тұр.Бекітпені ашу өрнегін растаңыз.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">Құрылғы %d сағат бойы бекітіліп тұр.PIN кодты растаңыз.</item>
+        <item quantity="one">Құрылғы %d сағат бойы бекітіліп тұр.PIN кодты растаңыз.</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s және %3$d басқа элементтер</item>
+        <item quantity="one">%1$s, %2$s және %3$d басқа элементтер</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">Бұл топта әлі %s хабарландыру бар.</item>
+        <item quantity="one">Бұл топта әлі %s хабарландыру бар.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">Бұл қолданба үшін 1 хабарландыру санаты көрсетілді (жалпы %d)</item>
+        <item quantity="one">Бұл қолданба үшін 1 хабарландыру санаты көрсетілді (жалпы %d)</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">Шолудағы %d экран</item>
+        <item quantity="one">Шолудағы бір экран</item>
+    </plurals>
+</resources>

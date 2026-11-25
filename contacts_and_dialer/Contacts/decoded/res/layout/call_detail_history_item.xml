@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/calllog_view_container" android:background="@drawable/call_log_item_bg" android:paddingTop="@oppo:dimen/M4" android:paddingBottom="@oppo:dimen/M4" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@oppo:dimen/M7" android:paddingEnd="@oppo:dimen/M7"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="?android:textAppearanceSmall" android:textSize="@oppo:dimen/TD07" android:textColor="?oppo:C17" android:ellipsize="end" android:gravity="start" android:id="@id/duration" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_toStartOf="@id/date" android:layout_alignParentStart="true" />
+    <TextView android:textAppearance="?android:textAppearanceSmall" android:textSize="@oppo:dimen/TD07" android:textColor="?oppo:C17" android:id="@id/date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+</RelativeLayout>

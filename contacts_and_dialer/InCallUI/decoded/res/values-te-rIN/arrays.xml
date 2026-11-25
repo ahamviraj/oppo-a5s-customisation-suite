@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>గుర్తు తీసివేయబడింది</item>
+        <item>ప్రకటనలు</item>
+        <item>బీమా విక్రయాలు</item>
+        <item>అనుమానిత మోసం</item>
+        <item>వేధింపు కాల్‌లు</item>
+        <item>రియాల్ ఎస్టేట్ ఏజెంట్‌లు</item>
+        <item>కొరియర్ మరియు టేక్‌ఎవేలు</item>
+        <item>కొరియర్ మరియు టేక్‌ఎవేలు</item>
+        <item>టాక్సీ డ్రైవర్</item>
+        <item>హెడ్‌హంటర్</item>
+        <item>ఆర్థిక సేవలు</item>
+        <item>పునరుద్ధరణ మరియు మరమ్మతు</item>
+        <item>తరచుగా కాల్ చేసే నంబర్</item>
+        <item>కస్టమర్ సేవా నంబర్</item>
+        <item>నివేదించిన అనుమానాస్పద నంబర్</item>
+    </string-array>
+</resources>

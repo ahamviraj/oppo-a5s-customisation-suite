@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="android_upgrading_complete">ColorOS обновена успешно</string>
+    <string name="android_upgrading_starting_apps">ColorOS обновена успешно</string>
+    <string name="android_upgrading_title">Актуализиране ColorOS …</string>
+    <string name="available_good_ssid">моля, изберете друга Wi-Fi или мобилна мрежа.</string>
+    <string name="available_ssid">Слаба интернет връзка</string>
+    <string name="date_and_time" formatted="false">%b %-e, %Y, %-l:%M:%S %p</string>
+    <string name="date_time">%1$s, %2$s</string>
+    <string name="face_name_template">Лице %d</string>
+    <string name="gr_abandon">Отказ</string>
+    <string name="gr_cancel">Отмяна</string>
+    <string name="gr_do_down">Инсталиране...</string>
+    <string name="gr_do_down_down">Изтегляне...</string>
+    <string name="gr_down_tip_content">Инсталиране на Рамката на услугите на Google, моля, изчакайте един момент...</string>
+    <string name="gr_down_tip_content_down">Изтегляне на Рамката на услугите на Google, инсталацията ще отнеме малко време, моля, изчакайте един момент...</string>
+    <string name="gr_exception">Грешка при инсталирането на Рамката на услугите на Google, моля, опитайте отново по-късно.</string>
+    <string name="gr_exception_down">Грешка при изтеглянето и инсталирането на Рамката на услугите на Google, моля, опитайте отново по-късно.</string>
+    <string name="gr_network">Възникна проблем с мрежата, моля, проверете статуса на мрежата и опитайте отново.</string>
+    <string name="gr_never_remind">Не напомняй никога</string>
+    <string name="gr_no_oppo_roam_tip">Достъпът до Google услуги не е възможен поради ограничение на мрежовия оператор. Моля, използвайте локална SIM карта или превключете на Wi-Fi мрежа и опитайте отново.</string>
+    <string name="gr_not_access_tip">Достъпът до Google услуги не е възможен с тази мрежа.</string>
+    <string name="gr_ok">OK</string>
+    <string name="gr_oppo_roam">ORoaming</string>
+    <string name="gr_oppo_roam_tip">Достъпът до Google услуги не е възможен поради ограничение на мрежовия оператор. Моля, използвайте локална SIM карта, превключете на Wi-Fi мрежа или закупете локален план за трафик на данни с „OPPO Роуминг“ и опитайте отново.</string>
+    <string name="gr_reinstall_progress_tip_content">%s се нуждае от инициализация, за да използвате Рамката на услугите на Google, моля, изчакайте един момент...</string>
+    <string name="gr_space">Мястото за съхранение не е достатъчно, моля, изчистете и опитайте отново.</string>
+    <string name="gr_succ">Инициализирането завърши, натиснете OK, за да стартирате %s.</string>
+    <string name="gr_succ_down">Рамката на услугите на Google е инсталирана успешно, натисни ok, за да стартира %s.</string>
+    <string name="gr_tip_content">%s се нуждае от Рамката на услугите на Google, незабавно инсталирайте Рамката на услугите на Google?</string>
+    <string name="gr_tip_content_down">%s се нуждае от Рамката на услугите на Google, изтеглянето ще изразходва данни, незабавно изтеглете и инсталирайте Рамката на услугите на Google?</string>
+    <string name="gr_tip_installing_gr">Рамката на услугите на Google в момента се инсталира и приложението временно не е достъпно. Моля, опитайте отново по-късно</string>
+    <string name="gr_tip_title">Предупреждение</string>
+    <string name="ime_action_next">Напред</string>
+    <string name="know_unavailable_ssid">Напомни при всяко превключване</string>
+    <string name="lock_to_app_toast">За да освободите на екрана, докоснете и задръжте клавиша за пряк път на много-задачи.</string>
+    <string name="lockscreen_carrier_default">Няма покритие.</string>
+    <string name="month_day_year" formatted="false">%B %-e, %Y</string>
+    <string name="not_allow_running_process">Според политиката за сигурност стартирането на това приложение е забранено.</string>
+    <string name="notification_hidden_text">Влезте, за да видите съдържанието на съобщението</string>
+    <string name="oppo_lockscreen_carrier_default">No service</string>
+    <string name="oppo_sla_cancel">Отказ</string>
+    <string name="oppo_sla_go_and_set">Отидете в „Настройки“</string>
+    <string name="oppo_sla_reminder">Установено е лошо състояние на текущата Wi-Fi връзка. За по-безпроблемно сърфиране в интернет включете „Двуканално ускоряване на мрежата“, за да използвате едновременно Wi-Fi и мобилен интернет.</string>
+    <string name="perms_new_perm_prefix">Нов:</string>
+    <string name="tethered_notification_message">Докоснете за да настроите</string>
+    <string name="time_of_day" formatted="false">%-l:%M:%S %p</string>
+    <string name="type_wifi_connect_failed">Wi-Fi връзка се провали</string>
+    <string name="unavailable_ssid">Няма връзка с данни</string>
+    <string name="vpn_text_long">Свързан към \"%s\", докоснете за управление на мрежа.</string>
+    <string name="wifi_assistant_allow">Разрешаване</string>
+    <string name="wifi_assistant_deny">Отказване</string>
+    <string name="wifi_enhance_know">Разбрах</string>
+    <string name="wifi_enhance_unvalid">Неуспешна връзка с мрежата</string>
+    <string name="wlan_assistant_select">, разрешавате ли на „Wi-Fi помощника“ да превключи на по-добра мрежата?</string>
+    <string name="wlan_switch_data">„Wi-Fi помощникът“ превключи на мобилна мрежа.</string>
+    <string name="wlan_switch_data_checkbox">Не питай повече</string>
+    <string name="wlan_switch_data_message">Можете да спрете тази функция от „Настройки – Wi-Fi – Wi-Fi помощник“.</string>
+    <string name="zzz_engineeringmode_warning_message">Съществува риск от неизправност/срив в системата, докоснете, за да затворите</string>
+    <string name="zzz_engineeringmode_warning_title">Активиран е „Машинен режим“</string>
+</resources>

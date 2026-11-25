@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/oppo_option_menu_bar" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.oppo.contacts.widget.OppoContactsViewPager android:id="@id/tab_pager" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@oppo:id/color_bottom_menu_view_id" android:layout_alignWithParentIfMissing="true" android:overScrollMode="never" />
+    <com.color.widget.ColorSplitMenuView android:id="@oppo:id/color_bottom_menu_view_id" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+</RelativeLayout>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>Vybrat z kontaktů</item>
+        <item>Zadat číslo manuálně</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>Angličtina</item>
+        <item>Zjednodušená čínština</item>
+        <item>Tradiční čínština</item>
+        <item>Japonština</item>
+        <item>Korejština</item>
+        <item>Ruština</item>
+        <item>Francouzština</item>
+        <item>Němčina</item>
+        <item>Dánština</item>
+        <item>Nizozemština</item>
+        <item>Finština</item>
+        <item>Maďarština</item>
+        <item>Italština</item>
+        <item>Norština</item>
+        <item>Portugalština</item>
+        <item>Španělština</item>
+        <item>Švédština</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>Přesto přidat</item>
+        <item>Nahradit existující kontakt</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>Zrušit označení</item>
+        <item>Reklama</item>
+        <item>Prodej pojištění</item>
+        <item>Podezření na podvod</item>
+        <item>Obtěžující telefonáty</item>
+        <item>Realitní makléři</item>
+        <item>Kurýr a odvoz domů</item>
+        <item>Kurýr a odvoz domů</item>
+        <item>Řidič taxi</item>
+        <item>Náborář</item>
+        <item>Finanční služby</item>
+        <item>Stavební úpravy a přestavby</item>
+        <item>Často volané číslo</item>
+        <item>Číslo služeb zákazníkům</item>
+        <item>Oznámeno podezřelé číslo</item>
+    </string-array>
+</resources>

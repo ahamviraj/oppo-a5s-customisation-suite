@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/query_contacts_tip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/query_contacts_background_cn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="center" android:layout_centerInParent="true" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <TextView android:textSize="@oppo:dimen/TF09" android:textColor="@color/dialpad_query_contacts_text_color" android:ellipsize="end" android:gravity="center" android:id="@id/query_contacts_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxWidth="@dimen/oppo_dialpad_query_tips_max_width" android:text="@string/intelligent_dial_tips" android:maxLines="2" />
+        <TextView android:textSize="@oppo:dimen/TF07" android:textColor="@color/dialpad_query_contacts_text_color" android:gravity="center" android:id="@id/query_contacts_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dialpad_query_contacts_text_margin_top" android:maxWidth="@dimen/oppo_dialpad_query_tips_max_width" android:singleLine="true" />
+        <ImageView android:id="@id/query_contacts_background_other" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/dialpad_query_contacts" android:scaleType="center" />
+    </LinearLayout>
+</RelativeLayout>

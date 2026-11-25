@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>Pilih dari kontak</item>
+        <item>Pilih nomor secara manual</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>Inggris</item>
+        <item>Tionghoa Sederhana</item>
+        <item>Tionghoa Tradisional</item>
+        <item>Jepang</item>
+        <item>Korea</item>
+        <item>Rusia</item>
+        <item>Prancis</item>
+        <item>Jerman</item>
+        <item>Denmark</item>
+        <item>Belanda</item>
+        <item>Finlandia</item>
+        <item>Hungaria</item>
+        <item>Italia</item>
+        <item>Norwegia</item>
+        <item>Portugis</item>
+        <item>Spanyol</item>
+        <item>Swedia</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>Tetap menambah nama yang sama</item>
+        <item>Menggantikan nama yang sama</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>Hapus Tanda</item>
+        <item>Iklan</item>
+        <item>Penjualan Asuransi</item>
+        <item>Diduga Penipuan</item>
+        <item>Panggilan Mengganggu</item>
+        <item>Agen Real Estat</item>
+        <item>Kurir dan Makanan Bungkus</item>
+        <item>Kurir dan Makanan Bungkus</item>
+        <item>Sopir Taksi</item>
+        <item>Pencari Karyawan</item>
+        <item>Jasa Keuangan</item>
+        <item>Renovasi dan Perbaikan</item>
+        <item>Nomor Sering Dipanggil</item>
+        <item>Nomor Layanan Pelanggan</item>
+        <item>Nomor Mencurigakan yang Dilaporkan</item>
+    </string-array>
+</resources>

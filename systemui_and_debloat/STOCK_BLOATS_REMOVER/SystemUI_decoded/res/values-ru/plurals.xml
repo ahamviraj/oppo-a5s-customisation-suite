@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">Введите PIN-код SIM-карты. Осталось попыток: %d.</item>
+        <item quantity="one">Введите PIN-код SIM-карты. Осталось попыток: %d. Если следующая попытка также будет неудачной, для разблокировки устройства вам придется обратиться к вашему оператору связи.</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">SIM-карты отключены. Для продолжения введите PUK-код.Осталось попыток: %d Если следующая попытка также будет неудачной, SIM-карта необратимо заблокируется. За дополнительной информацией обратитесь к операторам связи.</item>
+        <item quantity="one">SIM-карта отключена. Для продолжения введите PUK-код. Осталась попыток: %d Если следующая попытка также будет неудачной, SIM-карта необратимо заблокируется. За дополнительной информацией обратитесь к оператору связи.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">Неверный PIN-код SIM-карты. Осталось попыток: %d.</item>
+        <item quantity="one">Неверный PIN-код SIM-карты. Осталась %d попытка. Если следующая попытка также будет неудачной, для разблокировки устройства вам придется обратиться к вашему оператору связи.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">Неверный PUK-код SIM-карты. Осталось попыток: %d. Если следующая попытка также будет неудачной, SIM-карты необратимо заблокируются.</item>
+        <item quantity="one">Неверный PUK-код SIM-карты. Осталась %d попытка. Если следующая попытка также будет неудачной, SIM-карта необратимо заблокируется.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">Устройство заблокировано на %d час. Подтвердите пароль.</item>
+        <item quantity="one">Устройство заблокировано на %d час. Подтвердите пароль.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">Устройство заблокировано на %d час. Подтвердите пароль разблокировки.</item>
+        <item quantity="one">Устройство заблокировано на %d час. Подтвердите пароль разблокировки.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">Устройство заблокировано на %d час. Подтвердите PIN-код.</item>
+        <item quantity="one">Устройство заблокировано на %d час. Подтвердите PIN-код.</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s и %3$d других объектов</item>
+        <item quantity="one">%1$s, %2$s и %3$d других объектов</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">В этой группе имеется еще %s уведомлений.</item>
+        <item quantity="one">В этой группе имеется еще %s уведомление.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">Задана 1 категория уведомлений для этого приложения (%d всего)</item>
+        <item quantity="one">Задана 1 категория уведомлений для этого приложения (%d всего)</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">%d экранов в Обзоре</item>
+        <item quantity="one">Один экран в Обзоре</item>
+    </plurals>
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>Vybrať z kontaktov</item>
+        <item>Zadať číslo ručne</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>Angličtina</item>
+        <item>Zjednodušená čínština</item>
+        <item>Tradičná čínština</item>
+        <item>Japonský</item>
+        <item>Kórejský</item>
+        <item>Ruský</item>
+        <item>Francúzsky</item>
+        <item>Nemecký</item>
+        <item>Dánsky</item>
+        <item>Holandský</item>
+        <item>Fínsky</item>
+        <item>Maďarský</item>
+        <item>Taliansky</item>
+        <item>Nórsky</item>
+        <item>Portugalský</item>
+        <item>Španielsky</item>
+        <item>Švédsky</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>Pridať napriek tomu</item>
+        <item>Nahradiť existujúci kontakt</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>Odznačiť</item>
+        <item>Reklama</item>
+        <item>Predaj poistenia</item>
+        <item>Podozrenie na podvod</item>
+        <item>Obťažujúce hovory</item>
+        <item>Agenti z realitných kancelárií</item>
+        <item>Kuriér a donáška jedla</item>
+        <item>Kuriér a donáška jedla</item>
+        <item>Taxi</item>
+        <item>Lovec mozgov</item>
+        <item>Finančné služby</item>
+        <item>Renovácie a opravy</item>
+        <item>Často volané číslo</item>
+        <item>Číslo služieb zákazníkom</item>
+        <item>Nahlásené podozrivé číslo</item>
+    </string-array>
+</resources>

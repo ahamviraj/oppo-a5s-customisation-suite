@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d સભ્ય</item>
+        <item quantity="one">%1$d સભ્ય</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d સભ્યો</item>
+        <item quantity="one">%d સભ્ય</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d સંપર્કો</item>
+        <item quantity="one">1 સંપર્ક</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d વૉઇસમેઇલ્સ</item>
+        <item quantity="one">વૉઇસમેલ</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%2$s માંથી સંપર્કો છે %1$d</item>
+        <item quantity="one">%2$s સમાવે છે %1$d સંપર્ક</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">આયાત નિષ્ફળ, %1$d સંપર્ક આયાત કર્યા</item>
+        <item quantity="one">આયાત નિષ્ફળ, %1$d સંપર્ક આયાત કર્યા</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">%d સંપર્ક મળ્યાં</item>
+        <item quantity="one">1 સંપર્ક મળ્યો</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">%1$d ઑનલાઇન એક્ચેંજ સંપર્ક મળેલ છે (%2$s)</item>
+        <item quantity="one">1 ઑનલાઇન એક્ચેંજ સંપર્ક મળેલ છે (%2$s)</item>
+    </plurals>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>Ohne Markierung</item>
+        <item>Werbung</item>
+        <item>Versicherungsverkäufe</item>
+        <item>Mutmaßlicher Betrug</item>
+        <item>Belästigende Anrufe</item>
+        <item>Immobilienmakler</item>
+        <item>Kurier- und Lieferdienste</item>
+        <item>Kurier- und Lieferdienste</item>
+        <item>Taxifahrer</item>
+        <item>Headhunter</item>
+        <item>Finanzdienste</item>
+        <item>Renovierung und Reparatur</item>
+        <item>Häufig gewählte Nummer</item>
+        <item>Kundendienstnummer</item>
+        <item>Gemeldete verdächtige Nummer</item>
+    </string-array>
+</resources>

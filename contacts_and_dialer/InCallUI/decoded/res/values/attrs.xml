@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="gifMoviewViewStyle" format="reference" />
+    <attr name="gif" format="reference" />
+    <attr name="paused" format="boolean" />
+    <attr name="targetDrawables" format="reference" />
+    <attr name="targetDescriptions" format="reference" />
+    <attr name="directionDescriptions" format="reference" />
+    <attr name="handleDrawable" format="reference" />
+    <attr name="outerRingDrawable" format="reference" />
+    <attr name="pointDrawable" format="reference" />
+    <attr name="innerRadius" format="dimension" />
+    <attr name="outerRadius" format="dimension" />
+    <attr name="glowRadius" format="dimension" />
+    <attr name="vibrationDuration" format="integer" />
+    <attr name="snapMargin" format="dimension" />
+    <attr name="feedbackCount" format="integer" />
+    <attr name="alwaysTrackFinger" format="boolean" />
+    <attr name="allowScaling" format="boolean" />
+    <attr name="oppoAnswerTargetDrawable" format="reference" />
+    <attr name="oppoRejectTargetDrawable" format="reference" />
+    <attr name="oppoAnswerTargetDescription" format="reference" />
+    <attr name="oppoRejectTargetDescription" format="reference" />
+    <attr name="oppoSmsRefuseTargetDrawable" format="reference" />
+    <attr name="oppoTextAnswerTargetDrawable" format="reference" />
+    <attr name="oppoGuideDrawable" format="reference" />
+    <attr name="oppoAnswerToRejectDistance" format="dimension" />
+    <attr name="oppoBounceHeight" format="dimension" />
+    <attr name="oppoTriggerRegionMinY" format="dimension" />
+    <attr name="oppoTriggerRegionMaxY" format="dimension" />
+    <attr name="oppoGuideAnimationStart" format="dimension" />
+    <attr name="oppoGuideAnimationEnd" format="dimension" />
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d membri</item>
+        <item quantity="one">%1$d membru</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d membri</item>
+        <item quantity="one">%d membru</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d kuntatti</item>
+        <item quantity="one">1 kuntatt</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d Voicemails</item>
+        <item quantity="one">Voicemail</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d kuntatti huma minn %2$s</item>
+        <item quantity="one">%2$s fih %1$d kuntatt</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">Ma rnexxilux jimporta. %1$d kuntatti importati</item>
+        <item quantity="one">Ma rnexxilux jimporta. %1$d kuntatt importat</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">%d KUNTATTI INSTABU</item>
+        <item quantity="one">1 KUNTATT INSTAB</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">INSTABU %1$d KUNTATTI TA’ SKAMBJU ONLINE (%2$s)</item>
+        <item quantity="one">INSTAB 1 KUNTATT TA’ SKAMBJU ONLINE (%2$s)</item>
+    </plurals>
+</resources>

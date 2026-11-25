@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="autofill_picker_some_suggestions">
+        <item quantity="other">རང་འགུལ་གྱི་འགེང་པའི་བསམ་འཆར་ %1$s</item>
+        <item quantity="one">རང་འགུལ་གྱི་འགེང་པའི་བསམ་འཆར་གཅིག</item>
+    </plurals>
+    <plurals name="bugreport_countdown">
+        <item quantity="other">དྲ་འབུ་སྙན་ཞུ་བྱེད་པར་སྐར་ཆ་%d ཡི་ནང་བརྙན་འཛིན་པར་ལེན་པ་ཡིན།</item>
+        <item quantity="one">བརྙན་ཤེལ་པར་ལེན་ལེན་པ་ནི་%d གཉིས་པའི་ནང་གི་དྲ་འབུ་སྙན་ཐོའི་ཆེད་དུ་ཡིན།</item>
+    </plurals>
+    <plurals name="duration_days_relative">
+        <item quantity="other">ཉིན%d་ཡི་སྔོན་ལ།</item>
+        <item quantity="one">ཉིན%dསྔོན་ལ།</item>
+    </plurals>
+    <plurals name="duration_days_relative_future">
+        <item quantity="other">ཉིན%dཡི་ནང་།</item>
+        <item quantity="one">ཉིན%dནང</item>
+    </plurals>
+    <plurals name="duration_days_shortest">
+        <item quantity="other">%dཉིན་</item>
+        <item quantity="one">%dཉིན་</item>
+    </plurals>
+    <plurals name="duration_days_shortest_future">
+        <item quantity="other">ཉིན་།%dནང</item>
+        <item quantity="one">ཉིན་།%dནང</item>
+    </plurals>
+    <plurals name="duration_hours_relative">
+        <item quantity="other">དུས་ཚོད%dཡི་སྔོན་ལ།</item>
+        <item quantity="one">དུས་ཚོད%dསྔོན་ལ།</item>
+    </plurals>
+    <plurals name="duration_hours_relative_future">
+        <item quantity="other">དུས་ཚོད%d་ཡིནང་།</item>
+        <item quantity="one">དུས་ཚོད%dནང་།</item>
+    </plurals>
+    <plurals name="duration_hours_shortest">
+        <item quantity="other">དུས་ཚོད%d</item>
+        <item quantity="one">དུས་ཚོད%d</item>
+    </plurals>
+    <plurals name="duration_hours_shortest_future">
+        <item quantity="other">དུས་ཚོད%dནང་།</item>
+        <item quantity="one">དུས་ཚོད%dནང་།</item>
+    </plurals>
+    <plurals name="duration_minutes_relative">
+        <item quantity="other">སྐར་མ%dཡི་སྔོན་ལ།</item>
+        <item quantity="one">སྐར་མ%dསྔོན་ལ།</item>
+    </plurals>
+    <plurals name="duration_minutes_relative_future">
+        <item quantity="other">སྐར་ཆ%dཡི་ནང་།</item>
+        <item quantity="one">སྐར་ཆ%dནང་།</item>
+    </plurals>
+    <plurals name="duration_minutes_shortest">
+        <item quantity="other">སྐར་མ%d</item>
+        <item quantity="one">སྐར་མ%d</item>
+    </plurals>
+    <plurals name="duration_minutes_shortest_future">
+        <item quantity="other">སྐར་%d ནང་</item>
+        <item quantity="one">སྐར་%d ནང་</item>
+    </plurals>
+    <plurals name="duration_years_relative">
+        <item quantity="other">ལོ%dཡི་སྔོན་ལ།</item>
+        <item quantity="one">ལོ%dསྔོན་ལ།</item>
+    </plurals>
+    <plurals name="duration_years_relative_future">
+        <item quantity="other">ལོ%dཡི་ནང་།</item>
+        <item quantity="one">ལོ%dནང་།</item>
+    </plurals>
+    <plurals name="duration_years_shortest">
+        <item quantity="other">ལོ%d</item>
+        <item quantity="one">ལོ%d</item>
+    </plurals>
+    <plurals name="duration_years_shortest_future">
+        <item quantity="other">ལོ%dནང་།</item>
+        <item quantity="one">ལོ%dནང་།</item>
+    </plurals>
+    <plurals name="last_num_days">
+        <item quantity="other">འདས་པའི་ཉིན་%dདག</item>
+        <item quantity="one">འདས་པའི་ཉིན%d</item>
+    </plurals>
+    <plurals name="matches_found">
+        <item quantity="other">%1$d ལས་ %2$d</item>
+        <item quantity="one">མཚུངས་པ་ 1</item>
+    </plurals>
+    <plurals name="pinpuk_attempts">
+        <item quantity="other">ཁྱེད་ལ་SIM ཟྭ་མ་བརྒྱབས་སྔོན་ལ་འཇུག་ཐེངས་ལྷག་མ་་%dའདུག</item>
+        <item quantity="one">ཁྱེད་ལ་SIMསྒོ་མ་གཏན་པའི་སྔ་རོལ་%dའབད་རྩོལ་ལྷག་མ་འདུག</item>
+    </plurals>
+    <plurals name="restr_pin_countdown">
+        <item quantity="other">སྐར་ཆ་ %d ཡི་ནང་བསྐྱར་དུ་འབད་པར་བྱ་</item>
+        <item quantity="one">སྐར་ཆ་ 1 ནང་ཡང་བསྐྱར་འབད་རྩོལ་བྱ།</item>
+    </plurals>
+    <plurals name="selected_count">
+        <item quantity="other">%1$d བདམས་ཟིན།</item>
+        <item quantity="one">%1$d བདམས་ཟིན།</item>
+    </plurals>
+    <plurals name="ssl_ca_cert_warning">
+        <item quantity="other">ལག་འཁྱེར་དབང་ཚད་དག་སྒྲིག་འཇུག་བྱས་ཟིན།</item>
+        <item quantity="one">ལག་འཁྱེར་དབང་ཚད་སྒྲིག་འཇུག་བྱས་ཟིན།</item>
+    </plurals>
+    <plurals name="wifi_available">
+        <item quantity="other">Wi-Fi དྲ་ལམ་རྣམས་ཐོབ་རུང་ཡོད་པ།།</item>
+        <item quantity="one">Wi-Fi དྲ་ལམ་ཐོབ་རུང་ཡོད་པ།</item>
+    </plurals>
+    <plurals name="wifi_available_detailed">
+        <item quantity="other">Wi-Fi དྲ་ལམ་རྣམས་ཐོབ་རུང་ཡོད་པ་སྒོ་ཕྱེ།</item>
+        <item quantity="one">Wi-Fi དྲ་ལམ་ཐོབ་རུང་ཡོད་པ་སྒོ་ཕྱེ།</item>
+    </plurals>
+    <plurals name="zen_mode_duration_hours">
+        <item quantity="other">དུས་ཚོད་ %d རིང་།</item>
+        <item quantity="one">དུས་ཚོད་གཅིག་རིང་</item>
+    </plurals>
+    <plurals name="zen_mode_duration_hours_short">
+        <item quantity="other">དུས་ཚོད་ %d རིང་།</item>
+        <item quantity="one">དུས་ཚོད་1 རིང་།</item>
+    </plurals>
+    <plurals name="zen_mode_duration_hours_summary">
+        <item quantity="other">དུས་ཚོད་ %1$d རིང་།( %2$sབར་)</item>
+        <item quantity="one">དུས་ཚོད་གཅིག་རིང་།( %2$s བར་དུ་)</item>
+    </plurals>
+    <plurals name="zen_mode_duration_hours_summary_short">
+        <item quantity="other">དུས་ཚོད་ %1$d རིང་།( %2$sབར་དུ་)</item>
+        <item quantity="one">དུས་ཚོད་1 རིང་།(%2$sབར་དུ་)</item>
+    </plurals>
+    <plurals name="zen_mode_duration_minutes">
+        <item quantity="other">སྐར་མ་ %d རིང་།</item>
+        <item quantity="one">སྐར་མ་གཅིག་རིང་།</item>
+    </plurals>
+    <plurals name="zen_mode_duration_minutes_short">
+        <item quantity="other">སྐར་མ་ %d རིང་།</item>
+        <item quantity="one">སྐར་མ་1 རིང་།</item>
+    </plurals>
+    <plurals name="zen_mode_duration_minutes_summary">
+        <item quantity="other">སྐར་མ་ %1$d རིང་།( %2$s བར་དུ་)</item>
+        <item quantity="one">སྐར་མ་གཅིག་རིང་། ( %2$s བར་དུ་)</item>
+    </plurals>
+    <plurals name="zen_mode_duration_minutes_summary_short">
+        <item quantity="other">སྐར་མ་ %1$d རིང་།( %2$s བར་དུ་)</item>
+        <item quantity="one">སྐར་མ་1 རིང། (%2$sབར་དུ་)</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="other">དུས་ཚོད%dདག</item>
+        <item quantity="one">ཆུ་ཚོད།1</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="other">སྐར་མ%d</item>
+        <item quantity="one">སྐར་མ། 1</item>
+    </plurals>
+    <plurals name="duration_seconds">
+        <item quantity="other">སྐར་ཆ་%d</item>
+        <item quantity="one">སྐར་ཆ། 1</item>
+    </plurals>
+</resources>

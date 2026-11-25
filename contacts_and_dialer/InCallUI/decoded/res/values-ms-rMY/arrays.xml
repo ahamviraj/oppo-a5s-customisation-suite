@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>Tidak bertanda</item>
+        <item>Iklan</item>
+        <item>Jualan Insurans</item>
+        <item>Penipuan Disyaki</item>
+        <item>Panggilan Gangguan</item>
+        <item>Ejen Hartanah</item>
+        <item>Kiriman Cepat dan Bawa Pulang</item>
+        <item>Kiriman Cepat dan Bawa Pulang</item>
+        <item>Pemandu Teksi</item>
+        <item>Pengayau</item>
+        <item>Khidmat Kewangan</item>
+        <item>Pengubahsuaian dan Pembaikan</item>
+        <item>Nombor yang Kerap Dihubungi</item>
+        <item>Nombor Khidmat Pelanggan</item>
+        <item>Nombor Mencurigakan Yang Dilaporkan</item>
+    </string-array>
+</resources>

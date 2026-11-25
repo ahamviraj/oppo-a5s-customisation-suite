@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.contacts.editor.EventFieldEditorView android:orientation="vertical" android:id="@id/event_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/oppo_list_item_normal_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/oppo_list_item_normal_height" android:layout_marginStart="@oppo:dimen/M5">
+        <include android:id="@id/delete_button_container" android:visibility="gone" layout="@layout/edit_delete_button" />
+        <LinearLayout android:gravity="center_vertical" android:id="@id/edit_contact_section_filed" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <View android:layout_width="@oppo:dimen/M4" android:layout_height="fill_parent" />
+            <com.oppo.contacts.widget.OppoFullScreenDialogView android:textSize="@oppo:dimen/TD09" android:textColor="?oppo:C20" android:ellipsize="end" android:layout_gravity="start|center" android:id="@id/spinner" android:background="@drawable/spinner_background" android:layout_width="wrap_content" android:layout_height="fill_parent" android:maxWidth="@dimen/editor_type_label_max_width" android:minWidth="@dimen/editor_type_label_width" android:singleLine="true" android:textDirection="ltr" android:textAlignment="viewStart" style="@style/color_contact_data_spinner" />
+            <ImageView android:id="@id/vertical_divider" android:background="@drawable/editor_vertical_divider" android:layout_width="wrap_content" android:layout_height="21.0dip" />
+            <include android:id="@id/date_view" layout="@layout/edit_date_picker" />
+        </LinearLayout>
+    </LinearLayout>
+    <com.oppo.contacts.widget.EditEventDatePicker android:orientation="vertical" android:id="@id/lunar_date_picker" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.oppo.contacts.widget.EditEventDatePicker android:orientation="vertical" android:id="@id/solar_date_picker" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <ImageView android:id="@id/last_divider" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="@oppo:dimen/M7" style="@style/NoPaddingDividerStyle" />
+</com.android.contacts.editor.EventFieldEditorView>

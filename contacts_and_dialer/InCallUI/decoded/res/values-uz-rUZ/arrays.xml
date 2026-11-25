@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>Belgilanmagan</item>
+        <item>Reklama</item>
+        <item>Sug‘urtani rasmiylashtirish</item>
+        <item>Shubhali harakat</item>
+        <item>Bezovta qiluvchi chaqiruvlar</item>
+        <item>Rieltorlar</item>
+        <item>Kuryer va yetkazib berish</item>
+        <item>Kuryer va yetkazib berish</item>
+        <item>Taksi haydovchisi</item>
+        <item>Kadr izlovchi</item>
+        <item>Moliyaviy xizmatlar</item>
+        <item>Qayta tiklash va ta’mirlash</item>
+        <item>Ko‘p terilgan raqam</item>
+        <item>Mijozlarga xizmat markazi raqami</item>
+        <item>Xabar qilingan shubhali raqam</item>
+    </string-array>
+</resources>

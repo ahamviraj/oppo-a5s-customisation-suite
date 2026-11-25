@@ -1,0 +1,24 @@
+.class public abstract Lcom/hp/hpl/sparta/xpath/BooleanExpr;
+.super Ljava/lang/Object;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    #disallowed odex opcode
+    #return-void-no-barrier
+    nop
+.end method
+
+
+# virtual methods
+.method public abstract accept(Lcom/hp/hpl/sparta/xpath/BooleanExprVisitor;)V
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lcom/hp/hpl/sparta/xpath/XPathException;
+        }
+    .end annotation
+.end method

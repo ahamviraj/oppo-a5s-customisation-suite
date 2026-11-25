@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="duration_hours">
+        <item quantity="other">%d ଘଣ୍ଟା</item>
+        <item quantity="one">1 ଘଣ୍ଟା</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d ମିନିଟ୍‍</item>
+        <item quantity="one">1 ମିନିଟ୍‍</item>
+    </plurals>
+    <plurals name="duration_seconds">
+        <item quantity="other">%dସେକେଣ୍ଡ</item>
+        <item quantity="one">1 ଦ୍ୱିତୟ</item>
+    </plurals>
+</resources>

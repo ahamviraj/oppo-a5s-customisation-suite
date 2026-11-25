@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>རྟགས་མ་རྒྱག་པ།</item>
+        <item>ཚོང་འཕྲིན།</item>
+        <item>ཉེན་སྲུང་ཕྱིར་བཙོང་</item>
+        <item>དོགས་ཡོད་གཡོ་ཟོལ།</item>
+        <item>བསུན་གཙེར་ཁ་པར་དག</item>
+        <item>ས་ཁང་བདག་ཁོངས་ངོ་ཚབ།</item>
+        <item>སྐྱེལ་འདྲེན་དང་འོར་འདྲེན།</item>
+        <item>སྐྱེལ་འདྲེན་དང་འོར་འདྲེན།</item>
+        <item>གླ་གཏོང་ཁ་ལོ་པ།</item>
+        <item>Headhunter</item>
+        <item>དངུལ་རྩའི་ཞབས་ཞུ།</item>
+        <item>སྒྲིག་བཟོ་དང་བསྐྱར་གསོ།</item>
+        <item>རྒྱུན་པར་གཏོང་བའི་ཨང་གྲངས།</item>
+        <item>ཚོང་ཤག་ཞབས་ཞུའི་ཨང་གྲངས།</item>
+        <item>དོགས་ཟོན་ཨང་གྲངས་ཞུ་གཏུག་བྱས་པ།</item>
+    </string-array>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>Mhux immarkat</item>
+        <item>Reklam</item>
+        <item>"Bejgħ ta' Assigurazzjoni"</item>
+        <item>"Suspett ta' Frodi"</item>
+        <item>"Telefonati ta' Fastidju"</item>
+        <item>Aġenti tal-Proprjetà Immobbli</item>
+        <item>Kurrier u Takeaways</item>
+        <item>Kurrier u Takeaways</item>
+        <item>Xufier tat-Taxi</item>
+        <item>Headhunter</item>
+        <item>Servizzi Finanzjarji</item>
+        <item>Rinnovazzjoni u Tiswija</item>
+        <item>"Numru li Jiċċempel ta' Spiss"</item>
+        <item>Numru tas-Servizz tal-Konsumatur</item>
+        <item>Numru Suspettuż Rappurtat</item>
+    </string-array>
+</resources>

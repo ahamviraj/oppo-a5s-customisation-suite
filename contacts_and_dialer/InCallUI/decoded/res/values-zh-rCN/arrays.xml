@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>无标记</item>
+        <item>广告推销</item>
+        <item>保险销售</item>
+        <item>疑似诈骗</item>
+        <item>骚扰电话</item>
+        <item>房产中介</item>
+        <item>快递外卖</item>
+        <item>快递外卖</item>
+        <item>出租司机</item>
+        <item>招聘猎头</item>
+        <item>金融理财</item>
+        <item>装修维修</item>
+        <item>高频呼叫号码</item>
+        <item>客服号码</item>
+        <item>违法号码</item>
+    </string-array>
+</resources>

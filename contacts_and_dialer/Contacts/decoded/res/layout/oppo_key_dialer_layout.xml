@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/top" android:background="@drawable/list_background_holo" android:focusable="false" android:focusableInTouchMode="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ViewStub android:id="@id/query_contacts_stub" android:layout="@layout/dialpad_query_contacts_tip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="@dimen/oppo_calllog_tip_margin_bottom" />
+    <ViewStub android:id="@id/add_contact_stub" android:layout="@layout/dialpad_add_contact" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</RelativeLayout>

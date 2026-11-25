@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="battery_options">
+        <item>ସର୍ବଦା ପ୍ରତିଶତରେ ପ୍ରଦର୍ଶିତ ହୁଏ</item>
+        <item>ଚାର୍ଜିଂ ସମୟରେ ବ୍ୟାଟେରୀ ପାୱାର୍‌ର ପ୍ରତିଶତ ପ୍ରଦର୍ଶନ କରନ୍ତୁ (ଡିଫଲ୍ଟ)</item>
+        <item>ଏହି ଆଇକନ୍‌ ପ୍ରଦର୍ଶନ କରନ୍ତୁ ନାହିଁ</item>
+    </string-array>
+    <string-array name="clock_options">
+        <item>ଘଣ୍ଟା, ମିନିଟ୍‌ ଏବଂ ସେକେଣ୍ଡ ପ୍ରଦର୍ଶନ କରେ</item>
+        <item>ଘଣ୍ଟା ଏବଂ ମିନିଟ୍‍ ପ୍ରଦର୍ଶନ କରେ(ଡିଫଲ୍ଟ)</item>
+        <item>ଏହି ଆଇକନ୍‌ ପ୍ରଦର୍ଶନ କରନ୍ତୁ ନାହିଁ</item>
+    </string-array>
+    <string-array name="nav_bar_buttons">
+        <item>କ୍ଲିପ୍‌ବୋର୍ଡ଼</item>
+        <item>କୀକୋଡ୍‌</item>
+        <item>କୀବୋର୍ଡ ସ୍ୱିଚର୍‍</item>
+        <item>କିଛି ନାହିଁ</item>
+    </string-array>
+    <string-array name="nav_bar_layouts">
+        <item>ସ୍ୱାଭାବିକ</item>
+        <item>କମ୍ପାକ୍ଟ</item>
+        <item>ବାମରେ ରଖନ୍ତୁ</item>
+        <item>ଡାହାଣରେ ରଖନ୍ତୁ</item>
+    </string-array>
+</resources>

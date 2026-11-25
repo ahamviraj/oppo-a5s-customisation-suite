@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@oppo:drawable/color_menu_ic_comment" android:id="@id/oppo_group_menu_sent" android:title="@string/oppo_send_group_message" />
+    <item android:icon="@drawable/color_menu_email_icon" android:id="@id/oppo_send_email" android:title="@string/oppo_send_email" />
+    <item android:icon="@drawable/oppo_tab_add" android:id="@id/oppo_group_add_member" android:title="@string/oppo_add_group_member" />
+    <item android:icon="@oppo:drawable/color_menu_ic_rename" android:id="@id/oppo_view_group_menu_edit" android:title="@string/oppo_rename_group_name" />
+    <item android:icon="@drawable/oppo_tab_ring" android:id="@id/oppo_group_ringtone_set" android:title="@string/oppo_title_menu_group_ringtone_set" />
+</menu>

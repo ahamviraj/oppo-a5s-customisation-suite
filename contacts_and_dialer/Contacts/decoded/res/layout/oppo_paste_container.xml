@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oppo.contacts.widget.DigitsContainer android:orientation="horizontal" android:id="@id/paste_container" android:background="#ff0a1024" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/oppo_dialpad_digits_height" android:layout_above="@id/dialpad_upper"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/paste_number_container" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="310.0" android:layout_marginStart="@dimen/oppo_dial_edittext_padding_left">
+        <com.android.contacts.dialpad.DialEditText android:textSize="@oppo:dimen/TF15" android:textColor="?oppo:C05" android:gravity="bottom|center" android:id="@id/paste_input" android:background="@null" android:focusable="false" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:cursorVisible="false" android:singleLine="true" android:lineSpacingMultiplier="1.0" android:inputType="none" android:textAlignment="gravity" />
+        <TextView android:textSize="@oppo:dimen/TF04" android:textColor="?oppo:C18" android:gravity="center|top" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/oppo_dial_paste_tips" />
+    </LinearLayout>
+    <ImageButton android:gravity="center" android:id="@id/paste_del" android:background="@null" android:layout_width="0.0dip" android:layout_height="fill_parent" android:src="@oppo:drawable/oppo_search_clear_selector" android:layout_weight="50.0" android:paddingStart="@oppo:dimen/M2" android:paddingEnd="@oppo:dimen/M5" />
+</com.oppo.contacts.widget.DigitsContainer>

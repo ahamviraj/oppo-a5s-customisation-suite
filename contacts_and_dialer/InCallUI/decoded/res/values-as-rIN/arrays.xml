@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>অচিহ্নিত</item>
+        <item>বিজ্ঞাপন</item>
+        <item>ইন্সুৰেন্স চেলছ</item>
+        <item>সন্দেহজনক ফ্ৰড</item>
+        <item>হাৰাছিং কল</item>
+        <item>ৰিয়েল ইষ্টেট এজেণ্ট</item>
+        <item>কুৰিয়াৰ আৰু টেকএৱেসমূহ</item>
+        <item>কুৰিয়াৰ আৰু টেকএৱেসমূহ</item>
+        <item>টেক্সি ড্ৰাইভাৰ</item>
+        <item>হেডহাণ্টাৰ</item>
+        <item>বিত্তীয় সেৱা</item>
+        <item>ৰিনোভেশ্বন আৰু মেৰামতি</item>
+        <item>ঘনাই কল কৰা নম্বৰ</item>
+        <item>গ্ৰাহক সেৱা নম্বৰ</item>
+        <item>প্ৰতিবেদন দিয়া সন্দেহজনক নম্বৰ</item>
+    </string-array>
+</resources>

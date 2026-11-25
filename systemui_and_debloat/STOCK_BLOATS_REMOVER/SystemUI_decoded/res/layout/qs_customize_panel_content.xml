@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="bottom" android:id="@id/customizer_header" android:layout_width="fill_parent" android:layout_height="@dimen/qs_panel_footer_height">
+        <TextView android:textSize="@oppo:dimen/TF07" android:textColor="?oppo:C19" android:id="@id/customizer_tips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="14.0dip" android:maxWidth="210.0dip" android:text="@string/qs_customizer_drag_tips" android:maxLines="2" android:layout_alignParentBottom="true" android:layout_marginStart="@oppo:dimen/color_list_item_default_left_margin" android:layout_alignParentStart="true" />
+        <ImageView android:id="@id/customizer_edit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="11.0dip" android:src="@drawable/ic_qs_down" android:layout_alignParentBottom="true" android:contentDescription="@string/accessibility_qs_edit_confirm_button" android:layout_marginEnd="@oppo:dimen/color_list_item_default_left_margin" android:layout_alignEnd="@id/customizer_tips" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <android.support.v7.widget.RecyclerView android:id="@android:id/list" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" android:overScrollMode="never" android:importantForAccessibility="no" />
+    <View android:layout_gravity="bottom" android:id="@id/nav_bar_background" android:background="@color/qs_panel_bottom_driver_color" android:layout_width="fill_parent" android:layout_height="@dimen/navigation_bar_size" />
+</merge>

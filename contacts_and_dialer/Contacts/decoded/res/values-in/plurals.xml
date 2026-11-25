@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d anggota</item>
+        <item quantity="one">%1$d anggota</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d anggota</item>
+        <item quantity="one">%d anggota</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d kontak</item>
+        <item quantity="one">1 kontak</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d Pesan suara</item>
+        <item quantity="one">Pesan suara</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d kontak berasal dari %2$s</item>
+        <item quantity="one">%2$s berisi %1$d kontak</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">Impor gagal. %1$d kontak diimpor</item>
+        <item quantity="one">Impor gagal. %1$d kontak diimpor</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">Ditemukan %d kontak</item>
+        <item quantity="one">Ditemukan 1 kontak</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">MENEMUKAN %1$d KONTAK PERTUKARAN DARING (%2$s)</item>
+        <item quantity="one">MENEMUKAN 1 KONTAK PERTUKARAN DARING (%2$s)</item>
+    </plurals>
+</resources>

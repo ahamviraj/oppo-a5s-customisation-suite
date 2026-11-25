@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="battery_options">
+        <item>ఎల్లప్పుడూ శాతంలో చూపించు</item>
+        <item>ఛార్జింగ్ చేసేటప్పుడు బ్యాటరీ పవర్ యొక్క శాతాన్ని డిస్‌ప్లే చేయండి (డిఫాల్ట్)</item>
+        <item>ఈ ఐకాన్‌ని డిస్‌ప్లే చేయవద్దు</item>
+    </string-array>
+    <string-array name="clock_options">
+        <item>గంటలు, నిమిషాలు మరియు సెకండ్లను ప్రదర్శించండి</item>
+        <item>గంటలు మరియు నిమిషాలు ప్రదర్శించండి (డిఫాల్ట్)</item>
+        <item>ఈ ఐకాన్‌ని డిస్‌ప్లే చేయవద్దు</item>
+    </string-array>
+    <string-array name="nav_bar_buttons">
+        <item>క్లిప్‌బోర్డ్</item>
+        <item>కీ కోడ్</item>
+        <item>కీబోర్డ్ స్విచర్</item>
+        <item>ఏదీ కాదు</item>
+    </string-array>
+    <string-array name="nav_bar_layouts">
+        <item>సాధారణం</item>
+        <item>కాంపాక్ట్</item>
+        <item>ఎడమవైపు ఉంచండి</item>
+        <item>కుడివైపు ఉంచండి</item>
+    </string-array>
+</resources>

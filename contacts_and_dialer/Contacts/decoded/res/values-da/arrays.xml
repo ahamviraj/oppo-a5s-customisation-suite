@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>Vælg fra kontakter</item>
+        <item>Angiv et nummer manuelt</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>Engelsk</item>
+        <item>Forenklet kinesisk</item>
+        <item>Traditionelt kinesisk</item>
+        <item>Japansk</item>
+        <item>Koreansk</item>
+        <item>Russisk</item>
+        <item>Fransk</item>
+        <item>Tysk</item>
+        <item>Dansk</item>
+        <item>Hollandsk</item>
+        <item>Finsk</item>
+        <item>Ungarsk</item>
+        <item>Italiensk</item>
+        <item>Norsk</item>
+        <item>Portugisisk</item>
+        <item>Spansk</item>
+        <item>Svensk</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>Tilføj alligevel</item>
+        <item>Erstat eksisterende kontakt</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>Fjern markering</item>
+        <item>Annonce</item>
+        <item>Forsikringssalg</item>
+        <item>Mistanke om bedrageri</item>
+        <item>Chikaneopkald</item>
+        <item>Ejendomsmæglere</item>
+        <item>Kurer og fastfood</item>
+        <item>Kurer og fastfood</item>
+        <item>Taxachauffør</item>
+        <item>Headhunter</item>
+        <item>Finansielle tjenester</item>
+        <item>Renovering og reparation</item>
+        <item>Hyppigt opkaldte numre</item>
+        <item>Kundeservicenummer</item>
+        <item>Rapporteret mistænkeligt nummer</item>
+    </string-array>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_window_focused="false" android:state_enabled="true" android:drawable="@drawable/color_btn_colorful_white_normal" />
+    <item android:state_window_focused="false" android:state_enabled="false" android:drawable="@drawable/color_btn_colorful_white_disabled" />
+    <item android:state_pressed="true">
+        <nine-patch android:src="@drawable/color_btn_colorful_white_normal" android:alpha="0.3" />
+    </item>
+    <item android:state_focused="true" android:state_enabled="true" android:drawable="@drawable/color_btn_colorful_white_normal" />
+    <item android:state_enabled="true" android:drawable="@drawable/color_btn_colorful_white_normal" />
+    <item android:drawable="@drawable/color_btn_colorful_white_disabled" />
+</selector>

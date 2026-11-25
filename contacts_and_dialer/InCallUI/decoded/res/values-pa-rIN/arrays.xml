@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>ਅਚਿੰਨ੍ਹਿਤ ਕੀਤਾ</item>
+        <item>ਇਸ਼ਤਿਹਾਰ</item>
+        <item>ਬੀਮਾ ਵਿਕਰੀ</item>
+        <item>ਸ਼ੱਕੀ ਧੋਖਾਧੜੀ</item>
+        <item>ਪਰੇਸ਼ਾਨ ਕਰਨ ਵਾਲੀਆਂ ਕਾਲਾਂ</item>
+        <item>ਰੀਅਲ ਇਸਟੇਟ ਏਜੰਟ</item>
+        <item>ਕੂਰੀਅਰ ਅਤੇ ਟੇਕ-ਅਵੇ</item>
+        <item>ਕੂਰੀਅਰ ਅਤੇ ਟੇਕ-ਅਵੇ</item>
+        <item>ਟੈਕਸੀ ਡ੍ਰਾਈਵਰ</item>
+        <item>ਹੈੱਡਹੰਟਰ</item>
+        <item>ਵਿੱਤੀ ਸੇਵਾਵਾਂ</item>
+        <item>ਸੁਧਾਰ ਅਤੇ ਮੁਰੰਮਤ</item>
+        <item>ਅਕਸਰ ਕਾਲ ਕੀਤਾ ਜਾਂਦਾ ਨੰਬਰ</item>
+        <item>ਗਾਹ ਸੇਵਾ ਨੰਬਰ</item>
+        <item>ਰਿਪੋਰਟ ਕੀਤਾ ਸ਼ੱਕੀ ਨੰਬਰ</item>
+    </string-array>
+</resources>

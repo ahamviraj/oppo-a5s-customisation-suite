@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s ja %3$d muuta</item>
+        <item quantity="one">%1$s, %2$s ja %3$d toinen</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">+%s ilmoitusta ryhmässä</item>
+        <item quantity="one">+%s ilmoitus ryhmässä</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">Tämä sovellus: 1/%d ilmoitusluokkaa</item>
+        <item quantity="one">Tämä sovellus: 1/%d ilmoitusluokkaa</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">%d näyttöä Yleistä-kohdassa</item>
+        <item quantity="one">1 näyttö Yleistä-kohdassa</item>
+    </plurals>
+</resources>

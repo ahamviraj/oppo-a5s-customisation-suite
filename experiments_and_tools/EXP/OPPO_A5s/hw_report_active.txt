@@ -1,0 +1,154 @@
+
+=== 1. DEVICE / BUILD INFO ===
+       Model:    CPH1909  (CPH1909)
+       Android:  10  (SDK 29)
+       Build:    CPH1909EX_11_A.46
+       Platform: mt6765  /  mt6765
+       Kernel:   4.9.77+
+       Treble:   true   Slot suffix: ''
+       Uptime:    11:47:04 up 24 min,  0 users,  load average: 20.34, 19.41, 13.92
+
+=== 2. DISPLAY / BACKLIGHT ===
+[PASS] Display up: Physical size: 720x1520, Physical density: 320
+[PASS] Backlight node present (max=2047, current=1327)
+       Hardware range is 2047; qcom-brightness prop = '2400'
+       Android brightness setting: 141  adaptive: 0 (0=off)
+
+=== 3. TOUCHSCREEN ===
+[PASS] Multi-touch input device detected
+       input: name:     "mtk-tpd"
+       input: name:     "ACCDET"
+       input: name:     "touchpanel-input"
+       input: name:     "mtk-kpd"
+       Touch the screen within 6 seconds...
+[PASS] Touch events received (14)
+
+=== 4. CAMERAS ===
+[PASS] Camera service reports 4 camera device(s)
+       Resource cost: 0
+       Facing: Back
+       Resource cost: 0
+       Facing: Front
+       Resource cost: 0
+       Facing: Back
+       Resource cost: 0
+       Facing: Back
+       [init.svc.camerahalserver]: [running]
+       [init.svc.cameraserver]: [running]
+       Opening rear camera app...
+       Opening front camera (selfie) ...
+       Check visually: preview works, photo captures, no crash.
+
+=== 5. FLASHLIGHT ===
+[WARN] No known torch sysfs node (use the quick-settings torch tile to test)
+
+=== 6. AUDIO (speaker / mic / codec) ===
+[PASS] ALSA sound card(s) registered
+       0 [mtsndcard      ]: mt-snd-card - mt-snd-card
+       mt-snd-card
+[PASS] AudioFlinger has output thread
+       Music volume: - STREAM_MUSIC: 
+       Posting a notification sound (check loudspeaker)...
+       Mic test: record 3s with 'am start -a android.provider.MediaStore.RECORD_SOUND' (manual)
+
+=== 7. VIBRATOR ===
+[PASS] Vibrator node: /sys/class/leds/vibrator/activate
+       Vibrated 500 ms - did you feel it?
+
+=== 8. MODEM / IMEI / SIM / NETWORK ===
+[PASS] Baseband/modem firmware loaded: MOLY.LR12A.R2.TC16.SP.V50.5.P97,MOLY.LR12A.R2.TC16.SP.V50.5.P97
+       [init.svc.ril-daemon-mtk]: [running]
+[PASS] IMEI (slot 1 / primary): 869897045006813
+       IMEI (best-effort 2nd): 869897045006813
+       SIM state:        ABSENT,ABSENT   (READY / ABSENT / PIN_REQUIRED per slot)
+       Operator:         Vodafone IN,Vodafone IN  MCC/MNC: 40415,40415
+       Network type:     Unknown,Unknown
+       Phone type:       1,1
+[WARN] No SIM READY (insert SIM / check slot)
+       mSignalStrength=SignalStrength:{mCdma=CellSignalStrengthCdma: cdmaDbm=2147483647 cdmaEcio=2147483647 evdoDbm=2147483647 evdoEcio=2147483647 
+       mServiceState={mVoiceRegState=1(OUT_OF_SERVICE), mDataRegState=1(OUT_OF_SERVICE), mChannelNumber=0, duplexMode()=0, mCellBandwidths=[],
+       mDataConnectionState=0
+       Dialer opened with *#06# - compare IMEIs shown.
+       VoLTE/IMS:  / 
+
+=== 9. WI-FI ===
+[PASS] Wi-Fi is enabled
+[PASS] wlan0 interface exists
+       MAC: 70:dd:a8:ae:0e:58
+       IP: 10.150.18.9/24
+[PASS] Internet reachable via ping 8.8.8.8
+
+=== 10. BLUETOOTH ===
+       bluetooth_on setting = 1
+       enabled: true
+[PASS] Bluetooth adapter address: 70:DD:A8:AE:0E:57
+       Bluetooth looks enabled
+
+=== 11. GPS / LOCATION ===
+       Location mode: 3  (0=off)
+[PASS] GPS provider registered
+       mFixInterval=1000
+       Total number of sv status messages processed, where sv is used in fix: 0
+       Total number of L5 sv status messages processed, where sv is used in fix: 0
+       Used-in-fix constellation types:
+       For a real fix test, open Google Maps / GPS Test outdoors and wait ~2 min.
+
+=== 12. SENSORS ===
+[PASS] Sensor present: accelerometer
+[PASS] Sensor present: proximity
+[PASS] Sensor present: light
+[PASS] Sensor present: magnetic
+[PASS] Sensor present: gyroscope
+       Total sensors listed: 20
+
+=== 13. BATTERY / CHARGING ===
+[PASS] Battery service OK
+       AC powered: false
+       USB powered: true
+       Max charging voltage: 5000000
+       status: 2
+       health: 2
+       level: 86
+       voltage: 4
+       temperature: 0
+
+=== 14. STORAGE / CRITICAL PARTITIONS ===
+       Filesystem      Size  Used Avail Use% Mounted on
+       /dev/block/dm-0  50G  473M   50G   1% /data
+       /data/media      50G  473M   50G   1% /mnt/runtime/full/emulated
+       not present: /mnt/vendor/nvdata
+       not present: /mnt/vendor/protect_f
+       not present: /mnt/vendor/persist
+[PASS] Mounted/exists: /persist (7 entries)
+[WARN] nvdata missing - IMEI/WiFi MAC/BT MAC may be lost
+       External storage mounted: 39FC-171A
+sdcard0
+
+=== 15. USB / OTG ===
+       USB config: mtp,adb / state: mtp,adb
+[PASS] USB power_supply node present
+
+=== 16. FINGERPRINT / FACE / NFC (A5s has none of these) ===
+       Fingerprint HAL: {"service":"Fingerprint Manager","prints":[{"id":0,"count":0,"accept":0,"reject":0,"acquire":0,"lockout":0,"permanentLockout":0,"acceptCrypto":0,"rejectCrypto":0,"acquireCrypto":0,"lockoutCrypto":0,"permanentLockoutCrypto":0}]}
+       NFC feature: 0 (0 = not supported, expected)
+
+=== 17. RECENT KERNEL / HAL ERRORS (hardware related) ===
+       [ 1097.679332] (5)[1020:wificond][wlan][1020]mtk_cfg80211_get_station:(REQ INFO) link speed=650, rssi=-31, BSSID:[da:99:**:**:**:42], TxFail=0, TxTimeOut=0, TxO
+       [ 1100.698367] (5)[1020:wificond][wlan][1020]mtk_cfg80211_get_station:(REQ INFO) link speed=650, rssi=-31, BSSID:[da:99:**:**:**:42], TxFail=0, TxTimeOut=0, TxO
+       [ 1103.718255] (5)[1020:wificond][wlan][1020]mtk_cfg80211_get_station:(REQ INFO) link speed=650, rssi=-31, BSSID:[da:99:**:**:**:42], TxFail=0, TxTimeOut=0, TxO
+       [ 1106.735459] (4)[1020:wificond][wlan][1020]mtk_cfg80211_get_station:(REQ INFO) link speed=650, rssi=-31, BSSID:[da:99:**:**:**:42], TxFail=0, TxTimeOut=0, TxO
+       [ 1109.754911] (5)[1020:wificond][wlan][1020]mtk_cfg80211_get_station:(REQ INFO) link speed=650, rssi=-31, BSSID:[da:99:**:**:**:42], TxFail=0, TxTimeOut=0, TxO
+       [ 1112.778058] (5)[1020:wificond][wlan][1020]mtk_cfg80211_get_station:(REQ INFO) link speed=650, rssi=-31, BSSID:[da:99:**:**:**:42], TxFail=0, TxTimeOut=0, TxO
+       [ 1115.802009] (6)[1020:wificond][wlan][1020]mtk_cfg80211_get_station:(REQ INFO) link speed=650, rssi=-31, BSSID:[da:99:**:**:**:42], TxFail=0, TxTimeOut=0, TxO
+       [ 1118.823052] (5)[1020:wificond][wlan][1020]mtk_cfg80211_get_station:(REQ INFO) link speed=650, rssi=-31, BSSID:[da:99:**:**:**:42], TxFail=0, TxTimeOut=0, TxO
+       [ 1121.842294] (2)[1020:wificond][wlan][1020]mtk_cfg80211_get_station:(REQ INFO) link speed=650, rssi=-31, BSSID:[da:99:**:**:**:42], TxFail=0, TxTimeOut=0, TxO
+       [ 1124.861437] (4)[1020:wificond][wlan][1020]mtk_cfg80211_get_station:(REQ INFO) link speed=650, rssi=-31, BSSID:[da:99:**:**:**:42], TxFail=0, TxTimeOut=0, TxO
+       [ 1127.880475] (2)[1020:wificond][wlan][1020]mtk_cfg80211_get_station:(REQ INFO) link speed=650, rssi=-31, BSSID:[da:99:**:**:**:42], TxFail=0, TxTimeOut=0, TxO
+       [ 1130.903364] (4)[1020:wificond][wlan][1020]mtk_cfg80211_get_station:(REQ INFO) link speed=650, rssi=-31, BSSID:[da:99:**:**:**:42], TxFail=0, TxTimeOut=0, TxO
+       [ 1133.924588] (5)[1020:wificond][wlan][1020]mtk_cfg80211_get_station:(REQ INFO) link speed=650, rssi=-31, BSSID:[da:99:**:**:**:42], TxFail=0, TxTimeOut=0, TxO
+       [ 1136.350597] (5)[1819:main_thread][wlan][1819]qmProcessPktWithReordering:(QM ERROR) Reordering but no BA agreement for STA[0] TID[3]
+       [ 1136.942521] (0)[1020:wificond][wlan][1020]mtk_cfg80211_get_station:(REQ INFO) link speed=650, rssi=-31, BSSID:[da:99:**:**:**:42], TxFail=0, TxTimeOut=0, TxO
+
+=== SUMMARY ===
+PASS: 23   WARN: 3   FAIL: 0
+Report saved to /sdcard/hw_report.txt  (pull with: adb pull /sdcard/hw_report.txt)

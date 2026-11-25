@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="true" android:state_selected="true" android:color="#FF5AFFAA" />
+    <item android:state_enabled="true" android:state_pressed="true" android:color="#FF5AFFAA" />
+    <item android:state_focused="true" android:state_enabled="true" android:color="#FF5AFFAA" />
+    <item android:state_enabled="true" android:color="#FF96A2C4" />
+    <item android:state_enabled="false" android:state_selected="true" android:color="#FF5AFFAA" />
+    <item android:state_enabled="false" android:color="#4096A2C4" />
+</selector>

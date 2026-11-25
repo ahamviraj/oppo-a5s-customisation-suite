@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d liiget</item>
+        <item quantity="one">%1$d liige</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d liiget</item>
+        <item quantity="one">%d liige</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d kontakti</item>
+        <item quantity="one">1 kontakt</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d häälsõnumit</item>
+        <item quantity="one">Kõnepost</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d kontakti pärinevad kontolt %2$s</item>
+        <item quantity="one">Konto %2$s sisaldab %1$d kontakti</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">Importimine ebaõnnestus. Imporditi %1$d kontakti</item>
+        <item quantity="one">Importimine ebaõnnestus. Imporditi %1$d kontakt</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">%d KONTAKTI ON LEITUD</item>
+        <item quantity="one">1 KONTAKT ON LEITUD</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">LEITI %1$d EXCHANGE’I VÕRGUKONTAKTI (%2$s)</item>
+        <item quantity="one">LEITI 1 EXCHANGE’I VÕRGUKONTAKT (%2$s)</item>
+    </plurals>
+</resources>

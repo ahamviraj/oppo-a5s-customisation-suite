@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">Ingiza PIN ya SIM. Umesalia na majaribio %d.</item>
+        <item quantity="one">Ingiza PIN ya SIM. Umesalia na jaribio %d. Utahitajika kuwasiliana na mtoa huduma ili akusaidie kufungua ifaa ikiwa sio sahihi tena.</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">SIM sasa zimelemazwa. Tafadhali ingiza misimbo ya PUK ili uendelee. Umesalia na majaribio %d. SIM italemazwa kabisa ikiwa hutafaulu tena. Tafadhali wasiliana na watoa huduma kwa maelezo zaidi.</item>
+        <item quantity="one">Sasa SIM imelemazwa. Tafadhali ingiza msimbo wa PUK ili uendelee. Umesalia na majaribio %d. SIM italemazwa kabisa ikiwa hutafaulu tena. Tafadhali wasiliana na mtoa huduma kwa maelezo zaidi.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">PIN isiyo sahihi ya SIM. Umesalia na majaribio %d.</item>
+        <item quantity="one">PIN isiyo sahihi ya SIM. Umesalia na jaribio %d. Utahitajika kuwasiliana na mtoa huduma ili akusaidie kufungua ifaa ikiwa sio sahihi tena.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">Msimbo wa PUK ya SIM sio sahihi. Umesalia na majaribio %d. SIM zitalemazwa kabisa ikia sio sahihi tena.</item>
+        <item quantity="one">Msimbo wa PUK ya SIM sio sahihi. Umesalia na jaribio %d. SIM italemazwa kabisa ikiwa sio sahihi tena.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">Kifaa kimefungwa kwa saa %d. Tafadhali thibitisha nenosiri.</item>
+        <item quantity="one">Kifaa kimefungwa kwa saa %d. Tafadhali thibitisha nenosiri.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">Kifaa kimefungwa kwa saa %d. Tafadhali thibitisha mchoro wa kufungua.</item>
+        <item quantity="one">Kifaa kimefungwa kwa saa %d. Tafadhali thibitisha mchoro wa kufungua.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">Kifaa kimefungwa kwa saa %d. Tafadhali thibitisha PIN.</item>
+        <item quantity="one">Kifaa kimefungwa kwa saa %d. Tafadhali thibitisha PIN.</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s na vipengele vingine %3$d</item>
+        <item quantity="one">%1$s, %2$s na vipengele vingine %3$d</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">Bado kuna taarifa %s katika kikundi hiki.</item>
+        <item quantity="one">Bado kuna taarifa %s katika kikundi hiki.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">Kategoria 1 ya taarifa imebainishwa kwa programu hii (%d kwa ujumla)</item>
+        <item quantity="one">Kategoria 1 ya taarifa imebainishwa kwa programu hii (%d kwa ujumla)</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">Skrini %d katika Maelezo ya Jumla</item>
+        <item quantity="one">Skrini moja katika Maelezo ya Jumla</item>
+    </plurals>
+</resources>

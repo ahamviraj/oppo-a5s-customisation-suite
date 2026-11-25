@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.keyguard.sliding.supervooc.KeyguardSuperVoocContainer android:layout_gravity="center" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.android.keyguard.sliding.supervooc.KeyguardSuperVoocBackgroundView android:layout_gravity="center|top" android:id="@id/supervooc_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <include android:id="@id/supervooc_logo_text" layout="@layout/keyguard_supervooc_text_and_logo_view" />
+</com.android.keyguard.sliding.supervooc.KeyguardSuperVoocContainer>

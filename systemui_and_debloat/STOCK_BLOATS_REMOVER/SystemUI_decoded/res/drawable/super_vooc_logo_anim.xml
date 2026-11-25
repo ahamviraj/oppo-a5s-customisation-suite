@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list android:oneshot="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:duration="50" android:drawable="@drawable/super_pikachu__logo_00" />
+    <item android:duration="50" android:drawable="@drawable/super_pikachu__logo_01" />
+    <item android:duration="50" android:drawable="@drawable/super_pikachu__logo_02" />
+    <item android:duration="50" android:drawable="@drawable/super_pikachu__logo_03" />
+    <item android:duration="50" android:drawable="@drawable/super_pikachu__logo_04" />
+    <item android:duration="50" android:drawable="@drawable/super_pikachu__logo_05" />
+    <item android:duration="50" android:drawable="@drawable/super_pikachu__logo_06" />
+    <item android:duration="50" android:drawable="@drawable/super_pikachu__logo_07" />
+    <item android:duration="50" android:drawable="@drawable/super_pikachu__logo_08" />
+    <item android:duration="50" android:drawable="@drawable/super_pikachu__logo_09" />
+    <item android:duration="50" android:drawable="@drawable/super_pikachu__logo_10" />
+    <item android:duration="50" android:drawable="@drawable/super_pikachu__logo_11" />
+    <item android:duration="50" android:drawable="@drawable/super_pikachu__logo_12" />
+    <item android:duration="50" android:drawable="@drawable/super_pikachu__logo_13" />
+    <item android:duration="50" android:drawable="@drawable/super_pikachu__logo_14" />
+    <item android:duration="50" android:drawable="@drawable/super_pikachu__logo_15" />
+    <item android:duration="50" android:drawable="@drawable/super_pikachu__logo_16" />
+    <item android:duration="50" android:drawable="@drawable/super_pikachu__logo_17" />
+    <item android:duration="50" android:drawable="@drawable/super_pikachu__logo_18" />
+    <item android:duration="50" android:drawable="@drawable/super_pikachu__logo_19" />
+    <item android:duration="50" android:drawable="@drawable/super_pikachu__logo_20" />
+</animation-list>

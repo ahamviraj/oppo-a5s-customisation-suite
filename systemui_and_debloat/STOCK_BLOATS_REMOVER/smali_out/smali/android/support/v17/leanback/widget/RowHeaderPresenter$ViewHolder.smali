@@ -1,0 +1,45 @@
+.class public Landroid/support/v17/leanback/widget/RowHeaderPresenter$ViewHolder;
+.super Landroid/support/v17/leanback/widget/Presenter$ViewHolder;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Landroid/support/v17/leanback/widget/RowHeaderPresenter;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "ViewHolder"
+.end annotation
+
+
+# instance fields
+.field mOriginalTextColor:I
+
+.field mSelectLevel:F
+
+.field mUnselectAlpha:F
+
+
+# direct methods
+.method public constructor <init>(Landroid/view/View;)V
+    .locals 0
+
+    invoke-direct {p0, p1}, Landroid/support/v17/leanback/widget/Presenter$ViewHolder;-><init>(Landroid/view/View;)V
+
+    #disallowed odex opcode
+    #return-void-no-barrier
+    nop
+.end method
+
+
+# virtual methods
+.method public final getSelectLevel()F
+    .locals 1
+
+    #disallowed odex opcode
+    #iget-quick v0, p0, field@0x14
+    nop
+
+    return v0
+.end method

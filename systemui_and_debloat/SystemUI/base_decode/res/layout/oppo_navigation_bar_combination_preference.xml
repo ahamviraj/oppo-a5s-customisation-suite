@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/navigation_key_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="?android:listPreferredItemHeightSmall" android:paddingStart="@oppo:dimen/M9" android:paddingEnd="@oppo:dimen/M3">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/preference_icon1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layoutDirection="ltr" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/preference_icon2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layoutDirection="ltr" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/preference_icon3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layoutDirection="ltr" />
+        <View android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <CheckBox android:layout_gravity="end|center" android:id="@id/preference_check" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:button="@oppo:drawable/oppo_btn_radio" />
+    </LinearLayout>
+    <ImageView android:gravity="bottom" android:id="@id/color_preference_divider" android:background="@oppo:drawable/color_divider_preference_default" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

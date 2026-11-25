@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list android:oneshot="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:duration="33" android:drawable="@drawable/fingerprint_fadeout1_00" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_fadeout1_01" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_fadeout1_02" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_fadeout1_03" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_fadeout1_04" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_fadeout1_05" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_fadeout1_06" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_fadeout1_07" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_fadeout1_08" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_fadeout1_09" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_fadeout1_10" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_fadeout1_11" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_fadeout1_12" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_fadeout1_13" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_fadeout1_14" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_fadeout1_15" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_fadeout1_16" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_fadeout1_17" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_fadeout1_18" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_fadeout1_19" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_fadeout1_20" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_fadeout1_21" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_fadeout1_22" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_fadeout1_23" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_fadeout1_24" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_fadeout1_25" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_fadeout1_26" />
+    <item android:duration="33" android:drawable="@drawable/fingerprint_fadeout1_27" />
+</animation-list>

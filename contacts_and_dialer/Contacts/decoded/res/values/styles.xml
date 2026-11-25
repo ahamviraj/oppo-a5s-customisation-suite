@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ActionBarStyle" parent="@oppo:style/Widget.OPPO.ActionBar">
+        <item name="android:background">@color/actionbar_background_color</item>
+        <item name="android:backgroundStacked">@color/actionbar_background_color</item>
+        <item name="android:titleTextStyle">@style/PixelActionBarTitle</item>
+    </style>
+    <style name="PixelActionBarTitle">
+        <item name="android:textColor">#fff0f4ff</item>
+        <item name="android:textSize">@oppo:dimen/TF07</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="ActivityBaseTheme" parent="@oppo:style/Theme.OPPO.ColorTheme1">
+        <item name="android:actionBarStyle">@style/ActionBarStyle</item>
+        <item name="android:windowTranslucentStatus">false</item>
+        <item name="oppo:colorAddTranslucentDecorBgView">true</item>
+    </style>
+    <style name="ActivityBaseThemeUpDone" parent="@style/ActivityBaseTheme">
+        <item name="android:windowAnimationStyle">@style/ActivityUpDownAnim</item>
+    </style>
+    <style name="ActivityDialog" parent="@oppo:style/Theme.OPPO">
+        <item name="android:windowAnimationStyle">@style/ActivityDialogAnimation</item>
+        <item name="oppo:colorCustomLayoutWidth">true</item>
+    </style>
+    <style name="ActivityDialog.UpDown" parent="@oppo:style/Theme.OPPO">
+        <item name="android:windowAnimationStyle">@style/ActivityDialogAnimation.UpDown</item>
+        <item name="oppo:colorCustomLayoutWidth">true</item>
+    </style>
+    <style name="ActivityDialogAnimation">
+        <item name="android:windowEnterAnimation">@oppo:anim/oppo_open_slide_enter</item>
+        <item name="android:windowExitAnimation">@oppo:anim/oppo_close_slide_exit</item>
+    </style>
+    <style name="ActivityDialogAnimation.UpDown" parent="@style/ActivityDialogAnimation">
+        <item name="android:windowEnterAnimation">@oppo:anim/oppo_push_up_enter_activitydialog</item>
+        <item name="android:windowExitAnimation">@oppo:anim/oppo_push_down_exit_activitydialog</item>
+    </style>
+    <style name="ActivityUpDownAnim">
+        <item name="android:activityOpenEnterAnimation">@oppo:anim/oppo_push_up_enter_activitydialog</item>
+        <item name="android:activityOpenExitAnimation">@oppo:anim/oppo_zoom_fade_exit</item>
+        <item name="android:activityCloseEnterAnimation">@oppo:anim/oppo_close_slide_enter</item>
+        <item name="android:activityCloseExitAnimation">@oppo:anim/oppo_close_slide_exit</item>
+    </style>
+    <style name="BackgroundOnly" parent="@oppo:style/Theme.OPPO">
+        <item name="android:windowBackground">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:windowNoDisplay">true</item>
+    </style>
+    <style name="BackgroundOnlyTheme" parent="@oppo:style/Theme.OPPO">
+        <item name="android:windowBackground">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+    <style name="ContactDetailItemType">
+        <item name="android:textAppearance">?android:textAppearanceSmall</item>
+        <item name="android:textSize">@oppo:dimen/TD05</item>
+        <item name="android:textColor">#ff96a2c4</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:layout_gravity">center_vertical</item>
+        <item name="android:singleLine">true</item>
+    </style>
+    <style name="ContactDetailLagerItemType">
+        <item name="android:textSize">@oppo:dimen/TD10</item>
+        <item name="android:textColor">#fff0f4ff</item>
+    </style>
+    <style name="ContactListFilterTheme" parent="@oppo:style/Theme.OPPO">
+        <item name="android:listViewStyle">@style/ListViewStyle</item>
+    </style>
+    <style name="ContactListFilterThemeUpDone" parent="@style/ContactListFilterTheme">
+        <item name="android:windowAnimationStyle">@style/ActivityUpDownAnim</item>
+    </style>
+    <style name="ContactPickerLayout" parent="@style/ContactPickerTheme">
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">fill_parent</item>
+    </style>
+    <style name="ContactPickerTheme" parent="@style/PeopleActionBarShadowTheme">
+        <item name="list_item_height">?android:listPreferredItemHeightSmall</item>
+    </style>
+    <style name="ContactPickerTheme_HintText" parent="@style/ContactPickerTheme">
+        <item name="oppo:colorWindowActionBarFullscreenDecorLayout">?oppo:colorActionBarHintTextLayout</item>
+    </style>
+    <style name="ContactPickerTheme_UpDown" parent="@style/ContactPickerTheme">
+        <item name="android:windowAnimationStyle">@style/ActivityUpDownAnim</item>
+    </style>
+    <style name="ContactPickerTheme_UpDown_HintText" parent="@style/ContactPickerTheme_UpDown">
+        <item name="oppo:colorWindowActionBarFullscreenDecorLayout">?oppo:colorActionBarHintTextLayout</item>
+    </style>
+    <style name="DialogTheme" parent="@oppo:style/Theme.OPPO.Dialog.Alert">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowNoDisplay">true</item>
+    </style>
+    <style name="DimDialogStyle" parent="@oppo:style/AlertDialog.OPPO">
+        <item name="android:backgroundDimEnabled">true</item>
+    </style>
+    <style name="EditorActivityTheme" parent="@style/PeopleTheme">
+        <item name="android:windowBackground">@drawable/list_background_holo</item>
+        <item name="android:colorBackground">#ff0a1024</item>
+        <item name="android:statusBarColor">#ff0a1024</item>
+        <item name="android:navigationBarColor">#ff0a1024</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:textColorPrimary">#fff0f4ff</item>
+        <item name="android:textColorSecondary">#ff96a2c4</item>
+        <item name="android:textColorHint">#ff96a2c4</item>
+        <item name="android:editTextColor">#fff0f4ff</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:listViewStyle">@style/ListViewStyle</item>
+        <item name="android:windowAnimationStyle">@style/ActivityUpDownAnim</item>
+    </style>
+    <style name="EmeAnimation">
+        <item name="android:windowEnterAnimation">@null</item>
+        <item name="android:windowExitAnimation">@null</item>
+    </style>
+    <style name="EmergencyActivityTheme" parent="@oppo:style/Theme.OPPO">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowAnimationStyle">@style/EmeAnimation</item>
+    </style>
+    <style name="LeftPaddingDividerStyle"><item name="android:background">#ff1b294b</item><item name="android:layout_width">fill_parent</item><item name="android:layout_height">1.0dip</item></style>
+    <style name="ListViewStyle" parent="@oppo:style/Widget.OPPO.ListView">
+        <item name="android:background">@drawable/list_background_holo</item>
+        <item name="android:cacheColorHint">#00000000</item>
+        <item name="android:overScrollMode">always</item>
+    </style>
+    <style name="MarkActivityTheme" parent="@oppo:style/Theme.OPPO.Dialog.Alert">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+    <style name="MarkedActivityTheme" parent="@style/PeopleTheme">
+        <item name="android:listViewStyle">@style/ListViewStyle</item>
+        <item name="android:windowAnimationStyle">@style/ActivityUpDownAnim</item>
+        <item name="android:windowDisablePreview">true</item>
+        <item name="list_item_height">?android:listPreferredItemHeight</item>
+    </style>
+    <style name="NoPaddingDividerStyle">
+        <item name="android:background">@color/oppo_dialpad_parting_line</item>
+    </style>
+    <style name="NoTitleBarTheme" parent="@oppo:style/Theme.OPPO.ColorTheme1">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+    </style>
+    <style name="NonPhoneActivityTheme" parent="@android:style/Theme.Translucent.NoTitleBar" />
+    <style name="OppoCallDetailActivityTheme" parent="@style/PeopleTheme">
+        <item name="android:windowBackground">@drawable/list_background_holo</item>
+        <item name="android:colorBackground">#ff0a1024</item>
+        <item name="android:statusBarColor">#ff0a1024</item>
+        <item name="android:navigationBarColor">#ff0a1024</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="OppoDetailActivityTheme" parent="@style/PeopleTheme">
+        <item name="android:windowBackground">@drawable/list_background_holo</item>
+        <item name="android:colorBackground">#ff0a1024</item>
+        <item name="android:statusBarColor">#ff0a1024</item>
+        <item name="android:navigationBarColor">#ff0a1024</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="OppoEditTextStyle">
+        <item name="android:textSize">@oppo:dimen/TD09</item>
+        <item name="android:textColor">#fff0f4ff</item>
+    </style>
+    <style name="OppoFloatPanelButtonStyle">
+        <item name="android:textSize">@oppo:dimen/TF06</item>
+        <item name="android:textColor">?oppo:C12</item>
+        <item name="android:ellipsize">none</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">@dimen/oppo_textview_floatpanel_button_height</item>
+        <item name="android:paddingStart">@oppo:dimen/M6</item>
+        <item name="android:paddingEnd">@oppo:dimen/M6</item>
+    </style>
+    <style name="PeopleActionBarShadowTheme" parent="@oppo:style/Theme.OPPO">
+        <item name="android:textColorPrimary">@color/primary_text_color</item>
+        <item name="android:textColorSecondary">@color/secondary_text_color</item>
+        <item name="android:listViewStyle">@style/ListViewStyle</item>
+        <item name="contact_browser_list_padding_left">16.0dip</item>
+        <item name="contact_browser_list_padding_right">0.0dip</item>
+        <item name="contact_browser_background">@android:color/transparent</item>
+        <item name="list_item_height">?android:listPreferredItemHeight</item>
+        <item name="list_section_header_height">24.0dip</item>
+        <item name="activated_background">@drawable/list_item_activated_background</item>
+        <item name="section_header_background">@drawable/list_title_holo</item>
+        <item name="list_item_divider">@oppo:drawable/color_divider_horizontal_without_padding</item>
+        <item name="list_item_padding_top">@oppo:dimen/M5</item>
+        <item name="list_item_padding_right">0.0dip</item>
+        <item name="list_item_padding_bottom">@oppo:dimen/M5</item>
+        <item name="list_item_padding_left">0.0dip</item>
+        <item name="list_item_gap_between_image_and_text">@oppo:dimen/M5</item>
+        <item name="list_item_gap_between_label_and_data">5.0dip</item>
+        <item name="list_item_call_button_padding">14.0dip</item>
+        <item name="list_item_vertical_divider_margin">5.0dip</item>
+        <item name="list_item_presence_icon_margin">4.0dip</item>
+        <item name="list_item_presence_icon_size">16.0dip</item>
+        <item name="list_item_photo_size">@dimen/contact_browser_list_item_photo_size</item>
+        <item name="list_item_profile_photo_size">70.0dip</item>
+        <item name="list_item_prefix_highlight_color">?oppo:C05</item>
+        <item name="list_item_header_text_indent">15.0dip</item>
+        <item name="list_item_header_text_size">@oppo:dimen/TF06</item>
+        <item name="list_item_header_height">@dimen/oppo_pinned_header_height</item>
+        <item name="list_item_header_underline_height">1.0dip</item>
+        <item name="list_item_contacts_count_text_color">@color/contact_count_text_color</item>
+        <item name="list_item_text_indent">@oppo:dimen/M4</item>
+        <item name="list_item_contacts_count_text_size">@oppo:dimen/TD05</item>
+        <item name="list_item_data_width_weight">5</item>
+        <item name="list_item_label_width_weight">3</item>
+        <item name="favorites_padding_bottom">0.0dip</item>
+    </style>
+    <style name="PeopleTheme" parent="@oppo:style/Theme.OPPO.ColorTheme1">
+        <item name="oppo:C12">#ff0a1024</item>
+        <item name="oppo:C16">#ff96a2c4</item>
+        <item name="oppo:C20">#fff0f4ff</item>
+        <item name="oppo:C18">#ff96a2c4</item>
+        <item name="oppo:C17">#ff96a2c4</item>
+        <item name="oppo:C26">#ff121c38</item>
+        <item name="oppo:C05">#ff5affaa</item>
+        <item name="android:windowBackground">@drawable/list_background_holo</item>
+        <item name="android:colorBackground">@color/background_dialer_white</item>
+        <item name="android:textColorPrimary">@color/primary_text_color</item>
+        <item name="android:textColorSecondary">@color/secondary_text_color</item>
+        <item name="android:listViewStyle">@style/ListViewStyle</item>
+        <item name="contact_browser_list_padding_left">16.0dip</item>
+        <item name="contact_browser_list_padding_right">0.0dip</item>
+        <item name="contact_browser_background">@android:color/transparent</item>
+        <item name="list_item_height">?android:listPreferredItemHeightSmall</item>
+        <item name="list_section_header_height">24.0dip</item>
+        <item name="activated_background">@drawable/list_item_activated_background</item>
+        <item name="section_header_background">@drawable/list_title_holo</item>
+        <item name="list_item_divider">@oppo:drawable/color_divider_horizontal_without_padding</item>
+        <item name="list_item_padding_top">@oppo:dimen/M5</item>
+        <item name="list_item_padding_right">0.0dip</item>
+        <item name="list_item_padding_bottom">@oppo:dimen/M5</item>
+        <item name="list_item_padding_left">0.0dip</item>
+        <item name="list_item_gap_between_image_and_text">@oppo:dimen/M5</item>
+        <item name="list_item_gap_between_label_and_data">5.0dip</item>
+        <item name="list_item_call_button_padding">14.0dip</item>
+        <item name="list_item_vertical_divider_margin">5.0dip</item>
+        <item name="list_item_presence_icon_margin">4.0dip</item>
+        <item name="list_item_presence_icon_size">16.0dip</item>
+        <item name="list_item_photo_size">@dimen/contact_browser_list_item_photo_size</item>
+        <item name="list_item_profile_photo_size">70.0dip</item>
+        <item name="list_item_prefix_highlight_color">?oppo:C05</item>
+        <item name="list_item_header_text_indent">15.0dip</item>
+        <item name="list_item_header_text_size">@oppo:dimen/TF06</item>
+        <item name="list_item_header_height">@dimen/oppo_pinned_header_height</item>
+        <item name="list_item_header_underline_height">1.0dip</item>
+        <item name="list_item_contacts_count_text_color">@color/contact_count_text_color</item>
+        <item name="list_item_text_indent">@oppo:dimen/M4</item>
+        <item name="list_item_contacts_count_text_size">@oppo:dimen/TD05</item>
+        <item name="list_item_data_width_weight">5</item>
+        <item name="list_item_label_width_weight">3</item>
+        <item name="favorites_padding_bottom">0.0dip</item>
+    </style>
+    <style name="PeopleThemeTab" parent="@style/PeopleTheme">
+        <item name="oppo:C12">#ff0a1024</item>
+        <item name="oppo:C16">#ff96a2c4</item>
+        <item name="oppo:colorBottomMenuViewBackground">@oppo:drawable/color_split_menu_view_bg</item>
+        <item name="android:windowBackground">@drawable/list_background_holo</item>
+        <item name="android:colorBackground">@color/background_dialer_white</item>
+        <item name="android:statusBarColor">#ff0a1024</item>
+        <item name="android:navigationBarColor">#ff0a1024</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="list_item_height_large">?android:listPreferredItemHeight</item>
+    </style>
+    <style name="QuickContactListItemStyle">
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">?android:listPreferredItemHeight</item>
+    </style>
+    <style name="QuickContactListItemTextWrapperStyle">
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:background">?android:selectableItemBackground</item>
+        <item name="android:paddingLeft">16.0dip</item>
+        <item name="android:paddingRight">16.0dip</item>
+        <item name="android:layout_width">0.0dip</item>
+        <item name="android:layout_height">fill_parent</item>
+        <item name="android:layout_weight">1.0</item>
+    </style>
+    <style name="SelectContactTheme" parent="@style/PeopleTheme">
+        <item name="android:windowAnimationStyle">@style/ActivityUpDownAnim</item>
+    </style>
+    <style name="Theme.QuickContact" parent="@oppo:style/Theme.OPPO">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:listViewStyle">@style/ListViewStyle</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+    </style>
+    <style name="VoicemailPlaybackLayoutButtonStyle">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="color_calllog_small_text">
+        <item name="android:textSize">@oppo:dimen/TD05</item>
+        <item name="android:textColor">#ff96a2c4</item>
+    </style>
+    <style name="color_contact_data_spinner">
+        <item name="android:textAppearance">?android:textAppearanceLarge</item>
+        <item name="android:textSize">@oppo:dimen/TD08</item>
+        <item name="android:textColor">#ff5affaa</item>
+        <item name="android:gravity">start|center</item>
+        <item name="android:paddingStart">0.0dip</item>
+    </style>
+    <style name="color_contact_large_text">
+        <item name="android:textAppearance">?android:textAppearanceLarge</item>
+        <item name="android:textSize">@oppo:dimen/TD09</item>
+        <item name="android:textColor">#fff0f4ff</item>
+    </style>
+    <style name="color_contact_small_text">
+        <item name="android:textAppearance">?android:textAppearanceSmall</item>
+        <item name="android:textSize">@oppo:dimen/TD05</item>
+        <item name="android:textColor">#ff96a2c4</item>
+    </style>
+    <style name="oppo_contact_data">
+        <item name="android:textAppearance">?android:textAppearanceLarge</item>
+        <item name="android:textSize">@oppo:dimen/TD08</item>
+        <item name="android:textColor">#fff0f4ff</item>
+        <item name="android:textColorHint">#ff96a2c4</item>
+        <item name="android:gravity">center|left</item>
+        <item name="android:paddingLeft">@oppo:dimen/M5</item>
+    </style>
+    <style name="oppo_contact_data_spinner">
+        <item name="android:textAppearance">?android:textAppearanceLarge</item>
+        <item name="android:textSize">@oppo:dimen/TD08</item>
+        <item name="android:textColor">#fff0f4ff</item>
+        <item name="android:gravity">start|center</item>
+        <item name="android:paddingStart">0.0dip</item>
+    </style>
+    <style name="oppo_contact_header_view">
+        <item name="android:layout_width">@dimen/contact_browser_list_item_photo_size</item>
+        <item name="android:layout_height">@dimen/contact_browser_list_item_photo_size</item>
+        <item name="android:scaleType">centerCrop</item>
+    </style>
+    <style name="oppo_contact_large_text">
+        <item name="android:textAppearance">?android:textAppearanceLarge</item>
+        <item name="android:textSize">@oppo:dimen/TD13</item>
+    </style>
+    <style name="oppo_contact_small_text">
+        <item name="android:textAppearance">?android:textAppearanceSmall</item>
+        <item name="android:textSize">@oppo:dimen/TD06</item>
+        <item name="android:textColor">#ff96a2c4</item>
+    </style>
+    <style name="oppo_list_item_secondly_view">
+        <item name="android:textAppearance">?android:textAppearanceSmall</item>
+        <item name="android:textColor">@oppo:color/oppo_list_text_color_small</item>
+    </style>
+    <style name="oppo_sim_edit_contact_label">
+        <item name="android:textAppearance">?android:textAppearanceLarge</item>
+        <item name="android:textSize">@oppo:dimen/TD13</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:gravity">center|left</item>
+        <item name="android:paddingLeft">@oppo:dimen/M5</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:maxLength">@integer/oppo_defult_max_length</item>
+    </style>
+</resources>

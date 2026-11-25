@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/edit_header1" android:paddingBottom="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@oppo:dimen/TF07" android:textColor="@android:color/black" android:ellipsize="end" android:id="@id/edit_shortcut_tool_title_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/coloros_ep_edit_shortcut_tool_title" android:maxLines="1" android:layout_marginStart="@dimen/coloros_ep_smart_edit_margin_start" android:layout_marginEnd="@dimen/coloros_ep_smart_edit_margin_end" />
+    <TextView android:textSize="@oppo:dimen/TF04" android:textColor="#ff7d7d7d" android:ellipsize="end" android:id="@id/edit_shortcut_tool_summary_view" android:paddingBottom="@dimen/coloros_ep_smart_edit_summary_padding_bottom" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dip" android:text="@string/coloros_ep_edit_shortcut_tool_summary_not" android:maxLines="1" android:layout_below="@id/edit_shortcut_tool_title_view" android:layout_marginStart="@dimen/coloros_ep_smart_edit_margin_start" android:layout_marginEnd="@dimen/coloros_ep_smart_edit_margin_end" />
+</RelativeLayout>

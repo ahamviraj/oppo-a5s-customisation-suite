@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d உறுப்பினர்கள்</item>
+        <item quantity="one">%1$d உறுப்பினர்கள்</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d உறுப்பினர்கள்</item>
+        <item quantity="one">%d உறுப்பினர்</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d தொடர்புகள்</item>
+        <item quantity="one">1 தொடர்பு</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d குரல் அஞ்சல்கள்</item>
+        <item quantity="one">குரலஞ்சல்</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d தொடர்புகள், %2$s-ஐச் சேர்ந்தவை</item>
+        <item quantity="one">%2$s -இல் %1$d தொடர்பு உள்ளது</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">இறக்குதல் தோல்வி. %1$d தொடர்புகள் இறக்கப்பட்டன</item>
+        <item quantity="one">இறக்குதல் தோல்வி. %1$d தொடர்புகள் இறக்கப்பட்டன</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">%d தொடர்புகள் உள்ளன</item>
+        <item quantity="one">1 தொடர்பு உள்ளது</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">%1$d ஆன்லைன் பரிமாற்றத் தொடர்புகள் கண்டறியப்பட்டன (%2$s)</item>
+        <item quantity="one">1 ஆன்லைன் பரிமாற்றத் தொடர்பு கண்டறியப்பட்டது (%2$s)</item>
+    </plurals>
+</resources>

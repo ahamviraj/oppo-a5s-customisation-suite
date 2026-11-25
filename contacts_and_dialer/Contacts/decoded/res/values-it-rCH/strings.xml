@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="batch_delete_contacts">Elimina gruppo</string>
+    <string name="cancel">Cancella</string>
+    <string name="contactPickerActivityTitle">Seleziona contatti</string>
+    <string name="display_setting">Contatti da visualizzare</string>
+    <string name="emergency_enable_radio_dialog_title">"Solo chiamate d'emergenza"</string>
+    <string name="manual_merge">Un. manualm. i contatti duplicati</string>
+    <string name="menu_done">Eseguito</string>
+    <string name="open_android_step_2">2. Toccando \"Avanti\" si attiva automaticamente il Bluetooth di questo telefono</string>
+    <string name="open_iphone_step_2">2. Toccando \"Avanti\" si attiva automaticamente il Bluetooth di questo telefono</string>
+    <string name="oppo_cmcc_network_sms_group_chat">China Mobile RCS Group Chat</string>
+    <string name="oppo_delete_sellect_group">Elimina %1$s gruppi</string>
+    <string name="oppo_import_from_sdcard">Importa da memoria</string>
+    <string name="oppo_import_sim_contacts">Importa contatti da scheda SIM</string>
+    <string name="oppo_no_phonenumber_tips">Nessun numero presente per questo contatto. Questo contatto non può essere aggiunto alla lista nera</string>
+    <string name="oppo_option_cancellall">Cancella</string>
+    <string name="oppo_share_visibile_contacts_title">CONDIVIDI CONTATTI</string>
+    <string name="oppo_title_export_phonebook_title">ESPORTA CONTATTI</string>
+    <string name="oppo_title_import_phonebook_title">IMPORTA CONTATTI</string>
+    <string name="ted_cmcc_brand">I dati sono forniti da China Mobile Internet.</string>
+</resources>

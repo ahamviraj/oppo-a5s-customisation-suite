@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center" android:id="@id/sim2_dial_btn" android:background="@drawable/sim2_dial_btn_src_selector" android:layout_width="@dimen/oppo_dial_btn_layout_width" android:layout_height="fill_parent" android:layout_weight="1.0" android:paddingStart="@dimen/oppo_dial_btn2_paddingLeft" android:paddingEnd="@dimen/oppo_dial_btn2_paddingRight"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textSize="@oppo:dimen/TF05" android:textColor="?oppo:C12" android:ellipsize="end" android:id="@id/sim2_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/oppo_dial_btn_text_width" android:maxLines="2" android:layout_centerInParent="true" />
+    </LinearLayout>
+</RelativeLayout>

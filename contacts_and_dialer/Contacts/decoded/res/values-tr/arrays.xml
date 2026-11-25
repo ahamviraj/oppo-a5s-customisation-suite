@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>Kişilerden seçin</item>
+        <item>Bir numarayı elle girin</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>İngilizce</item>
+        <item>Basitleştirilmiş Çince</item>
+        <item>Geleneksel Çince</item>
+        <item>Japonca</item>
+        <item>Korece</item>
+        <item>Rusça</item>
+        <item>Fransızca</item>
+        <item>Almanca</item>
+        <item>Danca</item>
+        <item>Hollandaca</item>
+        <item>Fince</item>
+        <item>Macarca</item>
+        <item>İtalyanca</item>
+        <item>Norveççe</item>
+        <item>Portekizce</item>
+        <item>İspanyolca</item>
+        <item>İsveççe</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>Yine de ekle</item>
+        <item>Mevcut kişiyi sil</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>İşareti Kaldır</item>
+        <item>Reklam</item>
+        <item>Sigorta Satışları</item>
+        <item>Dolandırıcılık Şüphesi</item>
+        <item>Taciz Aramaları</item>
+        <item>Emlak Acenteleri</item>
+        <item>Kurye ve Paket Servisleri</item>
+        <item>Kurye ve Paket Servisleri</item>
+        <item>Taksi Şoförü</item>
+        <item>Yetenek Avcısı</item>
+        <item>Finansal Hizmetler</item>
+        <item>Tadilat ve Tamirat</item>
+        <item>Sık Aranan Numara</item>
+        <item>Müşteri Hizmetleri Numarası</item>
+        <item>Bildirilmiş Şüpheli Numara</item>
+    </string-array>
+</resources>

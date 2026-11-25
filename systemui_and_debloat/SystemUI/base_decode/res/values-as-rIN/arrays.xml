@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="battery_options">
+        <item>সদায় শতাংশত ডিচপ্লে কৰক</item>
+        <item>"চাৰ্জিং হ'লে বেটাৰীৰ পাৱাৰ ডিচপ্লে কৰক (ডিফল্ট)"</item>
+        <item>এইটো আইকন ডিচপ্লে নকৰিব</item>
+    </string-array>
+    <string-array name="clock_options">
+        <item>ডিচপ্লেৰ ঘণ্টা, মিনিট আৰু চেকেণ্ড</item>
+        <item>ডিচপ্লেৰ ঘণ্টা আৰু মিনিট (ডিফল্ট)</item>
+        <item>এইটো আইকন ডিচপ্লে নকৰিব</item>
+    </string-array>
+    <string-array name="nav_bar_buttons">
+        <item>"ক্লিপব'ৰ্ড"</item>
+        <item>কী কোড</item>
+        <item>"কীব'ৰ্ড চুইচাৰ"</item>
+        <item>কোনোটোৱেই নহয়</item>
+    </string-array>
+    <string-array name="nav_bar_layouts">
+        <item>সাধাৰণ</item>
+        <item>কমপেক্ট</item>
+        <item>বাওঁফালে ৰাখক</item>
+        <item>সোঁফালে ৰাখক</item>
+    </string-array>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d ສະມາຊິກ</item>
+        <item quantity="one">%1$d ສະມາຊິກ</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d ສະມາຊິກ</item>
+        <item quantity="one">%d ສະມາຊິກ</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d ລາຍຊື່</item>
+        <item quantity="one">1 ລາຍຊື່</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d ຂໍ້ຄວາມສຽງ</item>
+        <item quantity="one">ຂໍ້ຄວາມສຽງ</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d ລາຍຊື່ມາຈາກ %2$s</item>
+        <item quantity="one">%2$s ມີ %1$d ລາຍຊື່</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">ນໍາເຂົ້າບໍ່ສຳເລັດ. %1$d ລາຍຊື່ຖືກນໍາເຂົ້າແລ້ວ</item>
+        <item quantity="one">ນໍາເຂົ້າບໍ່ສຳເລັດ. %1$d ລາຍຊື່ຖືກນໍາເຂົ້າແລ້ວ</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">ພົບ %d ລາຍຊື່</item>
+        <item quantity="one">ພົບ 1 ລາຍຊື່</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">ພົບ %1$d ລາຍຊື່ແລກປ່ຽນແບບອອນລາຍແລ້ວ (%2$s)</item>
+        <item quantity="one">ພົບ 1 ລາຍຊື່ແລກປ່ຽນແບບອອນລາຍແລ້ວ (%2$s)</item>
+    </plurals>
+</resources>

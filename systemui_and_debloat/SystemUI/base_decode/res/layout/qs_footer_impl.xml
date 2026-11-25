@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.systemui.qs.QSFooterImpl android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/qs_footer" android:clickable="false" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="@dimen/qs_panel_footer_height" android:baselineAligned="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:layout_gravity="start|bottom|center" android:id="@id/date_time_alarm_group" android:layout_width="wrap_content" android:layout_height="34.0dip" android:layout_marginBottom="12.0dip" android:layout_marginStart="24.0dip" android:layout_marginEnd="8.0dip" layout="@layout/status_bar_alarm_group" />
+    <LinearLayout android:gravity="end" android:layout_gravity="end|bottom|center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="11.0dip" android:layout_marginEnd="31.0dip">
+        <com.android.systemui.statusbar.phone.MultiUserSwitch android:id="@id/multi_user_switch" android:background="@drawable/ripple_drawable" android:focusable="true" android:layout_width="26.0dip" android:layout_height="26.0dip">
+            <ImageView android:layout_gravity="center" android:id="@id/multi_user_avatar" android:layout_width="@dimen/multi_user_avatar_expanded_size" android:layout_height="@dimen/multi_user_avatar_expanded_size" android:src="@drawable/ic_qs_multiuser_switch" android:scaleType="centerInside" />
+        </com.android.systemui.statusbar.phone.MultiUserSwitch>
+        <com.android.systemui.statusbar.AlphaOptimizedImageView android:id="@android:id/edit" android:focusable="true" android:clickable="true" android:clipToPadding="false" android:layout_width="26.0dip" android:layout_height="26.0dip" android:src="@drawable/ic_qs_edit" android:contentDescription="@string/accessibility_quick_settings_edit" android:layout_marginStart="22.0dip" android:layout_marginEnd="22.0dip" />
+        <FrameLayout android:id="@id/settings_button_container" android:clipChildren="false" android:clipToPadding="false" android:layout_width="26.0dip" android:layout_height="26.0dip">
+            <ImageView android:id="@id/settings_button" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/ic_qs_settings" android:contentDescription="@string/accessibility_quick_settings_settings" />
+        </FrameLayout>
+    </LinearLayout>
+    <ImageView android:layout_gravity="bottom" android:id="@id/qs_footer_driver" android:background="@color/qs_panel_bottom_driver_color" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginStart="24.0dip" android:layout_marginEnd="24.0dip" />
+</com.android.systemui.qs.QSFooterImpl>

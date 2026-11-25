@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="oppo_audio_mode_popup_button_max_height">64.0dip</dimen>
+    <dimen name="oppo_audio_mode_popup_button_max_width">284.0dip</dimen>
+    <dimen name="oppo_auto_redial_middle_content_bg_height">171.0dip</dimen>
+    <item type="dimen" name="oppo_auto_redial_middle_content_text_size">@oppo:dimen/TF10</item>
+    <dimen name="oppo_call_card_first_line_margin_top">64.0dip</dimen>
+    <item type="dimen" name="oppo_call_card_first_line_text_size">@oppo:dimen/TF17</item>
+    <dimen name="oppo_call_card_firstline_padding_left">25.0dip</dimen>
+    <dimen name="oppo_call_card_firstline_padding_right">25.0dip</dimen>
+    <item type="dimen" name="oppo_call_card_fourth_line_text_size">@oppo:dimen/TD05</item>
+    <dimen name="oppo_call_card_icon_padding_top">5.0dip</dimen>
+    <dimen name="oppo_call_card_photo_height">66.0dip</dimen>
+    <dimen name="oppo_call_card_photo_padding">1.3999939dip</dimen>
+    <dimen name="oppo_call_card_photo_width">66.0dip</dimen>
+    <item type="dimen" name="oppo_call_card_second_line_text_size">@oppo:dimen/TD07</item>
+    <dimen name="oppo_call_card_text_left_panding_left_1">20.0dip</dimen>
+    <dimen name="oppo_call_card_text_left_panding_left_2">19.0dip</dimen>
+    <dimen name="oppo_call_card_third_line_margin_top">5.0dip</dimen>
+    <item type="dimen" name="oppo_call_card_third_line_text_size">@oppo:dimen/TD06</item>
+    <dimen name="oppo_conference_manage_btn_height">24.0dip</dimen>
+    <dimen name="oppo_conference_manage_btn_width">24.0dip</dimen>
+    <dimen name="oppo_conferencecard_item_height">60.0dip</dimen>
+    <item type="dimen" name="oppo_dtmf_dialpad_edit_text_size">@oppo:dimen/TF17</item>
+    <dimen name="oppo_dtmf_dialpad_number_button_height">64.0dip</dimen>
+    <item type="dimen" name="oppo_hold_call_name_size">@oppo:dimen/TF08</item>
+    <item type="dimen" name="oppo_hold_call_number_size">@oppo:dimen/TF05</item>
+    <item type="dimen" name="oppo_msg_reject_list_text_size">@oppo:dimen/TF08</item>
+    <dimen name="oppo_multicall_card_label_number_max_length">200.0dip</dimen>
+    <dimen name="oppo_multicallcard_item_height">50.0dip</dimen>
+    <dimen name="oppo_multicallcard_paddingLeft">20.0dip</dimen>
+    <dimen name="oppo_multicallcard_paddingRight">20.0dip</dimen>
+    <dimen name="oppo_phone_keyguard_slider_view_margin_bottom">43.0dip</dimen>
+    <dimen name="oppo_phone_keyguard_slider_view_square_length">366.0dip</dimen>
+    <item type="dimen" name="oppo_touch_ui_audio_button_text_size">@oppo:dimen/TF09</item>
+    <item type="dimen" name="oppo_touch_ui_button_text_size">@oppo:dimen/TD05</item>
+    <dimen name="oppo_touch_ui_drawTextButton_paddingBottom">17.0dip</dimen>
+    <dimen name="oppo_caller_manage_button_height">24.0dip</dimen>
+    <dimen name="oppo_caller_manage_button_width">24.0dip</dimen>
+    <dimen name="oppo_dialpad_width">372.39844dip</dimen>
+    <dimen name="oppo_above_video_button_padding_right">12.0dip</dimen>
+    <dimen name="oppo_call_bottom_width">315.0dip</dimen>
+    <dimen name="incoming_call_widget_circle_size">56.0dip</dimen>
+    <dimen name="oppo_call_card_second_line_margin_top">3.0dip</dimen>
+    <dimen name="oppo_call_card_vip_icon_margin_right">5.0dip</dimen>
+    <dimen name="oppo_dialpad_marginBottom">31.0dip</dimen>
+    <dimen name="oppo_floating_window_card_icon_padding_top">2.5dip</dimen>
+    <dimen name="oppo_floating_window_card_icon_padding_top_land">4.0dip</dimen>
+    <dimen name="oppo_guide_animation_end">50.0dip</dimen>
+    <dimen name="oppo_hide_button_margin_left">42.0dip</dimen>
+    <dimen name="oppo_trigger_region_min_y">183.0dip</dimen>
+    <dimen name="call_banner_height">90.0dip</dimen>
+    <dimen name="call_banner_name_number_right_padding">50.0sp</dimen>
+    <dimen name="call_banner_primary_call_container_top_padding">16.0dip</dimen>
+    <dimen name="call_banner_side_padding">24.0dip</dimen>
+    <dimen name="call_button_margin_horizontal">6.0dip</dimen>
+    <dimen name="call_button_margin_vertical">8.0dip</dimen>
+    <dimen name="call_buttons_bottom_margin">30.0dip</dimen>
+    <dimen name="call_card_anim_translate_y_offset">50.0dip</dimen>
+    <dimen name="call_label_text_size">16.0sp</dimen>
+    <dimen name="call_name_text_min_size">28.0sp</dimen>
+    <dimen name="call_name_text_size">34.0dip</dimen>
+    <dimen name="call_status_text_min_size">12.0sp</dimen>
+    <dimen name="call_status_text_size">16.0sp</dimen>
+    <dimen name="conference_call_manager_button_dimension">46.0dip</dimen>
+    <dimen name="conference_call_manager_padding_top">64.0dip</dimen>
+    <dimen name="contact_browser_list_item_photo_size">40.0dip</dimen>
+    <dimen name="dialpad_digits_adjustable_height">50.0dip</dimen>
+    <dimen name="dialpad_digits_adjustable_text_size">20.0sp</dimen>
+    <dimen name="dialpad_elevation">2.0dip</dimen>
+    <dimen name="dialpad_key_number_margin_bottom">1.0dip</dimen>
+    <dimen name="dialpad_key_numbers_size">36.0dip</dimen>
+    <dimen name="dialpad_zero_key_number_margin_bottom">0.0dip</dimen>
+    <dimen name="dsda_sub_icon_marginTop">14.0dip</dimen>
+    <dimen name="dsda_sub_text_marginTop">12.0dip</dimen>
+    <dimen name="end_call_button_margin_bottom">8.0dip</dimen>
+    <dimen name="end_call_floating_action_button_diameter">72.0dip</dimen>
+    <dimen name="end_call_floating_action_button_small_diameter">56.0dip</dimen>
+    <dimen name="floating_action_button_vertical_offset">-24.0dip</dimen>
+    <dimen name="glowpadview_glow_radius">70.0dip</dimen>
+    <dimen name="glowpadview_inner_radius">15.0dip</dimen>
+    <dimen name="glowpadview_margin_bottom">-48.0dip</dimen>
+    <dimen name="glowpadview_margin_right">0.0dip</dimen>
+    <dimen name="glowpadview_outerring_diameter">250.0dip</dimen>
+    <dimen name="glowpadview_snap_margin">40.0dip</dimen>
+    <dimen name="glowpadview_target_placement_radius">125.0dip</dimen>
+    <dimen name="in_call_button_dimension">48.0dip</dimen>
+    <dimen name="in_call_touch_ui_upper_margin">2.0dip</dimen>
+    <dimen name="incall_action_bar_elevation">3.0dip</dimen>
+    <dimen name="notification_icon_size">64.0dip</dimen>
+    <dimen name="oppo_above_video_button_height">21.0dip</dimen>
+    <dimen name="oppo_above_video_button_width">86.0dip</dimen>
+    <item type="dimen" name="oppo_answer_description_text_size">@oppo:dimen/TD05</item>
+    <dimen name="oppo_answer_view_distance_between_answer_reject">101.0dip</dimen>
+    <dimen name="oppo_button_margin_left">25.0dip</dimen>
+    <dimen name="oppo_call_button_fragment_padding_left">36.0dip</dimen>
+    <dimen name="oppo_call_button_fragment_padding_right">36.0dip</dimen>
+    <dimen name="oppo_call_button_margin_bottom">47.0dip</dimen>
+    <dimen name="oppo_call_card_first_line_margin_top_for_multi_call">38.0dip</dimen>
+    <dimen name="oppo_call_card_first_line_margin_top_for_small_photo">62.0dip</dimen>
+    <dimen name="oppo_call_card_first_line_margin_top_for_video_call">22.0dip</dimen>
+    <item type="dimen" name="oppo_call_card_first_line_text_size_large">27.0</item>
+    <item type="dimen" name="oppo_call_card_first_line_text_size_middle">25.0</item>
+    <item type="dimen" name="oppo_call_card_first_line_text_size_small">22.0</item>
+    <dimen name="oppo_call_card_firstline_max_width">300.0dip</dimen>
+    <dimen name="oppo_call_card_firstline_small_photo_max_width">207.0dip</dimen>
+    <dimen name="oppo_call_card_id_margin_right">2.0dip</dimen>
+    <dimen name="oppo_call_card_id_margin_top">5.0dip</dimen>
+    <item type="dimen" name="oppo_call_card_id_textsize">@oppo:dimen/TF09</item>
+    <dimen name="oppo_call_card_label_name_max_label">170.0dip</dimen>
+    <item type="dimen" name="oppo_call_card_second_line_text_size_default">17.0</item>
+    <dimen name="oppo_call_card_small_photo_margin_right">20.0dip</dimen>
+    <item type="dimen" name="oppo_call_card_third_line_text_size_for_video">@oppo:dimen/TD07</item>
+    <dimen name="oppo_caller_returncall_margin_top">40.0dip</dimen>
+    <dimen name="oppo_cancel_button_margin_bottom">75.0dip</dimen>
+    <dimen name="oppo_conference_margin_top">7.0dip</dimen>
+    <dimen name="oppo_description_text_margin_center_y">40.0dip</dimen>
+    <dimen name="oppo_first_line_marginBottom">15.0dip</dimen>
+    <dimen name="oppo_float_window_info_width">200.0dip</dimen>
+    <dimen name="oppo_float_window_info_width_land">334.0dip</dimen>
+    <dimen name="oppo_floating_window_answer_button_land_margin_right">60.0dip</dimen>
+    <dimen name="oppo_floating_window_button_margin_edge">3.0dip</dimen>
+    <dimen name="oppo_floating_window_default_padding_top">14.0dip</dimen>
+    <dimen name="oppo_floating_window_display_info_landscape_width">304.0dip</dimen>
+    <dimen name="oppo_floating_window_display_info_portrait_width">226.0dip</dimen>
+    <item type="dimen" name="oppo_floating_window_first_line_text_size">@oppo:dimen/TD08</item>
+    <item type="dimen" name="oppo_floating_window_function_text_size">@oppo:dimen/TD06</item>
+    <dimen name="oppo_floating_window_navi_active_height">100.0dip</dimen>
+    <dimen name="oppo_floating_window_navi_langscape_height">109.0dip</dimen>
+    <dimen name="oppo_floating_window_navi_portrait_active_height">109.0dip</dimen>
+    <dimen name="oppo_floating_window_navi_portrait_incoming_height">190.0dip</dimen>
+    <dimen name="oppo_floating_window_reject_button_land_margin_right">40.0dip</dimen>
+    <dimen name="oppo_floating_window_right_margin">10.0dip</dimen>
+    <dimen name="oppo_floating_window_screen_heteromorphism_margin_top">30.0dip</dimen>
+    <dimen name="oppo_floating_window_second_line_margin_top">-2.0dip</dimen>
+    <item type="dimen" name="oppo_floating_window_second_line_text_size">@oppo:dimen/TD06</item>
+    <dimen name="oppo_floating_window_video_display_info_landscape_width">300.0dip</dimen>
+    <dimen name="oppo_floating_window_video_display_info_portrait_width">168.0dip</dimen>
+    <dimen name="oppo_floating_window_video_incoming_landscape_width">412.0dip</dimen>
+    <dimen name="oppo_floating_window_video_incoming_portrait_width">276.0dip</dimen>
+    <dimen name="oppo_floating_window_voice_display_info_landscape_width">352.0dip</dimen>
+    <dimen name="oppo_floating_window_voice_display_info_portrait_width">218.0dip</dimen>
+    <dimen name="oppo_guide_animation_start">6.0dip</dimen>
+    <dimen name="oppo_hide_button_margin_bottom">26.0dip</dimen>
+    <item type="dimen" name="oppo_hide_text_size">@oppo:dimen/TD05</item>
+    <dimen name="oppo_icon_margin_bottom">94.0dip</dimen>
+    <dimen name="oppo_incoming_call_floating_window_default_height">95.0dip</dimen>
+    <dimen name="oppo_incoming_call_floating_window_default_heteromorphism_height">120.0dip</dimen>
+    <dimen name="oppo_incoming_call_floating_window_height">74.0dip</dimen>
+    <dimen name="oppo_incoming_call_floating_window_min_padding">12.0dip</dimen>
+    <dimen name="oppo_incoming_call_floating_window_ticker_width">532.0dip</dimen>
+    <dimen name="oppo_incoming_call_floating_window_width">344.0dip</dimen>
+    <dimen name="oppo_mark_line_margin_bottom">32.0dip</dimen>
+    <dimen name="oppo_navi_fw_button_margin">34.0dip</dimen>
+    <dimen name="oppo_navi_fwl_active_display_info_top_margin">35.0dip</dimen>
+    <dimen name="oppo_navi_fwl_call_end_top_margin">41.0dip</dimen>
+    <dimen name="oppo_navi_fwl_incoming_display_info_top_margin">22.0dip</dimen>
+    <dimen name="oppo_navi_fwl_outgoing_display_info_top_margin">12.0dip</dimen>
+    <dimen name="oppo_navi_fwp_active_display_info_top_margin">29.0dip</dimen>
+    <dimen name="oppo_navi_fwp_call_end_top_margin">35.0dip</dimen>
+    <item type="dimen" name="oppo_navi_fwp_first_line_text_size">@oppo:dimen/TF17</item>
+    <dimen name="oppo_navi_fwp_incoming_display_info_top_margin">12.0dip</dimen>
+    <dimen name="oppo_navi_fwp_incoming_display_info_width">312.0dip</dimen>
+    <item type="dimen" name="oppo_navi_fwp_second_line_text_size">@oppo:dimen/TF07</item>
+    <dimen name="oppo_ringing_prompt_text_width">100.0dip</dimen>
+    <dimen name="oppo_ringing_target_padding_bottom">10.0dip</dimen>
+    <dimen name="oppo_second_line_marginBottom">32.0dip</dimen>
+    <dimen name="oppo_silence_notice_photo_margin_left">78.0dip</dimen>
+    <dimen name="oppo_sms_refuse_item_height">48.0dip</dimen>
+    <dimen name="oppo_switch_camera_height">28.0dip</dimen>
+    <dimen name="oppo_switch_camera_margin_left">20.0dip</dimen>
+    <dimen name="oppo_switch_camera_margin_top">21.0dip</dimen>
+    <dimen name="oppo_switch_camera_width">28.0dip</dimen>
+    <dimen name="oppo_text_margin_bottom_to_photo">7.0dip</dimen>
+    <dimen name="oppo_text_margin_bottom_to_photo_small">4.0dip</dimen>
+    <item type="dimen" name="oppo_ticker_content_add_text_size">@oppo:dimen/color_font_size_16</item>
+    <dimen name="oppo_ticker_content_height">52.0dip</dimen>
+    <dimen name="oppo_ticker_content_padding_end">64.0dip</dimen>
+    <item type="dimen" name="oppo_ticker_content_text_size">@oppo:dimen/color_font_size_16</item>
+    <dimen name="oppo_ticker_date_margin_end">18.0dip</dimen>
+    <dimen name="oppo_ticker_header_height">30.0dip</dimen>
+    <dimen name="oppo_ticker_largeicon_size">32.0dip</dimen>
+    <dimen name="oppo_ticker_margin">0.0dip</dimen>
+    <dimen name="oppo_ticker_margin_bottom">13.0dip</dimen>
+    <dimen name="oppo_ticker_padding">8.0dip</dimen>
+    <dimen name="oppo_ticker_padding_start">10.0dip</dimen>
+    <dimen name="oppo_ticker_right_icon_padding_end">20.0dip</dimen>
+    <dimen name="oppo_ticker_smallicon_size">16.0dip</dimen>
+    <dimen name="oppo_ticker_tail_height">40.0dip</dimen>
+    <dimen name="oppo_ticker_title_margin_start">7.0dip</dimen>
+    <dimen name="oppo_touch_hangup_btn_height">70.0dip</dimen>
+    <dimen name="oppo_trigger_region_max_y">300.0dip</dimen>
+    <dimen name="oppo_unlock_answer_above_button_height">50.0dip</dimen>
+    <dimen name="oppo_unlock_answer_above_button_margin_bottom">49.0dip</dimen>
+    <dimen name="oppo_unlock_answer_above_button_margin_left">52.0dip</dimen>
+    <dimen name="oppo_unlock_answer_above_button_width">80.0dip</dimen>
+    <dimen name="oppo_unlock_answer_text_margin_bottom">52.0dip</dimen>
+    <dimen name="oppo_unlock_answer_text_margin_right">56.0dip</dimen>
+    <dimen name="oppo_unlock_screen_answer_margin_edge">56.0dip</dimen>
+    <dimen name="oppo_unlock_screen_view_text_width">70.0dip</dimen>
+    <dimen name="oppo_video_call_audio_answer_X">-20.0dip</dimen>
+    <dimen name="oppo_video_call_audio_answer_Y">-150.0dip</dimen>
+    <dimen name="oppo_video_hold_line_marginBottom">16.0dip</dimen>
+    <dimen name="oppo_video_pause_text_paddingTop_large">250.0dip</dimen>
+    <dimen name="oppo_video_pause_text_paddingTop_small">55.0dip</dimen>
+    <item type="dimen" name="oppo_voice_answer_description_text_size">@oppo:dimen/TF03</item>
+    <dimen name="oppo_voice_control_bottom_margin">7.0dip</dimen>
+    <dimen name="oppo_voice_control_icon_height">16.0dip</dimen>
+    <item type="dimen" name="oppo_voice_control_text_size">@oppo:dimen/TF05</item>
+    <dimen name="otaactivate_layout_marginTop">10.0dip</dimen>
+    <dimen name="otalistenprogress_layout_marginTop">5.0dip</dimen>
+    <dimen name="otasuccessfail_layout_marginTop">10.0dip</dimen>
+    <dimen name="primary_call_elevation">5.0dip</dimen>
+    <dimen name="primary_call_overflow_elevation">6.0dip</dimen>
+    <dimen name="provider_info_top_bottom_padding">8.0dip</dimen>
+    <dimen name="secondary_call_info_horizontal_padding">24.0dip</dimen>
+    <dimen name="secondary_call_info_text_size">16.0sp</dimen>
+    <dimen name="secondary_call_info_vertical_padding">32.0dip</dimen>
+    <dimen name="translucent_shadow_height">2.0dip</dimen>
+    <dimen name="video_preview_margin">20.0dip</dimen>
+    <dimen name="video_preview_small_dimension">90.0dip</dimen>
+</resources>

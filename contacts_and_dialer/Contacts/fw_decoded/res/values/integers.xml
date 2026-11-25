@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="integer" name="android_preference_fragment_scrollbarStyle">@android:integer/config_pinnerHomePinBytes</item>
+    <integer name="color_config_gesture_area_height">54</integer>
+    <integer name="color_config_gesture_area_height_screenassistant">54</integer>
+    <item type="integer" name="android_config_toastDefaultGravity">@android:integer/config_fingerprintMaxTemplatesPerUser</item>
+    <integer name="oppo_roll_cover_render_delay">50</integer>
+    <integer name="oppo_scene_preview_track_scroll_fast_slop">20</integer>
+    <integer name="oppo_scene_preview_render_delay">40</integer>
+    <integer name="oppo_progressbar_degrees">1440</integer>
+    <integer name="oppo_touchsearch_popupwin_default_top_mincoordinate">60</integer>
+    <item type="integer" name="android_config_maxResolverActivityColumns">@android:integer/config_defaultNotificationLedOff</item>
+    <integer name="oppo_preference_title_max_lines">5</integer>
+    <integer name="oppo_preference_summary_max_lines">10</integer>
+    <integer name="oppo_text_translate_means_max_lines">4</integer>
+    <integer name="oppo_config_lowBatteryVoltageWarningLevel">3300</integer>
+    <integer name="oppo_config_highBatteryVoltageWarningLevel">4500</integer>
+    <integer name="oppo_config_lowChargerVoltageWarningLevel">4400</integer>
+    <integer name="oppo_config_highChargerVoltageWarningLevel">5800</integer>
+    <integer name="oppo_config_tomorrowLowBatteryWarningLevel">40</integer>
+    <integer name="color_longshot_scroll_keep">8</integer>
+    <integer name="color_longshot_scroll_delay">0</integer>
+    <integer name="oppo_multiselect_delay">150</integer>
+    <integer name="oppo_multiselect_duration_remove">300</integer>
+    <integer name="color_multichoice_duration">300</integer>
+    <integer name="oppo_optionmenubar_duration">200</integer>
+    <integer name="oppo_actionbar_duration">300</integer>
+    <integer name="oppo_text_translate_dict_max_lines">2</integer>
+    <integer name="config_longPressOnHomeBehavior_exp">3</integer>
+    <integer name="oppo_smartwake_drawable_row">4</integer>
+    <integer name="oppo_smartwake_drawable_col">3</integer>
+    <item type="integer" name="android_config_safe_media_volume_index">@android:integer/config_doublePressOnStemPrimaryBehavior</item>
+    <integer name="oppo_config_gestureInvalidateDuration">20</integer>
+    <integer name="oppo_config_gestureInvalidateFisrtFrameDelay">0</integer>
+    <integer name="color_longshot_scroll_path_x1">133</integer>
+    <integer name="color_longshot_scroll_path_y1">0</integer>
+    <integer name="color_longshot_scroll_path_x2">300</integer>
+    <integer name="color_longshot_scroll_path_y2">1000</integer>
+    <integer name="oppo_animation_time_loop">1350</integer>
+    <integer name="oppo_animation_time_move_veryslow">540</integer>
+    <integer name="oppo_animation_time_move_slow">420</integer>
+    <integer name="oppo_animation_time_move">330</integer>
+    <integer name="oppo_animation_time_move_fast">240</integer>
+    <integer name="oppo_animation_time_move_veryfast">150</integer>
+    <integer name="oppo_animation_time_moment">100</integer>
+    <integer name="oppo_animation_time_flashing">66</integer>
+</resources>

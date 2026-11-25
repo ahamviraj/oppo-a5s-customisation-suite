@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.contacts.editor.RawContactReadOnlyEditorView android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/editor_account_header" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="0.0dip">
+        <include android:id="@id/edit_photo" layout="@layout/item_photo_editor" />
+        <TextView android:id="@id/read_only_name" android:background="@oppo:drawable/oppo_edittext_background" android:focusable="false" android:layout_width="fill_parent" android:layout_height="@dimen/oppo_list_item_normal_height" android:minHeight="@dimen/editor_min_line_item_height" android:singleLine="true" android:editable="false" android:paddingStart="@oppo:dimen/M8" style="@style/oppo_contact_data" />
+    </LinearLayout>
+    <Button android:id="@id/button_edit_externally" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="13.0dip" android:layout_marginBottom="13.0dip" android:text="@string/edit_contact" android:layout_marginStart="13.0dip" />
+    <LinearLayout android:orientation="vertical" android:id="@id/sect_general" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</com.android.contacts.editor.RawContactReadOnlyEditorView>

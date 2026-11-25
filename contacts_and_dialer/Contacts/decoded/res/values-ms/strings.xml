@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Import melalui Bluetooth</string>
+    <string name="bluetooth_no_devices_found">Tiada peranti Bluetooth yang berdekatan yang ditemui.</string>
+    <string name="choose_phone">Pilih telefon untuk mengimport</string>
+    <string name="connecting">Menyambung...</string>
+    <string name="first_page_notice">"1. Ketik kekunci Utama > Buka menu Tetapan
+2. Pilih dan hidupkan Bluetooth"</string>
+    <string name="first_page_notice_2">Selepas Bluetooth dihidupkan, ketik Seterusnya.</string>
+    <string name="first_page_notice_middle">"(Jika anda mahu mengeksport kenalan dari iPhone, sila kekal dalam antara muka tetapan Bluetooth)
+"</string>
+    <string name="importing">Mengimport kenalan...</string>
+    <string name="next_step">Seterusnya</string>
+    <string name="notify_import_canceled">Import dibatalkan</string>
+    <string name="notify_import_finished">Import selesai</string>
+    <string name="notify_transport">Pindahkan kenalan</string>
+    <string name="oppo_background_import">Berjalan di latar belakang</string>
+    <string name="pbap_size_zero">%1$sSenarai kenalan kosong. Tiada kenalan untuk diimport.</string>
+    <string name="scanning">Mengimbas...</string>
+    <string name="transport_success_notice_text">%2$d kenalan dari \"%1$s\" berjaya diimport ke telefon mudah alih anda.</string>
+    <string name="transporting">Memindahkan kenalan...</string>
+    <string name="transporting_contact_list_title">Memindahkan kenalan</string>
+    <string name="authorization">Gagal untuk memasangkan atau mendapatkan keizinan untuk mengakses Kenalan. Sila cuba lagi atau batalkan untuk keluar</string>
+    <string name="bluetooth_preference_summary">Import kenalan dari telefon lain melalui Bluetooth</string>
+    <string name="bluetooth_preference_title">Import kenalan melalui Bluetooth</string>
+    <string name="check_phone_type">Memeriksa model telefon</string>
+    <string name="connect_failed">Gagal mengimport</string>
+    <string name="connect_failed_reboot">Anda mesti but semula %1$s. Sila cuba lagi kemudian</string>
+    <string name="connect_failed_text">Ketik Teruskan untuk cuba lagi atau ketik Batalkan untuk keluar</string>
+    <string name="ensoure_out">Keluar?</string>
+    <string name="finish">Selesai</string>
+    <string name="linkman">Kenalan (%1$d/%2$d)</string>
+    <string name="ok">OK</string>
+    <string name="pre_step">Kembali</string>
+    <string name="rescan">Imbas</string>
+    <string name="retry">Cuba Semula</string>
+    <string name="sync_phone_book">Menyegerakkan kenalan... Sila tunggu.</string>
+    <string name="transport_iphone_pb">Import kenalan melalui Bluetooth</string>
+    <string name="transport_my_info">Pindahkan profil saya</string>
+    <string name="transport_success">Tahniah</string>
+    <string name="transport_success_notice">Dapatkan</string>
+</resources>

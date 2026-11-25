@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/color_menu_ic_scan_card" android:id="@id/action_left" android:visible="false" android:title="@string/scan_business_card_description" android:showAsAction="always" />
+    <item android:icon="@oppo:drawable/color_menu_ic_add" android:id="@id/action_middle" android:visible="true" android:showAsAction="always" />
+    <item android:id="@id/action_right" android:visible="true" android:title="@string/oppo_account" android:showAsAction="always" />
+</menu>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>Kontaktlardan tanlash</item>
+        <item>"Raqamni qo'lda kiriting"</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>Inglizcha</item>
+        <item>Soddalashtirilgan xitoy tili</item>
+        <item>An’anaviy xitoy tili</item>
+        <item>Yaponcha</item>
+        <item>Koreyscha</item>
+        <item>Ruscha</item>
+        <item>Fransuzcha</item>
+        <item>Nemischa</item>
+        <item>Datcha</item>
+        <item>Gollandcha</item>
+        <item>Fincha</item>
+        <item>Vengercha</item>
+        <item>Italyancha</item>
+        <item>Norvegcha</item>
+        <item>Portugalcha</item>
+        <item>Ispancha</item>
+        <item>Svedcha</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>"Baribir qo'shish"</item>
+        <item>Mavjud kontaktni almashtirish</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>Belgilashni bekor qilish</item>
+        <item>Reklama</item>
+        <item>Sug‘urtani rasmiylashtirish</item>
+        <item>Shubhali harakat</item>
+        <item>Bezovta qiluvchi chaqiruvlar</item>
+        <item>Rieltorlar</item>
+        <item>Kuryer va yetkazib berish</item>
+        <item>Kuryer va yetkazib berish</item>
+        <item>Taksi haydovchisi</item>
+        <item>Kadr izlovchi</item>
+        <item>Moliyaviy xizmatlar</item>
+        <item>Qayta tiklash va ta’mirlash</item>
+        <item>Ko‘p terilgan raqam</item>
+        <item>Mijozlarga xizmat markazi raqami</item>
+        <item>Xabar qilingan shubhali raqam</item>
+    </string-array>
+</resources>

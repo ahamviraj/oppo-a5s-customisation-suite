@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.systemui.qs.QSBottom android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/qs_bottom" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="50.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/qs_brightness" layout="@layout/quick_settings_brightness_dialog" />
+    <com.android.systemui.statusbar.phone.ExpandableIndicator android:id="@id/expand_indicator" android:focusable="true" android:clickable="true" android:clipToPadding="false" android:layout_width="23.0dip" android:layout_height="23.0dip" android:contentDescription="@string/accessibility_quick_settings_expand" />
+</com.android.systemui.qs.QSBottom>

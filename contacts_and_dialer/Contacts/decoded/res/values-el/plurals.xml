@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d μέλη</item>
+        <item quantity="one">%1$d μέλος</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d μέλη</item>
+        <item quantity="one">%d μέλος</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d επαφές</item>
+        <item quantity="one">1 επαφή</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d Φωνητικά μηνύματα</item>
+        <item quantity="one">Φωνητικό μήνυμα</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d επαφές προέρχονται από το %2$s</item>
+        <item quantity="one">Το %2$s περιέχει %1$d επαφή</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">Αποτυχία εισαγωγής. Εισάχθηκαν %1$d επαφές</item>
+        <item quantity="one">Αποτυχία εισαγωγής. Εισάχθηκαν %1$d επαφές</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">ΒΡΕΘΗΚΑΝ %d ΕΠΑΦΕΣ</item>
+        <item quantity="one">1 επαφή βρέθηκε</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">ΒΡΕΘΗΚΑΝ %1$d ΕΠΑΦΕΣ ΑΝΤΑΛΛΑΓΩΝ ΜΕ ΣΥΝΔΕΣΗ (%2$s)</item>
+        <item quantity="one">ΒΡΕΘΗΚΕ 1 ΕΠΑΦΗ ΑΝΤΑΛΛΑΓΩΝ ΜΕ ΣΥΝΔΕΣΗ (%2$s)</item>
+    </plurals>
+</resources>

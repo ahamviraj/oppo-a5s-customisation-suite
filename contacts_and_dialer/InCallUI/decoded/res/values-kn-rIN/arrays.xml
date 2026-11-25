@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>ಗುರುತಿಸದಿರುವ</item>
+        <item>ಜಾಹೀರಾತು</item>
+        <item>ವಿಮಾ ಮಾರಾಟಗಳು</item>
+        <item>ಶಂಕಿತ ವಂಚನೆ</item>
+        <item>ಕಿರುಕುಳ ನೀಡುವ ಕರೆಗಳು</item>
+        <item>ರಿಯಲ್ ಎಸ್ಟೇಟ್ ಏಜೆಂಟ್‌ಗಳು</item>
+        <item>ಕೊರಿಯರ್ ಮತ್ತು ಒಯ್ಯಬೇಕಾದವು</item>
+        <item>ಕೊರಿಯರ್ ಮತ್ತು ಒಯ್ಯಬೇಕಾದವು</item>
+        <item>ಟ್ಯಾಕ್ಸಿ ಚಾಲಕ</item>
+        <item>ಹೆಡ್‍ಹಂಟರ್</item>
+        <item>ಹಣಕಾಸು ಸೇವೆಗಳು</item>
+        <item>ನವೀಕರಣ ಮತ್ತು ದುರಸ್ತಿ</item>
+        <item>ಆಗಾಗ ಕರೆ ಮಾಡಿದ ಸಂಖ್ಯೆ</item>
+        <item>ಗ್ರಾಹಕ ಸೇವಾ ಸಂಖ್ಯೆ</item>
+        <item>ವರದಿ ಮಾಡಿದ ಅನುಮಾನಾಸ್ಪದ ಸಂಖ್ಯೆ</item>
+    </string-array>
+</resources>

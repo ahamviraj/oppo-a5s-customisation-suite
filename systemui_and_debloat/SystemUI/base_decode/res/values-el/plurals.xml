@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">Εισαγάγετε το PIN της SIM. Απομένουν %d προσπάθειες.</item>
+        <item quantity="one">Εισαγάγετε το PIN της SIM. Απομένει %d προσπάθεια. Θα χρειαστεί να επικοινωνήσετε με τον φορέα για να σας βοηθήσει να ξεκλειδώσετε τη συσκευή, εάν είναι και πάλι λανθασμένος.</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">Οι SIM είναι πια απενεργοποιημένες. Εισαγάγετε τους κωδικούς PUK για να συνεχίσετε. Απομένουν %d προσπάθειες. Εάν αποτύχετε ξανά, η SIM θα απενεργοποιηθεί μόνιμα. Επικοινωνήστε με τους φορείς για περισσότερες πληροφορίες.</item>
+        <item quantity="one">Η SIM έχει πλέον απενεργοποιηθεί. Εισαγάγετε τον κωδικό PUK για να συνεχίσετε. Απομένει %d προσπάθεια. Εάν αποτύχετε ξανά, η SIM θα απενεργοποιηθεί μόνιμα. Επικοινωνήστε με τον φορέα για περισσότερες πληροφορίες.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">Λανθασμένος κωδικός PIN της SIM. Απομένουν %d προσπάθειες.</item>
+        <item quantity="one">Λανθασμένος κωδικός PIN της SIM. Απομένει %d προσπάθεια. Θα χρειαστεί να επικοινωνήσετε με τον φορέα για να σας βοηθήσει να ξεκλειδώσετε τη συσκευή, εάν είναι και πάλι λανθασμένος.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">Λανθασμένος κωδικός PUK της SIM. Απομένουν %d προσπάθειες. Εάν είναι και πάλι λανθασμένος, οι SIM θα απενεργοποιηθούν μόνιμα.</item>
+        <item quantity="one">Λανθασμένος κωδικός PUK της SIM. Απομένει %d προσπάθεια. Εάν είναι και πάλι λανθασμένος, η SIM θα απενεργοποιηθεί μόνιμα.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">Η συσκευή έχει κλειδώσει για %d ώρες. Επιβεβαιώστε το συνθηματικό.</item>
+        <item quantity="one">Η συσκευή έχει κλειδώσει για %d ώρα. Επιβεβαιώστε το συνθηματικό.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">Η συσκευή έχει κλειδώσει για %d ώρες. Επιβεβαιώστε το μοτίβο ξεκλειδώματος.</item>
+        <item quantity="one">Η συσκευή έχει κλειδώσει για %d ώρα. Επιβεβαιώστε το μοτίβο ξεκλειδώματος.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">Η συσκευή έχει κλειδώσει για %d ώρες. Επιβεβαιώστε το PIN.</item>
+        <item quantity="one">Η συσκευή έχει κλειδώσει για %d ώρα. Επιβεβαιώστε το PIN.</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s και %3$d άλλα στοιχεία</item>
+        <item quantity="one">%1$s, %2$s και %3$d άλλα στοιχεία</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">Υπάρχουν ακόμη %s ειδοποιήσεις σε αυτήν την ομάδα.</item>
+        <item quantity="one">Υπάρχει ακόμη %s ειδοποίηση σε αυτήν την ομάδα.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">1 κατηγορία ειδοποιήσεων καθορίστηκε για αυτήν την εφαρμογή (%d συνολικά)</item>
+        <item quantity="one">1 κατηγορία ειδοποιήσεων καθορίστηκε για αυτήν την εφαρμογή (%d συνολικά)</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">%d οθόνες στην Επισκόπηση</item>
+        <item quantity="one">Μία οθόνη στην Επισκόπηση</item>
+    </plurals>
+</resources>

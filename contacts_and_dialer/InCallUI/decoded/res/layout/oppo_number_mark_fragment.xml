@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/oppo_number_mark_layout" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.android.incallui.oppo.widgets.OppoIncallUIButton android:textSize="@dimen/oppo_touch_ui_button_text_size" android:textColor="@drawable/oppo_touch_ui_button_text_color" android:gravity="bottom|center" android:id="@id/cancelButton" android:background="@drawable/oppo_number_cancel_btn" android:paddingBottom="0.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/oppo_cancel_mark" android:singleLine="true" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    <LinearLayout android:id="@id/oppo_number_mark_line" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/oppo_mark_line_margin_bottom" android:layout_above="@id/cancelButton">
+        <com.android.incallui.oppo.widgets.OppoIncallUIButton android:id="@id/saveNumberButton" android:background="@drawable/oppo_number_save_btn" android:text="@string/oppo_save_number" style="@style/OppoDrawTextButtonStyle" />
+        <com.android.incallui.oppo.widgets.OppoIncallUIButton android:id="@id/addToBlacklistButton" android:background="@drawable/oppo_number_blacklist_btn" android:text="@string/oppo_block_number" style="@style/OppoDrawTextButtonStyle" />
+        <com.android.incallui.oppo.widgets.OppoIncallUIButton android:id="@id/markButton" android:background="@drawable/oppo_number_mark_btn" android:text="@string/oppo_mark_number" style="@style/OppoDrawTextButtonStyle" />
+    </LinearLayout>
+</RelativeLayout>

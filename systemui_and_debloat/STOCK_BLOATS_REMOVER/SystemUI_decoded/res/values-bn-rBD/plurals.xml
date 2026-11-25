@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">সিম পিন লিখুন। %d চেষ্টা বাকি।</item>
+        <item quantity="one">সিম পিন লিখুন। %d চেষ্টা বাকি। আবার ভুল হলে ডিভাইসটি আনলক করার জন্য আপনাকে পরিষেবা প্রদানকারীর সাথে যোগাযোগ করতে হবে।</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">সিমগুলো এখন নিষ্ক্রিয় করা হয়েছে। চালিয়ে যেতে হলে পাক কোড লিখুন। %d চেষ্টা বাকি। আপনি আবার ব্যর্থ হলে সিম স্থায়ীভাবে নিষ্ক্রিয় করা হবে। আরো তথ্যের জন্য পরিষেবা প্রদানকারীর সাথে যোগাযোগ করুন।</item>
+        <item quantity="one">সিম এখন নিষ্ক্রিয় করা হয়েছে। চালিয়ে যেতে হলে পাক কোড লিখুন। %d চেষ্টা বাকি। আপনি আবার ব্যর্থ হলে সিম স্থায়ীভাবে নিষ্ক্রিয় করা হবে। আরো তথ্যের জন্য পরিষেবা প্রদানকারীর সাথে যোগাযোগ করুন।</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">ভুল সিম পিন। %d চেষ্টা বাকি।</item>
+        <item quantity="one">ভুল সিম পিন। %d চেষ্টা বাকি। আবার ভুল হলে ডিভাইসটি আনলক করার জন্য আপনাকে পরিষেবা প্রদানকারীর সাথে যোগাযোগ করতে হবে।</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">ভুল সিম পাক কোড। %d চেষ্টা বাকি। আবার ভুল হলে সিম স্থায়ীভাবে নিষ্ক্রিয় করা হবে।</item>
+        <item quantity="one">ভুল সিম পাক কোড। %d চেষ্টা বাকি। আবার ভুল হলে সিম স্থায়ীভাবে নিষ্ক্রিয় করা হবে।</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">ডিভাইসটি %d ঘন্টা ধরে লক হয়ে আছে। পাসকোডটি নিশ্চিত করুন।</item>
+        <item quantity="one">ডিভাইসটি %d ঘন্টা ধরে লক হয়ে আছে। পাসকোডটি নিশ্চিত করুন।</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">ডিভাইসটি %d ঘন্টা ধরে লক হয়ে আছে। আনলক প্যাটার্নটি নিশ্চিত করুন।</item>
+        <item quantity="one">ডিভাইসটি %d ঘন্টা ধরে লক হয়ে আছে। আনলক প্যাটার্নটি নিশ্চিত করুন।</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">ডিভাইসটি %d ঘন্টা ধরে লক হয়ে আছে। পিনটি নিশ্চিত করুন।</item>
+        <item quantity="one">ডিভাইসটি %d ঘন্টা ধরে লক হয়ে আছে। পিন নিশ্চিত করুন।</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s এবং%3$d অন্যান্য আইটেম</item>
+        <item quantity="one">%1$s, %2$s এবং%3$d অন্যান্য আইটেম</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">এই গ্রুপেএখনও %s নোটিফিকেশন আছে।</item>
+        <item quantity="one">এখনও এই গ্রুপে %s নোটিফিকেশন আছে।</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">১ টি নোটিফিকেশন ক্যাটাগরি এই অ্যাপের জন্য নির্দিষ্ট (%d মোট)</item>
+        <item quantity="one">১ টি নোটিফিকেশন ক্যাটাগরি এই অ্যাপের জন্য নির্দিষ্ট (%d মোট)</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">%d স্ক্রিন ওভারভিউতে</item>
+        <item quantity="one">একটি স্ক্রিন ওভারভিউতে</item>
+    </plurals>
+</resources>

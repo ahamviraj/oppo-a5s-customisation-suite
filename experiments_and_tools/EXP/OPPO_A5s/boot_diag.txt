@@ -1,0 +1,13 @@
+ls: /system/product/media/bootanimation.zip: No such file or directory
+[init.svc.bootanim]: [stopped]
+[init.svc.hal_cryptoeng_oppo]: [running]
+[ro.boottime.bootanim]: [28975653231]
+[ro.boottime.hal_cryptoeng_oppo]: [31560423385]
+[ro.crypto.fs_crypto_blkdev]: [/dev/block/dm-0]
+[ro.crypto.state]: [encrypted]
+[ro.crypto.type]: [block]
+[service.bootanim.exit]: [1]
+[vold.decrypt]: [trigger_restart_framework]
+/system/etc/init/bootstat.rc
+/system/etc/init/bootanim.rc
+10-24 07:20:46.382   845   889 I sf_stop_bootanim: 117943

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">SIM PIN을 입력하세요. 남은 시도 횟수 %d회.</item>
+        <item quantity="one">SIM PIN을 입력하세요. 남은 시도 횟수 %d회. 다시 올바르지 않은 경우 장치 잠금 해제를 위해 네트워크 사업자에 문의해야 합니다.</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">SIM이 비활성화됩니다. 계속하려면 PUK 코드를 입력하십시오.남은 시도 횟수 %d회. 다시 실패하면 SIM이 영구적으로 비활성화됩니다. 자세한 내용은 네트워크 사업자에 문의하십시오.</item>
+        <item quantity="one">SIM이 비활성화됩니다. 계속하려면 PUK 코드를 입력하십시오.남은 시도 횟수 %d회. 다시 실패하면 SIM이 영구적으로 비활성화됩니다. 자세한 내용은 네트워크 사업자에 문의하십시오.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">정확하지 않은 SIM PIN. 남은 시도 횟수 %d회.</item>
+        <item quantity="one">정확하지 않은 SIM PIN. 남은 시도 횟수 %d회. 다시 올바르지 않은 경우 장치 잠금 해제를 위해 네트워크 사업자에 문의해야 합니다.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">정확하지 않은 SIM PUK 코드. 남은 시도 횟수 %d회. 다시 올바르지 않은 경우 SIM이 영구적으로 비활성화됩니다.</item>
+        <item quantity="one">정확하지 않은 SIM PUK 코드. 남은 시도 횟수 %d회. 다시 올바르지 않은 경우 SIM이 영구적으로 비활성화됩니다.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">기기가 %d시간 동안 잠겼습니다. 암호를 확인하세요.</item>
+        <item quantity="one">기기가 %d시간 동안 잠겼습니다. 암호를 확인하세요.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">기기가 %d시간 동안 잠겼습니다. 잠금 해제 패턴을 확인하세요.</item>
+        <item quantity="one">기기가 %d시간 동안 잠겼습니다. 잠금 해제 패턴을 확인하세요.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">기기가 %d시간 동안 잠겼습니다. PIN을 확인하세요.</item>
+        <item quantity="one">기기가 %d시간 동안 잠겼습니다. PIN을 확인하세요.</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s 및 %3$d 기타 항목</item>
+        <item quantity="one">%1$s, %2$s 및 %3$d 기타 항목</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">이 그룹에는 아직 %s개의 알림이 있습니다.</item>
+        <item quantity="one">이 그룹에는 아직 %s개의 알림이 있습니다.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">이 앱에 대해 1개의 알림 카테고리가 지정됨 (총 %d)</item>
+        <item quantity="one">이 앱에 대해 1개의 알림 카테고리가 지정됨 (총 %d)</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">최근 사용에서 %d개의 화면</item>
+        <item quantity="one">최근 사용에서 1개의 화면</item>
+    </plurals>
+</resources>

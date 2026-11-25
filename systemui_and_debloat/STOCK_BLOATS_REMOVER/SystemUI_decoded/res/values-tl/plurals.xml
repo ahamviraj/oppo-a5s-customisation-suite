@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">Ilagay ang PIN ng SIM. %d (na) pagsubok na lang ang natitira.</item>
+        <item quantity="one">Ilagay ang PIN ng SIM. %d pagsubok na lang ang natitira. Kakailanganin mong makipag-ugnayan sa carrier para matulungan kang i-unlock ang device kung mali na naman ito.</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">Na-disable na ang mga SIM. Pakilagay ang mga PUK code para magpatuloy.%d (na) pagsubok na lang ang natitira. Permanenteng madi-disable ang SIM kung magkakamali kang muli. Makipag-ugnayan sa mga carrier para sa higit pang impormasyon.</item>
+        <item quantity="one">Na-disable na ang SIM. Pakilagay ang PUK code para magpatuloy.%d pagsubok na lang ang natitira. Permanenteng madi-disable ang SIM kung magkakamali kang muli. Makipag-ugnayan sa carrier para sa higit pang impormasyon.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">Mali ang PIN ng SIM. %d (na) pagsubok ang natitira.</item>
+        <item quantity="one">Mali ang PIN ng SIM. %d pagsubok ang natitira. Kakailanganin mong makipag-ugnayan sa carrier para matulungan kang i-unlock ang device kung mali na naman ito.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">Mali ang PUK code ng SIM. %d (na) pagsubok ang natitira. Permanenteng madi-disable ang mga SIM kung mali na naman ito.</item>
+        <item quantity="one">Mali ang PUK code ng SIM. %d pagsubok ang natitira. Permanenteng madi-disable ang SIM kung mali na naman ito.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">Ni-lock ang device sa loob ng %d (na) oras.Pakikumpirma ang passcode.</item>
+        <item quantity="one">Ni-lock ang device sa loob ng %d oras.Pakikumpirma ang passcode.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">Ni-lock ang device sa loob ng %d (na) oras.Pakikumpirma ang pattern sa pag-unlock.</item>
+        <item quantity="one">Ni-lock ang device sa loob ng %d oras.Pakikumpirma ang pattern sa pag-unlock.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">Ni-lock ang device sa loob ng %d (na) oras.Pakikumpirma ang PIN.</item>
+        <item quantity="one">Ni-lock ang device sa loob ng %d oras.Pakikumpirma ang PIN.</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s at %3$d pang item</item>
+        <item quantity="one">%1$s, %2$s at %3$d pang item</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">Mayroon pa ring %s (na) notification sa grupong ito.</item>
+        <item quantity="one">Mayroon pa ring %s notification in this group.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">1 kategorya ng notification ang tinukoy para sa app na ito (%d sa kabuuan)</item>
+        <item quantity="one">1 kategorya ng notification ang tinukoy para sa app na ito (%d sa kabuuan)</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">%d screen sa Pangkalahatang-ideya</item>
+        <item quantity="one">Isang screen sa Pangkalahatang-ideya</item>
+    </plurals>
+</resources>

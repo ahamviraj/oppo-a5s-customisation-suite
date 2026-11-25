@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>Aus Kontakten wählen</item>
+        <item>Nummer manuell eingeben</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>Englisch</item>
+        <item>Vereinfachtes Chinesisch</item>
+        <item>Traditionelles Chinesisch</item>
+        <item>Japanisch</item>
+        <item>Koreanisch</item>
+        <item>Russisch</item>
+        <item>Französisch</item>
+        <item>Deutsch</item>
+        <item>Dänisch</item>
+        <item>Holländisch</item>
+        <item>Finnisch</item>
+        <item>Ungarisch</item>
+        <item>Italienisch</item>
+        <item>Norwegisch</item>
+        <item>Portugiesisch</item>
+        <item>Spanisch</item>
+        <item>Schwedisch</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>Mit gleichem Namen hinzufügen</item>
+        <item>Vorhandenen Kontakt ersetzen</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>Markierung aufheben</item>
+        <item>Werbung</item>
+        <item>Versicherungsverkäufe</item>
+        <item>Mutmaßlicher Betrug</item>
+        <item>Belästigende Anrufe</item>
+        <item>Immobilienmakler</item>
+        <item>Kurier- und Lieferdienste</item>
+        <item>Kurier- und Lieferdienste</item>
+        <item>Taxifahrer</item>
+        <item>Headhunter</item>
+        <item>Finanzdienste</item>
+        <item>Renovierung und Reparatur</item>
+        <item>Häufig gewählte Nummer</item>
+        <item>Kundendienstnummer</item>
+        <item>Gemeldete verdächtige Nummer</item>
+    </string-array>
+</resources>

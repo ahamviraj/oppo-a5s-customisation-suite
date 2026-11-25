@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d мүше</item>
+        <item quantity="one">%1$d мүше</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d мүше</item>
+        <item quantity="one">%d мүше</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d контактілер</item>
+        <item quantity="one">1 контакті</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d Дауыстық пошталар</item>
+        <item quantity="one">Дауыстық пошта</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d контакт %2$s ішінен алынған</item>
+        <item quantity="one">%2$s құрамында %1$d контакт бар</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">Импорттау сәтсіз болды. %1$d контакт импортталды</item>
+        <item quantity="one">Импорттау сәтсіз болды. %1$d контакт импортталды</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">%d контакт табылды</item>
+        <item quantity="one">1 контакт табылды</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">%1$d ОНЛАЙН АЙЫРБАСТАУ КОНТАКТІСІ (%2$s) ТАБЫЛДЫ</item>
+        <item quantity="one">1 ОНЛАЙН АЙЫРБАСТАУ КОНТАКТІСІ ТАБЫЛДЫ (%2$s)</item>
+    </plurals>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d thành viên</item>
+        <item quantity="one">%1$d thành viên</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d thành viên</item>
+        <item quantity="one">%d thành viên</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d liên hệ</item>
+        <item quantity="one">1 liên hệ</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$dThư thoại</item>
+        <item quantity="one">Thư thoại</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d liên hệ từ %2$s</item>
+        <item quantity="one">%2$s chứa %1$d liên hệ</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">Không nhập được. %1$d liên hệ đã được nhập</item>
+        <item quantity="one">Không nhập được. %1$d liên hệ đã được nhập</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">Tìm thấy %d liên hệ</item>
+        <item quantity="one">Tìm thấy 1 liên hệ</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">TÌM THẤY %1$d MỐI LIÊN HỆ TRAO ĐỔI TRỰC TUYẾN (%2$s)</item>
+        <item quantity="one">TÌM THẤY 1 MỐI LIÊN HỆ TRAO ĐỔI TRỰC TUYẾN (%2$s)</item>
+    </plurals>
+</resources>

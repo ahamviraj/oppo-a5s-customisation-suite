@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d عضو</item>
+        <item quantity="one">%1$d عضو</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d عضو</item>
+        <item quantity="one">%d عضو</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d مخاطب</item>
+        <item quantity="one">۱ مخاطب</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d پست صوتی</item>
+        <item quantity="one">پست صوتی</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d مخاطب از %2$s می‌باشند</item>
+        <item quantity="one">%2$s حاوی %1$d مخاطب است</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">وارد کردن ناموفق بود. %1$d مخاطب وارد شد</item>
+        <item quantity="one">وارد کردن ناموفق بود. %1$d مخاطب وارد شد</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">%d مخاطب پیدا شد</item>
+        <item quantity="one">۱مخاطب پیدا شد</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">%1$d تبادل مخاطب آنلاین یافت شد (%2$s)</item>
+        <item quantity="one">۱ تبادل مخاطب آنلاین یافت شد (%2$s)</item>
+    </plurals>
+</resources>

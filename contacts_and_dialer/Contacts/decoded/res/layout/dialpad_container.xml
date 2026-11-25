@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oppo.contacts.widget.OppoScrollRelativeLayout android:id="@id/dialpad_container" android:background="#ff0a1024" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layoutDirection="ltr"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/dial_btn_panel" android:background="#ff0a1024" android:layout_width="fill_parent" android:layout_height="@dimen/oppo_dialpad_menubar_height" android:layout_alignParentBottom="true" />
+    <LinearLayout android:orientation="vertical" android:id="@id/dialpad_upper" android:background="#ff0a1024" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_above="@id/dial_btn_panel" />
+    <FrameLayout android:background="#ff0a1024" android:layout_width="fill_parent" android:layout_height="@dimen/oppo_dialpad_digits_height" android:layout_above="@id/dialpad_upper">
+        <ViewStub android:orientation="horizontal" android:id="@id/paste_container_stub" android:layout="@layout/oppo_paste_container" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ViewStub android:orientation="horizontal" android:id="@id/digits_container_stub" android:layout="@layout/oppo_digits_container" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+    <ViewStub android:id="@id/speed_dial_stub" android:layout="@layout/dialpad_speed_dial" android:layout_width="fill_parent" android:layout_height="@dimen/oppo_dialpad_digits_height" android:layout_above="@id/dialpad_upper" />
+</com.oppo.contacts.widget.OppoScrollRelativeLayout>

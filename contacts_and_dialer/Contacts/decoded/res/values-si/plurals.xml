@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">සාමාජිකයන් %1$d</item>
+        <item quantity="one">සාමාජිකයන් %1$d</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">සාමාජිකයින් %d</item>
+        <item quantity="one">සාමාජිකයින් %d</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%dසබඳතා</item>
+        <item quantity="one">1 සබඳතාවය</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d හඬ තැපෑල</item>
+        <item quantity="one">හඬ තැපෑල</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">සබඳතා %1$d%2$s වෙතිනි</item>
+        <item quantity="one">%2$s හි සබඳතා %1$d අඩංගුයි</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">ආනයනය කිරීම අසාර්ථකයි, %1$d සබඳතාව ආනයනය නොවිනි</item>
+        <item quantity="one">ආනයනය කිරීම අසාර්ථකයි, %1$d සබඳතාව ආනයනය නොවිනි</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">සබඳතා %d හමුවිය</item>
+        <item quantity="one">1 සබඳතාවක් හමුවිය</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">සබැඳි හුවමාරු සබඳතා %1$dක් හමු විය (%2$s)</item>
+        <item quantity="one">සබැඳි හුවමාරු සබඳතා 1ක් හමු විය (%2$s)</item>
+    </plurals>
+</resources>

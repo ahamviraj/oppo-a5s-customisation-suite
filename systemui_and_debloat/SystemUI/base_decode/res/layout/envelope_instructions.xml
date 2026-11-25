@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:id="@id/instructions_area" android:background="@oppo:color/color_list_overscroll_background_color" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textAppearance="@android:style/TextAppearance.Material.Medium" android:id="@id/screen_pinning_description" android:paddingTop="@dimen/envelope_settings_des_margin" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/envelope_settings_warnings" android:paddingStart="@dimen/envelope_settings_des_margin" android:paddingEnd="@dimen/envelope_settings_des_margin" style="@oppo:style/OppoListViewTextAppearance.Small" />
+    </LinearLayout>
+</ScrollView>

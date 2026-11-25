@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>بدون علامت</item>
+        <item>تبلیغات</item>
+        <item>فروش بیمه</item>
+        <item>احتمال کلاهبرداری</item>
+        <item>تماس‌های مزاحم</item>
+        <item>بنگاه‌های املاک</item>
+        <item>پیک سریع و بیرون‌بر</item>
+        <item>پیک سریع و بیرون‌بر</item>
+        <item>راننده تاکسی</item>
+        <item>بنگاه کاریابی</item>
+        <item>خدمات مالی</item>
+        <item>نوسازی و تعمیر</item>
+        <item>شماره‌های پرکاربرد</item>
+        <item>شماره خدمات مشتریان</item>
+        <item>شماره مشکوک گزارش شده</item>
+    </string-array>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="duration_hours">
+        <item quantity="other">%d час.</item>
+        <item quantity="one">1 час</item>
+    </plurals>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d мин.</item>
+        <item quantity="one">1 мин.</item>
+    </plurals>
+    <plurals name="duration_seconds">
+        <item quantity="other">%dсекунды</item>
+        <item quantity="one">1 секунда</item>
+    </plurals>
+</resources>

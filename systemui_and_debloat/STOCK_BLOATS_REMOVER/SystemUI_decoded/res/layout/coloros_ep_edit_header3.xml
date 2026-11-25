@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/edit_header3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@oppo:dimen/TF04" android:textColor="#ff7d7d7d" android:ellipsize="end" android:id="@id/edit_shortcut_other_summary_view" android:paddingBottom="@dimen/coloros_ep_smart_edit_summary_padding_bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/coloros_ep_edit_other_app_summary" android:maxLines="1" android:layout_marginStart="@dimen/coloros_ep_smart_edit_margin_start" android:layout_marginEnd="@dimen/coloros_ep_smart_edit_margin_end" />
+</RelativeLayout>

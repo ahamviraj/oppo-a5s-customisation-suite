@@ -1,0 +1,84 @@
+# ==============================================================================
+# Git Ignore Configuration for OPPO A5s Customisation Repository
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# 1. User-Excluded Directories
+# ------------------------------------------------------------------------------
+# Explicitly excluded local ROMs, backups, firmware dumps, and videos
+OPPO_CUSTOM/
+
+# ------------------------------------------------------------------------------
+# 2. GitHub File Size Safety (> 100MB Hard Limit Protection)
+# GitHub will abort git push if any single file exceeds 100 MB.
+# ------------------------------------------------------------------------------
+# Large compressed installer archives
+*.rar
+*.7z
+*.iso
+
+# Embedded tool binaries and large DLLs (>100MB)
+*Qt6WebEngineCore.dll
+*.exe.stackdump
+
+# Bloatware APK backups (contains 197MB Google Search APK and other stock apps)
+**/STOCK_BLOATS_REMOVER/backup_apks/
+
+# Nested git repositories (e.g., sample assets)
+**/bedrock-samples/.git/
+
+# Raw disk images and huge vdex dumps (>100MB if any)
+*.raw.gz
+*.tar.gz
+
+# ------------------------------------------------------------------------------
+# 3. Build Artifacts & Temporary Files
+# ------------------------------------------------------------------------------
+*.idsig
+**/temp_crunch/
+**/temp_crunch_all/
+**/.system_generated/
+**/.cache/
+
+# ------------------------------------------------------------------------------
+# 4. Python Environment & Bytecode
+# ------------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ------------------------------------------------------------------------------
+# 5. OS & Editor Specific Files
+# ------------------------------------------------------------------------------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace

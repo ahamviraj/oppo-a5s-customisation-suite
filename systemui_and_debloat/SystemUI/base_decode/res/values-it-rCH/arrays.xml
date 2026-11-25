@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="battery_options">
+        <item>Visualizza sempre in percentuale</item>
+        <item>Visualizza la percentuale di batteria durante la carica (predefinita)</item>
+        <item>Non visualizzare questa icona</item>
+    </string-array>
+    <string-array name="clock_options">
+        <item>Visualizza ore, minuti e secondi</item>
+        <item>Visualizza ore e minuti (predefinito)</item>
+        <item>Non visualizzare questa icona</item>
+    </string-array>
+    <string-array name="nav_bar_layouts">
+        <item>Normale</item>
+        <item>Compatta</item>
+        <item>Tieni la sinistra</item>
+        <item>Tieni la destra</item>
+    </string-array>
+</resources>

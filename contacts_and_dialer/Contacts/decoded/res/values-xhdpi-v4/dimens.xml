@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="call_detail_list_item_height">30.0dip</dimen>
+    <dimen name="dialpad_emergency_horizontal_margin">10.0dip</dimen>
+    <dimen name="dialpad_query_contacts_text_margin_top">12.299988dip</dimen>
+    <dimen name="oppo_dial_edittext_padding_left">49.0dip</dimen>
+    <dimen name="oppo_dialpad_button_height">59.0dip</dimen>
+    <dimen name="oppo_dialpad_digits_height">60.0dip</dimen>
+    <dimen name="oppo_dialpad_location_view_maxwidth">78.0dip</dimen>
+    <dimen name="oppo_dialpad_menubar_height">73.0dip</dimen>
+    <dimen name="oppo_dialpad_speed_dial_padding">37.0dip</dimen>
+    <dimen name="oppo_dialpad_speed_dial_text_width">121.0dip</dimen>
+    <dimen name="oppo_pinned_header_height">40.0dip</dimen>
+    <dimen name="oppo_speed_dial_gridview_width">103.0dip</dimen>
+    <dimen name="oppo_speed_dial_item_height">130.0dip</dimen>
+    <dimen name="oppo_speed_dial_item_width">102.0dip</dimen>
+    <dimen name="oppo_speed_dial_margin">12.0dip</dimen>
+    <dimen name="oppo_speed_dial_name_height">33.0dip</dimen>
+    <dimen name="oppo_speed_dial_number_size">92.0dip</dimen>
+    <dimen name="dialpad_container_height">377.0dip</dimen>
+    <dimen name="camera_control_button_height">102.0dip</dimen>
+    <dimen name="camera_control_panel_height">140.0dip</dimen>
+    <dimen name="color_detail_photo_background_size">97.0dip</dimen>
+    <dimen name="dialpad_buttons_paddingLeft">30.0dip</dimen>
+    <dimen name="dialpad_buttons_paddingRight">30.0dip</dimen>
+    <dimen name="dialpad_buttons_paddingTop">4.0dip</dimen>
+    <dimen name="oppo_calllog_location_margin_top">20.0dip</dimen>
+    <dimen name="oppo_contacts_editor_photo_size">97.0dip</dimen>
+    <dimen name="take_photo_tips_margin_bottom">8.0dip</dimen>
+    <dimen name="take_photo_tips_margin_top">8.0dip</dimen>
+    <dimen name="take_picture_guide_view_height">425.0dip</dimen>
+</resources>

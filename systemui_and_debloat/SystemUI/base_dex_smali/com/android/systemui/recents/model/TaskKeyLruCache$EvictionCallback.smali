@@ -1,0 +1,18 @@
+.class public interface abstract Lcom/android/systemui/recents/model/TaskKeyLruCache$EvictionCallback;
+.super Ljava/lang/Object;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/android/systemui/recents/model/TaskKeyLruCache;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "EvictionCallback"
+.end annotation
+
+
+# virtual methods
+.method public abstract onEntryEvicted(Lcom/android/systemui/recents/model/Task$TaskKey;)V
+.end method

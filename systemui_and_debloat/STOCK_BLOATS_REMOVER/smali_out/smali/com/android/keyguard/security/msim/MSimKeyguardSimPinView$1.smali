@@ -1,0 +1,388 @@
+.class Lcom/android/keyguard/security/msim/MSimKeyguardSimPinView$1;
+.super Lcom/android/keyguard/security/msim/MSimKeyguardSimPinView$MSimCheckSimPinThread;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/android/keyguard/security/msim/MSimKeyguardSimPinView;->verifyPasswordAndUnlock()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/android/keyguard/security/msim/MSimKeyguardSimPinView;
+
+
+# direct methods
+.method constructor <init>(Lcom/android/keyguard/security/msim/MSimKeyguardSimPinView;Lcom/android/keyguard/security/msim/MSimKeyguardSimPinView;Ljava/lang/String;I)V
+    .locals 0
+
+    #disallowed odex opcode
+    #iput-object-quick p2, p0, field@0x98
+    nop
+
+    invoke-direct {p0, p1, p3, p4}, Lcom/android/keyguard/security/msim/MSimKeyguardSimPinView$MSimCheckSimPinThread;-><init>(Lcom/android/keyguard/security/msim/MSimKeyguardSimPinView;Ljava/lang/String;I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method protected onSimCheckResponse(ZI)V
+    .locals 7
+
+    const/4 v6, 0x0
+
+    const/4 v1, 0x1
+
+    const/4 v2, 0x0
+
+    invoke-static {}, Lcom/android/keyguard/security/msim/MSimKeyguardSimPinView;->-get0()Ljava/lang/String;
+
+    move-result-object v0
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string/jumbo v4, "onSimCheckResponse  success = "
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v3, v4}, vtable@77
+    nop
+
+    move-result-object v3
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v3, p1}, vtable@79
+    nop
+
+    move-result-object v3
+
+    const-string/jumbo v4, ", remaining = "
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v3, v4}, vtable@77
+    nop
+
+    move-result-object v3
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v3, p2}, vtable@72
+    nop
+
+    move-result-object v3
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v3}, vtable@7
+    nop
+
+    move-result-object v3
+
+    invoke-static {v0, v3}, Lcom/android/keyguard/utils/LogUtil;->i(Ljava/lang/String;Ljava/lang/String;)V
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x98
+    nop
+
+    invoke-static {v0}, Lcom/android/keyguard/security/msim/MSimKeyguardSimPinView;->-get6(Lcom/android/keyguard/security/msim/MSimKeyguardSimPinView;)Landroid/app/Dialog;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x98
+    nop
+
+    invoke-static {v0}, Lcom/android/keyguard/security/msim/MSimKeyguardSimPinView;->-get6(Lcom/android/keyguard/security/msim/MSimKeyguardSimPinView;)Landroid/app/Dialog;
+
+    move-result-object v0
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0}, vtable@34
+    nop
+
+    :cond_0
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x98
+    nop
+
+    invoke-static {v0}, Lcom/android/keyguard/security/msim/MSimKeyguardSimPinView;->-wrap0(Lcom/android/keyguard/security/msim/MSimKeyguardSimPinView;)V
+
+    new-instance v3, Ljava/util/HashMap;
+
+    invoke-direct {v3}, Ljava/util/HashMap;-><init>()V
+
+    if-eqz p1, :cond_1
+
+    move v0, v1
+
+    :goto_0
+    const-string/jumbo v4, "check_result"
+
+    invoke-static {v0}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-interface {v3, v4, v0}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    const-string/jumbo v0, "security_mode"
+
+    const-string/jumbo v4, "4"
+
+    invoke-static {v4}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-interface {v3, v0, v4}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x98
+    nop
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0}, vtable@198
+    nop
+
+    move-result-object v0
+
+    const-string/jumbo v4, "check_inputed_pwd_in_security_view"
+
+    const-string/jumbo v5, ""
+
+    invoke-static {v0, v4, v6, v5, v3}, Lcom/android/keyguard/utils/UserDataCollectionUtil;->sendDynamicEventData(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;)V
+
+    if-eqz p1, :cond_2
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x98
+    nop
+
+    invoke-static {v0}, Lcom/android/keyguard/security/msim/MSimKeyguardSimPinView;->-get1(Lcom/android/keyguard/security/msim/MSimKeyguardSimPinView;)Lcom/android/keyguard/KeyguardUpdateMonitor;
+
+    move-result-object v0
+
+    #disallowed odex opcode
+    #iget-quick v3, p0, field@0x94
+    nop
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v3}, vtable@21
+    nop
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x98
+    nop
+
+    invoke-static {v0}, Lcom/android/keyguard/security/msim/MSimKeyguardSimPinView;->-get4(Lcom/android/keyguard/security/msim/MSimKeyguardSimPinView;)Lcom/android/keyguard/utils/LockScreenUtils;
+
+    move-result-object v0
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0}, vtable@31
+    nop
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x98
+    nop
+
+    invoke-static {v0}, Lcom/android/keyguard/security/msim/MSimKeyguardSimPinView;->-get2(Lcom/android/keyguard/security/msim/MSimKeyguardSimPinView;)Lcom/android/keyguard/security/KeyguardSecurityCallback;
+
+    move-result-object v0
+
+    invoke-interface {v0, v1, v2}, Lcom/android/keyguard/security/KeyguardSecurityCallback;->dismiss(ZZ)V
+
+    :goto_1
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x98
+    nop
+
+    invoke-static {v0}, Lcom/android/keyguard/security/msim/MSimKeyguardSimPinView;->-get2(Lcom/android/keyguard/security/msim/MSimKeyguardSimPinView;)Lcom/android/keyguard/security/KeyguardSecurityCallback;
+
+    move-result-object v0
+
+    const-wide/16 v4, 0x0
+
+    invoke-interface {v0, v4, v5}, Lcom/android/keyguard/security/KeyguardSecurityCallback;->userActivity(J)V
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x98
+    nop
+
+    invoke-static {v0, v2}, Lcom/android/keyguard/security/msim/MSimKeyguardSimPinView;->-set0(Lcom/android/keyguard/security/msim/MSimKeyguardSimPinView;Z)Z
+
+    #disallowed odex opcode
+    #return-void-no-barrier
+    nop
+
+    :cond_1
+    move v0, v2
+
+    goto :goto_0
+
+    :cond_2
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x98
+    nop
+
+    new-array v3, v1, [I
+
+    #disallowed odex opcode
+    #iget-quick v4, p0, field@0x94
+    nop
+
+    aput v4, v3, v2
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v3}, vtable@991
+    nop
+
+    move-result-object v0
+
+    const/4 v3, -0x1
+
+    if-ne v3, p2, :cond_3
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v3, v0}, vtable@77
+    nop
+
+    move-result-object v0
+
+    const-string/jumbo v3, "\n"
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v3}, vtable@77
+    nop
+
+    move-result-object v0
+
+    #disallowed odex opcode
+    #iget-object-quick v3, p0, field@0x98
+    nop
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v3}, vtable@198
+    nop
+
+    move-result-object v3
+
+    const v4, 0x7f0b02bc
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v3, v4}, vtable@94
+    nop
+
+    move-result-object v3
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v3}, vtable@77
+    nop
+
+    move-result-object v0
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0}, vtable@7
+    nop
+
+    move-result-object v0
+
+    :goto_2
+    #disallowed odex opcode
+    #iget-object-quick v3, p0, field@0x98
+    nop
+
+    invoke-static {v3}, Lcom/android/keyguard/security/msim/MSimKeyguardSimPinView;->-get5(Lcom/android/keyguard/security/msim/MSimKeyguardSimPinView;)Lcom/android/keyguard/security/SecurityMessageDisplayHelper;
+
+    move-result-object v3
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v3, v0, v1}, vtable@11
+    nop
+
+    #disallowed odex opcode
+    #iget-object-quick v0, p0, field@0x98
+    nop
+
+    invoke-static {v0}, Lcom/android/keyguard/security/msim/MSimKeyguardSimPinView;->-get4(Lcom/android/keyguard/security/msim/MSimKeyguardSimPinView;)Lcom/android/keyguard/utils/LockScreenUtils;
+
+    move-result-object v0
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0}, vtable@29
+    nop
+
+    goto :goto_1
+
+    :cond_3
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v3, v0}, vtable@77
+    nop
+
+    move-result-object v0
+
+    const-string/jumbo v3, "\n"
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v3}, vtable@77
+    nop
+
+    move-result-object v0
+
+    #disallowed odex opcode
+    #iget-object-quick v3, p0, field@0x98
+    nop
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v3}, vtable@198
+    nop
+
+    move-result-object v3
+
+    const v4, 0x7f0b04ed
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v3, v4}, vtable@94
+    nop
+
+    move-result-object v3
+
+    new-array v4, v1, [Ljava/lang/Object;
+
+    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v5
+
+    aput-object v5, v4, v2
+
+    invoke-static {v3, v4}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v3
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0, v3}, vtable@77
+    nop
+
+    move-result-object v0
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {v0}, vtable@7
+    nop
+
+    move-result-object v0
+
+    goto :goto_2
+.end method

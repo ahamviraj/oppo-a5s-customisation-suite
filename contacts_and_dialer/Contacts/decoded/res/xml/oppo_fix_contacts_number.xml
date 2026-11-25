@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/oppo_fix_contacts"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <android.preference.PreferenceCategory>
+        <com.color.preference.ColorJumpPreference android:title="@string/oppo_fix_unnamed_contacts" android:key="fix_unnamed_contacts" />
+        <com.color.preference.ColorJumpPreference android:layout="@oppo:layout/color_preference" android:title="@string/oppo_fix_nonumber_contacts" android:key="fix_nonumber_contacts" />
+    </android.preference.PreferenceCategory>
+    <android.preference.PreferenceCategory android:key="fix_contact_manage">
+        <Preference android:layout="@oppo:layout/color_preference_focus_diver" android:title="@string/oppo_remove_invalid_char" android:key="remove_invalid_char" />
+        <Preference android:layout="@oppo:layout/color_preference_focus_diver" android:title="@string/oppo_remove_ip" android:key="remove_ip" />
+        <Preference android:layout="@oppo:layout/color_preference_focus_diver" android:title="@string/oppo_remove_long_number" android:key="remove_long_number" />
+    </android.preference.PreferenceCategory>
+</PreferenceScreen>

@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>Select From Contacts</item>
+        <item>Enter a Number Manually</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>English</item>
+        <item>Simplified Chinese</item>
+        <item>Traditional Chinese</item>
+        <item>Japanese</item>
+        <item>Korean</item>
+        <item>Russian</item>
+        <item>French</item>
+        <item>German</item>
+        <item>Danish</item>
+        <item>Dutch</item>
+        <item>Finnish</item>
+        <item>Hungarian</item>
+        <item>Italian</item>
+        <item>Norwegian</item>
+        <item>Portuguese</item>
+        <item>Spanish</item>
+        <item>Swedish</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>Add anyway</item>
+        <item>Replace existing contact</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>Unmark</item>
+        <item>Advertisement</item>
+        <item>Insurance Sales</item>
+        <item>Suspected Fraud</item>
+        <item>Harassing Calls</item>
+        <item>Real Estate Agents</item>
+        <item>Courier and Takeaways</item>
+        <item>Courier and Takeaways</item>
+        <item>Taxi Driver</item>
+        <item>Headhunter</item>
+        <item>Financial Services</item>
+        <item>Renovation and Repair</item>
+        <item>Frequently Called Number</item>
+        <item>Customer Service Number</item>
+        <item>Reported Suspicious Number</item>
+    </string-array>
+    <string-array name="ted_classic_cn_marks">
+        <item>取消标记</item>
+        <item>广告推销</item>
+        <item>保险销售</item>
+        <item>疑似诈骗</item>
+        <item>骚扰电话</item>
+        <item>房产中介</item>
+        <item>快递服务</item>
+        <item>外卖送餐</item>
+        <item>出租司机</item>
+        <item>招聘猎头</item>
+        <item>金融理财</item>
+        <item>装修维修</item>
+        <item>高频呼叫号码</item>
+        <item>客服号码</item>
+        <item>违法号码</item>
+    </string-array>
+    <string-array name="chinese_lunar_earth_branch">
+        <item>子</item>
+        <item>丑</item>
+        <item>寅</item>
+        <item>卯</item>
+        <item>辰</item>
+        <item>巳</item>
+        <item>午</item>
+        <item>未</item>
+        <item>申</item>
+        <item>酉</item>
+        <item>戌</item>
+        <item>亥</item>
+    </string-array>
+    <string-array name="chinese_lunar_sky_branch">
+        <item>甲</item>
+        <item>乙</item>
+        <item>丙</item>
+        <item>丁</item>
+        <item>戊</item>
+        <item>己</item>
+        <item>庚</item>
+        <item>辛</item>
+        <item>壬</item>
+        <item>癸</item>
+    </string-array>
+    <string-array name="chinese_month_number">
+        <item>正</item>
+        <item>二</item>
+        <item>三</item>
+        <item>四</item>
+        <item>五</item>
+        <item>六</item>
+        <item>七</item>
+        <item>八</item>
+        <item>九</item>
+        <item>十</item>
+        <item>冬</item>
+        <item>腊</item>
+    </string-array>
+    <string-array name="chinese_day_number">
+        <item>零</item>
+        <item>一</item>
+        <item>二</item>
+        <item>三</item>
+        <item>四</item>
+        <item>五</item>
+        <item>六</item>
+        <item>七</item>
+        <item>八</item>
+        <item>九</item>
+        <item>十</item>
+    </string-array>
+    <string-array name="chinese_ten">
+        <item>初</item>
+        <item>十</item>
+        <item>廿</item>
+        <item>卅</item>
+    </string-array>
+    <integer-array name="config_virtualKeyVibePattern">
+        <item>0</item>
+        <item>3</item>
+        <item>6</item>
+        <item>9</item>
+    </integer-array>
+    <string-array name="dialpad_letters">
+        <item></item>
+        <item>ABC</item>
+        <item>DEF</item>
+        <item>GHI</item>
+        <item>JKL</item>
+        <item>MNO</item>
+        <item>PQRS</item>
+        <item>TUV</item>
+        <item>WXYZ</item>
+        <item></item>
+        <item>+</item>
+        <item></item>
+    </string-array>
+    <string-array name="dialpad_letters_ex_null">
+        <item></item>
+        <item></item>
+        <item></item>
+        <item></item>
+        <item></item>
+        <item></item>
+        <item></item>
+        <item></item>
+        <item></item>
+        <item></item>
+        <item></item>
+        <item></item>
+    </string-array>
+    <string-array name="dialpad_letters_indonesian">
+        <item></item>
+        <item>ABC</item>
+        <item>DEF</item>
+        <item>GHI</item>
+        <item>JKL</item>
+        <item>MNO</item>
+        <item>PQRS</item>
+        <item>TUV</item>
+        <item>WXYZ</item>
+        <item></item>
+        <item>+</item>
+        <item></item>
+    </string-array>
+    <string-array name="dialpad_letters_russian">
+        <item></item>
+        <item>"ABC
+АБВГ"</item>
+        <item>"DEF
+ДЕЁЖЗ"</item>
+        <item>"GHI
+ИЙКЛ"</item>
+        <item>"JKL
+МНОП"</item>
+        <item>"MNO
+РСТУ"</item>
+        <item>"PQRS
+ФХЦЧ"</item>
+        <item>"TUV
+ШЩЪЫ"</item>
+        <item>"WXYZ
+ЬЭЮЯ"</item>
+        <item></item>
+        <item>+</item>
+        <item></item>
+    </string-array>
+    <string-array name="dialpad_letters_stroke">
+        <item></item>
+        <item></item>
+        <item></item>
+        <item></item>
+        <item></item>
+        <item></item>
+        <item></item>
+        <item></item>
+        <item></item>
+        <item></item>
+        <item></item>
+        <item></item>
+    </string-array>
+    <string-array name="dialpad_letters_taiwan">
+        <item>ㄅㄆㄇㄈ</item>
+        <item>"ABC
+ㄉㄊㄋㄌ"</item>
+        <item>"DEF
+ㄍㄎㄏ"</item>
+        <item>"GHI
+ㄐㄑㄒ"</item>
+        <item>"JKL
+ㄓㄔㄕㄖ"</item>
+        <item>"MNO
+ㄗㄘㄙ"</item>
+        <item>"PQRS
+ㄚㄛㄜㄝ"</item>
+        <item>"TUV
+ㄞㄟㄠㄡ"</item>
+        <item>"WXYZ
+ㄢㄣㄤㄥㄦ"</item>
+        <item></item>
+        <item>"+
+一ㄨㄩ"</item>
+        <item></item>
+    </string-array>
+    <string-array name="dialpad_letters_thailand">
+        <item></item>
+        <item>ABC</item>
+        <item>DEF</item>
+        <item>GHI</item>
+        <item>JKL</item>
+        <item>MNO</item>
+        <item>PQRS</item>
+        <item>TUV</item>
+        <item>WXYZ</item>
+        <item></item>
+        <item>+</item>
+        <item></item>
+    </string-array>
+    <string-array name="dialpad_letters_thailand_ex">
+        <item>ก-ฅ</item>
+        <item>ฆ-ฉ</item>
+        <item>ช-ญ</item>
+        <item>ฎ-ณ</item>
+        <item>ด-ธ</item>
+        <item>น-ฝ</item>
+        <item>พ-ย</item>
+        <item>ร-ษ</item>
+        <item>ส-ฮ</item>
+        <item></item>
+        <item>เโะ</item>
+        <item></item>
+    </string-array>
+    <string-array name="dialpad_letters_ukrainian">
+        <item></item>
+        <item>"ABC
+АБВГҐ"</item>
+        <item>"DEF
+ДЕЄЖЗ"</item>
+        <item>"GHI
+ИІЇЙКЛ"</item>
+        <item>"JKL
+МНОП"</item>
+        <item>"MNO
+РСТУ"</item>
+        <item>"PQRS
+ФХЦЧ"</item>
+        <item>"TUV
+ШЩ"</item>
+        <item>"WXYZ
+ЬЮЯ"</item>
+        <item></item>
+        <item>+</item>
+        <item></item>
+    </string-array>
+    <string-array name="dialpad_letters_vietnam">
+        <item></item>
+        <item>AĂÂBC</item>
+        <item>DĐEÊF</item>
+        <item>GHI</item>
+        <item>JKL</item>
+        <item>MNOÔƠ</item>
+        <item>PQRS</item>
+        <item>TUƯV</item>
+        <item>WXYZ</item>
+        <item></item>
+        <item>+</item>
+        <item></item>
+    </string-array>
+    <string-array name="dialtactsOldComponentName">
+        <item>com.android.dialer/com.android.dialer.DialtactsActivity</item>
+    </string-array>
+    <string-array name="oppo_lunar_day">
+        <item>初一</item>
+        <item>初二</item>
+        <item>初三</item>
+        <item>初四</item>
+        <item>初五</item>
+        <item>初六</item>
+        <item>初七</item>
+        <item>初八</item>
+        <item>初九</item>
+        <item>初十</item>
+        <item>十一</item>
+        <item>十二</item>
+        <item>十三</item>
+        <item>十四</item>
+        <item>十五</item>
+        <item>十六</item>
+        <item>十七</item>
+        <item>十八</item>
+        <item>十九</item>
+        <item>二十</item>
+        <item>廿一</item>
+        <item>廿二</item>
+        <item>廿三</item>
+        <item>廿四</item>
+        <item>廿五</item>
+        <item>廿六</item>
+        <item>廿七</item>
+        <item>廿八</item>
+        <item>廿九</item>
+        <item>三十</item>
+        <item>卅一</item>
+    </string-array>
+    <string-array name="oppo_lunar_month">
+        <item>正月</item>
+        <item>二月</item>
+        <item>三月</item>
+        <item>四月</item>
+        <item>五月</item>
+        <item>六月</item>
+        <item>七月</item>
+        <item>八月</item>
+        <item>九月</item>
+        <item>十月</item>
+        <item>冬月</item>
+        <item>腊月</item>
+    </string-array>
+    <string-array name="peopleActivityOldComponentName">
+        <item>com.android.contacts/com.android.contacts.activities.PeopleActivity</item>
+    </string-array>
+    <string-array name="ted_sp_type">
+        <item>中国移动</item>
+        <item>中国联通</item>
+        <item>中国电信</item>
+    </string-array>
+</resources>

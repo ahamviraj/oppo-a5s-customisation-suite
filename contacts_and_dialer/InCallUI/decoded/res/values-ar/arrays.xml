@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>غير محدد</item>
+        <item>إعلان</item>
+        <item>مبيعات التأمين</item>
+        <item>احتيال مشتبه به</item>
+        <item>مكالمات مزعجة</item>
+        <item>وكلاء عقارات</item>
+        <item>ناقل المراسلات والوجبات الجاهزة</item>
+        <item>ناقل المراسلات والوجبات الجاهزة</item>
+        <item>سائق سيارة أجرة</item>
+        <item>وكالة توظيف</item>
+        <item>خدمات مالية</item>
+        <item>تجديد وإصلاح</item>
+        <item>رقم مطلوب كثيرًا</item>
+        <item>رقم خدمة العملاء</item>
+        <item>تم الإبلاغ عن رقم مشبوه</item>
+    </string-array>
+</resources>

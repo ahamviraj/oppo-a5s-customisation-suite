@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d សមាជិក</item>
+        <item quantity="one">%1$d សមាជិក</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">សមាជិក%d</item>
+        <item quantity="one">%d សមាជិក</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d ឈ្មោះទំនាក់ទំនង</item>
+        <item quantity="one">ឈ្មោះទំនាក់ទំនង 1</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d សារជាសំឡេង</item>
+        <item quantity="one">សារជាសំឡេង</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d ឈ្មោះទំនាក់ទំនងគឺមកពី %2$s</item>
+        <item quantity="one">%2$s មាន %1$d ឈ្មោះទំនាក់ទំនង</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">ការនាំចូលបានបរាជ័យ។ ឈ្មោះទំនាក់ទំនង %1$d ត្រូវបាននាំចូល</item>
+        <item quantity="one">ការនាំចូលបានបរាជ័យ។ ឈ្មោះទំនាក់ទំនង %1$d ត្រូវបាននាំចូល</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">បានរកឃើញ %d ទំនាក់ទំនង</item>
+        <item quantity="one">បានរកឃើញ 1 ឈ្មោះទំនាក់ទំនង</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">បានរកឃើញឈ្មោះទំនាក់ទំនងផ្លាស់ប្ដូរនៅលើបណ្ដាញ %1$d (%2$s)</item>
+        <item quantity="one">បានរកឃើញឈ្មោះទំនាក់ទំនងផ្លាស់ប្ដូរនៅលើបណ្ដាញ 1 (%2$s)</item>
+    </plurals>
+</resources>

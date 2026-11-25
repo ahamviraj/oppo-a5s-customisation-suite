@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="android_upgrading_apk">%1$d| %2$d| نیا نظام تیار کر رہے ہیں، براہِ کرم انتظار فرمائیں …</string>
+    <string name="android_upgrading_complete">‏ColorOS کی درجہ افزونی میں کامیابی</string>
+    <string name="android_upgrading_starting_apps">ColorOS کی درجہ افزونی میں کامیابی</string>
+    <string name="android_upgrading_title">ColorOS کی درجہ افزونی کر رہے ہیں…</string>
+    <string name="available_good_ssid">، براہِ کرم کوئی دیگر Wi-Fi یا سیلولر نیٹ ورک منتخب کریں۔</string>
+    <string name="available_ssid">نیٹ ورک کا معیار ناقص</string>
+    <string name="ime_action_next">اگلا</string>
+    <string name="know_unavailable_ssid">ہر سوئچنگ پر یاددہانی کروائیں</string>
+    <string name="lock_to_app_toast">اس سکرین کو ان پِن کرنے کے لیے، ملٹی ٹاسک شارٹ کٹ کلید کو دبائیں اور پکڑے رکھیں۔</string>
+    <string name="lockscreen_carrier_default">کوئی خدمت نہیں.</string>
+    <string name="notification_hidden_text">پیغام کا مواد دیکھنے کے لیے داخل کریں</string>
+    <string name="oppo_sla_cancel">منسوخ کیجیے</string>
+    <string name="oppo_sla_go_and_set">ترتیبات پر جائیں</string>
+    <string name="oppo_sla_reminder">موجودہ Wi-Fi کے بری حالت میں ہونے کا سراغ ملا ہے۔ انٹرنیٹ کے زیادہ آسان تجربے کی خاطر Wi-Fi اور سیلولر ڈیٹا کو اکٹھا استعمال کرنے کے لیے \"دوہرا چینل نیٹ ورک ایکسلریشن\" آن کریں۔</string>
+    <string name="perms_new_perm_prefix">نیا:</string>
+    <string name="tethered_notification_message">سیٹ اپ کے لیے ٹیپ کریں</string>
+    <string name="type_wifi_connect_failed">Wi-Fi کنکشن ناکام ہو گیا</string>
+    <string name="unavailable_ssid">کوئی ڈیٹا کنکشن نہیں</string>
+    <string name="vpn_text_long">\"%s\" سے مربوط شدہ، نیٹ ورک کے بندوبست کے لیے ٹیپ کریں۔</string>
+    <string name="wifi_assistant_allow">اجازت دیں</string>
+    <string name="wifi_assistant_deny">مسترد کریں</string>
+    <string name="wifi_enhance_know">ٹھیک ہے</string>
+    <string name="wifi_enhance_unvalid">نیٹ ورک سے مربوط ہونے کے قابل نہیں</string>
+    <string name="wifi_p2p_connect">مربوط</string>
+    <string name="wifi_p2p_dialog_default_title">\"%1$s\"سے مربوط کریں؟</string>
+    <string name="wifi_p2p_failed_dialog_title">Wi-Fi Direct اہل کرنے میں ناکامی</string>
+    <string name="wifi_p2p_frequency_conflict_message">اس کنکشن کے دوران Wi-Fi منقطع ہو گا۔</string>
+    <string name="wifi_p2p_message">کیا آپ \"%1$s\" سے متعلق رابطے کی دعوت قبول کرنا چاہتے ہیں؟</string>
+    <string name="wifi_p2p_ok">ٹھیک ہے</string>
+    <string name="wlan_assistant_select">، Wi-Fi معاون کو نیٹ ورک ایک بہتر متبادل پر سوئچ کرنے کی اجازت دیں؟</string>
+    <string name="wlan_switch_data">، Wi-Fi معاون نے آپ کے لیے نیٹ ورک کو سیلولر پر سوئچ کر دیا ہے۔</string>
+    <string name="wlan_switch_data_checkbox">دوبارہ مت پوچھیں</string>
+    <string name="wlan_switch_data_message">آپ \"سیٹنگز - Wi-Fi - Wi-Fi معاون\" میں سے اس خصوصیت کو آف کر سکتے ہیں۔</string>
+</resources>

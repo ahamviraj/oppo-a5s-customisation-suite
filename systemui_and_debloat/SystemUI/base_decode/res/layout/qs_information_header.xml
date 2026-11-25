@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="bottom" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:systemui="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.android.systemui.statusbar.policy.Clock android:textAppearance="@style/TextAppearance.StatusBar.Expanded.Clock" android:textSize="@oppo:dimen/TF17" android:id="@id/oppo_time_clock" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" systemui:amPmStyle="gone" systemui:showDark="false" />
+    </FrameLayout>
+    <FrameLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_marginStart="12.0dip">
+        <com.android.systemui.statusbar.policy.DateView android:textAppearance="@style/TextAppearance.StatusBar.Expanded.Date" android:textSize="@oppo:dimen/TF03" android:id="@id/oppo_time_date" android:layout_width="wrap_content" android:layout_height="wrap_content" systemui:datePattern="@string/abbrev_wday_month_day_no_year" systemui:displayPattern="@string/status_bar_date_formatter" />
+    </FrameLayout>
+</LinearLayout>

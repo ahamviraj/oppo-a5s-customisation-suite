@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>Niet gemarkeerd</item>
+        <item>Advertentie</item>
+        <item>Verzekeringsverkopen</item>
+        <item>Verdenking van fraude</item>
+        <item>Hinderlijke oproepen</item>
+        <item>Vastgoedmakelaars</item>
+        <item>Koerierdiensten en afhaalmaaltijden</item>
+        <item>Koerierdiensten en afhaalmaaltijden</item>
+        <item>Taxichauffeur</item>
+        <item>Headhunter</item>
+        <item>Financiële diensten</item>
+        <item>Renovatie en reparatie</item>
+        <item>Vaak gebeld nummer</item>
+        <item>Klantenservicenummer</item>
+        <item>Gerapporteerd verdacht nummer</item>
+    </string-array>
+</resources>

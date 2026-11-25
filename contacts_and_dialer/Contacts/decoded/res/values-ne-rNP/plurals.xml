@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d सदस्यहरू</item>
+        <item quantity="one">%1$d सदस्यहरू</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d सदस्यहरू</item>
+        <item quantity="one">%d सदस्य</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d सम्पर्कहरू</item>
+        <item quantity="one">1 सम्पर्क</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d भ्वाइसमेलहरू</item>
+        <item quantity="one">भ्वाइसमेल</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%2$s बाट %1$d सम्पर्कहरू</item>
+        <item quantity="one">%2$s मा %1$d सम्पर्क छ</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">आयात असफल, %1$d सम्पर्कहरू आयत गरियो</item>
+        <item quantity="one">आयात असफल, %1$d सम्पर्कहरू आयत गरियो</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">%d सम्पर्कहरू भेटियो</item>
+        <item quantity="one">1 सम्पर्क भेटियो</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">%1$d वटा अनलाइन एक्सचेन्ज सम्पर्कहरू भेटिए (%2$s)</item>
+        <item quantity="one">1 अनलाइन एक्सचेन्ज सम्पर्क भेटियो (%2$s)</item>
+    </plurals>
+</resources>

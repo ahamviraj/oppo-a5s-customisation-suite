@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>Отменено маркиране</item>
+        <item>Реклама</item>
+        <item>Продажба на застраховки</item>
+        <item>Подозрение за измама</item>
+        <item>Телефонен тормоз</item>
+        <item>Агенти на недвижими имоти</item>
+        <item>Куриерски услуги и доставки</item>
+        <item>Куриерски услуги и доставки</item>
+        <item>Шофьор на такси</item>
+        <item>Агент за подбор на персонал</item>
+        <item>Финансови услуги</item>
+        <item>Ремонт и поправки</item>
+        <item>Често набиран телефонен номер</item>
+        <item>Телефонен номер за клиентски услуги</item>
+        <item>Докладван подозрителен номер</item>
+    </string-array>
+    <string-array name="absent_num">
+        <item>ABSENT NUMBER</item>
+        <item>ABSENTNUMBER</item>
+    </string-array>
+    <string-array name="international_idp">
+        <item>+33</item>
+    </string-array>
+    <string-array name="international_idp_values">
+        <item>0033</item>
+    </string-array>
+    <string-array name="voicemail_notification_vibrate_when_values">
+        <item>always</item>
+        <item>silent</item>
+        <item>never</item>
+    </string-array>
+</resources>

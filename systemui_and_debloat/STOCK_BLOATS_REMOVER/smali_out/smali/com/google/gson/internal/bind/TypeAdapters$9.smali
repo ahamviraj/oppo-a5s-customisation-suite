@@ -1,0 +1,116 @@
+.class Lcom/google/gson/internal/bind/TypeAdapters$9;
+.super Lcom/google/gson/TypeAdapter;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/google/gson/internal/bind/TypeAdapters;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x8
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/google/gson/TypeAdapter",
+        "<",
+        "Ljava/util/concurrent/atomic/AtomicBoolean;",
+        ">;"
+    }
+.end annotation
+
+
+# direct methods
+.method constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Lcom/google/gson/TypeAdapter;-><init>()V
+
+    #disallowed odex opcode
+    #return-void-no-barrier
+    nop
+.end method
+
+
+# virtual methods
+.method public bridge synthetic read(Lcom/google/gson/stream/JsonReader;)Ljava/lang/Object;
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {p0, p1}, vtable@20
+    nop
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public read(Lcom/google/gson/stream/JsonReader;)Ljava/util/concurrent/atomic/AtomicBoolean;
+    .locals 2
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    new-instance v0, Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {p1}, vtable@22
+    nop
+
+    move-result v1
+
+    invoke-direct {v0, v1}, Ljava/util/concurrent/atomic/AtomicBoolean;-><init>(Z)V
+
+    return-object v0
+.end method
+
+.method public bridge synthetic write(Lcom/google/gson/stream/JsonWriter;Ljava/lang/Object;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    check-cast p2, Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {p0, p1, p2}, vtable@21
+    nop
+
+    #disallowed odex opcode
+    #return-void-no-barrier
+    nop
+.end method
+
+.method public write(Lcom/google/gson/stream/JsonWriter;Ljava/util/concurrent/atomic/AtomicBoolean;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {p2}, vtable@12
+    nop
+
+    move-result v0
+
+    #disallowed odex opcode
+    #invoke-virtual-quick {p1, v0}, vtable@31
+    nop
+
+    #disallowed odex opcode
+    #return-void-no-barrier
+    nop
+.end method

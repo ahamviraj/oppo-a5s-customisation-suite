@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s og %3$d andre</item>
+        <item quantity="one">%1$s, %2$s og %3$d anden</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">%s underretninger mere i gruppen.</item>
+        <item quantity="one">%s underretning mere i gruppen.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">1 ud af %d underretningskategorier fra denne app</item>
+        <item quantity="one">1 ud af %d underretningskategori fra denne app</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">%d skærmbilleder i Oversigt</item>
+        <item quantity="one">%d skærmbilleder i Oversigt</item>
+    </plurals>
+</resources>

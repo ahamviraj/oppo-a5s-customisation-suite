@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coloros.EnvelopeAssistant.view.EnvelopeHeadUpView android:gravity="center" android:orientation="horizontal" android:background="@drawable/simple_banner_view_background_land" android:layout_width="wrap_content" android:layout_height="fill_parent" android:maxWidth="@dimen/envelope_head_up_view_width_land"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center" android:id="@id/content_layout" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="@oppo:dimen/M6" android:layout_marginRight="@oppo:dimen/M6" android:layout_alignParentStart="true">
+        <ImageView android:layout_gravity="center" android:id="@id/app_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/envelope_icon" />
+        <TextView android:textSize="@oppo:dimen/TF06" android:textStyle="bold" android:textColor="?oppo:C12" android:ellipsize="end" android:gravity="center" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="@oppo:dimen/M11" android:maxWidth="@dimen/envelope_title_view_width_land" android:singleLine="true" />
+        <TextView android:textSize="@oppo:dimen/TF05" android:textColor="@color/simple_banner_content_color" android:ellipsize="end" android:gravity="center" android:id="@id/content" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="@oppo:dimen/M11" android:maxWidth="@dimen/envelope_content_view_width_land" android:singleLine="true" />
+    </LinearLayout>
+    <LinearLayout android:id="@id/button_layout" android:layout_width="@dimen/envelope_reply_button_width_land" android:layout_height="fill_parent" android:layout_marginRight="@oppo:dimen/M6" android:divider="@drawable/simple_banner_buttons_divider" android:showDividers="beginning" android:dividerPadding="@oppo:dimen/M11" android:layout_alignParentEnd="true">
+        <Button android:textSize="@oppo:dimen/TF05" android:textColor="@drawable/simple_banner_button_background" android:gravity="center" android:layout_gravity="center" android:id="@id/button" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@oppo:dimen/M6" android:maxLines="1" />
+    </LinearLayout>
+</com.coloros.EnvelopeAssistant.view.EnvelopeHeadUpView>

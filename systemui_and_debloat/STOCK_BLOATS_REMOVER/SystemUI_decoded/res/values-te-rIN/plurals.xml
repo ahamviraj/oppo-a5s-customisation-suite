@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_default_pin_message">
+        <item quantity="other">SIM పిన్ నమోదు చేయండి. %d ప్రయత్నాలు మిగిలి ఉన్నాయి.</item>
+        <item quantity="one">SIM పిన్ నమోదుచేయండి. %d ప్రయత్నం మిగిలి ఉంది. ఒకవేళ మళ్లీ తప్పు అయితే పరికరాన్ని అన్‌లాక్ చేయడంలో సహాయపడటానికి మీరు క్యారియర్‌ని సంప్రదించాల్సి ఉంటుంది.</item>
+    </plurals>
+    <plurals name="kg_password_default_puk_message">
+        <item quantity="other">SIMలు ఇప్పుడు నిలిపివేయబడ్డాయి. కొనసాగడం కొరకు దయచేసి PUK కోడ్‌లు నమోదు చేయండి.%d ప్రయత్నాలు మిగిలి ఉన్నాయి. ఒకవేళ మీరు మళ్లీ విఫలమైనట్లయితే SIM శాశ్వతంగా నిలిపివేయబడుతుంది. మరింత సమాచారం కొరకు దయచేసి క్యారియర్‌ని సంప్రదించండి.</item>
+        <item quantity="one">SIM ఇప్పుడు నిలిపివేయబడింది. కొనసాగడం కొరకు దయచేసి PUK కోడ్‌ని నమోదు చేయండి.%d ప్రయత్నాలు మిగిలి ఉన్నాయి. ఒకవేళ మీరు మళ్లీ విఫలమైనట్లయితే, SIM శాశ్వతంగా నిలిపివేయబడుతుంది. మరింత సమాచారం కొరకు దయచేసి క్యారియర్‌ని సంప్రదించండి.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code">
+        <item quantity="other">తప్పు SIM పిన్. %d ప్రయత్నాలు మిగిలి ఉన్నాయి.</item>
+        <item quantity="one">తప్పు SIM పిన్. %d ప్రయత్నం మిగిలి ఉంది. ఒకవేళ మళ్లీ తప్పు అయితే పరికరాన్ని అన్‌లాక్ చేయడంలో సహాయపడటానికి మీరు క్యారియర్‌ని సంప్రదించాల్సి ఉంటుంది.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_puk_code">
+        <item quantity="other">తప్పు సిమ్ PUK కోడ్. %d ప్రయత్నాలు మిగిలి ఉన్నాయి. ఒకవేళ మళ్లీ తప్పు అయితే SIMలు శాశ్వతంగా నిలిపివేయబడతాయి.</item>
+        <item quantity="one">తప్పు సిమ్‌ PUK కోడ్. %d ప్రయత్నం మిగిలి ఉంది. ఒకవేళ ఇది మళ్లీ తప్పు అయితే SIM శాశ్వతంగా నిలిపివేయబడుతుంది.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_password">
+        <item quantity="other">పరికరం %d గంటలకు లాక్ చేయబడుతుంది. దయచేసి పాస్‌కోడ్‌ని ధృవీకరించండి.</item>
+        <item quantity="one">పరికరం %d గంటకు లాక్ చేయబడుతుంది. దయచేసి పాస్‌కోడ్‌ని ధృవీకరించండి.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pattern">
+        <item quantity="other">పరికరం %d గంటలకు లాక్ చేయబడుతుంది. దయచేసి అన్‌లాక్ ప్యాట్రన్ ధృవీకరించండి.</item>
+        <item quantity="one">పరికరం %d గంటకు లాక్ చేయబడుతుంది. దయచేసి అన్‌లాక్ ప్యాట్రన్ ధృవీకరించండి.</item>
+    </plurals>
+    <plurals name="kg_prompt_reason_time_pin">
+        <item quantity="other">పరికరం %d గంటలకు లాక్ చేయబడుతుంది. దయచేసి PIN ధృవీకరించండి.</item>
+        <item quantity="one">పరికరం %d గంటకు లాక్ చేయబడుతుంది. దయచేసి PINని ధృవీకరించండి.</item>
+    </plurals>
+    <plurals name="notification_channels_list_desc_2_and_others">
+        <item quantity="other">%1$s, %2$s మరియు %3$d ఇతర ఐటమ్‌లు</item>
+        <item quantity="one">%1$s, %2$s మరియు %3$d ఇతర ఐటమ్‌లు</item>
+    </plurals>
+    <plurals name="notification_group_overflow_description">
+        <item quantity="other">ఈ గ్రూపులో ఇంకా %s నోటిఫికేషన్‌లున్నాయి.</item>
+        <item quantity="one">ఈ గ్రూపులో ఇంకా %s నోటిఫికేషన్ ఉంది.</item>
+    </plurals>
+    <plurals name="notification_num_channels_desc">
+        <item quantity="other">ఈ యాప్ కొరకు 1 నోటిఫికేషన్ కేటగిరీ పేర్కొనబడింది ( మొత్తంలో %d )</item>
+        <item quantity="one">ఈ యాప్ కొరకు 1 నోటిఫికేషన్ కేటగిరీ పేర్కొనబడింది (మొత్తంలో%d)</item>
+    </plurals>
+    <plurals name="status_bar_accessibility_recent_apps">
+        <item quantity="other">స్థూలదృష్టిలో %d స్క్రీన్‌లు</item>
+        <item quantity="one">స్థూలదృష్టిలో ఒక స్క్రీన్</item>
+    </plurals>
+</resources>

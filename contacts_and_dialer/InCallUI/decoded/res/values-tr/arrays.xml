@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ted_classic_marks">
+        <item>İşaretsiz</item>
+        <item>Reklam</item>
+        <item>Sigorta Satışları</item>
+        <item>Dolandırıcılık Şüphesi</item>
+        <item>Taciz Aramaları</item>
+        <item>Emlak Acenteleri</item>
+        <item>Kurye ve Paket Servisleri</item>
+        <item>Kurye ve Paket Servisleri</item>
+        <item>Taksi Şoförü</item>
+        <item>Yetenek Avcısı</item>
+        <item>Finansal Hizmetler</item>
+        <item>Tadilat ve Tamirat</item>
+        <item>Sık Aranan Numara</item>
+        <item>Müşteri Hizmetleri Numarası</item>
+        <item>Bildirilmiş Şüpheli Numara</item>
+    </string-array>
+</resources>

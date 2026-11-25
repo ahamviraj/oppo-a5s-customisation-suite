@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d ಸದಸ್ಯರು</item>
+        <item quantity="one">%1$d ಸದಸ್ಯರು</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d ಸದಸ್ಯರು</item>
+        <item quantity="one">%d ಸದಸ್ಯ</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d ಸಂಪರ್ಕಗಳು</item>
+        <item quantity="one">1 ಕಾಂಟ್ಯಾಕ್ಟ್</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d ವಾಯ್ಸ್ ಮೇಲ್‍ಗಳು</item>
+        <item quantity="one">ವಾಯ್ಸ್ ಮೇಲ್</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d ಸಂಪರ್ಕಗಳನ್ನು%2$s ನಿಂದ ತೆಗೆದುಕೊಳ್ಳಲಾಗಿದೆ</item>
+        <item quantity="one">%2$s ಯು %1$d ಸಂಪರ್ಕವನ್ನು ಒಳಗೊಂಡಿದೆ</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">ಆಮದು ವಿಫಲವಾಗಿದೆ, %1$d ಕಾಂಟ್ಯಾಕ್ಟ್ ಗಳು ಆಮದಾಗಿವೆ</item>
+        <item quantity="one">ಆಮದು ವಿಫಲವಾಗಿದೆ, %1$d ಕಾಂಟ್ಯಾಕ್ಟ್ ಗಳು ಆಮದಾಗಿವೆ</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">%d ಸಂಪರ್ಕಗಳು ಕಂಡುಬಂದಿವೆ</item>
+        <item quantity="one">1 ಕಾಂಟ್ಯಾಕ್ಟ್ ಕಂಡುಬಂದಿದೆ</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">%1$d ಆನ್‌ಲೈನ್ ವಿನಿಮಯ ಸಂಪರ್ಕಗಳು (%2$s) ಪತ್ತೆಯಾಗಿವೆ</item>
+        <item quantity="one">1 ಆನ್‌ಲೈನ್ ವಿನಿಮಯ ಸಂಪರ್ಕ (%2$s) ಪತ್ತೆಯಾಗಿದೆ</item>
+    </plurals>
+</resources>

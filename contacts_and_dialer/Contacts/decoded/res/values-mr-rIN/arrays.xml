@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="oppo_add_number_choice">
+        <item>संपर्कांमधून निवडा</item>
+        <item>नंबर व्यक्तिचलितपणे प्रविष्ट करा</item>
+    </string-array>
+    <string-array name="oppo_business_card_languages">
+        <item>इंग्रजी</item>
+        <item>सोपी चायनिज</item>
+        <item>पारंपारिकचिनी</item>
+        <item>जपानी</item>
+        <item>कोरियन</item>
+        <item>रशियन</item>
+        <item>फ्रेंच</item>
+        <item>जर्मन</item>
+        <item>डॅनिश</item>
+        <item>डच</item>
+        <item>फिनिश</item>
+        <item>हंगेरियन</item>
+        <item>इटालियन</item>
+        <item>नार्वेजियन</item>
+        <item>पोर्तुगीज</item>
+        <item>स्पॅनिश</item>
+        <item>स्वीडिश</item>
+    </string-array>
+    <string-array name="oppo_replace_name_dialog_value">
+        <item>कशाही प्रकारे जोडा</item>
+        <item>विद्यमान असलेला संपर्क पुनर्स्थित करा</item>
+    </string-array>
+    <string-array name="ted_classic_marks">
+        <item>चिन्हांकित न करणे</item>
+        <item>जाहिरात</item>
+        <item>विमा विक्री</item>
+        <item>संशयास्पद धोका</item>
+        <item>उत्पीडन करणारे कॉल्स</item>
+        <item>रिअल इस्टेट एजंट्स</item>
+        <item>कुरिअर आणि टेकवेज</item>
+        <item>कुरिअर आणि टेकवेज</item>
+        <item>टॅक्सी ड्राइव्हर</item>
+        <item>हेडहंटर</item>
+        <item>वित्तीय सेवा</item>
+        <item>नूतनीकरण आणि दुरूस्ती</item>
+        <item>वारंवार कॉल केलेले नंबर</item>
+        <item>ग्राहक सेवा नंबर</item>
+        <item>नोंदविलेला संशयास्पद नंबर</item>
+    </string-array>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="group_list_num_contacts_in_group">
+        <item quantity="other">%1$d lede</item>
+        <item quantity="one">%1$d lede</item>
+    </plurals>
+    <plurals name="group_member_count">
+        <item quantity="other">%d lede</item>
+        <item quantity="one">%d lid</item>
+    </plurals>
+    <plurals name="listTotalAllContacts">
+        <item quantity="other">%d kontakte</item>
+        <item quantity="one">1 kontak</item>
+    </plurals>
+    <plurals name="notification_voicemail_title">
+        <item quantity="other">%1$d Stemposse</item>
+        <item quantity="one">Stempos</item>
+    </plurals>
+    <plurals name="num_contacts_in_group">
+        <item quantity="other">%1$d kontakte is van %2$s</item>
+        <item quantity="one">%2$s bevat %1$d kontak</item>
+    </plurals>
+    <plurals name="oppo_msg_import_failed">
+        <item quantity="other">Invoer het misluk. %1$d kontakte ingevoer</item>
+        <item quantity="one">Invoer het misluk. %1$d kontakte ingevoer</item>
+    </plurals>
+    <plurals name="searchFoundContacts">
+        <item quantity="other">%d kontakte opgespoor</item>
+        <item quantity="one">1 kontak opgespoor</item>
+    </plurals>
+    <plurals name="searchFoundContactstoShow">
+        <item quantity="other">%1$d AANLYN-UITRUIL-KONTAKTE IS OPGESPOOR (%2$s)</item>
+        <item quantity="one">1 AANLYN-UITRUIL-KONTAK IS OPGESPOOR (%2$s)</item>
+    </plurals>
+</resources>
