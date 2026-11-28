@@ -326,42 +326,46 @@ function initDocAccordion() {
 }
 
 /* -----------------------------------------------------------------------------
- * 6. MORPHING HEADER TO LEFT DOCK & SCROLLSPY
+ * 6. GPU-ACCELERATED DOCK & SCROLLSPY (BUTTER SMOOTH)
  * ----------------------------------------------------------------------------- */
 function initMorphingHeader() {
-  const header = document.getElementById('siteHeader');
+  const topNav = document.getElementById('topNav');
+  const sideDock = document.getElementById('sideDock');
   const dockToTop = document.getElementById('dockToTop');
-  const navLinks = document.querySelectorAll('nav.nav-links a[href^="#"]');
-  if (!header) return;
+  const topBrand = document.querySelector('.brand-link');
 
-  const sections = Array.from(navLinks).map(link => {
-    const id = link.getAttribute('href');
-    return {
-      id: id,
-      link: link,
-      el: document.querySelector(id)
-    };
-  }).filter(item => item.el !== null);
+  const navLinks = document.querySelectorAll('.capsule-nav a[href^="#"], .dock-nav a[href^="#"]');
+  const sectionIds = ['#diagnosis', '#icons', '#darkness', '#debloat', '#soundboard', '#docs'];
+  const sections = sectionIds.map(id => ({
+    id: id,
+    el: document.querySelector(id)
+  })).filter(s => s.el !== null);
 
   let isTicking = false;
 
   function onScroll() {
     const scrollY = window.scrollY;
-    
-    // Morph between topbar and left dock at 110px scroll threshold
-    if (scrollY > 110) {
-      if (!header.classList.contains('docked-left')) {
-        header.classList.add('docked-left');
+
+    // GPU-accelerated switch at 90px threshold (zero layout reflow)
+    if (scrollY > 90) {
+      if (topNav && !topNav.classList.contains('scrolled-hidden')) {
+        topNav.classList.add('scrolled-hidden');
+      }
+      if (sideDock && !sideDock.classList.contains('dock-visible')) {
+        sideDock.classList.add('dock-visible');
       }
     } else {
-      if (header.classList.contains('docked-left')) {
-        header.classList.remove('docked-left');
+      if (topNav && topNav.classList.contains('scrolled-hidden')) {
+        topNav.classList.remove('scrolled-hidden');
+      }
+      if (sideDock && sideDock.classList.contains('dock-visible')) {
+        sideDock.classList.remove('dock-visible');
       }
     }
 
-    // Scroll-Spy to highlight current section
+    // Scroll-Spy active item detection
     let currentId = '';
-    const scrollPosition = scrollY + 200;
+    const scrollPosition = scrollY + 220;
 
     for (let i = sections.length - 1; i >= 0; i--) {
       const sec = sections[i];
@@ -371,11 +375,12 @@ function initMorphingHeader() {
       }
     }
 
-    sections.forEach(sec => {
-      if (sec.id === currentId) {
-        sec.link.classList.add('active');
+    navLinks.forEach(link => {
+      const href = link.getAttribute('href');
+      if (href === currentId) {
+        link.classList.add('active');
       } else {
-        sec.link.classList.remove('active');
+        link.classList.remove('active');
       }
     });
 
@@ -389,12 +394,18 @@ function initMorphingHeader() {
     }
   }, { passive: true });
 
-  // Initial check
+  // Initial trigger
   onScroll();
 
-  // Dock back-to-top button
+  // Scroll to top actions
   if (dockToTop) {
     dockToTop.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+  if (topBrand) {
+    topBrand.addEventListener('click', (e) => {
       e.preventDefault();
       window.scrollTo({ top: 0, behavior: 'smooth' });
     });
