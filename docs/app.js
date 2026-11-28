@@ -388,7 +388,7 @@ function initBottomDock() {
 }
 
 /* -----------------------------------------------------------------------------
- * 7. INTERACTIVE 3D HARDWARE STUDIO (360° DRAG, GYRO, PRESETS & SCREENS)
+ * 7. INTERACTIVE 3D HARDWARE STUDIO (CURVED GEOMETRY, 360° DRAG & PRESETS)
  * ----------------------------------------------------------------------------- */
 function initPhone3D() {
   const modal = document.getElementById('phoneModal3D');
@@ -396,23 +396,210 @@ function initPhone3D() {
   const previewCard = document.getElementById('dockBrandPreview');
   const btnClose = document.getElementById('btnClose3D');
   const stage = document.getElementById('phone3DStage');
-  const phoneObj = document.getElementById('phone3DObject');
-  const screenImg = document.getElementById('phoneFaceScreen');
+  const canvas = document.getElementById('phoneCanvas3D');
   const screenBtns = document.querySelectorAll('.screen-btn');
   const angleBtns = document.querySelectorAll('.angle-btn');
   const btnAutoRotate = document.getElementById('btnAutoRotate');
   const autoRotateText = document.getElementById('autoRotateText');
   const btnReset = document.getElementById('btnResetView');
 
-  if (!modal || !stage || !phoneObj) return;
+  if (!modal || !stage || !canvas || typeof THREE === 'undefined') return;
 
+  // 1. Scene, Camera, Renderer
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(40, (stage.clientWidth || 600) / (stage.clientHeight || 400), 0.1, 100);
+  camera.position.set(0, 0, 14.2);
+
+  const renderer = new THREE.WebGLRenderer({
+    canvas: canvas,
+    alpha: true,
+    antialias: true,
+    powerPreference: 'high-performance'
+  });
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  if (stage.clientWidth && stage.clientHeight) {
+    renderer.setSize(stage.clientWidth, stage.clientHeight);
+  }
+
+  // 2. Realistic Studio Lights
+  const ambientLight = new THREE.AmbientLight(0xffffff, 0.8);
+  scene.add(ambientLight);
+
+  const keyLight = new THREE.DirectionalLight(0x00e5ff, 1.25);
+  keyLight.position.set(5, 7, 8);
+  scene.add(keyLight);
+
+  const fillLight = new THREE.DirectionalLight(0xffffff, 0.9);
+  fillLight.position.set(-6, -4, 6);
+  scene.add(fillLight);
+
+  const rimLight = new THREE.DirectionalLight(0x00ff9d, 0.8);
+  rimLight.position.set(0, 6, -8);
+  scene.add(rimLight);
+
+  // 3. Textures
+  const loader = new THREE.TextureLoader();
+  const textures = {
+    viraj: loader.load('assets/device/phone_front_viraj.png'),
+    cyber: loader.load('assets/device/phone_front_cyber.png'),
+    stock: loader.load('assets/device/phone_front_stock.png'),
+    back: loader.load('assets/device/phone_back.png')
+  };
+
+  Object.values(textures).forEach(tex => {
+    tex.generateMipmaps = true;
+    tex.minFilter = THREE.LinearMipmapLinearFilter;
+    tex.magFilter = THREE.LinearFilter;
+  });
+
+  // 4. Curved Smartphone 3D Geometry
+  const phoneGroup = new THREE.Group();
+  scene.add(phoneGroup);
+
+  const w = 3.6;
+  const h = 7.2;
+  const r = 0.44; // curved ergonomic corner radius
+  const x0 = -w / 2;
+  const y0 = -h / 2;
+
+  const shape = new THREE.Shape();
+  shape.moveTo(x0 + r, y0);
+  shape.lineTo(x0 + w - r, y0);
+  shape.quadraticCurveTo(x0 + w, y0, x0 + w, y0 + r);
+  shape.lineTo(x0 + w, y0 + h - r);
+  shape.quadraticCurveTo(x0 + w, y0 + h, x0 + w - r, y0 + h);
+  shape.lineTo(x0 + r, y0 + h);
+  shape.quadraticCurveTo(x0, y0 + h, x0, y0 + h - r);
+  shape.lineTo(x0, y0 + r);
+  shape.quadraticCurveTo(x0, y0, x0 + r, y0);
+
+  function createNormalizedShapeGeometry(shapeObj, flipU = false) {
+    const geom = new THREE.ShapeGeometry(shapeObj, 16);
+    const pos = geom.attributes.position.array;
+    const uv = geom.attributes.uv.array;
+    geom.computeBoundingBox();
+    const bb = geom.boundingBox;
+    const bw = bb.max.x - bb.min.x;
+    const bh = bb.max.y - bb.min.y;
+    for (let i = 0; i < pos.length / 3; i++) {
+      let u = (pos[i * 3] - bb.min.x) / bw;
+      if (flipU) u = 1 - u;
+      const v = (pos[i * 3 + 1] - bb.min.y) / bh;
+      uv[i * 2] = u;
+      uv[i * 2 + 1] = v;
+    }
+    geom.attributes.uv.needsUpdate = true;
+    return geom;
+  }
+
+  // A. Extruded Curved Frame (Teal Glaze Blue metallic body)
+  const bodyDepth = 0.26;
+  const bodyBevel = 0.07;
+  const bodyGeom = new THREE.ExtrudeGeometry(shape, {
+    depth: bodyDepth,
+    bevelEnabled: true,
+    bevelSegments: 8,
+    steps: 1,
+    bevelSize: bodyBevel,
+    bevelThickness: bodyBevel
+  });
+  bodyGeom.center();
+
+  const bodyMaterial = new THREE.MeshStandardMaterial({
+    color: 0x0e3a47,
+    roughness: 0.22,
+    metalness: 0.72
+  });
+  const bodyMesh = new THREE.Mesh(bodyGeom, bodyMaterial);
+  phoneGroup.add(bodyMesh);
+
+  // B. Front Face (Active Screen Display)
+  const frontZ = (bodyDepth / 2) + bodyBevel + 0.003;
+  const frontGeom = createNormalizedShapeGeometry(shape, false);
+  const frontMaterial = new THREE.MeshStandardMaterial({
+    map: textures.viraj,
+    roughness: 0.06,
+    metalness: 0.05,
+    transparent: true
+  });
+  const frontMesh = new THREE.Mesh(frontGeom, frontMaterial);
+  frontMesh.position.z = frontZ;
+  phoneGroup.add(frontMesh);
+
+  // Front Glass Glare Layer
+  const glassMaterial = new THREE.MeshPhysicalMaterial({
+    color: 0xffffff,
+    transparent: true,
+    opacity: 0.12,
+    roughness: 0.03,
+    metalness: 0.1,
+    transmission: 0.9,
+    reflectivity: 0.95
+  });
+  const glassMesh = new THREE.Mesh(frontGeom.clone(), glassMaterial);
+  glassMesh.position.z = frontZ + 0.002;
+  phoneGroup.add(glassMesh);
+
+  // C. Back Face (Teal Blue Glaze with Camera, Fingerprint & OPPO logo)
+  const backZ = -((bodyDepth / 2) + bodyBevel + 0.003);
+  const backGeom = createNormalizedShapeGeometry(shape, true);
+  const backMaterial = new THREE.MeshStandardMaterial({
+    map: textures.back,
+    roughness: 0.15,
+    metalness: 0.4,
+    transparent: true
+  });
+  const backMesh = new THREE.Mesh(backGeom, backMaterial);
+  backMesh.rotation.y = Math.PI;
+  backMesh.position.z = backZ;
+  phoneGroup.add(backMesh);
+
+  // Back Specular Glaze Layer
+  const backGlassMaterial = new THREE.MeshStandardMaterial({
+    color: 0x00e5ff,
+    transparent: true,
+    opacity: 0.08,
+    roughness: 0.1,
+    metalness: 0.5
+  });
+  const backGlassMesh = new THREE.Mesh(backGeom.clone(), backGlassMaterial);
+  backGlassMesh.rotation.y = Math.PI;
+  backGlassMesh.position.z = backZ - 0.002;
+  phoneGroup.add(backGlassMesh);
+
+  // D. Contact Shadow Underneath
+  const shadowCanvas = document.createElement('canvas');
+  shadowCanvas.width = 128;
+  shadowCanvas.height = 128;
+  const sCtx = shadowCanvas.getContext('2d');
+  const gradient = sCtx.createRadialGradient(64, 64, 10, 64, 64, 64);
+  gradient.addColorStop(0, 'rgba(0, 0, 0, 0.7)');
+  gradient.addColorStop(0.5, 'rgba(0, 0, 0, 0.22)');
+  gradient.addColorStop(1, 'rgba(0, 0, 0, 0)');
+  sCtx.fillStyle = gradient;
+  sCtx.fillRect(0, 0, 128, 128);
+
+  const shadowTexture = new THREE.CanvasTexture(shadowCanvas);
+  const shadowGeom = new THREE.PlaneGeometry(5.2, 2.4);
+  const shadowMat = new THREE.MeshBasicMaterial({
+    map: shadowTexture,
+    transparent: true,
+    opacity: 0.65,
+    depthWrite: false
+  });
+  const shadowMesh = new THREE.Mesh(shadowGeom, shadowMat);
+  shadowMesh.rotation.x = -Math.PI / 2;
+  shadowMesh.position.y = -4.3;
+  scene.add(shadowMesh);
+
+  // 5. Interaction State & Animation Loop
   let isOpen = false;
-  let rotX = -8;
-  let rotY = 25;
-  let targetRotX = -8;
-  let targetRotY = 25;
+  let rotX = -0.15;
+  let rotY = 0.45;
+  let targetRotX = -0.15;
+  let targetRotY = 0.45;
   let isInterpolating = false;
-  let zoom = 1;
+  let zoomDist = 14.2;
   let isDragging = false;
   let lastX = 0;
   let lastY = 0;
@@ -421,53 +608,52 @@ function initPhone3D() {
   let autoRotate = true;
   let animId = null;
 
-  const screenSources = {
-    viraj: 'assets/device/phone_front_viraj.png',
-    cyber: 'assets/device/phone_front_cyber.png',
-    stock: 'assets/device/phone_front_stock.png'
-  };
-
-  function updateTransform() {
-    phoneObj.style.setProperty('--rot-x', `${rotX.toFixed(2)}deg`);
-    phoneObj.style.setProperty('--rot-y', `${rotY.toFixed(2)}deg`);
-    phoneObj.style.setProperty('--zoom', zoom.toFixed(2));
+  function onResize() {
+    if (!stage.clientWidth || !stage.clientHeight) return;
+    camera.aspect = stage.clientWidth / stage.clientHeight;
+    camera.updateProjectionMatrix();
+    renderer.setSize(stage.clientWidth, stage.clientHeight);
   }
+  window.addEventListener('resize', onResize);
 
-  function renderLoop() {
+  function render() {
     if (!isOpen) return;
 
     if (isInterpolating) {
-      rotX += (targetRotX - rotX) * 0.15;
-      rotY += (targetRotY - rotY) * 0.15;
-      if (Math.abs(targetRotX - rotX) < 0.1 && Math.abs(targetRotY - rotY) < 0.1) {
+      rotX += (targetRotX - rotX) * 0.14;
+      rotY += (targetRotY - rotY) * 0.14;
+      if (Math.abs(targetRotX - rotX) < 0.005 && Math.abs(targetRotY - rotY) < 0.005) {
         rotX = targetRotX;
         rotY = targetRotY;
         isInterpolating = false;
       }
-      updateTransform();
     } else if (!isDragging) {
       if (autoRotate) {
-        rotY = (rotY + 0.35) % 360;
+        rotY += 0.007;
       }
-      if (Math.abs(velocityX) > 0.05 || Math.abs(velocityY) > 0.05) {
+      if (Math.abs(velocityX) > 0.0004 || Math.abs(velocityY) > 0.0004) {
         rotY += velocityX;
         rotX -= velocityY;
-        rotX = Math.max(-85, Math.min(85, rotX));
-        velocityX *= 0.92;
-        velocityY *= 0.92;
+        rotX = Math.max(-1.45, Math.min(1.45, rotX));
+        velocityX *= 0.93;
+        velocityY *= 0.93;
       }
-      updateTransform();
     }
 
-    animId = requestAnimationFrame(renderLoop);
+    phoneGroup.rotation.x = rotX;
+    phoneGroup.rotation.y = rotY;
+    camera.position.z = zoomDist;
+
+    renderer.render(scene, camera);
+    animId = requestAnimationFrame(render);
   }
 
   function openModal() {
     modal.classList.add('is-open');
     modal.setAttribute('aria-hidden', 'false');
     isOpen = true;
-    updateTransform();
-    if (!animId) animId = requestAnimationFrame(renderLoop);
+    onResize();
+    if (!animId) animId = requestAnimationFrame(render);
   }
 
   function closeModal() {
@@ -480,88 +666,64 @@ function initPhone3D() {
     }
   }
 
-  if (btnOpen) {
-    btnOpen.addEventListener('click', (e) => {
-      e.preventDefault();
-      openModal();
-    });
-  }
+  // Open & Close triggers
+  if (btnOpen) btnOpen.addEventListener('click', (e) => { e.preventDefault(); openModal(); });
+  if (previewCard) previewCard.addEventListener('click', (e) => { e.preventDefault(); openModal(); });
+  if (btnClose) btnClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+  window.addEventListener('keydown', (e) => { if (e.key === 'Escape' && isOpen) closeModal(); });
 
-  if (previewCard) {
-    previewCard.addEventListener('click', (e) => {
-      e.preventDefault();
-      openModal();
-    });
-  }
+  // Strictly disable native browser image dragging and context menus
+  canvas.addEventListener('contextmenu', e => e.preventDefault());
+  canvas.addEventListener('dragstart', e => e.preventDefault());
 
-  if (btnClose) {
-    btnClose.addEventListener('click', closeModal);
-  }
-
-  modal.addEventListener('click', (e) => {
-    if (e.target === modal) {
-      closeModal();
-    }
-  });
-
-  window.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && isOpen) {
-      closeModal();
-    }
-  });
-
-  // Pointer dragging rotation on stage
-  stage.addEventListener('pointerdown', (e) => {
+  // Pointer dragging rotation on canvas (360° mouse & touch)
+  canvas.addEventListener('pointerdown', (e) => {
+    e.preventDefault();
     isDragging = true;
     isInterpolating = false;
     lastX = e.clientX;
     lastY = e.clientY;
     velocityX = 0;
     velocityY = 0;
-    try {
-      stage.setPointerCapture(e.pointerId);
-    } catch (err) {}
+    try { canvas.setPointerCapture(e.pointerId); } catch (err) {}
   });
 
-  stage.addEventListener('pointermove', (e) => {
+  canvas.addEventListener('pointermove', (e) => {
     if (!isDragging) return;
     const dx = e.clientX - lastX;
     const dy = e.clientY - lastY;
-    rotY += dx * 0.45;
-    rotX -= dy * 0.45;
-    rotX = Math.max(-85, Math.min(85, rotX));
-    velocityX = dx * 0.35;
-    velocityY = dy * 0.35;
+    rotY += dx * 0.008;
+    rotX -= dy * 0.008;
+    rotX = Math.max(-1.45, Math.min(1.45, rotX));
+    velocityX = dx * 0.006;
+    velocityY = dy * 0.006;
     lastX = e.clientX;
     lastY = e.clientY;
-    updateTransform();
   });
 
   function stopDrag(e) {
     if (isDragging) {
       isDragging = false;
-      try {
-        stage.releasePointerCapture(e.pointerId);
-      } catch (err) {}
+      try { canvas.releasePointerCapture(e.pointerId); } catch (err) {}
     }
   }
+  canvas.addEventListener('pointerup', stopDrag);
+  canvas.addEventListener('pointercancel', stopDrag);
 
-  stage.addEventListener('pointerup', stopDrag);
-  stage.addEventListener('pointercancel', stopDrag);
-
-  // Wheel zoom
+  // Wheel Zoom
   stage.addEventListener('wheel', (e) => {
     e.preventDefault();
-    zoom = Math.max(0.65, Math.min(1.5, zoom - e.deltaY * 0.0012));
-    updateTransform();
+    zoomDist = Math.max(9.0, Math.min(22.0, zoomDist + e.deltaY * 0.012));
   }, { passive: false });
 
   // Screen Switcher
   screenBtns.forEach(btn => {
     btn.addEventListener('click', () => {
       const mode = btn.dataset.screen;
-      if (screenSources[mode] && screenImg) {
-        screenImg.src = screenSources[mode];
+      if (textures[mode]) {
+        frontMaterial.map = textures[mode];
+        frontMaterial.needsUpdate = true;
         screenBtns.forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
       }
@@ -569,10 +731,13 @@ function initPhone3D() {
   });
 
   // Angle Presets
+  const rad = deg => (deg * Math.PI) / 180;
   angleBtns.forEach(btn => {
     btn.addEventListener('click', () => {
-      targetRotX = parseFloat(btn.dataset.rx) || 0;
-      targetRotY = parseFloat(btn.dataset.ry) || 0;
+      const degX = parseFloat(btn.dataset.rx) || 0;
+      const degY = parseFloat(btn.dataset.ry) || 0;
+      targetRotX = rad(degX);
+      targetRotY = rad(degY);
       isInterpolating = true;
       autoRotate = false;
       if (autoRotateText) autoRotateText.textContent = 'AUTO-ROTATE: OFF';
@@ -581,7 +746,7 @@ function initPhone3D() {
     });
   });
 
-  // Auto-Rotate Toggle
+  // Auto-Rotate Button
   if (btnAutoRotate && autoRotateText) {
     btnAutoRotate.addEventListener('click', () => {
       autoRotate = !autoRotate;
@@ -593,15 +758,15 @@ function initPhone3D() {
   // Reset View Button
   if (btnReset) {
     btnReset.addEventListener('click', () => {
-      targetRotX = -8;
-      targetRotY = 25;
-      zoom = 1;
+      targetRotX = -0.15;
+      targetRotY = 0.45;
+      zoomDist = 14.2;
       isInterpolating = true;
       autoRotate = true;
       if (autoRotateText) autoRotateText.textContent = 'AUTO-ROTATE: ON';
       angleBtns.forEach(b => b.classList.remove('active'));
-      const defaultAngle = document.querySelector('.angle-btn[data-rx="0"][data-ry="0"]');
-      if (defaultAngle) defaultAngle.classList.add('active');
+      const frontAngle = document.querySelector('.angle-btn[data-rx="0"][data-ry="0"]');
+      if (frontAngle) frontAngle.classList.add('active');
     });
   }
 }

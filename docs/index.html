@@ -40,7 +40,7 @@
         <div id="dockBrandPreview" class="dock-phone-preview-card" role="tooltip">
           <div class="preview-card-glow"></div>
           <div class="preview-phone-frame">
-            <img src="assets/device/phone_front_viraj.png" alt="OPPO A5s with VIRAJ Lockscreen Wallpaper" class="preview-phone-img">
+            <img src="assets/device/phone_front_viraj.png" alt="OPPO A5s with VIRAJ Lockscreen Wallpaper" class="preview-phone-img" draggable="false" oncontextmenu="return false;">
           </div>
           <div class="preview-phone-meta">
             <div class="preview-phone-tag">OPPO A5s // CPH1909</div>
@@ -569,45 +569,8 @@
           <div class="stage-ambient-glow"></div>
           <div class="stage-grid-floor"></div>
 
-          <!-- The CSS 3D Phone Object -->
-          <div id="phone3DObject" class="phone-3d-object">
-            <!-- Front Face (Screen with Waterdrop Notch) -->
-            <div class="phone-face phone-face-front">
-              <img id="phoneFaceScreen" src="assets/device/phone_front_viraj.png" alt="OPPO A5s Front" class="face-texture">
-              <div class="screen-glare"></div>
-            </div>
-
-            <!-- Back Face (Teal Blue Glaze with Camera & Fingerprint) -->
-            <div class="phone-face phone-face-back">
-              <img src="assets/device/phone_back.png" alt="OPPO A5s Back" class="face-texture">
-              <div class="back-specular-glare"></div>
-            </div>
-
-            <!-- Top Edge (Smooth Teal Frame) -->
-            <div class="phone-face phone-face-top">
-              <img src="assets/device/phone_edge_top.png" alt="Top Edge" class="edge-texture">
-            </div>
-
-            <!-- Bottom Edge (Speaker, MicroUSB, 3.5mm Jack) -->
-            <div class="phone-face phone-face-bottom">
-              <img src="assets/device/phone_edge_bottom.png" alt="Bottom Edge" class="edge-texture">
-            </div>
-
-            <!-- Left Edge (Volume Rocker) -->
-            <div class="phone-face phone-face-left">
-              <div class="side-btn volume-up"></div>
-              <div class="side-btn volume-down"></div>
-            </div>
-
-            <!-- Right Edge (Power Button & SIM Tray) -->
-            <div class="phone-face phone-face-right">
-              <div class="side-btn power-btn"></div>
-              <div class="sim-tray-slot"></div>
-            </div>
-
-            <!-- Floor Shadow in 3D -->
-            <div class="phone-3d-shadow"></div>
-          </div>
+          <!-- WebGL 3D Canvas (Smooth Curved Hardware Geometry) -->
+          <canvas id="phoneCanvas3D" class="phone-canvas-3d"></canvas>
 
           <!-- Drag Instruction Overlay -->
           <div class="stage-hint">
@@ -699,8 +662,9 @@
   </div>
 
   <!-- DATA & APP SCRIPTS -->
+  <script src="assets/three.min.js"></script>
   <script src="assets/icons-data.js"></script>
   <script src="assets/debloat-data.js"></script>
-  <script src="app.js?v=4"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>
