@@ -113,14 +113,14 @@ Complete native ColorOS theme engine integration (`themeInfo.xml`, `lockstyle`).
 
 ---
 
-### 4. Pixel SystemUI & Quick Settings
+### 4. Pixel SystemUI & Quick Settings (Control Panel)
 
-Quick Settings panel revamped with custom pixel-art toggle tiles on square dark squircle plates, custom battery and brightness sliders, and dark notification backgrounds.
+Live screenshot captured directly from the physical OPPO A5s (CPH1909) displaying the active Quick Settings control panel, brightness slider, notification shade, and status bar.
 
 <p align="center">
-  <img src="systemui_and_debloat/STOCK_BLOATS_REMOVER/qs_pixel_final.png" alt="Quick Settings Pixel Art Redesign" width="540px" style="border-radius: 10px;" />
+  <img src="systemui_and_debloat/STOCK_BLOATS_REMOVER/qs_pixel_final.png" alt="Quick Settings Control Panel Live Screenshot" width="480px" style="border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.5);" />
   <br/>
-  <i>Quick Settings Panel with custom cosmic pixel tiles & dark notification theme</i>
+  <i>Live Control Panel & Quick Settings Pulldown on OPPO A5s (CPH1909)</i>
 </p>
 
 ---
