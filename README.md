@@ -69,10 +69,10 @@ Stock ColorOS icons suffered from mismatched gradients, harsh borders, and incon
 ### 2. Dialer, Contacts & Starfield InCallUI Overhaul
 Stock Android/ColorOS calling features a blinding white screen and generic circle avatars. We decompiled `com.android.incallui` and `com.oppo.contacts`, injected Smali hooks for true night mode, and created a retro Starfield calling HUD with Minecraft-inspired glyph fonts.
 
-| **Stock InCallUI** *(Blinding White Background)* | **Starfield Night InCallUI** *(HUD & Cosmic Glow)* |
+| **Stock ColorOS (White Flash)** *(Factory Baseline)* | **Dark Starfield Redesign (Zero Flash)** *(100% Smali Patched)* |
 | :---: | :---: |
-| <img src="docs/assets/images/comparison_oncall_main.png" width="340px" alt="Stock vs Custom Dialer" style="border-radius: 10px;" /> | <img src="docs/assets/images/live_call_screen.png" width="340px" alt="Live Custom In-Call Screen" style="border-radius: 10px;" /> |
-| *Stock ColorOS white dialer burns battery & eyes* | *Deep space background, neon audio badges & pixel contact HUD* |
+| <img src="docs/assets/images/STOCK%20COLOROS%20%28WHITE%20FLASH%29.png" width="460px" alt="Stock ColorOS White Flash" style="border-radius: 10px;" /> | <img src="docs/assets/images/DARK%20STARFIELD%20REDESIGN%20%28ZERO%20FLASH%29.png" width="460px" alt="Dark Starfield Redesign" style="border-radius: 10px;" /> |
+| *Blinding white OEM speed dial, keypad & call screen* | *OLED deep void, neon audio badges & pixel contact HUD* |
 
 ---
 

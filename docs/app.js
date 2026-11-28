@@ -154,10 +154,12 @@ function initBeforeAfterSlider() {
   function updateSlider(clientX) {
     const rect = container.getBoundingClientRect();
     let x = clientX - rect.left;
-    if (x < 20) x = 20;
-    if (x > rect.width - 20) x = rect.width - 20;
-    const pct = (x / rect.width) * 100;
-    afterOverlay.style.width = `${pct}%`;
+    if (x < 10) x = 10;
+    if (x > rect.width - 10) x = rect.width - 10;
+    const pct = Math.max(0, Math.min(100, (x / rect.width) * 100));
+    container.style.setProperty('--slider-pos', `${pct}%`);
+    afterOverlay.style.clipPath = `polygon(0 0, ${pct}% 0, ${pct}% 100%, 0 100%)`;
+    afterOverlay.style.webkitClipPath = `polygon(0 0, ${pct}% 0, ${pct}% 100%, 0 100%)`;
     handle.style.left = `${pct}%`;
   }
 
