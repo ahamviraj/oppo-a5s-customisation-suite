@@ -800,17 +800,25 @@ function initCustomCursor() {
   resizeCanvas();
   window.addEventListener('resize', resizeCanvas);
 
-  const WAVE_LENGTH = 22;
-  const waveNodes = Array.from({ length: WAVE_LENGTH }, () => ({ x: -100, y: -100 }));
+  const CAPE_NODES = 24;
+  const SEG_DIST = 9.0; // Fixed physical segment length (~216px full cape length)
+  const cape = Array.from({ length: CAPE_NODES }, (_, i) => ({
+    x: -100,
+    y: -100 + i * SEG_DIST,
+    vx: 0,
+    vy: 0
+  }));
+
   let mouseX = -100;
   let mouseY = -100;
   let lastMouseX = -100;
   let lastMouseY = -100;
+  let lastMoveAngle = Math.PI / 2; // Default drape downward
   let ringX = -100;
   let ringY = -100;
   let isVisible = false;
   let isSlider = false;
-  let waveTicks = 0;
+  let capeTicks = 0;
 
   window.addEventListener('pointermove', (e) => {
     mouseX = e.clientX;
@@ -824,7 +832,12 @@ function initCustomCursor() {
       ringY = mouseY;
       lastMouseX = mouseX;
       lastMouseY = mouseY;
-      waveNodes.forEach(p => { p.x = mouseX; p.y = mouseY; });
+      cape.forEach((p, i) => {
+        p.x = mouseX;
+        p.y = mouseY + i * SEG_DIST;
+        p.vx = 0;
+        p.vy = 0;
+      });
     }
   }, { passive: true });
 
@@ -878,9 +891,9 @@ function initCustomCursor() {
     }
   });
 
-  // 120fps Broad hydrodynamic liquid wave physics loop
+  // 120fps Perpetual Flowing Silk/Liquid Cape Physics Loop
   function loopCursor() {
-    waveTicks += 1;
+    capeTicks += 1;
     if (isVisible) {
       // 1. Immediate Dot position
       dot.style.transform = `translate3d(${mouseX}px, ${mouseY}px, 0) translate(-50%, -50%)`;
@@ -889,7 +902,9 @@ function initCustomCursor() {
       const dx = mouseX - lastMouseX;
       const dy = mouseY - lastMouseY;
       const speed = Math.sqrt(dx * dx + dy * dy);
-      const moveAngle = Math.atan2(dy, dx);
+      if (speed > 0.4) {
+        lastMoveAngle = Math.atan2(dy, dx);
+      }
       lastMouseX = mouseX;
       lastMouseY = mouseY;
 
@@ -902,109 +917,208 @@ function initCustomCursor() {
       } else if (speed > 2.5) {
         const stretch = 1 + Math.min(speed * 0.018, 0.65);
         const squash = 1 / Math.sqrt(stretch);
-        const deg = moveAngle * (180 / Math.PI);
+        const deg = lastMoveAngle * (180 / Math.PI);
         ring.style.transform = `translate3d(${ringX.toFixed(2)}px, ${ringY.toFixed(2)}px, 0) translate(-50%, -50%) rotate(${deg.toFixed(1)}deg) scale(${stretch.toFixed(2)}, ${squash.toFixed(2)})`;
       } else {
         ring.style.transform = `translate3d(${ringX.toFixed(2)}px, ${ringY.toFixed(2)}px, 0) translate(-50%, -50%)`;
       }
 
-      // 4. Propagate multi-node wave spine with fluid lag
-      waveNodes[0].x = mouseX;
-      waveNodes[0].y = mouseY;
-      for (let i = 1; i < WAVE_LENGTH; i++) {
-        waveNodes[i].x += (waveNodes[i - 1].x - waveNodes[i].x) * 0.42;
-        waveNodes[i].y += (waveNodes[i - 1].y - waveNodes[i].y) * 0.42;
+      // 4. Pin cape collar to cursor attachment point
+      cape[0].x = mouseX;
+      cape[0].y = mouseY;
+
+      // 5. Update multi-node cape cloth physics (Perpetual Flow & Aerodynamic Drag)
+      // When moving fast, cape streams opposite motion; when stationary, cape drapes gracefully with cosmic breeze
+      const motionBias = Math.min(speed * 0.25, 1);
+      const idleAngle = lastMoveAngle + Math.PI; // trail behind last direction or drape
+      const targetDirX = Math.cos(idleAngle) * (1 - motionBias * 0.5);
+      const targetDirY = Math.sin(idleAngle) * (1 - motionBias * 0.5) + (1 - motionBias) * 0.8;
+
+      for (let i = 1; i < CAPE_NODES; i++) {
+        const prev = cape[i - 1];
+        const curr = cape[i];
+        const progress = i / (CAPE_NODES - 1);
+
+        // Ambient cosmic fluid wind & continuous billowing wave harmonics
+        const breezeX = Math.sin(capeTicks * 0.04 + i * 0.32) * (1.6 + progress * 3.0);
+        const breezeY = Math.cos(capeTicks * 0.035 + i * 0.28) * (0.8 + progress * 1.5);
+
+        // Apply hydrodynamic forces & ambient gravity/breeze
+        curr.vx += (breezeX + targetDirX * 1.8) * 0.14;
+        curr.vy += (breezeY + targetDirY * 1.8) * 0.14;
+
+        // Viscous damping
+        curr.vx *= 0.82;
+        curr.vy *= 0.82;
+
+        curr.x += curr.vx;
+        curr.y += curr.vy;
+
+        // Rigid distance constraint (Verlet link): ensures cape NEVER collapses into a dot
+        const cdx = curr.x - prev.x;
+        const cdy = curr.y - prev.y;
+        const currentDist = Math.hypot(cdx, cdy) || 0.001;
+        const distDiff = (currentDist - SEG_DIST) / currentDist;
+
+        curr.x -= cdx * distDiff * 0.75;
+        curr.y -= cdy * distDiff * 0.75;
       }
 
-      // 5. Draw expansive hydrodynamic wave envelope on canvas
+      // 6. Render the flowing silk cape continuously (100% of the time)
       ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
 
-      const headDist = Math.hypot(waveNodes[0].x - waveNodes[WAVE_LENGTH - 1].x, waveNodes[0].y - waveNodes[WAVE_LENGTH - 1].y);
-      if (headDist > 2) {
-        const leftPoints = [];
-        const rightPoints = [];
+      const leftPoints = [];
+      const rightPoints = [];
+      const foldPoints1 = [];
+      const foldPoints2 = [];
 
-        for (let i = 0; i < WAVE_LENGTH; i++) {
-          const curr = waveNodes[i];
-          const next = waveNodes[Math.min(i + 1, WAVE_LENGTH - 1)];
-          const prev = waveNodes[Math.max(i - 1, 0)];
-          const ndx = next.x - prev.x;
-          const ndy = next.y - prev.y;
-          const normalAngle = Math.atan2(ndy, ndx) + (Math.PI / 2);
+      for (let i = 0; i < CAPE_NODES; i++) {
+        const curr = cape[i];
+        const next = cape[Math.min(i + 1, CAPE_NODES - 1)];
+        const prev = cape[Math.max(i - 1, 0)];
+        const ndx = next.x - prev.x;
+        const ndy = next.y - prev.y;
+        const normal = Math.atan2(ndy, ndx) + (Math.PI / 2);
 
-          const progress = i / (WAVE_LENGTH - 1);
-          // Wide hydrodynamic envelope: starts at cursor (~22px), swells up to 60-85px in wake, tapers at tail
-          const swell = Math.sin(progress * Math.PI);
-          const baseW = (1 - progress) * 20 + swell * (45 + Math.min(speed * 0.6, 35));
-          const waveSin = Math.sin(waveTicks * 0.12 - i * 0.42) * swell * 10;
-          const halfWidth = Math.max(3, baseW + waveSin);
+        const progress = i / (CAPE_NODES - 1);
+        // Wide cape envelope: starts snug at collar (14px), swells to 70px-95px in body, flows into wide hem
+        const swell = Math.sin(progress * Math.PI * 0.85 + 0.15);
+        const baseWidth = 14 + progress * 40 + swell * (32 + Math.min(speed * 0.5, 24));
 
-          leftPoints.push({
-            x: curr.x + Math.cos(normalAngle) * halfWidth,
-            y: curr.y + Math.sin(normalAngle) * halfWidth
-          });
-          rightPoints.push({
-            x: curr.x - Math.cos(normalAngle) * halfWidth,
-            y: curr.y - Math.sin(normalAngle) * halfWidth
-          });
-        }
+        // Asymmetric silk flutter on left and right borders for authentic 3D cloth folds
+        const flutterL = Math.sin(capeTicks * 0.08 - i * 0.45) * (progress * 14);
+        const flutterR = Math.sin(capeTicks * 0.08 - i * 0.45 + 1.6) * (progress * 14);
 
-        ctx.save();
-        ctx.globalCompositeOperation = 'screen';
+        const halfWL = Math.max(4, baseWidth + flutterL);
+        const halfWR = Math.max(4, baseWidth - flutterR);
 
-        // Fill broad fluid wave body
-        ctx.beginPath();
-        ctx.moveTo(waveNodes[0].x, waveNodes[0].y);
+        leftPoints.push({
+          x: curr.x + Math.cos(normal) * halfWL,
+          y: curr.y + Math.sin(normal) * halfWL
+        });
+        rightPoints.push({
+          x: curr.x - Math.cos(normal) * halfWR,
+          y: curr.y - Math.sin(normal) * halfWR
+        });
 
-        for (let i = 0; i < leftPoints.length - 1; i++) {
-          const xc = (leftPoints[i].x + leftPoints[i + 1].x) / 2;
-          const yc = (leftPoints[i].y + leftPoints[i + 1].y) / 2;
-          ctx.quadraticCurveTo(leftPoints[i].x, leftPoints[i].y, xc, yc);
-        }
-        ctx.lineTo(waveNodes[WAVE_LENGTH - 1].x, waveNodes[WAVE_LENGTH - 1].y);
-
-        for (let i = rightPoints.length - 1; i > 0; i--) {
-          const xc = (rightPoints[i].x + rightPoints[i - 1].x) / 2;
-          const yc = (rightPoints[i].y + rightPoints[i - 1].y) / 2;
-          ctx.quadraticCurveTo(rightPoints[i].x, rightPoints[i].y, xc, yc);
-        }
-        ctx.closePath();
-
-        const grad = ctx.createLinearGradient(waveNodes[0].x, waveNodes[0].y, waveNodes[WAVE_LENGTH - 1].x, waveNodes[WAVE_LENGTH - 1].y);
-        grad.addColorStop(0, 'rgba(0, 229, 255, 0.45)');
-        grad.addColorStop(0.3, 'rgba(0, 255, 157, 0.32)');
-        grad.addColorStop(0.75, 'rgba(0, 180, 255, 0.16)');
-        grad.addColorStop(1, 'rgba(0, 255, 157, 0)');
-        ctx.fillStyle = grad;
-        ctx.fill();
-
-        // Luminous wave crest ribbon along center
-        ctx.beginPath();
-        for (let i = 0; i < WAVE_LENGTH - 1; i++) {
-          const p = waveNodes[i];
-          const np = waveNodes[i + 1];
-          const xc = (p.x + np.x) / 2;
-          const yc = (p.y + np.y) / 2;
-          if (i === 0) ctx.moveTo(p.x, p.y);
-          ctx.quadraticCurveTo(p.x, p.y, xc, yc);
-        }
-        ctx.strokeStyle = 'rgba(0, 255, 157, 0.7)';
-        ctx.lineWidth = 3.5;
-        ctx.lineCap = 'round';
-        ctx.stroke();
-
-        // Secondary glowing ripples on the flanks
-        ctx.beginPath();
-        for (let i = 0; i < leftPoints.length - 1; i += 2) {
-          ctx.moveTo(leftPoints[i].x, leftPoints[i].y);
-          ctx.lineTo(leftPoints[Math.min(i + 1, leftPoints.length - 1)].x, leftPoints[Math.min(i + 1, leftPoints.length - 1)].y);
-        }
-        ctx.strokeStyle = 'rgba(0, 229, 255, 0.4)';
-        ctx.lineWidth = 2.0;
-        ctx.stroke();
-
-        ctx.restore();
+        // Dynamic cloth pleat folds
+        foldPoints1.push({
+          x: curr.x + Math.cos(normal) * (halfWL * 0.45),
+          y: curr.y + Math.sin(normal) * (halfWL * 0.45)
+        });
+        foldPoints2.push({
+          x: curr.x - Math.cos(normal) * (halfWR * 0.45),
+          y: curr.y - Math.sin(normal) * (halfWR * 0.45)
+        });
       }
+
+      ctx.save();
+      ctx.globalCompositeOperation = 'screen';
+
+      // Layer A: Luminous Cape Body Fill
+      ctx.beginPath();
+      ctx.moveTo(cape[0].x, cape[0].y);
+
+      // Smooth left edge
+      for (let i = 0; i < leftPoints.length - 1; i++) {
+        const xc = (leftPoints[i].x + leftPoints[i + 1].x) / 2;
+        const yc = (leftPoints[i].y + leftPoints[i + 1].y) / 2;
+        ctx.quadraticCurveTo(leftPoints[i].x, leftPoints[i].y, xc, yc);
+      }
+      ctx.lineTo(leftPoints[leftPoints.length - 1].x, leftPoints[leftPoints.length - 1].y);
+
+      // Bottom billowing hem with soft fluid ruffled contour
+      const tailMidX = cape[CAPE_NODES - 1].x;
+      const tailMidY = cape[CAPE_NODES - 1].y + Math.sin(capeTicks * 0.1) * 6;
+      ctx.quadraticCurveTo(tailMidX, tailMidY, rightPoints[rightPoints.length - 1].x, rightPoints[rightPoints.length - 1].y);
+
+      // Smooth right edge back to collar
+      for (let i = rightPoints.length - 1; i > 0; i--) {
+        const xc = (rightPoints[i].x + rightPoints[i - 1].x) / 2;
+        const yc = (rightPoints[i].y + rightPoints[i - 1].y) / 2;
+        ctx.quadraticCurveTo(rightPoints[i].x, rightPoints[i].y, xc, yc);
+      }
+      ctx.closePath();
+
+      // Cosmic Silk Gradient
+      const capeGrad = ctx.createLinearGradient(cape[0].x, cape[0].y, cape[CAPE_NODES - 1].x, cape[CAPE_NODES - 1].y);
+      capeGrad.addColorStop(0, 'rgba(0, 229, 255, 0.52)');
+      capeGrad.addColorStop(0.28, 'rgba(0, 255, 157, 0.38)');
+      capeGrad.addColorStop(0.68, 'rgba(140, 110, 255, 0.22)');
+      capeGrad.addColorStop(1, 'rgba(0, 229, 255, 0.06)');
+      ctx.fillStyle = capeGrad;
+      ctx.fill();
+
+      // Layer B: Center Luminescent Spine Seam
+      ctx.beginPath();
+      for (let i = 0; i < CAPE_NODES - 1; i++) {
+        const p = cape[i];
+        const np = cape[i + 1];
+        const xc = (p.x + np.x) / 2;
+        const yc = (p.y + np.y) / 2;
+        if (i === 0) ctx.moveTo(p.x, p.y);
+        ctx.quadraticCurveTo(p.x, p.y, xc, yc);
+      }
+      ctx.strokeStyle = 'rgba(0, 255, 157, 0.75)';
+      ctx.lineWidth = 3.2;
+      ctx.lineCap = 'round';
+      ctx.stroke();
+
+      // Layer C: Flowing Cloth Pleat / Ripple Lines
+      ctx.beginPath();
+      for (let i = 1; i < foldPoints1.length - 1; i++) {
+        const p = foldPoints1[i];
+        const np = foldPoints1[i + 1];
+        const xc = (p.x + np.x) / 2;
+        const yc = (p.y + np.y) / 2;
+        if (i === 1) ctx.moveTo(p.x, p.y);
+        ctx.quadraticCurveTo(p.x, p.y, xc, yc);
+      }
+      ctx.strokeStyle = 'rgba(0, 229, 255, 0.38)';
+      ctx.lineWidth = 1.8;
+      ctx.stroke();
+
+      ctx.beginPath();
+      for (let i = 1; i < foldPoints2.length - 1; i++) {
+        const p = foldPoints2[i];
+        const np = foldPoints2[i + 1];
+        const xc = (p.x + np.x) / 2;
+        const yc = (p.y + np.y) / 2;
+        if (i === 1) ctx.moveTo(p.x, p.y);
+        ctx.quadraticCurveTo(p.x, p.y, xc, yc);
+      }
+      ctx.strokeStyle = 'rgba(140, 110, 255, 0.32)';
+      ctx.lineWidth = 1.8;
+      ctx.stroke();
+
+      // Layer D: Outer Edge Glowing Filaments
+      ctx.beginPath();
+      for (let i = 0; i < leftPoints.length - 1; i++) {
+        const p = leftPoints[i];
+        const np = leftPoints[i + 1];
+        const xc = (p.x + np.x) / 2;
+        const yc = (p.y + np.y) / 2;
+        if (i === 0) ctx.moveTo(p.x, p.y);
+        ctx.quadraticCurveTo(p.x, p.y, xc, yc);
+      }
+      ctx.strokeStyle = 'rgba(0, 255, 157, 0.45)';
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+
+      ctx.beginPath();
+      for (let i = 0; i < rightPoints.length - 1; i++) {
+        const p = rightPoints[i];
+        const np = rightPoints[i + 1];
+        const xc = (p.x + np.x) / 2;
+        const yc = (p.y + np.y) / 2;
+        if (i === 0) ctx.moveTo(p.x, p.y);
+        ctx.quadraticCurveTo(p.x, p.y, xc, yc);
+      }
+      ctx.strokeStyle = 'rgba(0, 229, 255, 0.45)';
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+
+      ctx.restore();
     }
     requestAnimationFrame(loopCursor);
   }
