@@ -4,7 +4,7 @@
    ============================================================================== */
 
 document.addEventListener('DOMContentLoaded', () => {
-  initMorphingHeader();
+  initBottomDock();
   initIconGallery();
   initBeforeAfterSlider();
   initDebloatCalculator();
@@ -326,15 +326,14 @@ function initDocAccordion() {
 }
 
 /* -----------------------------------------------------------------------------
- * 6. GPU-ACCELERATED DOCK & SCROLLSPY (BUTTER SMOOTH)
+ * 6. FLOATING BOTTOM DOCK & ACTIVE SCROLLSPY
  * ----------------------------------------------------------------------------- */
-function initMorphingHeader() {
-  const topNav = document.getElementById('topNav');
-  const sideDock = document.getElementById('sideDock');
+function initBottomDock() {
+  const dock = document.getElementById('bottomDock');
   const dockToTop = document.getElementById('dockToTop');
-  const topBrand = document.querySelector('.brand-link');
+  const dockBrand = document.querySelector('.dock-brand');
+  const navLinks = document.querySelectorAll('#bottomDock .dock-nav a[href^="#"]');
 
-  const navLinks = document.querySelectorAll('.capsule-nav a[href^="#"], .dock-nav a[href^="#"]');
   const sectionIds = ['#diagnosis', '#icons', '#darkness', '#debloat', '#soundboard', '#docs'];
   const sections = sectionIds.map(id => ({
     id: id,
@@ -345,27 +344,8 @@ function initMorphingHeader() {
 
   function onScroll() {
     const scrollY = window.scrollY;
-
-    // GPU-accelerated switch at 90px threshold (zero layout reflow)
-    if (scrollY > 90) {
-      if (topNav && !topNav.classList.contains('scrolled-hidden')) {
-        topNav.classList.add('scrolled-hidden');
-      }
-      if (sideDock && !sideDock.classList.contains('dock-visible')) {
-        sideDock.classList.add('dock-visible');
-      }
-    } else {
-      if (topNav && topNav.classList.contains('scrolled-hidden')) {
-        topNav.classList.remove('scrolled-hidden');
-      }
-      if (sideDock && sideDock.classList.contains('dock-visible')) {
-        sideDock.classList.remove('dock-visible');
-      }
-    }
-
-    // Scroll-Spy active item detection
     let currentId = '';
-    const scrollPosition = scrollY + 220;
+    const scrollPosition = scrollY + 260;
 
     for (let i = sections.length - 1; i >= 0; i--) {
       const sec = sections[i];
@@ -404,8 +384,8 @@ function initMorphingHeader() {
       window.scrollTo({ top: 0, behavior: 'smooth' });
     });
   }
-  if (topBrand) {
-    topBrand.addEventListener('click', (e) => {
+  if (dockBrand) {
+    dockBrand.addEventListener('click', (e) => {
       e.preventDefault();
       window.scrollTo({ top: 0, behavior: 'smooth' });
     });
