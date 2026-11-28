@@ -81,7 +81,7 @@ The Quick Settings drawer was overhauled with dark squircle plate backgrounds, c
 
 | **SystemUI Component** | **Live Physical Capture on OPPO A5s (`CPH1909`)** |
 | :--- | :---: |
-| **Active Tiles**: Wi-Fi, BT, Flashlight, Silent<br/>**Status Bar**: Minimal pixel indicators<br/>**Notification Shade**: Atmospheric dark backdrop<br/>**Slider**: Cyberpunk neon scrub head | <img src="systemui_and_debloat/STOCK_BLOATS_REMOVER/qs_pixel_final.png" width="340px" alt="Quick Settings Live Capture" style="border-radius: 10px;" /><br/><i>Live Status Bar & Quick Settings Pulldown</i> |
+| **Active Tiles**: Wi-Fi, BT, Flashlight, Silent<br/>**Status Bar**: Minimal pixel indicators<br/>**Notification Shade**: Atmospheric dark backdrop<br/>**Slider**: Cyberpunk neon scrub head | <img src="docs/assets/images/qs_pixel_final.png" width="340px" alt="Quick Settings Live Capture" style="border-radius: 10px;" /><br/><i>Live Status Bar & Quick Settings Pulldown</i> |
 
 ---
 
