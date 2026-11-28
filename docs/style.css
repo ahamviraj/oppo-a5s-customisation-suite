@@ -100,6 +100,25 @@ body {
 /* ==============================================================================
    CYBERPUNK COSMIC PRELOADER (WITH INTERACTIVE OVERCLOCK HACK)
    ============================================================================== */
+/* Instant zero-overhead default hardware cursor during preload */
+body.is-preloading,
+body.is-preloading *,
+body.is-preloading *::before,
+body.is-preloading *::after,
+.cyber-preloader,
+.cyber-preloader * {
+  cursor: pointer !important;
+}
+
+body.is-preloading .cursor-dot,
+body.is-preloading .cursor-ring,
+body.is-preloading .cursor-trail-canvas {
+  display: none !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
 .cyber-preloader {
   position: fixed;
   inset: 0;
@@ -113,7 +132,7 @@ body {
   align-items: center;
   justify-content: center;
   padding: 24px;
-  cursor: pointer;
+  cursor: pointer !important;
   user-select: none;
   -webkit-user-select: none;
   transition: opacity 0.45s cubic-bezier(0.16, 1, 0.3, 1), 

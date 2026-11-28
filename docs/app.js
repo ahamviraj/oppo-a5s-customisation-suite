@@ -181,6 +181,7 @@ function initPreloader() {
     const elapsed = performance.now() - startTime;
     if (!dismissed && currentProgress >= 98 && (loadedCount >= totalAssets || overclockClicks >= 3) && elapsed >= minDisplayMs) {
       dismissed = true;
+      document.body.classList.remove('is-preloading');
       updateUI(100);
       if (logText) logText.textContent = 'SYSTEM_READY // INITIALIZING_SUITE';
       if (overclockClicks > 0 && dockPill) {
@@ -199,6 +200,19 @@ function initPreloader() {
     }
   }
   requestAnimationFrame(step);
+
+  // Safety fallback: ensure preloader dismisses within 4s max
+  setTimeout(() => {
+    if (!dismissed) {
+      dismissed = true;
+      document.body.classList.remove('is-preloading');
+      updateUI(100);
+      preloader.classList.add('is-loaded');
+      setTimeout(() => {
+        if (preloader.parentNode) preloader.parentNode.removeChild(preloader);
+      }, 500);
+    }
+  }, 4000);
 }
 
 /* -----------------------------------------------------------------------------
@@ -1010,6 +1024,10 @@ function initCustomCursor() {
     mouseX = e.clientX;
     mouseY = e.clientY;
 
+    if (document.body.classList.contains('is-preloading')) {
+      return;
+    }
+
     if (!isVisible) {
       isVisible = true;
       dot.classList.remove('cursor-hidden');
@@ -1080,6 +1098,10 @@ function initCustomCursor() {
   // 120fps Perpetual Flowing Silk/Liquid Cape Physics Loop
   function loopCursor() {
     capeTicks += 1;
+    if (document.body.classList.contains('is-preloading')) {
+      requestAnimationFrame(loopCursor);
+      return;
+    }
     if (isVisible) {
       // 1. Immediate Dot position
       dot.style.transform = `translate3d(${mouseX}px, ${mouseY}px, 0) translate(-50%, -50%)`;
