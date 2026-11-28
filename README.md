@@ -8,6 +8,7 @@
 [![SoC](https://img.shields.io/badge/SoC-MediaTek%20MT6765%20Helio%20P35-orange.svg?style=for-the-badge&logo=mediatek)](https://github.com/ahamviraj/oppo-a5s-customisation-suite)
 [![Root](https://img.shields.io/badge/Root-Magisk%2031.1%20(Systemless)-red.svg?style=for-the-badge&logo=magisk)](https://github.com/ahamviraj/oppo-a5s-customisation-suite)
 [![Design](https://img.shields.io/badge/Aesthetic-Cosmic%20Pixel--Art-purple.svg?style=for-the-badge)](https://github.com/ahamviraj/oppo-a5s-customisation-suite)
+[![Website](https://img.shields.io/badge/Live%20Showcase-Explore%20Interactive%20Site-ffe500.svg?style=for-the-badge&logo=googlechrome&logoColor=black)](https://ahamviraj.github.io/oppo-a5s-customisation-suite/)
 
 <p align="center">
   <b>Handcrafted Pixel-Art Icon Pack</b> • 
