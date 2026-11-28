@@ -60,6 +60,12 @@ html {
   line-height: 1.6;
 }
 
+@keyframes cosmicDrift {
+  0% { background-position: 0 0, 16px 16px; }
+  50% { background-position: 32px 24px, -16px 40px; }
+  100% { background-position: 0 0, 16px 16px; }
+}
+
 body {
   overflow-x: hidden;
   background-image: 
@@ -67,6 +73,7 @@ body {
     radial-gradient(rgba(255, 190, 70, 0.05) 1px, transparent 1px);
   background-size: 32px 32px, 64px 64px;
   background-position: 0 0, 16px 16px;
+  animation: cosmicDrift 36s ease-in-out infinite;
 }
 
 /* Noise overlay */
@@ -103,11 +110,11 @@ body {
   height: 100vh;
   pointer-events: none;
   z-index: 0;
-  opacity: 0.88;
+  opacity: 0.95;
   mix-blend-mode: screen;
 }
 
-/* Fullscreen Hardware Canvas for 120fps Liquid Droplet Trails */
+/* Fullscreen Hardware Canvas for 120fps Broad Liquid Hydrodynamic Wave */
 .cursor-trail-canvas {
   position: fixed;
   top: 0;
@@ -116,6 +123,8 @@ body {
   height: 100vh;
   pointer-events: none;
   z-index: 999997;
+  mix-blend-mode: screen;
+  filter: drop-shadow(0 0 16px rgba(0, 229, 255, 0.45));
 }
 
 .cursor-dot {

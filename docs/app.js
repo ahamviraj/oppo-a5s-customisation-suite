@@ -800,8 +800,8 @@ function initCustomCursor() {
   resizeCanvas();
   window.addEventListener('resize', resizeCanvas);
 
-  const TRAIL_LENGTH = 18;
-  const trail = Array.from({ length: TRAIL_LENGTH }, () => ({ x: -100, y: -100 }));
+  const WAVE_LENGTH = 22;
+  const waveNodes = Array.from({ length: WAVE_LENGTH }, () => ({ x: -100, y: -100 }));
   let mouseX = -100;
   let mouseY = -100;
   let lastMouseX = -100;
@@ -810,6 +810,7 @@ function initCustomCursor() {
   let ringY = -100;
   let isVisible = false;
   let isSlider = false;
+  let waveTicks = 0;
 
   window.addEventListener('pointermove', (e) => {
     mouseX = e.clientX;
@@ -823,7 +824,7 @@ function initCustomCursor() {
       ringY = mouseY;
       lastMouseX = mouseX;
       lastMouseY = mouseY;
-      trail.forEach(p => { p.x = mouseX; p.y = mouseY; });
+      waveNodes.forEach(p => { p.x = mouseX; p.y = mouseY; });
     }
   }, { passive: true });
 
@@ -877,8 +878,9 @@ function initCustomCursor() {
     }
   });
 
-  // 120fps Liquid stretch & canvas droplet physics loop
+  // 120fps Broad hydrodynamic liquid wave physics loop
   function loopCursor() {
+    waveTicks += 1;
     if (isVisible) {
       // 1. Immediate Dot position
       dot.style.transform = `translate3d(${mouseX}px, ${mouseY}px, 0) translate(-50%, -50%)`;
@@ -887,7 +889,7 @@ function initCustomCursor() {
       const dx = mouseX - lastMouseX;
       const dy = mouseY - lastMouseY;
       const speed = Math.sqrt(dx * dx + dy * dy);
-      const angle = Math.atan2(dy, dx) * (180 / Math.PI);
+      const moveAngle = Math.atan2(dy, dx);
       lastMouseX = mouseX;
       lastMouseY = mouseY;
 
@@ -900,44 +902,108 @@ function initCustomCursor() {
       } else if (speed > 2.5) {
         const stretch = 1 + Math.min(speed * 0.018, 0.65);
         const squash = 1 / Math.sqrt(stretch);
-        ring.style.transform = `translate3d(${ringX.toFixed(2)}px, ${ringY.toFixed(2)}px, 0) translate(-50%, -50%) rotate(${angle.toFixed(1)}deg) scale(${stretch.toFixed(2)}, ${squash.toFixed(2)})`;
+        const deg = moveAngle * (180 / Math.PI);
+        ring.style.transform = `translate3d(${ringX.toFixed(2)}px, ${ringY.toFixed(2)}px, 0) translate(-50%, -50%) rotate(${deg.toFixed(1)}deg) scale(${stretch.toFixed(2)}, ${squash.toFixed(2)})`;
       } else {
         ring.style.transform = `translate3d(${ringX.toFixed(2)}px, ${ringY.toFixed(2)}px, 0) translate(-50%, -50%)`;
       }
 
-      // 4. Update multi-node spring liquid trail
-      trail[0].x = mouseX;
-      trail[0].y = mouseY;
-      for (let i = 1; i < TRAIL_LENGTH; i++) {
-        trail[i].x += (trail[i - 1].x - trail[i].x) * 0.46;
-        trail[i].y += (trail[i - 1].y - trail[i].y) * 0.46;
+      // 4. Propagate multi-node wave spine with fluid lag
+      waveNodes[0].x = mouseX;
+      waveNodes[0].y = mouseY;
+      for (let i = 1; i < WAVE_LENGTH; i++) {
+        waveNodes[i].x += (waveNodes[i - 1].x - waveNodes[i].x) * 0.42;
+        waveNodes[i].y += (waveNodes[i - 1].y - waveNodes[i].y) * 0.42;
       }
 
-      // 5. Draw liquid fluid ribbon and droplet beads on canvas
+      // 5. Draw expansive hydrodynamic wave envelope on canvas
       ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
 
-      for (let i = TRAIL_LENGTH - 1; i >= 1; i--) {
-        const p = trail[i];
-        const prev = trail[i - 1];
-        const progress = 1 - (i / TRAIL_LENGTH);
-        const radius = progress * 5.5 + 1.2;
+      const headDist = Math.hypot(waveNodes[0].x - waveNodes[WAVE_LENGTH - 1].x, waveNodes[0].y - waveNodes[WAVE_LENGTH - 1].y);
+      if (headDist > 2) {
+        const leftPoints = [];
+        const rightPoints = [];
 
-        const grad = ctx.createLinearGradient(prev.x, prev.y, p.x, p.y);
-        grad.addColorStop(0, `rgba(0, 229, 255, ${(progress * 0.75).toFixed(2)})`);
-        grad.addColorStop(1, `rgba(0, 255, 157, ${(progress * 0.35).toFixed(2)})`);
+        for (let i = 0; i < WAVE_LENGTH; i++) {
+          const curr = waveNodes[i];
+          const next = waveNodes[Math.min(i + 1, WAVE_LENGTH - 1)];
+          const prev = waveNodes[Math.max(i - 1, 0)];
+          const ndx = next.x - prev.x;
+          const ndy = next.y - prev.y;
+          const normalAngle = Math.atan2(ndy, ndx) + (Math.PI / 2);
 
+          const progress = i / (WAVE_LENGTH - 1);
+          // Wide hydrodynamic envelope: starts at cursor (~22px), swells up to 60-85px in wake, tapers at tail
+          const swell = Math.sin(progress * Math.PI);
+          const baseW = (1 - progress) * 20 + swell * (45 + Math.min(speed * 0.6, 35));
+          const waveSin = Math.sin(waveTicks * 0.12 - i * 0.42) * swell * 10;
+          const halfWidth = Math.max(3, baseW + waveSin);
+
+          leftPoints.push({
+            x: curr.x + Math.cos(normalAngle) * halfWidth,
+            y: curr.y + Math.sin(normalAngle) * halfWidth
+          });
+          rightPoints.push({
+            x: curr.x - Math.cos(normalAngle) * halfWidth,
+            y: curr.y - Math.sin(normalAngle) * halfWidth
+          });
+        }
+
+        ctx.save();
+        ctx.globalCompositeOperation = 'screen';
+
+        // Fill broad fluid wave body
         ctx.beginPath();
-        ctx.moveTo(prev.x, prev.y);
-        ctx.lineTo(p.x, p.y);
-        ctx.strokeStyle = grad;
-        ctx.lineWidth = radius * 2;
+        ctx.moveTo(waveNodes[0].x, waveNodes[0].y);
+
+        for (let i = 0; i < leftPoints.length - 1; i++) {
+          const xc = (leftPoints[i].x + leftPoints[i + 1].x) / 2;
+          const yc = (leftPoints[i].y + leftPoints[i + 1].y) / 2;
+          ctx.quadraticCurveTo(leftPoints[i].x, leftPoints[i].y, xc, yc);
+        }
+        ctx.lineTo(waveNodes[WAVE_LENGTH - 1].x, waveNodes[WAVE_LENGTH - 1].y);
+
+        for (let i = rightPoints.length - 1; i > 0; i--) {
+          const xc = (rightPoints[i].x + rightPoints[i - 1].x) / 2;
+          const yc = (rightPoints[i].y + rightPoints[i - 1].y) / 2;
+          ctx.quadraticCurveTo(rightPoints[i].x, rightPoints[i].y, xc, yc);
+        }
+        ctx.closePath();
+
+        const grad = ctx.createLinearGradient(waveNodes[0].x, waveNodes[0].y, waveNodes[WAVE_LENGTH - 1].x, waveNodes[WAVE_LENGTH - 1].y);
+        grad.addColorStop(0, 'rgba(0, 229, 255, 0.45)');
+        grad.addColorStop(0.3, 'rgba(0, 255, 157, 0.32)');
+        grad.addColorStop(0.75, 'rgba(0, 180, 255, 0.16)');
+        grad.addColorStop(1, 'rgba(0, 255, 157, 0)');
+        ctx.fillStyle = grad;
+        ctx.fill();
+
+        // Luminous wave crest ribbon along center
+        ctx.beginPath();
+        for (let i = 0; i < WAVE_LENGTH - 1; i++) {
+          const p = waveNodes[i];
+          const np = waveNodes[i + 1];
+          const xc = (p.x + np.x) / 2;
+          const yc = (p.y + np.y) / 2;
+          if (i === 0) ctx.moveTo(p.x, p.y);
+          ctx.quadraticCurveTo(p.x, p.y, xc, yc);
+        }
+        ctx.strokeStyle = 'rgba(0, 255, 157, 0.7)';
+        ctx.lineWidth = 3.5;
         ctx.lineCap = 'round';
         ctx.stroke();
 
+        // Secondary glowing ripples on the flanks
         ctx.beginPath();
-        ctx.arc(p.x, p.y, radius * 0.85, 0, Math.PI * 2);
-        ctx.fillStyle = `rgba(0, 255, 157, ${(progress * 0.65).toFixed(2)})`;
-        ctx.fill();
+        for (let i = 0; i < leftPoints.length - 1; i += 2) {
+          ctx.moveTo(leftPoints[i].x, leftPoints[i].y);
+          ctx.lineTo(leftPoints[Math.min(i + 1, leftPoints.length - 1)].x, leftPoints[Math.min(i + 1, leftPoints.length - 1)].y);
+        }
+        ctx.strokeStyle = 'rgba(0, 229, 255, 0.4)';
+        ctx.lineWidth = 2.0;
+        ctx.stroke();
+
+        ctx.restore();
       }
     }
     requestAnimationFrame(loopCursor);
@@ -982,7 +1048,7 @@ function initScrollAnimations() {
 }
 
 /* -----------------------------------------------------------------------------
- * 10. REACTIVE VISCOUS NEON FLUID & SHOCKWAVE BACKGROUND SIMULATION
+ * 10. REACTIVE VISCOUS NEON FLUID & LIVING AMBIENT COSMIC WAVE BACKGROUND
  * ----------------------------------------------------------------------------- */
 function initLiquidBackground() {
   const canvas = document.getElementById('liquidBgCanvas');
@@ -991,7 +1057,7 @@ function initLiquidBackground() {
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
   const ctx = canvas.getContext('2d');
-  let dpr = Math.min(window.devicePixelRatio || 1, 2);
+  let dpr = Math.min(window.devicePixelRatio || 1, 1.5);
   let width = 0;
   let height = 0;
 
@@ -1005,61 +1071,80 @@ function initLiquidBackground() {
   resize();
   window.addEventListener('resize', resize, { passive: true });
 
-  // Viscous dye particles & expanding liquid shockwave ripples
+  // 1. Ambient Cosmic Fluid Wave Fields
+  const WAVES = [
+    { baseYRel: 0.18, amp: 48, freq: 0.0022, speed: 0.0006, color: '0, 229, 255', alpha: 0.08, fillAlpha: 0.02 },
+    { baseYRel: 0.44, amp: 58, freq: 0.0016, speed: -0.0005, color: '0, 255, 157', alpha: 0.07, fillAlpha: 0.018 },
+    { baseYRel: 0.72, amp: 52, freq: 0.0020, speed: 0.00045, color: '140, 110, 255', alpha: 0.065, fillAlpha: 0.015 }
+  ];
+
+  // 2. Bioluminescent Cosmic Fluid Spores / Particles (Drifting along currents)
+  const SPORE_COUNT = 40;
+  const spores = Array.from({ length: SPORE_COUNT }, () => ({
+    x: Math.random() * (window.innerWidth || 1000),
+    y: Math.random() * (window.innerHeight || 800),
+    vx: (Math.random() - 0.5) * 0.4,
+    vy: (Math.random() - 0.5) * 0.4,
+    radius: Math.random() * 2.2 + 0.8,
+    baseAlpha: Math.random() * 0.35 + 0.15,
+    pulseSpeed: Math.random() * 0.02 + 0.01,
+    phase: Math.random() * Math.PI * 2,
+    rgb: Math.random() > 0.4 ? '0, 229, 255' : (Math.random() > 0.3 ? '0, 255, 157' : '168, 85, 247')
+  }));
+
+  // 3. Dynamic Shockwaves & Dye Ejections (Triggered by collisions & clicks)
   const ripples = [];
   const particles = [];
-  const MAX_PARTICLES = 160;
+  const MAX_PARTICLES = 140;
 
-  let lastX = -100;
-  let lastY = -100;
+  let mouseX = -1000;
+  let mouseY = -1000;
+  let mouseSpeed = 0;
+  let lastX = -1000;
+  let lastY = -1000;
   let lastTime = performance.now();
-  let isMoving = false;
-  let moveTimeout = null;
-  let animId = null;
+  let animTime = 0;
 
   function spawnRipple(x, y, strength = 1.0, color = 'cyan') {
-    if (ripples.length >= 24) ripples.shift();
+    if (ripples.length >= 20) ripples.shift();
     ripples.push({
       x,
       y,
-      radius: 4,
-      maxRadius: 130 + strength * 150,
-      speed: 3.2 + strength * 2.6,
+      radius: 6,
+      maxRadius: 150 + strength * 160,
+      speed: 3.8 + strength * 2.5,
       opacity: Math.min(0.85, 0.45 + strength * 0.4),
       lineWidth: 2.5 + strength * 2.0,
       color: color === 'cyan' ? '0, 229, 255' : (color === 'mint' ? '0, 255, 157' : '168, 85, 247'),
-      decay: 0.965 - strength * 0.012
+      decay: 0.965 - strength * 0.01
     });
-    ensureRunning();
   }
 
   function spawnDye(x, y, vx, vy, count = 2, color = 'cyan') {
     for (let i = 0; i < count; i++) {
       if (particles.length >= MAX_PARTICLES) particles.shift();
       const angle = Math.random() * Math.PI * 2;
-      const speed = Math.random() * 2.5 + 0.6;
-      const pvx = (vx * 0.35) + Math.cos(angle) * speed;
-      const pvy = (vy * 0.35) + Math.sin(angle) * speed;
+      const speed = Math.random() * 3 + 0.8;
+      const pvx = (vx * 0.3) + Math.cos(angle) * speed;
+      const pvy = (vy * 0.3) + Math.sin(angle) * speed;
       const rgb = color === 'mint' 
         ? '0, 255, 157' 
-        : (Math.random() > 0.45 ? '0, 229, 255' : (Math.random() > 0.3 ? '0, 255, 157' : '120, 119, 198'));
+        : (Math.random() > 0.4 ? '0, 229, 255' : (Math.random() > 0.3 ? '0, 255, 157' : '140, 110, 255'));
       particles.push({
-        x: x + (Math.random() - 0.5) * 12,
-        y: y + (Math.random() - 0.5) * 12,
+        x: x + (Math.random() - 0.5) * 16,
+        y: y + (Math.random() - 0.5) * 16,
         vx: pvx,
         vy: pvy,
-        radius: Math.random() * 28 + 14,
-        maxRadius: Math.random() * 45 + 30,
-        alpha: Math.random() * 0.35 + 0.25,
+        radius: Math.random() * 35 + 18,
+        maxRadius: Math.random() * 55 + 35,
+        alpha: Math.random() * 0.35 + 0.22,
         life: 1.0,
         decay: Math.random() * 0.012 + 0.008,
         rgb: rgb
       });
     }
-    ensureRunning();
   }
 
-  // Pointer movement triggers viscous dye wake
   window.addEventListener('pointermove', (e) => {
     const x = e.clientX;
     const y = e.clientY;
@@ -1071,84 +1156,155 @@ function initLiquidBackground() {
       const dx = x - lastX;
       const dy = y - lastY;
       const dist = Math.sqrt(dx * dx + dy * dy);
-      const speed = dist / dt;
+      mouseSpeed = dist / dt;
 
-      if (dist > 8) {
-        // High-velocity micro-wake
-        const count = speed > 1.2 ? 3 : 1;
-        spawnDye(x, y, dx * 0.15, dy * 0.15, count);
+      if (dist > 10) {
+        // Broad hydrodynamic background dye wake
+        const count = mouseSpeed > 1.4 ? 2 : 1;
+        spawnDye(x, y, dx * 0.12, dy * 0.12, count);
 
-        // Fast flick generates hydrodynamic wake ripple
-        if (speed > 1.8 && Math.random() > 0.6) {
-          spawnRipple(x, y, Math.min(1.2, speed * 0.4), 'cyan');
+        if (mouseSpeed > 2.2 && Math.random() > 0.65) {
+          spawnRipple(x, y, Math.min(1.3, mouseSpeed * 0.35), 'cyan');
         }
       }
     }
 
     lastX = x;
     lastY = y;
-
-    isMoving = true;
-    clearTimeout(moveTimeout);
-    moveTimeout = setTimeout(() => { isMoving = false; }, 150);
+    mouseX = x;
+    mouseY = y;
   }, { passive: true });
 
-  // Pointer click / tap triggers radial liquid burst & double shockwaves
   window.addEventListener('pointerdown', (e) => {
     const x = e.clientX;
     const y = e.clientY;
-    spawnRipple(x, y, 1.4, 'cyan');
-    setTimeout(() => { spawnRipple(x, y, 0.9, 'mint'); }, 60);
+    spawnRipple(x, y, 1.5, 'cyan');
+    setTimeout(() => { spawnRipple(x, y, 1.0, 'mint'); }, 70);
 
-    // Eject radial dye splash droplets
-    for (let i = 0; i < 12; i++) {
-      const angle = (i / 12) * Math.PI * 2;
-      const speed = Math.random() * 4 + 2;
-      spawnDye(x, y, Math.cos(angle) * speed, Math.sin(angle) * speed, 1, i % 2 === 0 ? 'cyan' : 'mint');
+    for (let i = 0; i < 14; i++) {
+      const angle = (i / 14) * Math.PI * 2;
+      const spd = Math.random() * 4.5 + 2;
+      spawnDye(x, y, Math.cos(angle) * spd, Math.sin(angle) * spd, 1, i % 2 === 0 ? 'cyan' : 'mint');
     }
   });
 
-  // Element collision detection: when cursor crosses onto cards, buttons, or dock
   const interactiveSelector = '.brutal-card, .inspector-card, .sound-pad, .screen-btn, .filter-btn, .btn-studio, .card-action, .btn-primary, .btn-secondary, .dock-item, .split-slider-container, .debloat-wrapper, .doc-accordion-item';
   document.addEventListener('mouseover', (e) => {
     const target = e.target.closest(interactiveSelector);
     if (target && !target.dataset.liquidTouched) {
       target.dataset.liquidTouched = 'true';
-      setTimeout(() => { delete target.dataset.liquidTouched; }, 300);
+      setTimeout(() => { delete target.dataset.liquidTouched; }, 280);
 
       const rect = target.getBoundingClientRect();
       const touchX = Math.max(rect.left, Math.min(rect.right, e.clientX || rect.left + rect.width / 2));
       const touchY = Math.max(rect.top, Math.min(rect.bottom, e.clientY || rect.top + rect.height / 2));
 
-      // Energetic fluid collision splash along element border
-      spawnRipple(touchX, touchY, 1.1, 'mint');
-      for (let i = 0; i < 6; i++) {
+      spawnRipple(touchX, touchY, 1.2, 'mint');
+      for (let i = 0; i < 8; i++) {
         const angle = Math.random() * Math.PI * 2;
-        const spd = Math.random() * 3 + 1;
+        const spd = Math.random() * 3.2 + 1.2;
         spawnDye(touchX, touchY, Math.cos(angle) * spd, Math.sin(angle) * spd, 1, 'mint');
       }
     }
   });
 
-  // Auto-pausing 120fps simulation loop
-  function ensureRunning() {
-    if (!animId) {
-      animId = requestAnimationFrame(render);
-    }
-  }
-
-  function render() {
+  // Continuous living background render loop
+  function render(timestamp) {
+    animTime = timestamp * 0.001;
     ctx.clearRect(0, 0, width, height);
 
     ctx.save();
     ctx.globalCompositeOperation = 'screen';
 
-    // 1. Render and update viscous fluid dye particles
+    // 1. Render Living Ambient Cosmic Fluid Wave Ribbons
+    for (let wIdx = 0; wIdx < WAVES.length; wIdx++) {
+      const wave = WAVES[wIdx];
+      const baseY = height * wave.baseYRel;
+      const step = 20;
+
+      ctx.beginPath();
+      let firstX = 0;
+      let firstY = baseY;
+
+      for (let x = 0; x <= width + step; x += step) {
+        // Base sinusoidal undulation
+        let y = baseY + Math.sin(x * wave.freq + animTime * wave.speed * 1000 + wIdx * 2) * wave.amp;
+        y += Math.cos(x * (wave.freq * 0.5) - animTime * 0.3) * (wave.amp * 0.35);
+
+        // Hydrodynamic cursor disturbance: warp wave smoothly near cursor
+        if (mouseX > -500) {
+          const dx = x - mouseX;
+          const dy = y - mouseY;
+          const dist = Math.sqrt(dx * dx + dy * dy);
+          if (dist < 320) {
+            const factor = Math.cos((dist / 320) * (Math.PI / 2));
+            const force = (factor * (28 + Math.min(mouseSpeed * 12, 45)));
+            y += Math.sin(dist * 0.035 - animTime * 4) * force;
+          }
+        }
+
+        if (x === 0) {
+          firstY = y;
+          ctx.moveTo(x, y);
+        } else {
+          ctx.lineTo(x, y);
+        }
+      }
+
+      // Stroke glowing wave ribbon
+      ctx.strokeStyle = `rgba(${wave.color}, ${wave.alpha})`;
+      ctx.lineWidth = 2.2;
+      ctx.stroke();
+
+      // Soft volumetric fluid glow under the wave
+      ctx.lineTo(width, height);
+      ctx.lineTo(0, height);
+      ctx.closePath();
+      const waveGrad = ctx.createLinearGradient(0, baseY - wave.amp, 0, baseY + wave.amp * 2);
+      waveGrad.addColorStop(0, `rgba(${wave.color}, ${wave.fillAlpha})`);
+      waveGrad.addColorStop(1, `rgba(${wave.color}, 0)`);
+      ctx.fillStyle = waveGrad;
+      ctx.fill();
+    }
+
+    // 2. Render Drifting Cosmic Fluid Spores
+    for (let i = 0; i < spores.length; i++) {
+      const s = spores[i];
+      s.x += s.vx;
+      s.y += s.vy;
+      s.phase += s.pulseSpeed;
+
+      // Wrap around screen boundaries
+      if (s.x < 0) s.x = width;
+      if (s.x > width) s.x = 0;
+      if (s.y < 0) s.y = height;
+      if (s.y > height) s.y = 0;
+
+      // Hydrodynamic deflection from cursor
+      if (mouseX > -500) {
+        const dx = s.x - mouseX;
+        const dy = s.y - mouseY;
+        const dist = Math.sqrt(dx * dx + dy * dy);
+        if (dist < 140 && dist > 1) {
+          const push = (1 - dist / 140) * 1.8;
+          s.x += (dx / dist) * push;
+          s.y += (dy / dist) * push;
+        }
+      }
+
+      const pulseAlpha = s.baseAlpha + Math.sin(s.phase) * 0.12;
+      ctx.beginPath();
+      ctx.arc(s.x, s.y, s.radius, 0, Math.PI * 2);
+      ctx.fillStyle = `rgba(${s.rgb}, ${Math.max(0, pulseAlpha.toFixed(2))})`;
+      ctx.fill();
+    }
+
+    // 3. Render Viscous Dye Particles
     for (let i = particles.length - 1; i >= 0; i--) {
       const p = particles[i];
       p.x += p.vx;
       p.y += p.vy;
-      p.vx *= 0.94; // viscous fluid friction
+      p.vx *= 0.94;
       p.vy *= 0.94;
       p.radius += (p.maxRadius - p.radius) * 0.04;
       p.life -= p.decay;
@@ -1170,7 +1326,7 @@ function initLiquidBackground() {
       ctx.fill();
     }
 
-    // 2. Render and update fluid shockwave ripples
+    // 4. Render Liquid Shockwave Ripples
     for (let i = ripples.length - 1; i >= 0; i--) {
       const r = ripples[i];
       r.radius += r.speed;
@@ -1188,10 +1344,9 @@ function initLiquidBackground() {
       ctx.lineWidth = r.lineWidth;
       ctx.stroke();
 
-      // Soft trailing halo
       if (r.radius > 20) {
         ctx.beginPath();
-        ctx.arc(r.x, r.y, Math.max(1, r.radius - 8), 0, Math.PI * 2);
+        ctx.arc(r.x, r.y, Math.max(1, r.radius - 10), 0, Math.PI * 2);
         ctx.strokeStyle = `rgba(${r.color}, ${(r.opacity * 0.35).toFixed(3)})`;
         ctx.lineWidth = r.lineWidth * 1.5;
         ctx.stroke();
@@ -1199,13 +1354,9 @@ function initLiquidBackground() {
     }
 
     ctx.restore();
-
-    // If all particles and ripples have dissipated and no motion, sleep
-    if (particles.length === 0 && ripples.length === 0 && !isMoving) {
-      animId = null;
-    } else {
-      animId = requestAnimationFrame(render);
-    }
+    requestAnimationFrame(render);
   }
+
+  requestAnimationFrame(render);
 }
 
