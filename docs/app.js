@@ -14,6 +14,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initDebloatCalculator();
   initSoundboard();
   initDocAccordion();
+  initScrollytelling();
 });
 
 /* -----------------------------------------------------------------------------
@@ -1478,5 +1479,364 @@ function initLiquidBackground() {
   }
 
   requestAnimationFrame(render);
+}
+
+/* -----------------------------------------------------------------------------
+ * 11. SHOPIFY EDITIONS SCROLLYTELLING & DOCK CHAPTER PROGRESS HUD
+ * ----------------------------------------------------------------------------- */
+function initScrollytelling() {
+  const ringProgress = document.getElementById('dockScrollRingProgress');
+  const percentText = document.getElementById('dockScrollPercent');
+  const activeChapterBadge = document.getElementById('dockActiveChapter');
+  const scrollySection = document.getElementById('scrollyPhoneSection');
+  const scrollyCanvas = document.getElementById('scrollyPhoneCanvas');
+  const btnLaunchStudio = document.getElementById('btnLaunchStudioFromScroll');
+
+  const stepTag = document.getElementById('scrollyStepTag');
+  const stepTitle = document.getElementById('scrollyStepTitle');
+  const stepDesc = document.getElementById('scrollyStepDesc');
+  const chips = document.querySelectorAll('.scrolly-chip');
+
+  const iconsTrackWrapper = document.getElementById('iconsTrackWrapper');
+  const iconsGrid = document.getElementById('iconsGrid');
+
+  const splitSlider = document.getElementById('splitSlider');
+  const sliderAfter = document.getElementById('sliderAfter');
+  const sliderHandle = document.getElementById('sliderHandle');
+
+  // A. Dock Scroll Progress Ring & Chapter Tracker
+  const sections = [
+    { id: 'hero', name: '00 // OVERVIEW', target: document.querySelector('.hero') },
+    { id: 'diagnosis', name: '01 // DIAGNOSIS', target: document.getElementById('diagnosis') },
+    { id: 'scrollyPhoneSection', name: '02 // 3D TEARDOWN', target: document.getElementById('scrollyPhoneSection') },
+    { id: 'icons', name: '03 // ICONS', target: document.getElementById('icons') },
+    { id: 'darkness', name: '04 // DARKNESS', target: document.getElementById('darkness') },
+    { id: 'debloat', name: '05 // DEBLOAT', target: document.getElementById('debloat') },
+    { id: 'soundboard', name: '06 // SOUNDS', target: document.getElementById('soundboard') },
+    { id: 'docs', name: '07 // LOGS', target: document.getElementById('docs') }
+  ];
+
+  function updateScrollHUD() {
+    const totalHeight = document.documentElement.scrollHeight - window.innerHeight;
+    const progress = totalHeight > 0 ? Math.max(0, Math.min(1, window.scrollY / totalHeight)) : 0;
+    const pct = Math.round(progress * 100);
+
+    if (ringProgress) {
+      ringProgress.setAttribute('stroke-dasharray', `${pct}, 100`);
+    }
+    if (percentText) {
+      percentText.textContent = `${pct}%`;
+    }
+
+    // Determine active section based on scroll center
+    const scrollMid = window.scrollY + window.innerHeight * 0.45;
+    let currentChapter = sections[0].name;
+
+    for (let i = 0; i < sections.length; i++) {
+      const s = sections[i];
+      if (s.target) {
+        const top = s.target.offsetTop;
+        const bottom = top + s.target.offsetHeight;
+        if (scrollMid >= top && scrollMid < bottom) {
+          currentChapter = s.name;
+          break;
+        }
+      }
+    }
+
+    if (activeChapterBadge && activeChapterBadge.textContent !== currentChapter) {
+      activeChapterBadge.textContent = currentChapter;
+    }
+  }
+
+  window.addEventListener('scroll', updateScrollHUD, { passive: true });
+  updateScrollHUD();
+
+  // B. Pinned 3D Phone Scrollytelling Scrubbing
+  let scrollyRenderer, scrollyScene, scrollyCamera, scrollyPhoneGroup;
+
+  if (scrollySection && scrollyCanvas && typeof THREE !== 'undefined') {
+    scrollyScene = new THREE.Scene();
+    scrollyCamera = new THREE.PerspectiveCamera(38, (scrollyCanvas.clientWidth || 500) / (scrollyCanvas.clientHeight || 400), 0.1, 100);
+    scrollyCamera.position.z = 13.8;
+
+    scrollyRenderer = new THREE.WebGLRenderer({
+      canvas: scrollyCanvas,
+      alpha: true,
+      antialias: true,
+      powerPreference: 'high-performance'
+    });
+    scrollyRenderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+    scrollyRenderer.setSize(scrollyCanvas.clientWidth || 500, scrollyCanvas.clientHeight || 400);
+
+    // Subtle studio lighting
+    const amb = new THREE.AmbientLight(0xffffff, 0.85);
+    scrollyScene.add(amb);
+    const key = new THREE.DirectionalLight(0x00e5ff, 1.2);
+    key.position.set(5, 6, 8);
+    scrollyScene.add(key);
+    const rim = new THREE.DirectionalLight(0x00ff9d, 0.9);
+    rim.position.set(-5, -4, 5);
+    scrollyScene.add(rim);
+
+    // Build curved phone geometry
+    scrollyPhoneGroup = new THREE.Group();
+    scrollyScene.add(scrollyPhoneGroup);
+
+    const w = 3.6;
+    const h = 7.2;
+    const r = 0.44;
+    const bodyDepth = 0.26;
+    const bodyBevel = 0.07;
+
+    function createShape(pw, ph, pr) {
+      const s = new THREE.Shape();
+      const px0 = -pw / 2;
+      const py0 = -ph / 2;
+      s.moveTo(px0 + pr, py0);
+      s.lineTo(px0 + pw - pr, py0);
+      s.quadraticCurveTo(px0 + pw, py0, px0 + pw, py0 + pr);
+      s.lineTo(px0 + pw, py0 + ph - pr);
+      s.quadraticCurveTo(px0 + pw, py0 + ph, px0 + pw - pr, py0 + ph);
+      s.lineTo(px0 + pr, py0 + ph);
+      s.quadraticCurveTo(px0, py0 + ph, px0, py0 + ph - pr);
+      s.lineTo(px0, py0 + pr);
+      s.quadraticCurveTo(px0, py0, px0 + pr, py0);
+      return s;
+    }
+
+    const baseShape = createShape(w, h, r);
+    const faceShape = createShape(w + bodyBevel * 1.88, h + bodyBevel * 1.88, r + bodyBevel * 0.9);
+
+    function createNormGeom(shapeObj, flipU = false) {
+      const geom = new THREE.ShapeGeometry(shapeObj, 32);
+      const pos = geom.attributes.position.array;
+      const uv = geom.attributes.uv.array;
+      geom.computeBoundingBox();
+      const bb = geom.boundingBox;
+      const bw = bb.max.x - bb.min.x;
+      const bh = bb.max.y - bb.min.y;
+      for (let i = 0; i < pos.length / 3; i++) {
+        let u = (pos[i * 3] - bb.min.x) / bw;
+        if (flipU) u = 1 - u;
+        const v = (pos[i * 3 + 1] - bb.min.y) / bh;
+        uv[i * 2] = u;
+        uv[i * 2 + 1] = v;
+      }
+      geom.attributes.uv.needsUpdate = true;
+      return geom;
+    }
+
+    const bodyGeom = new THREE.ExtrudeGeometry(baseShape, {
+      depth: bodyDepth,
+      bevelEnabled: true,
+      bevelSegments: 8,
+      steps: 1,
+      bevelSize: bodyBevel,
+      bevelThickness: bodyBevel
+    });
+    bodyGeom.center();
+
+    const bodyMat = new THREE.MeshStandardMaterial({
+      color: 0x0e3a47,
+      roughness: 0.22,
+      metalness: 0.72
+    });
+    scrollyPhoneGroup.add(new THREE.Mesh(bodyGeom, bodyMat));
+
+    // Load textures
+    const loader = new THREE.TextureLoader();
+    const texScreen = loader.load('assets/device/phone_front_viraj.png');
+    const texBack = loader.load('assets/device/phone_back_teal.png');
+
+    const frontGeom = createNormGeom(faceShape, false);
+    const frontMat = new THREE.MeshStandardMaterial({
+      map: texScreen,
+      roughness: 0.12,
+      metalness: 0.08,
+      transparent: true
+    });
+    const frontMesh = new THREE.Mesh(frontGeom, frontMat);
+    frontMesh.position.z = (bodyDepth / 2) + bodyBevel + 0.001;
+    scrollyPhoneGroup.add(frontMesh);
+
+    const backGeom = createNormGeom(faceShape, true);
+    const backMat = new THREE.MeshStandardMaterial({
+      map: texBack,
+      roughness: 0.18,
+      metalness: 0.42,
+      transparent: true
+    });
+    const backMesh = new THREE.Mesh(backGeom, backMat);
+    backMesh.rotation.y = Math.PI;
+    backMesh.position.z = -((bodyDepth / 2) + bodyBevel + 0.001);
+    scrollyPhoneGroup.add(backMesh);
+
+    // Initial orientation
+    scrollyPhoneGroup.rotation.x = -0.25;
+    scrollyPhoneGroup.rotation.y = 0.65;
+
+    function onScrollyResize() {
+      if (!scrollyCanvas.clientWidth || !scrollyCanvas.clientHeight) return;
+      scrollyCamera.aspect = scrollyCanvas.clientWidth / scrollyCanvas.clientHeight;
+      scrollyCamera.updateProjectionMatrix();
+      scrollyRenderer.setSize(scrollyCanvas.clientWidth, scrollyCanvas.clientHeight);
+    }
+    window.addEventListener('resize', onScrollyResize);
+
+    const stepData = [
+      {
+        tag: "HARDWARE SCRUBBING // STEP 01",
+        title: "2019 COMPROMISED HARDWARE",
+        desc: "ColorOS 5.2 shipped with severe thermal throttling, 3GB RAM bottlenecks, and blinding white XML layouts.",
+        rotX: -0.22,
+        rotY: 0.68
+      },
+      {
+        tag: "HARDWARE SCRUBBING // STEP 02",
+        title: "THE CUSTOM OS & PIXEL DISPLAY",
+        desc: "Patched framework-res bytecode, 144px integer scaled pixel icons, and custom starfield lockscreen with zero white flash.",
+        rotX: 0.02,
+        rotY: 0.04
+      },
+      {
+        tag: "HARDWARE SCRUBBING // STEP 03",
+        title: "UNLOCKED & MAGISK ROOTED",
+        desc: "Teal blue unibody with dual 13MP AI camera ring, fingerprint sensor, and 4-tier debloat engine reclaiming 1.2 GB RAM.",
+        rotX: -0.12,
+        rotY: Math.PI + 0.1
+      }
+    ];
+
+    let currentStepIdx = 0;
+
+    function renderScrollyPhone() {
+      const rect = scrollySection.getBoundingClientRect();
+      const totalScrollable = scrollySection.offsetHeight - window.innerHeight;
+      if (totalScrollable <= 0) return;
+
+      const progress = Math.max(0, Math.min(1, -rect.top / totalScrollable));
+
+      // Interpolate phone rotation based on progress across 3 steps
+      let targetRotY = 0;
+      let targetRotX = 0;
+      let step = 0;
+
+      if (progress < 0.45) {
+        step = 0;
+        const sub = progress / 0.45;
+        targetRotY = 0.68 * (1 - sub) + 0.04 * sub;
+        targetRotX = -0.22 * (1 - sub) + 0.02 * sub;
+      } else if (progress < 0.85) {
+        step = 1;
+        const sub = (progress - 0.45) / 0.40;
+        targetRotY = 0.04 * (1 - sub) + (Math.PI + 0.1) * sub;
+        targetRotX = 0.02 * (1 - sub) + (-0.12) * sub;
+      } else {
+        step = 2;
+        targetRotY = Math.PI + 0.1;
+        targetRotX = -0.12;
+      }
+
+      scrollyPhoneGroup.rotation.y += (targetRotY - scrollyPhoneGroup.rotation.y) * 0.15;
+      scrollyPhoneGroup.rotation.x += (targetRotX - scrollyPhoneGroup.rotation.x) * 0.15;
+
+      if (step !== currentStepIdx) {
+        currentStepIdx = step;
+        const d = stepData[step];
+        if (stepTag) stepTag.textContent = d.tag;
+        if (stepTitle) stepTitle.textContent = d.title;
+        if (stepDesc) stepDesc.textContent = d.desc;
+        chips.forEach((c, idx) => {
+          if (idx === step) c.classList.add('active');
+          else c.classList.remove('active');
+        });
+      }
+
+      scrollyRenderer.render(scrollyScene, scrollyCamera);
+    }
+
+    let isScrollyVisible = false;
+    const scrollyObserver = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        isScrollyVisible = e.isIntersecting;
+      });
+    }, { threshold: 0.01 });
+    scrollyObserver.observe(scrollySection);
+
+    function scrollyLoop() {
+      if (isScrollyVisible) {
+        renderScrollyPhone();
+      }
+      requestAnimationFrame(scrollyLoop);
+    }
+    requestAnimationFrame(scrollyLoop);
+  }
+
+  // Connect "OPEN FULL 360° STUDIO" in scrollytelling to open modal
+  if (btnLaunchStudio) {
+    btnLaunchStudio.addEventListener('click', (e) => {
+      e.preventDefault();
+      const btnOpen = document.getElementById('btnOpen3D');
+      if (btnOpen) btnOpen.click();
+    });
+  }
+
+  // C. Horizontal Icon Track Wheel / Scroll Translation
+  if (iconsTrackWrapper && iconsGrid) {
+    iconsTrackWrapper.addEventListener('wheel', (e) => {
+      if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
+        e.preventDefault();
+        iconsTrackWrapper.scrollLeft += e.deltaY * 1.5;
+      }
+    }, { passive: false });
+
+    let iconScrollDebounce;
+    iconsTrackWrapper.addEventListener('scroll', () => {
+      clearTimeout(iconScrollDebounce);
+      iconScrollDebounce = setTimeout(() => {
+        const wrapperRect = iconsTrackWrapper.getBoundingClientRect();
+        const centerX = wrapperRect.left + wrapperRect.width / 2;
+        const iconCards = iconsGrid.querySelectorAll('.icon-card');
+        let closestCard = null;
+        let minDiff = 9999;
+
+        iconCards.forEach(card => {
+          const cardRect = card.getBoundingClientRect();
+          const cardMid = cardRect.left + cardRect.width / 2;
+          const diff = Math.abs(centerX - cardMid);
+          if (diff < minDiff) {
+            minDiff = diff;
+            closestCard = card;
+          }
+        });
+
+        if (closestCard && minDiff < 150) {
+          closestCard.click();
+        }
+      }, 120);
+    }, { passive: true });
+  }
+
+  // D. Section 03 Before/After Slider Cinematic Scroll Scrubbing
+  if (splitSlider && sliderAfter && sliderHandle) {
+    let userHasDragged = false;
+    splitSlider.addEventListener('mousedown', () => { userHasDragged = true; });
+    splitSlider.addEventListener('touchstart', () => { userHasDragged = true; }, { passive: true });
+
+    window.addEventListener('scroll', () => {
+      if (userHasDragged) return;
+      const rect = splitSlider.getBoundingClientRect();
+      const winH = window.innerHeight;
+      if (rect.top < winH && rect.bottom > 0) {
+        const progress = Math.max(0, Math.min(1, (winH * 0.85 - rect.top) / (winH * 0.7)));
+        const pct = (15 + progress * 70).toFixed(1);
+        splitSlider.style.setProperty('--slider-pos', `${pct}%`);
+        sliderAfter.style.clipPath = `polygon(0 0, ${pct}% 0, ${pct}% 100%, 0 100%)`;
+        sliderAfter.style.webkitClipPath = `polygon(0 0, ${pct}% 0, ${pct}% 100%, 0 100%)`;
+        sliderHandle.style.left = `${pct}%`;
+      }
+    }, { passive: true });
+  }
 }
 

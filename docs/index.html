@@ -58,6 +58,20 @@
         </div>
       </div>
 
+      <!-- Shopify Editions Dynamic Chapter & Progress HUD -->
+      <div class="dock-editions-hud">
+        <div class="dock-progress-ring-wrapper" title="Page Scroll Progress">
+          <svg class="dock-progress-ring" width="26" height="26" viewBox="0 0 36 36">
+            <path class="dock-ring-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+            <path id="dockScrollRingProgress" class="dock-ring-stroke" stroke-dasharray="0, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+          </svg>
+          <span id="dockScrollPercent" class="dock-ring-percent">0%</span>
+        </div>
+        <div class="dock-chapter-meta">
+          <span id="dockActiveChapter" class="dock-chapter-badge">00 // OVERVIEW</span>
+        </div>
+      </div>
+
       <div class="dock-sep"></div>
 
       <!-- Section Navigation Items -->
@@ -229,6 +243,41 @@
       </div>
     </section>
 
+    <!-- SHOPIFY EDITIONS SCROLLYTELLING: 3D PHONE HARDWARE SCRUBBING -->
+    <section id="scrollyPhoneSection" class="scrolly-phone-section">
+      <div class="scrolly-phone-sticky">
+        <div class="container scrolly-phone-container">
+          <div class="scrolly-phone-info">
+            <div class="section-tag" id="scrollyStepTag">HARDWARE SCRUBBING // 3D TEARDOWN</div>
+            <h2 class="section-heading scrolly-heading" id="scrollyStepTitle">EXPLORE THE DEVICE FROM EVERY ANGLE</h2>
+            <p class="section-desc scrolly-desc" id="scrollyStepDesc">
+              Scroll down to inspect the custom 2.5D curved unibody, live active screen, and teal glaze blue back finish in real-time.
+            </p>
+            <div class="scrolly-feature-chips" id="scrollyFeatureChips">
+              <span class="scrolly-chip active" data-step="0">01 // ISOMETRIC VIEW</span>
+              <span class="scrolly-chip" data-step="1">02 // ACTIVE DISPLAY</span>
+              <span class="scrolly-chip" data-step="2">03 // TEAL BACK GLAZE</span>
+            </div>
+            <div style="margin-top: 28px;">
+              <button id="btnLaunchStudioFromScroll" class="btn-primary" style="display: inline-flex; align-items: center; gap: 8px;">
+                <span>OPEN FULL 360° STUDIO</span>
+                <span style="font-size: 14px;">↗</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="scrolly-canvas-wrapper">
+            <canvas id="scrollyPhoneCanvas" class="scrolly-phone-canvas"></canvas>
+            <div class="scrolly-canvas-glow"></div>
+            <div class="scrolly-scroll-indicator">
+              <span class="scrolly-indicator-dot"></span>
+              <span>SCROLL TO ROTATE & SCRUB 3D MODEL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- 02: THE ICON CRAFT (INTERACTIVE GALLERY) -->
     <section id="icons" class="section-block">
       <div class="container">
@@ -266,9 +315,15 @@
           <input type="text" id="iconSearch" class="search-box" placeholder="🔍 Search by app name, package...">
         </div>
 
-        <!-- Interactive 41-Icon Grid Container -->
-        <div id="iconsGrid" class="icons-grid-container">
-          <!-- Populated dynamically by app.js from window.ICONS_DATA -->
+        <!-- Interactive 41-Icon Horizontal Filmstrip Scrollytrack -->
+        <div class="icons-scroll-track-wrapper" id="iconsTrackWrapper">
+          <div class="icons-scroll-hint">
+            <span>SCROLL // HORIZONTAL CYBER FILMSTRIP (41 ICONS)</span>
+            <span class="hint-arrow">→</span>
+          </div>
+          <div id="iconsGrid" class="icons-grid-container icons-horizontal-track">
+            <!-- Populated dynamically by app.js from window.ICONS_DATA -->
+          </div>
         </div>
 
         <!-- Style approval banner -->
