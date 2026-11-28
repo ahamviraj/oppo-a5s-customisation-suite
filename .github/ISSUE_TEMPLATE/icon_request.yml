@@ -1,0 +1,38 @@
+name: "🎨 App Icon Request"
+description: "Request a custom 16-bit retro cosmic pixel icon for an Android app"
+title: "[Icon Request]: <App Name>"
+labels: ["enhancement", "icon-request", "good first issue"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for requesting a new icon for the **OPPO A5s Customisation Suite**!
+        Fill out the details below so our community pixel artists can craft it.
+  - type: input
+    id: app_name
+    attributes:
+      label: "App Name"
+      description: "What is the common name of the application?"
+      placeholder: "e.g. Spotify, Notion, Telegram"
+    validations:
+      required: true
+  - type: input
+    id: package_name
+    attributes:
+      label: "Package Name (Application ID)"
+      description: "You can find this in the Google Play Store URL (e.g., id=com.spotify.music) or via App Info."
+      placeholder: "e.g. com.spotify.music"
+    validations:
+      required: true
+  - type: input
+    id: store_link
+    attributes:
+      label: "Google Play Store / Website Link"
+      description: "URL to the app listing for visual reference"
+      placeholder: "https://play.google.com/store/apps/details?id=..."
+  - type: textarea
+    id: style_ideas
+    attributes:
+      label: "Style or Color Palette Ideas (Optional)"
+      description: "Any particular vibe or motif you'd like to see (e.g., neon green cassette tape for Spotify, cosmic violet book for Notion)?"
+      placeholder: "Make it match the neon cosmic aesthetic with cyan highlights..."

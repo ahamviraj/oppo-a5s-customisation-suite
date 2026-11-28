@@ -1,0 +1,37 @@
+name: "🛠️ Smali Patch / Device Port / Feature"
+description: "Submit a framework mod, smali patch, or report compatibility with other ColorOS devices"
+title: "[Mod/Port]: <Brief description>"
+labels: ["smali", "modding", "device-port"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share your reverse engineering findings, Smali bytecode patches, or device compatibility reports.
+  - type: dropdown
+    id: category
+    attributes:
+      label: "Contribution Category"
+      options:
+        - "Smali / Bytecode Reverse Engineering"
+        - "InCallUI / Dialer Mod"
+        - "SystemUI / Status Bar Mod"
+        - "Device Compatibility Report / Port (OPPO / Realme)"
+        - "Debloat Script Addition / Optimization"
+        - "Other"
+    validations:
+      required: true
+  - type: input
+    id: device_model
+    attributes:
+      label: "Device Model & ColorOS Version"
+      placeholder: "e.g. OPPO A5s (CPH1909) - ColorOS 5.2.1 / OPPO A3s - ColorOS 5.1"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: "Technical Details & Findings"
+      description: "Describe the changes, smali registers modified, or steps to reproduce/test."
+      placeholder: "Modified smali/com/android/incallui/... to inject dark theme backgrounds..."
+    validations:
+      required: true

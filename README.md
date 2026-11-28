@@ -1,14 +1,17 @@
 <div align="center">
 
-# 🌌 OPPO A5s (CPH1909) Complete Customisation Suite
-### *A Complete Cosmic Retro Pixel-Art Transformation & Modding Toolkit*
+<img src="assets/social-preview.png" alt="OPPO A5s Customisation Suite — Cosmic Pixel-Art Project" width="100%" style="border-radius: 14px; box-shadow: 0 12px 36px rgba(0,0,0,0.6);" />
 
+# 🌌 OPPO A5s (CPH1909) Complete Customisation Suite
+### *A Complete Cosmic Retro Pixel-Art Transformation & Modding Ecosystem*
+
+[![Discussions](https://img.shields.io/badge/Discussions-Join%20the%20Thread-58a6ff.svg?style=for-the-badge&logo=github)](https://github.com/ahamviraj/oppo-a5s-customisation-suite/discussions)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=for-the-badge)](CONTRIBUTING.md)
+[![Live Showcase](https://img.shields.io/badge/Live%20Showcase-Explore%20Site-00E5FF.svg?style=for-the-badge&logo=googlechrome&logoColor=black)](https://ahamviraj.github.io/oppo-a5s-customisation-suite/)
 [![Device](https://img.shields.io/badge/Device-OPPO%20A5s%20(CPH1909)-blue.svg?style=for-the-badge&logo=android)](https://github.com/ahamviraj/oppo-a5s-customisation-suite)
-[![OS](https://img.shields.io/badge/OS-ColorOS%205.2.1%20%7C%20Android%208.1-brightgreen.svg?style=for-the-badge&logo=android)](https://github.com/ahamviraj/oppo-a5s-customisation-suite)
-[![SoC](https://img.shields.io/badge/SoC-MediaTek%20MT6765%20Helio%20P35-orange.svg?style=for-the-badge&logo=mediatek)](https://github.com/ahamviraj/oppo-a5s-customisation-suite)
+[![OS](https://img.shields.io/badge/OS-ColorOS%205.2.1%20%7C%20Android%208.1-00FF9D.svg?style=for-the-badge&logo=android)](https://github.com/ahamviraj/oppo-a5s-customisation-suite)
 [![Root](https://img.shields.io/badge/Root-Magisk%2031.1%20(Systemless)-red.svg?style=for-the-badge&logo=magisk)](https://github.com/ahamviraj/oppo-a5s-customisation-suite)
-[![Design](https://img.shields.io/badge/Aesthetic-Cosmic%20Pixel--Art-purple.svg?style=for-the-badge)](https://github.com/ahamviraj/oppo-a5s-customisation-suite)
-[![Website](https://img.shields.io/badge/Live%20Showcase-Explore%20Interactive%20Site-ffe500.svg?style=for-the-badge&logo=googlechrome&logoColor=black)](https://ahamviraj.github.io/oppo-a5s-customisation-suite/)
+[![License](https://img.shields.io/badge/License-MIT-purple.svg?style=for-the-badge)](LICENSE)
 
 <p align="center">
   <b>Handcrafted Pixel-Art Icon Pack</b> • 
@@ -22,7 +25,7 @@
 
 <img src="icon_pack/preview.png" alt="OPPO A5s Pixel-Art Icon Pack Showcase" width="100%" style="border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.4);" />
 
-*Master Showcase: 41 handcrafted 144px squircle pixel-art icons & full 1:1 ColorOS home screen mockup over cosmic starfield wallpaper.*
+*Master Showcase: 100+ handcrafted 144px squircle pixel-art icons & full 1:1 ColorOS home screen mockup over cosmic starfield wallpaper.*
 
 ---
 
@@ -289,8 +292,33 @@ cd systemui_and_debloat/STOCK_BLOATS_REMOVER
 
 ---
 
+## 🤝 Public Community Thread & Contributor Hub
+
+This project is built as a **collaborative open modding thread**. Whether you are an icon designer, reverse engineer, Android rom modder, or an OPPO user testing on different models, **anyone can contribute and get connected!**
+
+```
+┌────────────────────────────────────────────────────────────────────────┐
+│  💬 PUBLIC THREAD • GITHUB DISCUSSIONS                                 │
+│  Join fellow modders to ask questions, share setups, & propose ideas!  │
+│                                                                        │
+│  🎨 Request an Icon   → Open an icon request issue                      │
+│  🖼️ Show & Tell       → Share your custom homescreen or dialer setup   │
+│  🛠️ Smali Bytecode    → Collaborate on reverse engineering ColorOS     │
+│  📱 Device Porting    → Test on OPPO A3s, A7, A12, Realme C1, etc.     │
+└────────────────────────────────────────────────────────────────────────┘
+```
+
+- 💬 [**Join the Discussions Thread**](https://github.com/ahamviraj/oppo-a5s-customisation-suite/discussions) — The live community forum.
+- 🎨 [**Request a New App Icon**](https://github.com/ahamviraj/oppo-a5s-customisation-suite/issues/new?template=icon_request.yml) — Submit package names for custom 16-bit retro icons.
+- 🛠️ [**Submit a Smali / Framework Mod**](https://github.com/ahamviraj/oppo-a5s-customisation-suite/issues/new?template=feature_or_port.yml) — Share bytecode patches, debloat findings, or port reports.
+- 📖 [**Read the Contributing Guide**](CONTRIBUTING.md) — Icon specifications, palette rules, and step-by-step PR workflow.
+
+---
+
 <div align="center">
 
-Crafted with ❤️ for the **OPPO A5s (CPH1909)** Community
+Crafted with ❤️ by **Viraj** ([@ahamviraj](https://github.com/ahamviraj)) for the **Android & OPPO Modding Community**
+
+[🌟 Star on GitHub](https://github.com/ahamviraj/oppo-a5s-customisation-suite) • [💬 Join Discussions](https://github.com/ahamviraj/oppo-a5s-customisation-suite/discussions) • [🌐 Live Website](https://ahamviraj.github.io/oppo-a5s-customisation-suite/)
 
 </div>

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: "💬 Public Developer Thread & Discussions"
+    url: "https://github.com/ahamviraj/oppo-a5s-customisation-suite/discussions"
+    about: "Join the living community thread to chat with fellow modders, share custom home screen setups, and ask questions!"
+  - name: "🌐 Interactive Web Showcase"
+    url: "https://ahamviraj.github.io/oppo-a5s-customisation-suite/"
+    about: "Explore the live interactive web demo with icon inspector, soundboard, and before/after slider."
