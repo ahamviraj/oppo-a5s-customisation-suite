@@ -4,6 +4,7 @@
    ============================================================================== */
 
 document.addEventListener('DOMContentLoaded', () => {
+  initLiquidBackground();
   initCustomCursor();
   initScrollAnimations();
   initBottomDock();
@@ -978,5 +979,233 @@ function initScrollAnimations() {
   });
 
   elements.forEach(el => observer.observe(el));
+}
+
+/* -----------------------------------------------------------------------------
+ * 10. REACTIVE VISCOUS NEON FLUID & SHOCKWAVE BACKGROUND SIMULATION
+ * ----------------------------------------------------------------------------- */
+function initLiquidBackground() {
+  const canvas = document.getElementById('liquidBgCanvas');
+  if (!canvas) return;
+
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  const ctx = canvas.getContext('2d');
+  let dpr = Math.min(window.devicePixelRatio || 1, 2);
+  let width = 0;
+  let height = 0;
+
+  function resize() {
+    width = window.innerWidth;
+    height = window.innerHeight;
+    canvas.width = Math.floor(width * dpr);
+    canvas.height = Math.floor(height * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  resize();
+  window.addEventListener('resize', resize, { passive: true });
+
+  // Viscous dye particles & expanding liquid shockwave ripples
+  const ripples = [];
+  const particles = [];
+  const MAX_PARTICLES = 160;
+
+  let lastX = -100;
+  let lastY = -100;
+  let lastTime = performance.now();
+  let isMoving = false;
+  let moveTimeout = null;
+  let animId = null;
+
+  function spawnRipple(x, y, strength = 1.0, color = 'cyan') {
+    if (ripples.length >= 24) ripples.shift();
+    ripples.push({
+      x,
+      y,
+      radius: 4,
+      maxRadius: 130 + strength * 150,
+      speed: 3.2 + strength * 2.6,
+      opacity: Math.min(0.85, 0.45 + strength * 0.4),
+      lineWidth: 2.5 + strength * 2.0,
+      color: color === 'cyan' ? '0, 229, 255' : (color === 'mint' ? '0, 255, 157' : '168, 85, 247'),
+      decay: 0.965 - strength * 0.012
+    });
+    ensureRunning();
+  }
+
+  function spawnDye(x, y, vx, vy, count = 2, color = 'cyan') {
+    for (let i = 0; i < count; i++) {
+      if (particles.length >= MAX_PARTICLES) particles.shift();
+      const angle = Math.random() * Math.PI * 2;
+      const speed = Math.random() * 2.5 + 0.6;
+      const pvx = (vx * 0.35) + Math.cos(angle) * speed;
+      const pvy = (vy * 0.35) + Math.sin(angle) * speed;
+      const rgb = color === 'mint' 
+        ? '0, 255, 157' 
+        : (Math.random() > 0.45 ? '0, 229, 255' : (Math.random() > 0.3 ? '0, 255, 157' : '120, 119, 198'));
+      particles.push({
+        x: x + (Math.random() - 0.5) * 12,
+        y: y + (Math.random() - 0.5) * 12,
+        vx: pvx,
+        vy: pvy,
+        radius: Math.random() * 28 + 14,
+        maxRadius: Math.random() * 45 + 30,
+        alpha: Math.random() * 0.35 + 0.25,
+        life: 1.0,
+        decay: Math.random() * 0.012 + 0.008,
+        rgb: rgb
+      });
+    }
+    ensureRunning();
+  }
+
+  // Pointer movement triggers viscous dye wake
+  window.addEventListener('pointermove', (e) => {
+    const x = e.clientX;
+    const y = e.clientY;
+    const now = performance.now();
+    const dt = Math.max(1, now - lastTime);
+    lastTime = now;
+
+    if (lastX > 0 && lastY > 0) {
+      const dx = x - lastX;
+      const dy = y - lastY;
+      const dist = Math.sqrt(dx * dx + dy * dy);
+      const speed = dist / dt;
+
+      if (dist > 8) {
+        // High-velocity micro-wake
+        const count = speed > 1.2 ? 3 : 1;
+        spawnDye(x, y, dx * 0.15, dy * 0.15, count);
+
+        // Fast flick generates hydrodynamic wake ripple
+        if (speed > 1.8 && Math.random() > 0.6) {
+          spawnRipple(x, y, Math.min(1.2, speed * 0.4), 'cyan');
+        }
+      }
+    }
+
+    lastX = x;
+    lastY = y;
+
+    isMoving = true;
+    clearTimeout(moveTimeout);
+    moveTimeout = setTimeout(() => { isMoving = false; }, 150);
+  }, { passive: true });
+
+  // Pointer click / tap triggers radial liquid burst & double shockwaves
+  window.addEventListener('pointerdown', (e) => {
+    const x = e.clientX;
+    const y = e.clientY;
+    spawnRipple(x, y, 1.4, 'cyan');
+    setTimeout(() => { spawnRipple(x, y, 0.9, 'mint'); }, 60);
+
+    // Eject radial dye splash droplets
+    for (let i = 0; i < 12; i++) {
+      const angle = (i / 12) * Math.PI * 2;
+      const speed = Math.random() * 4 + 2;
+      spawnDye(x, y, Math.cos(angle) * speed, Math.sin(angle) * speed, 1, i % 2 === 0 ? 'cyan' : 'mint');
+    }
+  });
+
+  // Element collision detection: when cursor crosses onto cards, buttons, or dock
+  const interactiveSelector = '.brutal-card, .inspector-card, .sound-pad, .screen-btn, .filter-btn, .btn-studio, .card-action, .btn-primary, .btn-secondary, .dock-item, .split-slider-container, .debloat-wrapper, .doc-accordion-item';
+  document.addEventListener('mouseover', (e) => {
+    const target = e.target.closest(interactiveSelector);
+    if (target && !target.dataset.liquidTouched) {
+      target.dataset.liquidTouched = 'true';
+      setTimeout(() => { delete target.dataset.liquidTouched; }, 300);
+
+      const rect = target.getBoundingClientRect();
+      const touchX = Math.max(rect.left, Math.min(rect.right, e.clientX || rect.left + rect.width / 2));
+      const touchY = Math.max(rect.top, Math.min(rect.bottom, e.clientY || rect.top + rect.height / 2));
+
+      // Energetic fluid collision splash along element border
+      spawnRipple(touchX, touchY, 1.1, 'mint');
+      for (let i = 0; i < 6; i++) {
+        const angle = Math.random() * Math.PI * 2;
+        const spd = Math.random() * 3 + 1;
+        spawnDye(touchX, touchY, Math.cos(angle) * spd, Math.sin(angle) * spd, 1, 'mint');
+      }
+    }
+  });
+
+  // Auto-pausing 120fps simulation loop
+  function ensureRunning() {
+    if (!animId) {
+      animId = requestAnimationFrame(render);
+    }
+  }
+
+  function render() {
+    ctx.clearRect(0, 0, width, height);
+
+    ctx.save();
+    ctx.globalCompositeOperation = 'screen';
+
+    // 1. Render and update viscous fluid dye particles
+    for (let i = particles.length - 1; i >= 0; i--) {
+      const p = particles[i];
+      p.x += p.vx;
+      p.y += p.vy;
+      p.vx *= 0.94; // viscous fluid friction
+      p.vy *= 0.94;
+      p.radius += (p.maxRadius - p.radius) * 0.04;
+      p.life -= p.decay;
+
+      if (p.life <= 0) {
+        particles.splice(i, 1);
+        continue;
+      }
+
+      const currentAlpha = p.alpha * p.life;
+      const grad = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.radius);
+      grad.addColorStop(0, `rgba(${p.rgb}, ${currentAlpha.toFixed(3)})`);
+      grad.addColorStop(0.5, `rgba(${p.rgb}, ${(currentAlpha * 0.4).toFixed(3)})`);
+      grad.addColorStop(1, `rgba(${p.rgb}, 0)`);
+
+      ctx.fillStyle = grad;
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    // 2. Render and update fluid shockwave ripples
+    for (let i = ripples.length - 1; i >= 0; i--) {
+      const r = ripples[i];
+      r.radius += r.speed;
+      r.opacity *= r.decay;
+      r.lineWidth = Math.max(0.5, r.lineWidth * 0.985);
+
+      if (r.opacity < 0.015 || r.radius > r.maxRadius) {
+        ripples.splice(i, 1);
+        continue;
+      }
+
+      ctx.beginPath();
+      ctx.arc(r.x, r.y, r.radius, 0, Math.PI * 2);
+      ctx.strokeStyle = `rgba(${r.color}, ${r.opacity.toFixed(3)})`;
+      ctx.lineWidth = r.lineWidth;
+      ctx.stroke();
+
+      // Soft trailing halo
+      if (r.radius > 20) {
+        ctx.beginPath();
+        ctx.arc(r.x, r.y, Math.max(1, r.radius - 8), 0, Math.PI * 2);
+        ctx.strokeStyle = `rgba(${r.color}, ${(r.opacity * 0.35).toFixed(3)})`;
+        ctx.lineWidth = r.lineWidth * 1.5;
+        ctx.stroke();
+      }
+    }
+
+    ctx.restore();
+
+    // If all particles and ripples have dissipated and no motion, sleep
+    if (particles.length === 0 && ripples.length === 0 && !isMoving) {
+      animId = null;
+    } else {
+      animId = requestAnimationFrame(render);
+    }
+  }
 }
 
