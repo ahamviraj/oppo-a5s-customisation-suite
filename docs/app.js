@@ -3,6 +3,20 @@
    Handles Icon Gallery, Before/After Slider, Soundboard & Debloat Calculator
    ============================================================================== */
 
+// Prevent accidental image ghost drag and unwanted context holds on media/canvases
+document.addEventListener('dragstart', (e) => {
+  if (e.target.tagName === 'IMG' || e.target.closest('img') || e.target.tagName === 'CANVAS') {
+    e.preventDefault();
+  }
+});
+
+// Initialize preloader immediately upon script parse
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initPreloader);
+} else {
+  initPreloader();
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   initLiquidBackground();
   initCustomCursor();
@@ -16,6 +30,95 @@ document.addEventListener('DOMContentLoaded', () => {
   initDocAccordion();
   initScrollytelling();
 });
+
+/* -----------------------------------------------------------------------------
+ * 0. CYBERPUNK COSMIC ASSET PRELOADER & TELEMETRY
+ * ----------------------------------------------------------------------------- */
+function initPreloader() {
+  const preloader = document.getElementById('cyberPreloader');
+  const bar = document.getElementById('preloaderBar');
+  const logText = document.getElementById('preloaderLog');
+  const percentText = document.getElementById('preloaderPercent');
+  if (!preloader || !bar) return;
+
+  const assets = [
+    'assets/device/phone_front_viraj.png',
+    'assets/device/phone_front_cyber.png',
+    'assets/device/phone_front_stock.png',
+    'assets/device/phone_back.png',
+    'assets/images/DARK%20STARFIELD%20REDESIGN%20%28ZERO%20FLASH%29.png',
+    'assets/images/STOCK%20COLOROS%20%28WHITE%20FLASH%29.png',
+    'assets/images/preview.png',
+    'assets/icons/ic_launcher_dialer.png',
+    'assets/icons/ic_launcher_camera.png',
+    'assets/icons/ic_launcher_gallery.png'
+  ];
+
+  const telemetryLogs = [
+    'MOUNTING_144PX_PIXEL_ASSETS...',
+    'CALIBRATING_3D_HARDWARE_GEOMETRY...',
+    'COMPILING_STARFIELD_BYTECODE...',
+    'SYNCHRONIZING_COSMIC_CANVAS...',
+    'SYSTEM_READY // INITIALIZING_SUITE'
+  ];
+
+  let loadedCount = 0;
+  const totalAssets = assets.length + 1; // +1 for fonts
+  let targetProgress = 0;
+  let currentProgress = 0;
+  const startTime = performance.now();
+  const MIN_DISPLAY_MS = 650;
+  let dismissed = false;
+
+  function updateUI(p) {
+    const pct = Math.min(100, Math.round(p));
+    bar.style.width = `${pct}%`;
+    if (percentText) percentText.textContent = `${pct}%`;
+    const logIdx = Math.min(telemetryLogs.length - 1, Math.floor((pct / 100) * (telemetryLogs.length - 1)));
+    if (logText) logText.textContent = telemetryLogs[logIdx];
+  }
+
+  function onAssetLoaded() {
+    loadedCount++;
+    targetProgress = (loadedCount / totalAssets) * 100;
+  }
+
+  assets.forEach(src => {
+    const img = new Image();
+    img.onload = onAssetLoaded;
+    img.onerror = onAssetLoaded;
+    img.src = src;
+  });
+
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(onAssetLoaded).catch(onAssetLoaded);
+  } else {
+    onAssetLoaded();
+  }
+
+  function step() {
+    currentProgress += (targetProgress - currentProgress) * 0.16;
+    updateUI(currentProgress);
+
+    const elapsed = performance.now() - startTime;
+    if (!dismissed && currentProgress >= 98 && loadedCount >= totalAssets && elapsed >= MIN_DISPLAY_MS) {
+      dismissed = true;
+      updateUI(100);
+      if (logText) logText.textContent = 'SYSTEM_READY // INITIALIZING_SUITE';
+      setTimeout(() => {
+        preloader.classList.add('is-loaded');
+        setTimeout(() => {
+          if (preloader.parentNode) preloader.parentNode.removeChild(preloader);
+        }, 500);
+      }, 180);
+      return;
+    }
+    if (!dismissed) {
+      requestAnimationFrame(step);
+    }
+  }
+  requestAnimationFrame(step);
+}
 
 /* -----------------------------------------------------------------------------
  * 1. ICON GALLERY & INSPECTOR

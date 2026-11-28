@@ -98,6 +98,142 @@ body {
 }
 
 /* ==============================================================================
+   CYBERPUNK COSMIC PRELOADER
+   ============================================================================== */
+.cyber-preloader {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  background: var(--bg-void);
+  z-index: 10000000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  transition: opacity 0.45s cubic-bezier(0.16, 1, 0.3, 1), 
+              visibility 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.cyber-preloader.is-loaded {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: scale(1.025);
+}
+
+.preloader-aura {
+  position: absolute;
+  width: 480px;
+  height: 480px;
+  background: radial-gradient(circle, rgba(0, 229, 255, 0.15) 0%, rgba(0, 255, 157, 0.08) 45%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+  animation: auraPulse 3s ease-in-out infinite;
+}
+
+@keyframes auraPulse {
+  0%, 100% { transform: scale(0.9); opacity: 0.6; }
+  50% { transform: scale(1.15); opacity: 0.95; }
+}
+
+.preloader-frame {
+  position: relative;
+  width: 100%;
+  max-width: 460px;
+  background: rgba(12, 20, 44, 0.88);
+  border: 1px solid rgba(0, 229, 255, 0.35);
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.8), 0 0 20px rgba(0, 229, 255, 0.18);
+  padding: 28px;
+  border-radius: 6px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  z-index: 2;
+}
+
+.preloader-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.preloader-tag {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--neon-cyan);
+  letter-spacing: 1px;
+}
+
+.preloader-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--neon-mint);
+  box-shadow: 0 0 8px var(--neon-mint);
+  animation: pulseDot 1.2s infinite;
+}
+
+.preloader-title {
+  font-family: var(--font-display);
+  font-size: clamp(20px, 3.2vw, 28px);
+  font-weight: 900;
+  color: #fff;
+  letter-spacing: 1px;
+  margin: 0 0 20px 0;
+  line-height: 1.1;
+}
+
+.preloader-bar-track {
+  position: relative;
+  width: 100%;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(0, 229, 255, 0.2);
+  border-radius: 3px;
+  overflow: hidden;
+  margin-bottom: 14px;
+}
+
+.preloader-bar-fill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--neon-cyan), var(--neon-mint));
+  box-shadow: 0 0 12px var(--neon-cyan);
+  border-radius: 3px;
+  transition: width 0.15s ease-out;
+}
+
+.preloader-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: 11px;
+}
+
+.preloader-log {
+  color: var(--text-muted);
+  letter-spacing: 0.5px;
+  max-width: 80%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.preloader-percent {
+  color: var(--neon-mint);
+  font-weight: 900;
+  letter-spacing: 0.5px;
+}
+
+/* ==============================================================================
    CYBERPUNK DUAL-RING RETICLE CURSOR & LIQUID TRAILS
    ============================================================================== */
 
@@ -1678,6 +1814,7 @@ footer.site-footer {
 }
 
 /* Global: strictly disable native image ghost drag, context menu, and text hold */
+img,
 .phone-3d-stage,
 .phone-canvas-3d,
 .dock-phone-preview-card,
