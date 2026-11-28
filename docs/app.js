@@ -819,6 +819,7 @@ function initCustomCursor() {
   let isVisible = false;
   let isSlider = false;
   let capeTicks = 0;
+  let motionEnergy = 0;
 
   window.addEventListener('pointermove', (e) => {
     mouseX = e.clientX;
@@ -908,6 +909,10 @@ function initCustomCursor() {
       lastMouseX = mouseX;
       lastMouseY = mouseY;
 
+      // Motion energy factor: ramps up when moving, decays smoothly to 0 on standby
+      const targetEnergy = Math.min(speed / 2.5, 1.0);
+      motionEnergy += (targetEnergy - motionEnergy) * (targetEnergy > motionEnergy ? 0.32 : 0.09);
+
       // 3. Ring spring lerp
       ringX += (mouseX - ringX) * 0.22;
       ringY += (mouseY - ringY) * 0.22;
@@ -927,10 +932,10 @@ function initCustomCursor() {
       cape[0].x = mouseX;
       cape[0].y = mouseY;
 
-      // 5. Update multi-node cape cloth physics (Perpetual Flow & Aerodynamic Drag)
-      // When moving fast, cape streams opposite motion; when stationary, cape drapes gracefully with cosmic breeze
+      // 5. Update multi-node cape cloth physics
+      // When moving: streams opposite motion; on standby: settles calmly into gentle natural resting drape
       const motionBias = Math.min(speed * 0.25, 1);
-      const idleAngle = lastMoveAngle + Math.PI; // trail behind last direction or drape
+      const idleAngle = lastMoveAngle + Math.PI;
       const targetDirX = Math.cos(idleAngle) * (1 - motionBias * 0.5);
       const targetDirY = Math.sin(idleAngle) * (1 - motionBias * 0.5) + (1 - motionBias) * 0.8;
 
@@ -939,13 +944,14 @@ function initCustomCursor() {
         const curr = cape[i];
         const progress = i / (CAPE_NODES - 1);
 
-        // Ambient cosmic fluid wind & continuous billowing wave harmonics
-        const breezeX = Math.sin(capeTicks * 0.04 + i * 0.32) * (1.6 + progress * 3.0);
-        const breezeY = Math.cos(capeTicks * 0.035 + i * 0.28) * (0.8 + progress * 1.5);
+        // Fluid wave harmonics scale strictly with motionEnergy (0 on standby)
+        const breezeX = Math.sin(capeTicks * 0.04 + i * 0.32) * (1.6 + progress * 3.0) * motionEnergy;
+        const breezeY = Math.cos(capeTicks * 0.035 + i * 0.28) * (0.8 + progress * 1.5) * motionEnergy;
 
-        // Apply hydrodynamic forces & ambient gravity/breeze
-        curr.vx += (breezeX + targetDirX * 1.8) * 0.14;
-        curr.vy += (breezeY + targetDirY * 1.8) * 0.14;
+        // Apply hydrodynamic forces: strong drag while moving, calm resting alignment on standby
+        const dragScale = 0.4 + motionEnergy * 1.4;
+        curr.vx += (breezeX + targetDirX * dragScale) * 0.14;
+        curr.vy += (breezeY + targetDirY * dragScale) * 0.14;
 
         // Viscous damping
         curr.vx *= 0.82;
@@ -983,11 +989,11 @@ function initCustomCursor() {
         const progress = i / (CAPE_NODES - 1);
         // Wide cape envelope: starts snug at collar (14px), swells to 70px-95px in body, flows into wide hem
         const swell = Math.sin(progress * Math.PI * 0.85 + 0.15);
-        const baseWidth = 14 + progress * 40 + swell * (32 + Math.min(speed * 0.5, 24));
+        const baseWidth = 14 + progress * 38 + swell * (30 + Math.min(speed * 0.5, 24));
 
-        // Asymmetric silk flutter on left and right borders for authentic 3D cloth folds
-        const flutterL = Math.sin(capeTicks * 0.08 - i * 0.45) * (progress * 14);
-        const flutterR = Math.sin(capeTicks * 0.08 - i * 0.45 + 1.6) * (progress * 14);
+        // Asymmetric silk flutter scales with motionEnergy (0 on standby - calm and steady at rest)
+        const flutterL = Math.sin(capeTicks * 0.08 - i * 0.45) * (progress * 14) * motionEnergy;
+        const flutterR = Math.sin(capeTicks * 0.08 - i * 0.45 + 1.6) * (progress * 14) * motionEnergy;
 
         const halfWL = Math.max(4, baseWidth + flutterL);
         const halfWR = Math.max(4, baseWidth - flutterR);
@@ -1027,9 +1033,9 @@ function initCustomCursor() {
       }
       ctx.lineTo(leftPoints[leftPoints.length - 1].x, leftPoints[leftPoints.length - 1].y);
 
-      // Bottom billowing hem with soft fluid ruffled contour
+      // Bottom billowing hem: flutters during motion, stays smooth and still on standby
       const tailMidX = cape[CAPE_NODES - 1].x;
-      const tailMidY = cape[CAPE_NODES - 1].y + Math.sin(capeTicks * 0.1) * 6;
+      const tailMidY = cape[CAPE_NODES - 1].y + Math.sin(capeTicks * 0.1) * 6 * motionEnergy;
       ctx.quadraticCurveTo(tailMidX, tailMidY, rightPoints[rightPoints.length - 1].x, rightPoints[rightPoints.length - 1].y);
 
       // Smooth right edge back to collar
