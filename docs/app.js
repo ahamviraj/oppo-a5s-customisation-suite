@@ -461,22 +461,31 @@ function initPhone3D() {
   const w = 3.6;
   const h = 7.2;
   const r = 0.44; // curved ergonomic corner radius
-  const x0 = -w / 2;
-  const y0 = -h / 2;
+  const bodyDepth = 0.26;
+  const bodyBevel = 0.07;
 
-  const shape = new THREE.Shape();
-  shape.moveTo(x0 + r, y0);
-  shape.lineTo(x0 + w - r, y0);
-  shape.quadraticCurveTo(x0 + w, y0, x0 + w, y0 + r);
-  shape.lineTo(x0 + w, y0 + h - r);
-  shape.quadraticCurveTo(x0 + w, y0 + h, x0 + w - r, y0 + h);
-  shape.lineTo(x0 + r, y0 + h);
-  shape.quadraticCurveTo(x0, y0 + h, x0, y0 + h - r);
-  shape.lineTo(x0, y0 + r);
-  shape.quadraticCurveTo(x0, y0, x0 + r, y0);
+  function createPhoneShape(pw, ph, pr) {
+    const s = new THREE.Shape();
+    const px0 = -pw / 2;
+    const py0 = -ph / 2;
+    s.moveTo(px0 + pr, py0);
+    s.lineTo(px0 + pw - pr, py0);
+    s.quadraticCurveTo(px0 + pw, py0, px0 + pw, py0 + pr);
+    s.lineTo(px0 + pw, py0 + ph - pr);
+    s.quadraticCurveTo(px0 + pw, py0 + ph, px0 + pw - pr, py0 + ph);
+    s.lineTo(px0 + pr, py0 + ph);
+    s.quadraticCurveTo(px0, py0 + ph, px0, py0 + ph - pr);
+    s.lineTo(px0, py0 + pr);
+    s.quadraticCurveTo(px0, py0, px0 + pr, py0);
+    return s;
+  }
+
+  const baseShape = createPhoneShape(w, h, r);
+  // Seamless screen shape precisely matching the beveled front profile
+  const faceShape = createPhoneShape(w + bodyBevel * 1.88, h + bodyBevel * 1.88, r + bodyBevel * 0.9);
 
   function createNormalizedShapeGeometry(shapeObj, flipU = false) {
-    const geom = new THREE.ShapeGeometry(shapeObj, 16);
+    const geom = new THREE.ShapeGeometry(shapeObj, 32);
     const pos = geom.attributes.position.array;
     const uv = geom.attributes.uv.array;
     geom.computeBoundingBox();
@@ -495,9 +504,7 @@ function initPhone3D() {
   }
 
   // A. Extruded Curved Frame (Teal Glaze Blue metallic body)
-  const bodyDepth = 0.26;
-  const bodyBevel = 0.07;
-  const bodyGeom = new THREE.ExtrudeGeometry(shape, {
+  const bodyGeom = new THREE.ExtrudeGeometry(baseShape, {
     depth: bodyDepth,
     bevelEnabled: true,
     bevelSegments: 8,
@@ -515,59 +522,32 @@ function initPhone3D() {
   const bodyMesh = new THREE.Mesh(bodyGeom, bodyMaterial);
   phoneGroup.add(bodyMesh);
 
-  // B. Front Face (Active Screen Display)
-  const frontZ = (bodyDepth / 2) + bodyBevel + 0.003;
-  const frontGeom = createNormalizedShapeGeometry(shape, false);
+  // B. Front Face (Active Screen Display - Seamless flush mount)
+  const frontZ = (bodyDepth / 2) + bodyBevel + 0.001;
+  const frontGeom = createNormalizedShapeGeometry(faceShape, false);
   const frontMaterial = new THREE.MeshStandardMaterial({
     map: textures.viraj,
-    roughness: 0.06,
-    metalness: 0.05,
+    roughness: 0.12,
+    metalness: 0.08,
     transparent: true
   });
   const frontMesh = new THREE.Mesh(frontGeom, frontMaterial);
   frontMesh.position.z = frontZ;
   phoneGroup.add(frontMesh);
 
-  // Front Glass Glare Layer
-  const glassMaterial = new THREE.MeshPhysicalMaterial({
-    color: 0xffffff,
-    transparent: true,
-    opacity: 0.12,
-    roughness: 0.03,
-    metalness: 0.1,
-    transmission: 0.9,
-    reflectivity: 0.95
-  });
-  const glassMesh = new THREE.Mesh(frontGeom.clone(), glassMaterial);
-  glassMesh.position.z = frontZ + 0.002;
-  phoneGroup.add(glassMesh);
-
   // C. Back Face (Teal Blue Glaze with Camera, Fingerprint & OPPO logo)
-  const backZ = -((bodyDepth / 2) + bodyBevel + 0.003);
-  const backGeom = createNormalizedShapeGeometry(shape, true);
+  const backZ = -((bodyDepth / 2) + bodyBevel + 0.001);
+  const backGeom = createNormalizedShapeGeometry(faceShape, true);
   const backMaterial = new THREE.MeshStandardMaterial({
     map: textures.back,
-    roughness: 0.15,
-    metalness: 0.4,
+    roughness: 0.18,
+    metalness: 0.42,
     transparent: true
   });
   const backMesh = new THREE.Mesh(backGeom, backMaterial);
   backMesh.rotation.y = Math.PI;
   backMesh.position.z = backZ;
   phoneGroup.add(backMesh);
-
-  // Back Specular Glaze Layer
-  const backGlassMaterial = new THREE.MeshStandardMaterial({
-    color: 0x00e5ff,
-    transparent: true,
-    opacity: 0.08,
-    roughness: 0.1,
-    metalness: 0.5
-  });
-  const backGlassMesh = new THREE.Mesh(backGeom.clone(), backGlassMaterial);
-  backGlassMesh.rotation.y = Math.PI;
-  backGlassMesh.position.z = backZ - 0.002;
-  phoneGroup.add(backGlassMesh);
 
   // D. Contact Shadow Underneath
   const shadowCanvas = document.createElement('canvas');
@@ -795,25 +775,40 @@ function initPhone3D() {
 }
 
 /* -----------------------------------------------------------------------------
- * 8. CYBERPUNK CUSTOM DUAL-RING RETICLE CURSOR
+ * 8. CYBERPUNK CUSTOM DUAL-RING RETICLE CURSOR & LIQUID TRAILS
  * ----------------------------------------------------------------------------- */
 function initCustomCursor() {
   const dot = document.getElementById('cyberCursorDot');
   const ring = document.getElementById('cyberCursorRing');
-  if (!dot || !ring) return;
+  const canvas = document.getElementById('cursorTrailCanvas');
+  if (!dot || !ring || !canvas) return;
 
   // Check if touch device without fine pointer
   if (window.matchMedia('(hover: none) or (pointer: coarse)').matches) {
     return;
   }
 
+  const ctx = canvas.getContext('2d');
+  let dpr = window.devicePixelRatio || 1;
+
+  function resizeCanvas() {
+    canvas.width = window.innerWidth * dpr;
+    canvas.height = window.innerHeight * dpr;
+    ctx.scale(dpr, dpr);
+  }
+  resizeCanvas();
+  window.addEventListener('resize', resizeCanvas);
+
+  const TRAIL_LENGTH = 18;
+  const trail = Array.from({ length: TRAIL_LENGTH }, () => ({ x: -100, y: -100 }));
   let mouseX = -100;
   let mouseY = -100;
+  let lastMouseX = -100;
+  let lastMouseY = -100;
   let ringX = -100;
   let ringY = -100;
-  let isHovering = false;
-  let isClicking = false;
   let isVisible = false;
+  let isSlider = false;
 
   window.addEventListener('pointermove', (e) => {
     mouseX = e.clientX;
@@ -825,6 +820,9 @@ function initCustomCursor() {
       ring.classList.remove('cursor-hidden');
       ringX = mouseX;
       ringY = mouseY;
+      lastMouseX = mouseX;
+      lastMouseY = mouseY;
+      trail.forEach(p => { p.x = mouseX; p.y = mouseY; });
     }
   }, { passive: true });
 
@@ -832,49 +830,114 @@ function initCustomCursor() {
     isVisible = false;
     dot.classList.add('cursor-hidden');
     ring.classList.add('cursor-hidden');
+    ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
   });
 
   window.addEventListener('pointerdown', () => {
-    isClicking = true;
     ring.classList.add('is-clicking');
     dot.classList.add('is-clicking');
   });
 
   window.addEventListener('pointerup', () => {
-    isClicking = false;
     ring.classList.remove('is-clicking');
     dot.classList.remove('is-clicking');
   });
 
-  // Track hover on interactive elements with event delegation
+  // Track hover on slider and interactive elements
   document.addEventListener('mouseover', (e) => {
-    const target = e.target.closest('a, button, input, select, textarea, .nav-item, .dock-item, .sound-pad, .filter-btn, .screen-btn, .angle-btn, .btn-studio, .card-action, .btn-primary, .btn-secondary, [role="button"]');
-    if (target) {
-      isHovering = true;
+    const sliderTarget = e.target.closest('#sliderHandle, .slider-handle, #splitSlider, .split-slider-container');
+    if (sliderTarget) {
+      isSlider = true;
+      ring.classList.add('is-slider');
+      ring.classList.remove('is-hover');
+      dot.classList.add('is-hover');
+      return;
+    }
+    isSlider = false;
+    ring.classList.remove('is-slider');
+
+    const interactive = e.target.closest('a, button, input, select, textarea, .nav-item, .dock-item, .sound-pad, .filter-btn, .screen-btn, .angle-btn, .btn-studio, .card-action, .btn-primary, .btn-secondary, [role="button"]');
+    if (interactive) {
       ring.classList.add('is-hover');
       dot.classList.add('is-hover');
     }
   });
 
   document.addEventListener('mouseout', (e) => {
-    const target = e.target.closest('a, button, input, select, textarea, .nav-item, .dock-item, .sound-pad, .filter-btn, .screen-btn, .angle-btn, .btn-studio, .card-action, .btn-primary, .btn-secondary, [role="button"]');
-    if (target) {
-      isHovering = false;
+    const sliderTarget = e.target.closest('#sliderHandle, .slider-handle, #splitSlider, .split-slider-container');
+    if (!sliderTarget && isSlider) {
+      isSlider = false;
+      ring.classList.remove('is-slider');
+    }
+    const interactive = e.target.closest('a, button, input, select, textarea, .nav-item, .dock-item, .sound-pad, .filter-btn, .screen-btn, .angle-btn, .btn-studio, .card-action, .btn-primary, .btn-secondary, [role="button"]');
+    if (interactive) {
       ring.classList.remove('is-hover');
       dot.classList.remove('is-hover');
     }
   });
 
-  // Butter-smooth 120fps physics loop
+  // 120fps Liquid stretch & canvas droplet physics loop
   function loopCursor() {
     if (isVisible) {
-      // Immediate precision dot
+      // 1. Immediate Dot position
       dot.style.transform = `translate3d(${mouseX}px, ${mouseY}px, 0) translate(-50%, -50%)`;
 
-      // Smooth trailing ring lerp
+      // 2. Velocity & angle calculation for viscous deformation
+      const dx = mouseX - lastMouseX;
+      const dy = mouseY - lastMouseY;
+      const speed = Math.sqrt(dx * dx + dy * dy);
+      const angle = Math.atan2(dy, dx) * (180 / Math.PI);
+      lastMouseX = mouseX;
+      lastMouseY = mouseY;
+
+      // 3. Ring spring lerp
       ringX += (mouseX - ringX) * 0.22;
       ringY += (mouseY - ringY) * 0.22;
-      ring.style.transform = `translate3d(${ringX.toFixed(2)}px, ${ringY.toFixed(2)}px, 0) translate(-50%, -50%)`;
+
+      if (isSlider) {
+        ring.style.transform = `translate3d(${ringX.toFixed(2)}px, ${ringY.toFixed(2)}px, 0) translate(-50%, -50%)`;
+      } else if (speed > 2.5) {
+        const stretch = 1 + Math.min(speed * 0.018, 0.65);
+        const squash = 1 / Math.sqrt(stretch);
+        ring.style.transform = `translate3d(${ringX.toFixed(2)}px, ${ringY.toFixed(2)}px, 0) translate(-50%, -50%) rotate(${angle.toFixed(1)}deg) scale(${stretch.toFixed(2)}, ${squash.toFixed(2)})`;
+      } else {
+        ring.style.transform = `translate3d(${ringX.toFixed(2)}px, ${ringY.toFixed(2)}px, 0) translate(-50%, -50%)`;
+      }
+
+      // 4. Update multi-node spring liquid trail
+      trail[0].x = mouseX;
+      trail[0].y = mouseY;
+      for (let i = 1; i < TRAIL_LENGTH; i++) {
+        trail[i].x += (trail[i - 1].x - trail[i].x) * 0.46;
+        trail[i].y += (trail[i - 1].y - trail[i].y) * 0.46;
+      }
+
+      // 5. Draw liquid fluid ribbon and droplet beads on canvas
+      ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+
+      for (let i = TRAIL_LENGTH - 1; i >= 1; i--) {
+        const p = trail[i];
+        const prev = trail[i - 1];
+        const progress = 1 - (i / TRAIL_LENGTH);
+        const radius = progress * 5.5 + 1.2;
+
+        const grad = ctx.createLinearGradient(prev.x, prev.y, p.x, p.y);
+        grad.addColorStop(0, `rgba(0, 229, 255, ${(progress * 0.75).toFixed(2)})`);
+        grad.addColorStop(1, `rgba(0, 255, 157, ${(progress * 0.35).toFixed(2)})`);
+
+        ctx.beginPath();
+        ctx.moveTo(prev.x, prev.y);
+        ctx.lineTo(p.x, p.y);
+        ctx.strokeStyle = grad;
+        ctx.lineWidth = radius * 2;
+        ctx.lineCap = 'round';
+        ctx.stroke();
+
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, radius * 0.85, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(0, 255, 157, ${(progress * 0.65).toFixed(2)})`;
+        ctx.fill();
+      }
     }
     requestAnimationFrame(loopCursor);
   }

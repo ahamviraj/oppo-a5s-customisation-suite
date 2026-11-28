@@ -91,8 +91,19 @@ body {
 }
 
 /* ==============================================================================
-   CYBERPUNK DUAL-RING RETICLE CURSOR
+   CYBERPUNK DUAL-RING RETICLE CURSOR & LIQUID TRAILS
    ============================================================================== */
+
+/* Fullscreen Hardware Canvas for 120fps Liquid Droplet Trails */
+.cursor-trail-canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 999997;
+}
 
 .cursor-dot {
   position: fixed;
@@ -106,7 +117,7 @@ body {
   z-index: 999999;
   transform: translate(-50%, -50%);
   box-shadow: 0 0 10px var(--neon-cyan), 0 0 4px #fff;
-  transition: opacity 0.2s ease, transform 0.05s ease;
+  transition: opacity 0.2s ease;
   will-change: transform;
 }
 
@@ -125,7 +136,8 @@ body {
               height 0.22s cubic-bezier(0.16, 1, 0.3, 1),
               border-color 0.2s ease,
               background 0.2s ease,
-              opacity 0.2s ease;
+              opacity 0.2s ease,
+              border-radius 0.2s ease;
   will-change: transform, width, height;
 }
 
@@ -135,12 +147,47 @@ body {
   height: 52px;
   border-color: var(--neon-mint);
   background: rgba(0, 255, 157, 0.08);
-  box-shadow: 0 0 16px rgba(0, 255, 157, 0.3);
+  box-shadow: 0 0 16px rgba(0, 255, 157, 0.35);
 }
 
 .cursor-dot.is-hover {
   background: var(--neon-mint);
   box-shadow: 0 0 12px var(--neon-mint), 0 0 5px #fff;
+}
+
+/* Hovering or Dragging Before/After Split Slider Handle */
+.cursor-ring.is-slider {
+  width: 62px !important;
+  height: 32px !important;
+  border-radius: 9999px !important;
+  border-color: var(--neon-cyan) !important;
+  background: rgba(0, 229, 255, 0.16) !important;
+  box-shadow: 0 0 20px rgba(0, 229, 255, 0.45) !important;
+  transform: translate(-50%, -50%) !important;
+}
+
+.cursor-ring.is-slider::before {
+  content: '◄';
+  position: absolute;
+  left: 7px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 9px;
+  color: var(--neon-cyan);
+  font-family: var(--font-mono);
+  font-weight: 900;
+}
+
+.cursor-ring.is-slider::after {
+  content: '►';
+  position: absolute;
+  right: 7px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 9px;
+  color: var(--neon-cyan);
+  font-family: var(--font-mono);
+  font-weight: 900;
 }
 
 /* Clicking / Holding */
@@ -161,16 +208,16 @@ body {
   opacity: 0 !important;
 }
 
-/* Hide native cursor only when device supports hover */
+/* Strictly hide native cursor everywhere when device supports hover */
 @media (hover: hover) and (pointer: fine) {
-  body, a, button, input, select, textarea, .nav-item, .dock-item, .screen-btn, .angle-btn, .btn-studio, .filter-btn, .sound-pad {
+  *, *::before, *::after {
     cursor: none !important;
   }
 }
 
 /* Disable custom cursor entirely on mobile / touch devices */
 @media (hover: none) or (pointer: coarse) {
-  .cursor-dot, .cursor-ring {
+  .cursor-dot, .cursor-ring, .cursor-trail-canvas {
     display: none !important;
   }
 }
@@ -1095,7 +1142,7 @@ h3.card-title {
   background: var(--neon-cyan);
   border: 3px solid #000;
   border-radius: 50%;
-  cursor: ew-resize;
+  cursor: none;
   box-shadow: 0 0 20px var(--neon-cyan), var(--shadow-brutal-sm);
   display: flex;
   align-items: center;
