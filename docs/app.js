@@ -4,6 +4,7 @@
    ============================================================================== */
 
 document.addEventListener('DOMContentLoaded', () => {
+  initMorphingHeader();
   initIconGallery();
   initBeforeAfterSlider();
   initDebloatCalculator();
@@ -323,3 +324,80 @@ function initDocAccordion() {
     });
   });
 }
+
+/* -----------------------------------------------------------------------------
+ * 6. MORPHING HEADER TO LEFT DOCK & SCROLLSPY
+ * ----------------------------------------------------------------------------- */
+function initMorphingHeader() {
+  const header = document.getElementById('siteHeader');
+  const dockToTop = document.getElementById('dockToTop');
+  const navLinks = document.querySelectorAll('nav.nav-links a[href^="#"]');
+  if (!header) return;
+
+  const sections = Array.from(navLinks).map(link => {
+    const id = link.getAttribute('href');
+    return {
+      id: id,
+      link: link,
+      el: document.querySelector(id)
+    };
+  }).filter(item => item.el !== null);
+
+  let isTicking = false;
+
+  function onScroll() {
+    const scrollY = window.scrollY;
+    
+    // Morph between topbar and left dock at 110px scroll threshold
+    if (scrollY > 110) {
+      if (!header.classList.contains('docked-left')) {
+        header.classList.add('docked-left');
+      }
+    } else {
+      if (header.classList.contains('docked-left')) {
+        header.classList.remove('docked-left');
+      }
+    }
+
+    // Scroll-Spy to highlight current section
+    let currentId = '';
+    const scrollPosition = scrollY + 200;
+
+    for (let i = sections.length - 1; i >= 0; i--) {
+      const sec = sections[i];
+      if (sec.el.offsetTop <= scrollPosition) {
+        currentId = sec.id;
+        break;
+      }
+    }
+
+    sections.forEach(sec => {
+      if (sec.id === currentId) {
+        sec.link.classList.add('active');
+      } else {
+        sec.link.classList.remove('active');
+      }
+    });
+
+    isTicking = false;
+  }
+
+  window.addEventListener('scroll', () => {
+    if (!isTicking) {
+      window.requestAnimationFrame(onScroll);
+      isTicking = true;
+    }
+  }, { passive: true });
+
+  // Initial check
+  onScroll();
+
+  // Dock back-to-top button
+  if (dockToTop) {
+    dockToTop.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+}
+
