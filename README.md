@@ -1,74 +1,214 @@
-# OPPO A5s (CPH1909) Complete Customisation Suite
+<div align="center">
 
-Comprehensive customisation suite, pixel-art system UI modding, custom icon pack, debloat toolkit, and technical reverse-engineering documentation for the **OPPO A5s (`CPH1909`)** running **ColorOS 5.2.1 (Android 8.1)**.
+# 🌌 OPPO A5s (CPH1909) Complete Customisation Suite
+### *A Complete Cosmic Retro Pixel-Art Transformation & Modding Toolkit*
+
+[![Device](https://img.shields.io/badge/Device-OPPO%20A5s%20(CPH1909)-blue.svg?style=for-the-badge&logo=android)](https://github.com/ahamviraj/oppo-a5s-customisation-suite)
+[![OS](https://img.shields.io/badge/OS-ColorOS%205.2.1%20%7C%20Android%208.1-brightgreen.svg?style=for-the-badge&logo=android)](https://github.com/ahamviraj/oppo-a5s-customisation-suite)
+[![SoC](https://img.shields.io/badge/SoC-MediaTek%20MT6765%20Helio%20P35-orange.svg?style=for-the-badge&logo=mediatek)](https://github.com/ahamviraj/oppo-a5s-customisation-suite)
+[![Root](https://img.shields.io/badge/Root-Magisk%2031.1%20(Systemless)-red.svg?style=for-the-badge&logo=magisk)](https://github.com/ahamviraj/oppo-a5s-customisation-suite)
+[![Design](https://img.shields.io/badge/Aesthetic-Cosmic%20Pixel--Art-purple.svg?style=for-the-badge)](https://github.com/ahamviraj/oppo-a5s-customisation-suite)
+
+<p align="center">
+  <b>Handcrafted Pixel-Art Icon Pack</b> • 
+  <b>Dark Starfield Dialer & InCallUI Overhaul</b> • 
+  <b>Tiered ADB Debloater</b> • 
+  <b>Custom Lockstyle Theme</b> • 
+  <b>Reverse Engineering Guides</b>
+</p>
 
 ---
 
-## Device Specifications & Environment
+<img src="icon_pack/preview.png" alt="OPPO A5s Pixel-Art Icon Pack Showcase" width="100%" style="border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.4);" />
 
-| Property | Details |
+*Master Showcase: 41 handcrafted 144px squircle pixel-art icons & full 1:1 ColorOS home screen mockup over cosmic starfield wallpaper.*
+
+---
+
+</div>
+
+## 📑 Table of Contents
+- [✨ Visual Showcase & Screenshots](#-visual-showcase--screenshots)
+  - [1. Handcrafted Pixel-Art Icon Pack & Home Screen](#1-handcrafted-pixel-art-icon-pack--home-screen)
+  - [2. Dark Starfield Contacts, Dialer & InCallUI Overhaul](#2-dark-starfield-contacts-dialer--incallui-overhaul)
+  - [3. Custom Lockscreen, Clock & Cosmic Wallpapers](#3-custom-lockscreen-clock--cosmic-wallpapers)
+  - [4. Pixel SystemUI & Quick Settings](#4-pixel-systemui--quick-settings)
+- [🎨 The Cosmic Pixel-Art Design System](#-the-cosmic-pixel-art-design-system)
+- [📱 Device Hardware & Firmware Specs](#-device-hardware--firmware-specs)
+- [📂 Repository Architecture](#-repository-architecture)
+- [🚀 Modules & Deliverables](#-modules--deliverables)
+  - [Icon Pack & Launcher](#-icon-pack--launcher)
+  - [Contacts & InCallUI Modding](#-contacts--incallui-modding)
+  - [Debloat Toolkit](#-systemui--debloat-toolkit)
+  - [Lockscreen & Wallpapers](#-lockscreen-theme--wallpapers)
+  - [Technical Documentation](#-technical-documentation)
+- [🛠️ Build & Verification Instructions](#️-build--verification-instructions)
+
+---
+
+## ✨ Visual Showcase & Screenshots
+
+### 1. Handcrafted Pixel-Art Icon Pack & Home Screen
+
+Each icon is constructed pixel-by-pixel on a **24×24 logical grid** and nearest-neighbor scaled by 6× to **144×144 px**. The plate features a custom squircle geometry with a 2-pixel stair-stepped edge, 1-pixel highlight rim, and sharp drop shadows.
+
+<table align="center" width="100%">
+  <tr>
+    <td align="center" width="50%">
+      <b>Master Showcase Sheet (41 Icons + 1:1 Mockup)</b><br/><br/>
+      <img src="icon_pack/preview.png" alt="Icon Pack Preview" width="100%" style="border-radius: 8px;" />
+    </td>
+    <td align="center" width="50%">
+      <b>Style & Contrast Approval Sheet (144px & 48px)</b><br/><br/>
+      <img src="icon_pack/style_test.png" alt="Style Test Approval" width="100%" style="border-radius: 8px;" />
+    </td>
+  </tr>
+</table>
+
+---
+
+### 2. Dark Starfield Contacts, Dialer & InCallUI Overhaul
+
+Replaced the harsh, glaring white ColorOS stock dialer and incoming call screens with a seamless **Dark Starfield Cosmic Theme**. Eliminates white-flash transitions and restyles tabs with bespoke pixel icons (`tab_dialpad`, `tab_contacts`, `tab_favorites`).
+
+<table align="center" width="100%">
+  <tr>
+    <td align="center" width="33%">
+      <b>On-Call UI Redesign (Comparison)</b><br/><br/>
+      <img src="contacts_and_dialer/Contacts/inspiration/comparison_oncall_main.png" alt="On-Call UI Comparison" width="100%" style="border-radius: 8px;" />
+    </td>
+    <td align="center" width="33%">
+      <b>Incoming Call Lockscreen</b><br/><br/>
+      <img src="contacts_and_dialer/Contacts/inspiration/comparison_incoming_call_lockscreen.png" alt="Incoming Call Comparison" width="100%" style="border-radius: 8px;" />
+    </td>
+    <td align="center" width="33%">
+      <b>Contact Creation Redesign</b><br/><br/>
+      <img src="contacts_and_dialer/assets/create_contact_redesigned.png" alt="Contact Creation Redesign" width="100%" style="border-radius: 8px;" />
+    </td>
+  </tr>
+</table>
+
+---
+
+### 3. Custom Lockscreen, Clock & Cosmic Wallpapers
+
+Complete native ColorOS theme engine integration (`themeInfo.xml`, `lockstyle`). Includes customized pixel charging animations, a custom clock widget, and matching cosmic wallpapers.
+
+<table align="center" width="100%">
+  <tr>
+    <td align="center" width="50%">
+      <b>Custom Pixel Lockscreen Mockup</b><br/><br/>
+      <img src="lockscreen_theme/mockup_lockscreen.png" alt="Mockup Lockscreen" width="360px" style="border-radius: 8px;" />
+    </td>
+    <td align="center" width="50%">
+      <b>Cosmic Companion Wallpaper</b><br/><br/>
+      <img src="lockscreen_theme/mockup_home_wallpaper.png" alt="Mockup Home Wallpaper" width="360px" style="border-radius: 8px;" />
+    </td>
+  </tr>
+</table>
+
+---
+
+### 4. Pixel SystemUI & Quick Settings
+
+Quick Settings panel revamped with custom pixel-art toggle tiles on square dark squircle plates, custom battery and brightness sliders, and dark notification backgrounds.
+
+<p align="center">
+  <img src="systemui_and_debloat/STOCK_BLOATS_REMOVER/qs_pixel_final.png" alt="Quick Settings Pixel Art Redesign" width="540px" style="border-radius: 10px;" />
+  <br/>
+  <i>Quick Settings Panel with custom cosmic pixel tiles & dark notification theme</i>
+</p>
+
+---
+
+## 🎨 The Cosmic Pixel-Art Design System
+
+Strictly governed by a mathematical 24×24 grid with nearest-neighbor integer scaling and a constrained 10-color RGB cosmic cyberpunk palette:
+
+| Color Name | Hex Code | RGB | Role in System |
+|---|:---:|:---:|---|
+| **Void Navy** | `#0A1024` | `(10, 16, 36)` | Base plate background & cosmic starfield canvas |
+| **Neon Cyan** | `#6ECDFF` | `(110, 205, 255)` | Primary glyph highlights, system tools & toggle accents |
+| **Light Cyan** | `#8CE1FF` | `(140, 225, 255)` | Weather, communication rays & secondary accents |
+| **Cosmic Amber** | `#FFBE46` | `(255, 190, 70)` | Clock, warmth accents, warning indicators & media |
+| **Coral Red** | `#FF4669` | `(255, 70, 105)` | End-call controls, YouTube, camera badge & alarms |
+| **Mint Green** | `#5AFFAA` | `(90, 255, 170)` | Call receiver, terminal prompt, battery full & success |
+| **Nebula Slate** | `#96A2C4` | `(150, 162, 196)` | Neutral glyphs, secondary borders & inactive labels |
+| **Dim Deep Blue** | `#32406A` | `(50, 64, 106)` | Plate outer outline & secondary structural bounds |
+| **Shadow Blue** | `#24346E` | `(36, 52, 110)` | Hard drop shadows (+1, +1 offset) & rim highlight |
+| **Crisp White** | `#F0F4FF` | `(240, 244, 255)` | Core iconography glyphs, text & high contrast highlights |
+
+> [!NOTE]
+> **Strict Binary Alpha Policy:** No anti-aliasing, no blur filters, and no semi-transparent alpha gradients. All icon pixels have alpha channel strictly equal to `0` or `255`.
+
+---
+
+## 📱 Device Hardware & Firmware Specs
+
+| Specification | Target Device Profile |
 |---|---|
-| **Device Model** | OPPO A5s (`CPH1909`) |
-| **SoC / Chipset** | MediaTek MT6765 (Helio P35), 64-bit ARMv8-A |
-| **Stock OS** | ColorOS 5.2.1 (`CPH1909EX_11_A.42`), Android 8.1 Oreo |
-| **Root Solution** | Magisk (boot image patched, verified boot state: `green`) |
-| **Recovery** | Custom TWRP Recovery |
-| **Design Language** | Retro Cosmic Pixel-Art (24×24 logical grid scaled 6× to 144×144) |
+| **Brand & Model** | OPPO A5s (`CPH1909`) |
+| **Processor / SoC** | MediaTek MT6765 (Helio P35) octa-core Cortex-A53 up to 2.3 GHz |
+| **GPU** | PowerVR GE8320 |
+| **RAM & Storage** | 2GB / 3GB / 4GB RAM + 32GB / 64GB eMMC 5.1 |
+| **Display** | 6.2" IPS LCD, 720 × 1520 pixels (19:9 ratio, ~271 ppi density) |
+| **Operating System** | Stock ColorOS 5.2.1 (`CPH1909EX_11_A.42`), Android 8.1 Oreo |
+| **Root Solution** | Magisk 31.1 (boot image patched; dm-verity disabled via `lk_patch_disable_dm_verify.img`) |
+| **Recovery** | Custom TWRP Recovery (`cph1909_twrp_installer`) |
 
 ---
 
-## Repository Architecture
+## 📂 Repository Architecture
 
 ```text
-OPPO/
-├── .gitignore                   # GitHub push protection (<100MB filter, ignores OPPO_CUSTOM & junk)
-├── README.md                    # Master repository documentation (this file)
+oppo-a5s-customisation-suite/
+├── .gitignore                   # Excludes OPPO_CUSTOM, >100MB vendor archives & caches
+├── README.md                    # Master documentation & visual showcase (this file)
 │
-├── icon_pack/                   # Custom Pixel-Art Icon Pack & Launcher Theme
-│   ├── README.md                # Dedicated icon pack specification & mapping reference
-│   ├── apps_table.csv           # Manifest mapping 41 apps to activities & icon files
-│   ├── preview.png              # Master 1:1 home screen mockup & 144px showcase
-│   ├── style_test.png           # Style approval & contrast verification sheet
-│   ├── stock_folder.png         # Custom squircle plate for launcher mini-app previews
-│   ├── viraj_home_wallpaper.png # Companion cosmic starfield wallpaper
-│   ├── icons_new/               # Compiled icon deliverables (allApps.xml + drawable-xxhdpi PNGs)
-│   ├── viraj_icons/             # Extracted high-res source pixel assets
+├── icon_pack/                   # 144px Cosmic Pixel-Art Icon Pack
+│   ├── README.md                # Comprehensive icon mapping table & design rules
+│   ├── apps_table.csv           # Manifest of 41 apps, component activities & icon bindings
+│   ├── preview.png              # Master visual sheet (41 icons + 1:1 home mockup)
+│   ├── style_test.png           # Style approval & dual-wallpaper contrast tests
+│   ├── stock_folder.png         # Squircle plate for launcher mini-app previews
+│   ├── viraj_home_wallpaper.png # Companion starfield wallpaper
+│   ├── icons_new/               # Compiled flashable icon pack (allApps.xml + icons archive)
+│   ├── viraj_icons/             # Extracted 144px source PNG assets
 │   ├── com.oppo.launcher/       # ColorOS Launcher theme overlay package
-│   ├── scripts/                 # Icon generators, verifiers, app parsers & build pipeline
-│   ├── test_renders/            # Intermediate 48px/144px test crops & folder concepts
-│   └── database/                # ColorOS launcher database dumps (launcher.db)
+│   ├── scripts/                 # Generation, verification, parsing & CSV pipelines
+│   ├── test_renders/            # Multi-scale crops & folder preview concepts
+│   └── database/                # SQLite launcher database dumps (launcher.db)
 │
-├── contacts_and_dialer/         # Contacts, Dialer & InCallUI Dark Pixel Redesign
-│   ├── Contacts/                # Decompiled & patched Contacts apk, 9-patch assets & smali
-│   ├── InCallUI/                # Patched InCallUI apk, floating view fixes & call screen assets
-│   ├── scripts/                 # Reverse-engineering, layout parsers & automated UI redesigners
-│   ├── assets/                  # High-resolution redesign mockups, tab icons & active dialer art
-│   └── dumps/                   # UIAutomator XML hierarchy dumps for dialer & contact screens
+├── contacts_and_dialer/         # Dark Pixel Redesign for Phone, Contacts & Calls
+│   ├── Contacts/                # Decompiled & patched Contacts.apk, smali & 9-patch assets
+│   ├── InCallUI/                # Decompiled & patched InCallUI.apk, floating view fixes
+│   ├── scripts/                 # Reverse-engineering parsers & automated asset injectors
+│   ├── assets/                  # High-res UI mockups, dialer tabs & starfield art
+│   └── dumps/                   # UIAutomator XML hierarchy dumps
 │
 ├── systemui_and_debloat/        # SystemUI Modding & Tiered Bloatware Removal
-│   ├── SystemUI/                # Decompiled SystemUI framework, quick-settings tiles & smali
-│   ├── STOCK_BLOATS_REMOVER/    # Automated ADB batch debloat scripts, package tiers & safety reports
+│   ├── SystemUI/                # Decompiled SystemUI framework & Quick Settings smali
+│   ├── STOCK_BLOATS_REMOVER/    # Safety-tiered debloat batch scripts & manifest reports
 │   ├── dumps/                   # System UI hierarchy XML dumps & screen state captures
 │   ├── firmware_blobs/          # Disassembled services.vdex, OTA.apk, and memory captures
-│   └── service.sh               # Magisk boot service startup script
+│   └── service.sh               # Magisk startup service script
 │
 ├── lockscreen_theme/            # ColorOS Lockstyle Theme & Wallpapers
 │   ├── bg.jpg                   # Reference lockscreen cosmic background
 │   ├── mockup_lockscreen.png    # Pixel clock, charging indicator & lockscreen mockup
-│   ├── mockup_home_wallpaper.png# Home screen preview
+│   ├── mockup_home_wallpaper.png# Companion home screen wallpaper
 │   ├── lockstyle.zip            # Decompressed ColorOS lockstyle theme hierarchy
 │   ├── lockstyle_viraj          # Compiled flashable lockstyle theme binary
 │   └── OPPO_Default_theme.zip   # Stock baseline ColorOS theme backup
 │
 ├── audio_packs/                 # Custom Audio & Sound Effects
-│   ├── audio/                   # System alarms, notifications, ringtones, and UI audio
-│   └── minecraft_audio/         # Minecraft audio extraction tools (FSB to OGG converter)
+│   └── audio/                   # System alarms, notifications, ringtones & UI sounds
 │
-├── experiments_and_tools/       # Boot & Flashing Utilities
-│   └── EXP/                     # MediaTek USB drivers, MTKClient GUI, TWRP installer, VoLTE tests
+├── experiments_and_tools/       # Flashing & Recovery Utilities
+│   └── EXP/                     # MediaTek USB drivers, MTKClient GUI, TWRP installer, VoLTE
 │
 ├── documentation/               # Technical Documentation Suite
-│   ├── OPPO_A5s_documentation/  # 15-chapter comprehensive guide on every modification
+│   ├── OPPO_A5s_documentation/  # 15-chapter in-depth technical guides & reverse engineering
 │   └── OPPO_A5s_documentation.zip
 │
 └── OPPO_CUSTOM/                 # (Ignored) Local ROM storage, backups & heavy firmware dumps
@@ -76,64 +216,80 @@ OPPO/
 
 ---
 
-## Module Summaries
+## 🚀 Modules & Deliverables
 
-### 1. Icon Pack (`icon_pack/`)
-* **Palette:** Strict 9-color cosmic cyberpunk palette (Void Navy, Cyan, Light Cyan, Amber, Coral, Mint, Slate, Dim Blue, Shadow Blue).
-* **Grid:** 24×24 logical grid rendered via nearest-neighbor interpolation to 144×144 px with squircle plate geometry.
-* **Coverage:** 41 applications mapped via `allApps.xml` and validated with `verify_pack.py`.
-* **Build Command:**
-  ```powershell
-  cd icon_pack
-  python scripts/build_pack.py
-  python scripts/verify_pack.py
-  ```
+### 🎨 Icon Pack & Launcher
+- **41 Mapped Applications:** Comprehensive coverage of ColorOS system tools, dock applications, Google apps, and popular user packages.
+- **ColorOS Folder Miniatures:** Includes `stock_folder.png` configured for ColorOS 5.2 home screen mini-folder previews without visual clipping.
+- **Automated Verification:** Verified with `icon_pack/scripts/verify_pack.py` checking palette adherence, exact 144×144 px dimensions, and XML schema validity.
 
-### 2. Contacts & Dialer Modding (`contacts_and_dialer/`)
-* Seamless dark starfield theme replacing stock ColorOS bright white dialer and contacts screens.
-* Pixel-art tab icons for dialpad, contacts, and favorites (`tab_dialpad.png`, `tab_contacts.png`, `tab_favorites.png`).
-* Recompiled and signed `Contacts_pixel_signed.apk` and `InCallUI_signed.apk` with layout hierarchy tweaks to eliminate bright white background flashes.
+### 📞 Contacts & InCallUI Modding
+- **Zero White Flash:** Eliminates stock bright white backgrounds when placing calls, viewing contact details, or receiving calls.
+- **Floating View Fixes:** Patches `InCallUI` floating heads and status pill colors for seamless contrast.
+- **Custom Tab Badges:** Bespoke pixel tabs for dialpad, contacts list, and favorites.
 
-### 3. Debloat Toolkit (`systemui_and_debloat/STOCK_BLOATS_REMOVER/`)
-* Safety-tiered classification of all pre-installed ColorOS packages (`unnecessary_apps_priority_tiers.md`).
-* One-click ADB scripts:
-  * `remove_safe_bloatware.bat`: Uninstalls non-essential bloatware safely.
-  * `restore_all_bloatware.bat`: Re-enables uninstalled packages with zero data loss.
+### 🧹 SystemUI & Debloat Toolkit
+The debloat suite categorizes pre-installed packages into 4 safety tiers:
 
-### 4. Lockscreen & Theme (`lockscreen_theme/`)
-* Native ColorOS theme engine integration (`themeInfo.xml`, `lockstyle`).
-* Custom pixel-art charging animations and lockscreen clock widget.
+| Tier | Safety Rating | Description | Script |
+|---|:---:|---|---|
+| **Tier 1** | 🟢 **Safe** | Browser, duplicate services, analytics, ad engines | `remove_safe_bloatware.bat` |
+| **Tier 2** | 🟡 **Medium** | Theme store, backup daemons, non-critical cloud apps | `remove_tier_high_and_medium.bat` |
+| **Tier 3** | 🟠 **High** | Stock media players, weather provider, app market | Custom batch selection |
+| **Tier 4** | 🔴 **Risky** | SystemUI components, framework providers, telecom | Retained for stability |
 
-### 5. Documentation Suite (`documentation/OPPO_A5s_documentation/`)
-* Chapters 00 through 15 detailing:
-  * ROM flashing, TWRP installation, bootloader unlock (`02-rom-flashing-root-twrp.md`)
-  * Boot & reboot animation patching (`04-boot-and-reboot-animation.md`)
-  * Power-on logo partition editing (`03-logo-partition.md`)
-  * System font override with Monocraft font (`08-system-font.md`)
-  * Safe recovery cheatsheets and MD5 checksums (`14-recovery-and-cheatsheet.md`, `15-files-and-checksums.md`)
+> [!TIP]
+> All removed applications can be restored at any time with a single click using `restore_all_bloatware.bat` without wiping user data.
+
+### 🔒 Lockscreen Theme & Wallpapers
+- Native ColorOS lockstyle theme format with customizable charging ring animations.
+- Retro Monocraft pixel digital clock widget layout.
+
+### 📚 Technical Documentation
+Comprehensive markdown documentation in `documentation/OPPO_A5s_documentation/`:
+- `01-status-overview.md` – Full status summary of every modification
+- `02-rom-flashing-root-twrp.md` – Stock ROM flashing, TWRP setup & Magisk root
+- `03-logo-partition.md` – MediaTek `logo` partition extraction, modification & reflashing
+- `04-boot-and-reboot-animation.md` – Custom boot animations and `desc.txt` ColorOS fixes
+- `06-lockscreen-theme.md` – Lockstyle engine reverse engineering
+- `10-root-warning-and-ota.md` – Suppressing ColorOS root warning dialogs & update nag notifications
+- `14-recovery-and-cheatsheet.md` – Fastboot, ADB, and emergency rollback cheatsheet
 
 ---
 
-## How to Commit & Push to GitHub
+## 🛠️ Build & Verification Instructions
 
-This repository is pre-configured with a `.gitignore` that safely excludes heavy files (>100MB) such as stock driver installer RARs, nested vendor git repositories, and the local `OPPO_CUSTOM` storage folder.
-
-To push this repository to your GitHub account:
-
+### Icon Pack Build & Validation
 ```powershell
-# 1. Initialize git (if not already done)
-git init
+# Navigate to icon pack directory
+cd icon_pack
 
-# 2. Stage all organized files
-git add .
+# Generate all 41 icons from source algorithms
+python scripts/generate_all_icons.py
 
-# 3. Create your initial commit
-git commit -m "feat: complete OPPO A5s customisation suite & modular repository structure"
+# Compile the icon pack into the ColorOS format
+python scripts/build_pack.py
 
-# 4. Link your remote GitHub repository
-git remote add origin https://github.com/<YOUR_GITHUB_USERNAME>/<YOUR_REPO_NAME>.git
-
-# 5. Set default branch to main and push
-git branch -M main
-git push -u origin main
+# Run the 5-point automated verification suite
+python scripts/verify_pack.py
 ```
+
+### Debloat Execution
+```powershell
+# Connect device via USB with USB Debugging enabled
+cd systemui_and_debloat/STOCK_BLOATS_REMOVER
+
+# Run safe debloat batch script
+.\remove_safe_bloatware.bat
+
+# If you ever want to restore all removed apps:
+.\restore_all_bloatware.bat
+```
+
+---
+
+<div align="center">
+
+Crafted with ❤️ for the **OPPO A5s (CPH1909)** Community
+
+</div>
