@@ -4,6 +4,8 @@
    ============================================================================== */
 
 document.addEventListener('DOMContentLoaded', () => {
+  initCustomCursor();
+  initScrollAnimations();
   initBottomDock();
   initPhone3D();
   initIconGallery();
@@ -717,15 +719,36 @@ function initPhone3D() {
     zoomDist = Math.max(9.0, Math.min(22.0, zoomDist + e.deltaY * 0.012));
   }, { passive: false });
 
-  // Screen Switcher
+  // Screen Switcher with CRT Scanline Flash & Gyro Kick
+  const crtFlash = document.getElementById('phoneCrtFlash');
   screenBtns.forEach(btn => {
     btn.addEventListener('click', () => {
       const mode = btn.dataset.screen;
-      if (textures[mode]) {
+      if (!textures[mode] || btn.classList.contains('active')) return;
+
+      screenBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      if (crtFlash) {
+        // Step 1: CRT collapse line flash & gyro kick
+        crtFlash.className = 'phone-crt-flash crt-collapse';
+        velocityY = -0.025;
+        velocityX = (Math.random() - 0.5) * 0.03;
+
+        // Step 2: Swap texture at the apex of collapse
+        setTimeout(() => {
+          frontMaterial.map = textures[mode];
+          frontMaterial.needsUpdate = true;
+          // Step 3: Expand out from laser slit into new screen
+          crtFlash.className = 'phone-crt-flash crt-expand';
+
+          setTimeout(() => {
+            crtFlash.className = 'phone-crt-flash';
+          }, 240);
+        }, 110);
+      } else {
         frontMaterial.map = textures[mode];
         frontMaterial.needsUpdate = true;
-        screenBtns.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
       }
     });
   });
@@ -769,5 +792,128 @@ function initPhone3D() {
       if (frontAngle) frontAngle.classList.add('active');
     });
   }
+}
+
+/* -----------------------------------------------------------------------------
+ * 8. CYBERPUNK CUSTOM DUAL-RING RETICLE CURSOR
+ * ----------------------------------------------------------------------------- */
+function initCustomCursor() {
+  const dot = document.getElementById('cyberCursorDot');
+  const ring = document.getElementById('cyberCursorRing');
+  if (!dot || !ring) return;
+
+  // Check if touch device without fine pointer
+  if (window.matchMedia('(hover: none) or (pointer: coarse)').matches) {
+    return;
+  }
+
+  let mouseX = -100;
+  let mouseY = -100;
+  let ringX = -100;
+  let ringY = -100;
+  let isHovering = false;
+  let isClicking = false;
+  let isVisible = false;
+
+  window.addEventListener('pointermove', (e) => {
+    mouseX = e.clientX;
+    mouseY = e.clientY;
+
+    if (!isVisible) {
+      isVisible = true;
+      dot.classList.remove('cursor-hidden');
+      ring.classList.remove('cursor-hidden');
+      ringX = mouseX;
+      ringY = mouseY;
+    }
+  }, { passive: true });
+
+  document.addEventListener('mouseleave', () => {
+    isVisible = false;
+    dot.classList.add('cursor-hidden');
+    ring.classList.add('cursor-hidden');
+  });
+
+  window.addEventListener('pointerdown', () => {
+    isClicking = true;
+    ring.classList.add('is-clicking');
+    dot.classList.add('is-clicking');
+  });
+
+  window.addEventListener('pointerup', () => {
+    isClicking = false;
+    ring.classList.remove('is-clicking');
+    dot.classList.remove('is-clicking');
+  });
+
+  // Track hover on interactive elements with event delegation
+  document.addEventListener('mouseover', (e) => {
+    const target = e.target.closest('a, button, input, select, textarea, .nav-item, .dock-item, .sound-pad, .filter-btn, .screen-btn, .angle-btn, .btn-studio, .card-action, .btn-primary, .btn-secondary, [role="button"]');
+    if (target) {
+      isHovering = true;
+      ring.classList.add('is-hover');
+      dot.classList.add('is-hover');
+    }
+  });
+
+  document.addEventListener('mouseout', (e) => {
+    const target = e.target.closest('a, button, input, select, textarea, .nav-item, .dock-item, .sound-pad, .filter-btn, .screen-btn, .angle-btn, .btn-studio, .card-action, .btn-primary, .btn-secondary, [role="button"]');
+    if (target) {
+      isHovering = false;
+      ring.classList.remove('is-hover');
+      dot.classList.remove('is-hover');
+    }
+  });
+
+  // Butter-smooth 120fps physics loop
+  function loopCursor() {
+    if (isVisible) {
+      // Immediate precision dot
+      dot.style.transform = `translate3d(${mouseX}px, ${mouseY}px, 0) translate(-50%, -50%)`;
+
+      // Smooth trailing ring lerp
+      ringX += (mouseX - ringX) * 0.22;
+      ringY += (mouseY - ringY) * 0.22;
+      ring.style.transform = `translate3d(${ringX.toFixed(2)}px, ${ringY.toFixed(2)}px, 0) translate(-50%, -50%)`;
+    }
+    requestAnimationFrame(loopCursor);
+  }
+  requestAnimationFrame(loopCursor);
+}
+
+/* -----------------------------------------------------------------------------
+ * 9. SCROLL ANIMATIONS & CYBER STAGGER REVEALS
+ * ----------------------------------------------------------------------------- */
+function initScrollAnimations() {
+  const elements = document.querySelectorAll('.section-block, .brutal-card, .inspector-card, .split-slider-container, .debloat-wrapper, .sound-pad, .doc-accordion-item, .hero-showcase-frame');
+  if (!elements.length) return;
+
+  elements.forEach((el, index) => {
+    el.classList.add('reveal-on-scroll');
+    // Stagger delay within parent containers
+    const delay = (index % 4) * 0.08;
+    if (delay > 0) {
+      el.style.transitionDelay = `${delay.toFixed(2)}s`;
+    }
+  });
+
+  if (!('IntersectionObserver' in window)) {
+    elements.forEach(el => el.classList.add('is-revealed'));
+    return;
+  }
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-revealed');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, {
+    threshold: 0.08,
+    rootMargin: '0px 0px -40px 0px'
+  });
+
+  elements.forEach(el => observer.observe(el));
 }
 

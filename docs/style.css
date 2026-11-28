@@ -91,6 +91,129 @@ body {
 }
 
 /* ==============================================================================
+   CYBERPUNK DUAL-RING RETICLE CURSOR
+   ============================================================================== */
+
+.cursor-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 6px;
+  height: 6px;
+  background: var(--neon-cyan);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 999999;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 10px var(--neon-cyan), 0 0 4px #fff;
+  transition: opacity 0.2s ease, transform 0.05s ease;
+  will-change: transform;
+}
+
+.cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 34px;
+  height: 34px;
+  border: 1.5px solid var(--neon-cyan);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 999998;
+  transform: translate(-50%, -50%);
+  transition: width 0.22s cubic-bezier(0.16, 1, 0.3, 1),
+              height 0.22s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.2s ease,
+              background 0.2s ease,
+              opacity 0.2s ease;
+  will-change: transform, width, height;
+}
+
+/* Hovering interactive elements */
+.cursor-ring.is-hover {
+  width: 52px;
+  height: 52px;
+  border-color: var(--neon-mint);
+  background: rgba(0, 255, 157, 0.08);
+  box-shadow: 0 0 16px rgba(0, 255, 157, 0.3);
+}
+
+.cursor-dot.is-hover {
+  background: var(--neon-mint);
+  box-shadow: 0 0 12px var(--neon-mint), 0 0 5px #fff;
+}
+
+/* Clicking / Holding */
+.cursor-ring.is-clicking {
+  width: 22px;
+  height: 22px;
+  background: rgba(0, 229, 255, 0.3);
+  border-color: #fff;
+  transform: translate(-50%, -50%) scale(0.9);
+}
+
+.cursor-dot.is-clicking {
+  transform: translate(-50%, -50%) scale(1.5);
+  background: #fff;
+}
+
+.cursor-hidden {
+  opacity: 0 !important;
+}
+
+/* Hide native cursor only when device supports hover */
+@media (hover: hover) and (pointer: fine) {
+  body, a, button, input, select, textarea, .nav-item, .dock-item, .screen-btn, .angle-btn, .btn-studio, .filter-btn, .sound-pad {
+    cursor: none !important;
+  }
+}
+
+/* Disable custom cursor entirely on mobile / touch devices */
+@media (hover: none) or (pointer: coarse) {
+  .cursor-dot, .cursor-ring {
+    display: none !important;
+  }
+}
+
+/* ==============================================================================
+   SCROLL ANIMATIONS & CYBER STAGGER REVEALS
+   ============================================================================== */
+
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-on-scroll.is-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Cyber Section Top Scanline Accent */
+.section-block {
+  position: relative;
+}
+
+.section-block::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--neon-cyan), var(--neon-mint), transparent);
+  box-shadow: 0 0 12px var(--neon-cyan);
+  transition: width 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.section-block.is-revealed::before {
+  width: 100%;
+}
+
+/* ==============================================================================
    SLEEK FLOATING BOTTOM DOCK NAVIGATION (MINIMAL ICONS -> HOVER EXPANSION)
    ============================================================================== */
 
@@ -1495,6 +1618,34 @@ footer.site-footer {
   -webkit-user-select: none !important;
   -webkit-user-drag: none !important;
   -webkit-touch-callout: none !important;
+}
+
+/* CRT Screen Power-Cycle Flash Overlay */
+.phone-crt-flash {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scaleY(0);
+  width: 220px;
+  height: 440px;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.95) 0%, rgba(0, 229, 255, 0.8) 50%, transparent 80%);
+  pointer-events: none;
+  opacity: 0;
+  z-index: 10;
+  border-radius: 26px;
+  transition: opacity 0.12s ease, transform 0.16s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.phone-crt-flash.crt-collapse {
+  opacity: 1;
+  transform: translate(-50%, -50%) scaleY(0.012) scaleX(1.15);
+  box-shadow: 0 0 40px var(--neon-cyan), 0 0 80px #fff;
+}
+
+.phone-crt-flash.crt-expand {
+  opacity: 0;
+  transform: translate(-50%, -50%) scaleY(1) scaleX(1);
+  transition: opacity 0.22s ease-out, transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 /* Drag Instruction Overlay */

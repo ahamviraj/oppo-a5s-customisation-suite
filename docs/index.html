@@ -26,6 +26,10 @@
 <body>
   <div class="noise-overlay"></div>
 
+  <!-- CYBERPUNK CUSTOM DUAL-RING RETICLE CURSOR -->
+  <div id="cyberCursorDot" class="cursor-dot" aria-hidden="true"></div>
+  <div id="cyberCursorRing" class="cursor-ring" aria-hidden="true"></div>
+
   <!-- SLEEK FLOATING BOTTOM DOCK (MINIMAL ICONS -> EXPAND ON HOVER/FOCUS) -->
   <nav id="bottomDock" class="floating-bottom-dock" aria-label="System Navigation">
     <div class="dock-container">
@@ -571,6 +575,9 @@
 
           <!-- WebGL 3D Canvas (Smooth Curved Hardware Geometry) -->
           <canvas id="phoneCanvas3D" class="phone-canvas-3d"></canvas>
+
+          <!-- CRT Power-Cycle Scanline Flash Overlay -->
+          <div id="phoneCrtFlash" class="phone-crt-flash" aria-hidden="true"></div>
 
           <!-- Drag Instruction Overlay -->
           <div class="stage-hint">
