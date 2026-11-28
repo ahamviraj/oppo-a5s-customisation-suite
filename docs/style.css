@@ -98,19 +98,24 @@ body {
 }
 
 /* ==============================================================================
-   CYBERPUNK COSMIC PRELOADER
+   CYBERPUNK COSMIC PRELOADER (WITH INTERACTIVE OVERCLOCK HACK)
    ============================================================================== */
 .cyber-preloader {
   position: fixed;
   inset: 0;
   width: 100vw;
   height: 100vh;
-  background: var(--bg-void);
+  background: rgba(5, 8, 18, 0.76);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
   z-index: 10000000;
   display: flex;
   align-items: center;
   justify-content: center;
   padding: 24px;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
   transition: opacity 0.45s cubic-bezier(0.16, 1, 0.3, 1), 
               visibility 0.45s cubic-bezier(0.16, 1, 0.3, 1),
               transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
@@ -128,7 +133,7 @@ body {
   position: absolute;
   width: 480px;
   height: 480px;
-  background: radial-gradient(circle, rgba(0, 229, 255, 0.15) 0%, rgba(0, 255, 157, 0.08) 45%, transparent 70%);
+  background: radial-gradient(circle, rgba(0, 229, 255, 0.18) 0%, rgba(0, 255, 157, 0.1) 45%, transparent 70%);
   border-radius: 50%;
   pointer-events: none;
   animation: auraPulse 3s ease-in-out infinite;
@@ -142,15 +147,21 @@ body {
 .preloader-frame {
   position: relative;
   width: 100%;
-  max-width: 460px;
-  background: rgba(12, 20, 44, 0.88);
-  border: 1px solid rgba(0, 229, 255, 0.35);
-  box-shadow: 0 0 40px rgba(0, 0, 0, 0.8), 0 0 20px rgba(0, 229, 255, 0.18);
+  max-width: 470px;
+  background: rgba(12, 20, 44, 0.92);
+  border: 1px solid rgba(0, 229, 255, 0.45);
+  box-shadow: 0 0 50px rgba(0, 0, 0, 0.85), 0 0 25px rgba(0, 229, 255, 0.22);
   padding: 28px;
   border-radius: 6px;
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
   z-index: 2;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.preloader-frame:active {
+  transform: scale(0.99);
+  box-shadow: 0 0 60px rgba(0, 229, 255, 0.4);
 }
 
 .preloader-header {
@@ -166,6 +177,27 @@ body {
   font-weight: 700;
   color: var(--neon-cyan);
   letter-spacing: 1px;
+}
+
+.preloader-overclock-badge {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 3px;
+  background: rgba(0, 255, 157, 0.12);
+  color: var(--neon-mint);
+  border: 1px solid rgba(0, 255, 157, 0.35);
+  letter-spacing: 0.8px;
+  transition: all 0.2s ease;
+}
+
+.preloader-overclock-badge.is-amped {
+  background: rgba(255, 70, 105, 0.22);
+  color: #ff4669;
+  border-color: #ff4669;
+  box-shadow: 0 0 12px rgba(255, 70, 105, 0.5);
+  animation: pulseDot 0.6s infinite;
 }
 
 .preloader-dot {
@@ -231,6 +263,72 @@ body {
   color: var(--neon-mint);
   font-weight: 900;
   letter-spacing: 0.5px;
+}
+
+.preloader-action-hint {
+  margin-top: 18px;
+  padding: 10px 14px;
+  background: rgba(0, 229, 255, 0.08);
+  border: 1px dashed rgba(0, 229, 255, 0.35);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--neon-cyan);
+  letter-spacing: 0.8px;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+}
+
+.preloader-action-hint.is-boosted {
+  background: rgba(255, 190, 70, 0.16);
+  border-color: #ffbe46;
+  color: #ffbe46;
+  transform: scale(1.02);
+}
+
+.hint-pulse-icon {
+  font-size: 13px;
+  animation: pulseDot 0.8s infinite;
+}
+
+/* Electric Overclock Sparks */
+.overclock-spark {
+  position: absolute;
+  pointer-events: none;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #00e5ff;
+  box-shadow: 0 0 10px #00e5ff, 0 0 20px #00ff9d;
+  animation: sparkFly 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  z-index: 10000002;
+}
+
+@keyframes sparkFly {
+  0% { transform: translate(0, 0) scale(1.6); opacity: 1; }
+  100% { transform: translate(var(--tx), var(--ty)) scale(0.2); opacity: 0; }
+}
+
+/* Dock Overclock Trophy Pill */
+.dock-overclock-pill {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 8px;
+  padding: 2px 7px;
+  border-radius: 3px;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  background: rgba(255, 190, 70, 0.18);
+  color: #ffbe46;
+  border: 1px solid rgba(255, 190, 70, 0.45);
+  box-shadow: 0 0 10px rgba(255, 190, 70, 0.3);
+  animation: auraPulse 2.5s infinite;
 }
 
 /* ==============================================================================

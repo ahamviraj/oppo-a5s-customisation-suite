@@ -39,6 +39,10 @@ function initPreloader() {
   const bar = document.getElementById('preloaderBar');
   const logText = document.getElementById('preloaderLog');
   const percentText = document.getElementById('preloaderPercent');
+  const badge = document.getElementById('preloaderOverclockBadge');
+  const hint = document.getElementById('preloaderHint');
+  const hintText = document.getElementById('preloaderHintText');
+  const dockPill = document.getElementById('dockOverclockPill');
   if (!preloader || !bar) return;
 
   const assets = [
@@ -67,8 +71,81 @@ function initPreloader() {
   let targetProgress = 0;
   let currentProgress = 0;
   const startTime = performance.now();
-  const MIN_DISPLAY_MS = 650;
+  let minDisplayMs = 650;
   let dismissed = false;
+  let overclockClicks = 0;
+  let audioCtx = null;
+
+  // Web Audio Synth for interactive overclock feedback
+  function playOverclockAudio(baseFreq = 480) {
+    try {
+      if (!audioCtx) {
+        audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      }
+      if (audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = 'sawtooth';
+      osc.frequency.setValueAtTime(baseFreq, audioCtx.currentTime);
+      osc.frequency.exponentialRampToValueAtTime(baseFreq * 2.1, audioCtx.currentTime + 0.08);
+      gain.gain.setValueAtTime(0.09, audioCtx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.08);
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start();
+      osc.stop(audioCtx.currentTime + 0.08);
+    } catch (e) {}
+  }
+
+  // Particle sparks radiating from user tap/click
+  function spawnSparks(x, y) {
+    const sparkCount = 8;
+    for (let i = 0; i < sparkCount; i++) {
+      const spark = document.createElement('div');
+      spark.className = 'overclock-spark';
+      const angle = (Math.PI * 2 * i) / sparkCount + (Math.random() - 0.5) * 0.6;
+      const dist = 35 + Math.random() * 55;
+      const tx = Math.cos(angle) * dist;
+      const ty = Math.sin(angle) * dist;
+      spark.style.setProperty('--tx', `${tx}px`);
+      spark.style.setProperty('--ty', `${ty}px`);
+      spark.style.left = `${x}px`;
+      spark.style.top = `${y}px`;
+      preloader.appendChild(spark);
+      setTimeout(() => {
+        if (spark.parentNode) spark.parentNode.removeChild(spark);
+      }, 450);
+    }
+  }
+
+  // Handle user overclock interaction
+  function onOverclockTrigger(e) {
+    overclockClicks++;
+    const x = e.clientX || window.innerWidth / 2;
+    const y = e.clientY || window.innerHeight / 2;
+    spawnSparks(x, y);
+    playOverclockAudio(420 + overclockClicks * 90);
+
+    const mult = 1 + overclockClicks * 0.45;
+    if (badge) {
+      badge.textContent = `${mult.toFixed(1)}x OVERCLOCKED`;
+      badge.classList.add('is-amped');
+    }
+    if (hint) {
+      hint.classList.add('is-boosted');
+    }
+    if (hintText) {
+      hintText.textContent = `⚡ FREQUENCY BOOST: +${Math.round((mult - 1) * 100)}% // SURGING FORWARD ⚡`;
+    }
+
+    // Actively accelerate load speed on every click
+    targetProgress = Math.min(100, targetProgress + 15);
+    minDisplayMs = Math.max(180, minDisplayMs - 120);
+  }
+
+  preloader.addEventListener('pointerdown', onOverclockTrigger);
 
   function updateUI(p) {
     const pct = Math.min(100, Math.round(p));
@@ -80,7 +157,7 @@ function initPreloader() {
 
   function onAssetLoaded() {
     loadedCount++;
-    targetProgress = (loadedCount / totalAssets) * 100;
+    targetProgress = Math.max(targetProgress, (loadedCount / totalAssets) * 100);
   }
 
   assets.forEach(src => {
@@ -97,14 +174,18 @@ function initPreloader() {
   }
 
   function step() {
-    currentProgress += (targetProgress - currentProgress) * 0.16;
+    const speed = overclockClicks > 0 ? 0.28 : 0.16;
+    currentProgress += (targetProgress - currentProgress) * speed;
     updateUI(currentProgress);
 
     const elapsed = performance.now() - startTime;
-    if (!dismissed && currentProgress >= 98 && loadedCount >= totalAssets && elapsed >= MIN_DISPLAY_MS) {
+    if (!dismissed && currentProgress >= 98 && (loadedCount >= totalAssets || overclockClicks >= 3) && elapsed >= minDisplayMs) {
       dismissed = true;
       updateUI(100);
       if (logText) logText.textContent = 'SYSTEM_READY // INITIALIZING_SUITE';
+      if (overclockClicks > 0 && dockPill) {
+        dockPill.style.display = 'inline-flex';
+      }
       setTimeout(() => {
         preloader.classList.add('is-loaded');
         setTimeout(() => {

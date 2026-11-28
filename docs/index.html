@@ -24,13 +24,13 @@
   <link rel="icon" href="assets/icons/ic_launcher_camera.png" type="image/png">
 </head>
 <body>
-  <!-- CYBERPUNK COSMIC PRELOADER -->
+  <!-- CYBERPUNK COSMIC PRELOADER WITH INTERACTIVE OVERCLOCK HACK -->
   <div id="cyberPreloader" class="cyber-preloader" aria-live="polite">
     <div class="preloader-aura"></div>
     <div class="preloader-frame">
       <div class="preloader-header">
         <span class="preloader-tag">SYSTEM BOOT // CPH1909</span>
-        <span class="preloader-dot"></span>
+        <span id="preloaderOverclockBadge" class="preloader-overclock-badge">NORMAL 1.0x</span>
       </div>
       <h2 class="preloader-title">OPPO_A5s // COSMIC_SUITE</h2>
       <div class="preloader-bar-track">
@@ -39,6 +39,11 @@
       <div class="preloader-footer">
         <span id="preloaderLog" class="preloader-log">INITIALIZING_HARDWARE_SUBSYSTEMS...</span>
         <span id="preloaderPercent" class="preloader-percent">0%</span>
+      </div>
+      <!-- Interactive Click-to-Overclock Callout -->
+      <div id="preloaderHint" class="preloader-action-hint">
+        <span class="hint-pulse-icon">⚡</span>
+        <span id="preloaderHintText">CLICK / TAP RAPIDLY TO OVERCLOCK BOOT SEQUENCE</span>
       </div>
     </div>
   </div>
@@ -88,6 +93,7 @@
         </div>
         <div class="dock-chapter-meta">
           <span id="dockActiveChapter" class="dock-chapter-badge">00 // OVERVIEW</span>
+          <span id="dockOverclockPill" class="dock-overclock-pill" style="display: none;">⚡ OVERCLOCKED</span>
         </div>
       </div>
 
