@@ -29,11 +29,26 @@
   <!-- SLEEK FLOATING BOTTOM DOCK (MINIMAL ICONS -> EXPAND ON HOVER/FOCUS) -->
   <nav id="bottomDock" class="floating-bottom-dock" aria-label="System Navigation">
     <div class="dock-container">
-      <!-- Brand & Status (Scrolls to Top) -->
-      <a href="#" class="dock-brand" title="OPPO A5s Suite // Scroll to Top">
-        <span class="dock-brand-title">OPPO_A5s</span>
-        <span class="dock-live-dot" title="Device Active"></span>
-      </a>
+      <!-- Brand & Status (Hover for Viraj Lockscreen Preview / Click for 3D Phone) -->
+      <div class="dock-brand-wrapper">
+        <button id="btnOpen3D" class="dock-brand" title="OPPO A5s (CPH1909) // Click to Inspect in 3D">
+          <span class="dock-brand-title">OPPO_A5s</span>
+          <span class="dock-live-dot" title="Device Active"></span>
+        </button>
+
+        <!-- Hover Popup Card: Shows phone with VIRAJ lockscreen wallpaper -->
+        <div id="dockBrandPreview" class="dock-phone-preview-card" role="tooltip">
+          <div class="preview-card-glow"></div>
+          <div class="preview-phone-frame">
+            <img src="assets/device/phone_front_viraj.png" alt="OPPO A5s with VIRAJ Lockscreen Wallpaper" class="preview-phone-img">
+          </div>
+          <div class="preview-phone-meta">
+            <div class="preview-phone-tag">OPPO A5s // CPH1909</div>
+            <div class="preview-phone-title">VIRAJ LOCKSCREEN</div>
+            <div class="preview-phone-cta">CLICK TO INSPECT IN 3D ↗</div>
+          </div>
+        </div>
+      </div>
 
       <div class="dock-sep"></div>
 
@@ -533,6 +548,155 @@
       </div>
     </div>
   </footer>
+
+  <!-- INTERACTIVE 3D PHONE MODAL -->
+  <div id="phoneModal3D" class="phone-modal-backdrop" aria-hidden="true" role="dialog" aria-label="Interactive 3D OPPO A5s Showcase">
+    <div class="phone-modal-dialog">
+      <!-- Modal Header -->
+      <div class="phone-modal-header">
+        <div class="modal-header-info">
+          <span class="modal-badge">HARDWARE STUDIO 3D</span>
+          <h3 class="modal-title">OPPO A5s (CPH1909)</h3>
+          <span class="modal-subtitle">Interactive 360° Device Explorer • Glaze Blue</span>
+        </div>
+        <button id="btnClose3D" class="modal-close-btn" title="Close 3D View (Esc)">✕</button>
+      </div>
+
+      <!-- Main Studio Viewport -->
+      <div class="phone-modal-body">
+        <!-- 3D Scene Viewport -->
+        <div id="phone3DStage" class="phone-3d-stage">
+          <div class="stage-ambient-glow"></div>
+          <div class="stage-grid-floor"></div>
+
+          <!-- The CSS 3D Phone Object -->
+          <div id="phone3DObject" class="phone-3d-object">
+            <!-- Front Face (Screen with Waterdrop Notch) -->
+            <div class="phone-face phone-face-front">
+              <img id="phoneFaceScreen" src="assets/device/phone_front_viraj.png" alt="OPPO A5s Front" class="face-texture">
+              <div class="screen-glare"></div>
+            </div>
+
+            <!-- Back Face (Teal Blue Glaze with Camera & Fingerprint) -->
+            <div class="phone-face phone-face-back">
+              <img src="assets/device/phone_back.png" alt="OPPO A5s Back" class="face-texture">
+              <div class="back-specular-glare"></div>
+            </div>
+
+            <!-- Top Edge (Smooth Teal Frame) -->
+            <div class="phone-face phone-face-top">
+              <img src="assets/device/phone_edge_top.png" alt="Top Edge" class="edge-texture">
+            </div>
+
+            <!-- Bottom Edge (Speaker, MicroUSB, 3.5mm Jack) -->
+            <div class="phone-face phone-face-bottom">
+              <img src="assets/device/phone_edge_bottom.png" alt="Bottom Edge" class="edge-texture">
+            </div>
+
+            <!-- Left Edge (Volume Rocker) -->
+            <div class="phone-face phone-face-left">
+              <div class="side-btn volume-up"></div>
+              <div class="side-btn volume-down"></div>
+            </div>
+
+            <!-- Right Edge (Power Button & SIM Tray) -->
+            <div class="phone-face phone-face-right">
+              <div class="side-btn power-btn"></div>
+              <div class="sim-tray-slot"></div>
+            </div>
+
+            <!-- Floor Shadow in 3D -->
+            <div class="phone-3d-shadow"></div>
+          </div>
+
+          <!-- Drag Instruction Overlay -->
+          <div class="stage-hint">
+            <span class="hint-icon">✥</span>
+            <span>CLICK & DRAG TO ROTATE 360° • SCROLL TO ZOOM</span>
+          </div>
+        </div>
+
+        <!-- Sidebar / Controls Panel -->
+        <div class="phone-controls-panel">
+          <!-- Screen Display Selector -->
+          <div class="control-group">
+            <label class="control-label">DISPLAY SCREEN</label>
+            <div class="btn-group-screens">
+              <button class="screen-btn active" data-screen="viraj">
+                <span class="screen-btn-dot"></span>
+                <span>VIRAJ LOCKSCREEN</span>
+              </button>
+              <button class="screen-btn" data-screen="cyber">
+                <span class="screen-btn-dot"></span>
+                <span>CYBER DIALER</span>
+              </button>
+              <button class="screen-btn" data-screen="stock">
+                <span class="screen-btn-dot"></span>
+                <span>STOCK COLOROS</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Preset 3D Angles -->
+          <div class="control-group">
+            <label class="control-label">CAMERA ANGLES</label>
+            <div class="angle-grid">
+              <button class="angle-btn active" data-rx="0" data-ry="0">FRONT</button>
+              <button class="angle-btn" data-rx="0" data-ry="180">BACK</button>
+              <button class="angle-btn" data-rx="-10" data-ry="-35">3/4 FRONT</button>
+              <button class="angle-btn" data-rx="-10" data-ry="145">3/4 BACK</button>
+              <button class="angle-btn" data-rx="0" data-ry="-90">LEFT</button>
+              <button class="angle-btn" data-rx="0" data-ry="90">RIGHT</button>
+              <button class="angle-btn" data-rx="-82" data-ry="0">TOP</button>
+              <button class="angle-btn" data-rx="82" data-ry="0">BOTTOM</button>
+            </div>
+          </div>
+
+          <!-- Studio Actions (Auto-Rotate & Reset) -->
+          <div class="control-group">
+            <div class="action-btn-row">
+              <button id="btnAutoRotate" class="btn-studio">
+                <span class="btn-studio-icon">⟳</span>
+                <span id="autoRotateText">AUTO-ROTATE: ON</span>
+              </button>
+              <button id="btnResetView" class="btn-studio">
+                <span>RESET VIEW</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Hardware Specs Card -->
+          <div class="device-spec-card">
+            <div class="spec-card-title">CPH1909 SPECS</div>
+            <div class="spec-row">
+              <span class="spec-k">DISPLAY</span>
+              <span class="spec-v">6.2" Waterdrop HD+ (1520×720, 19:9)</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-k">CHIPSET</span>
+              <span class="spec-v">MediaTek Helio P35 (MT6765, 8×2.3GHz)</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-k">BATTERY</span>
+              <span class="spec-v">4,230 mAh Li-Ion</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-k">CAMERAS</span>
+              <span class="spec-v">13MP + 2MP Dual Rear • 8MP Front</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-k">SECURITY</span>
+              <span class="spec-v">Capacitive Rear Fingerprint + Face Unlock</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-k">FINISH</span>
+              <span class="spec-v">Glaze Blue (3D Glossy Acrylic Back)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <!-- DATA & APP SCRIPTS -->
   <script src="assets/icons-data.js"></script>

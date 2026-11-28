@@ -5,6 +5,7 @@
 
 document.addEventListener('DOMContentLoaded', () => {
   initBottomDock();
+  initPhone3D();
   initIconGallery();
   initBeforeAfterSlider();
   initDebloatCalculator();
@@ -377,17 +378,230 @@ function initBottomDock() {
   // Initial trigger
   onScroll();
 
-  // Scroll to top actions
+  // Scroll to top action
   if (dockToTop) {
     dockToTop.addEventListener('click', (e) => {
       e.preventDefault();
       window.scrollTo({ top: 0, behavior: 'smooth' });
     });
   }
-  if (dockBrand) {
-    dockBrand.addEventListener('click', (e) => {
+}
+
+/* -----------------------------------------------------------------------------
+ * 7. INTERACTIVE 3D HARDWARE STUDIO (360° DRAG, GYRO, PRESETS & SCREENS)
+ * ----------------------------------------------------------------------------- */
+function initPhone3D() {
+  const modal = document.getElementById('phoneModal3D');
+  const btnOpen = document.getElementById('btnOpen3D');
+  const previewCard = document.getElementById('dockBrandPreview');
+  const btnClose = document.getElementById('btnClose3D');
+  const stage = document.getElementById('phone3DStage');
+  const phoneObj = document.getElementById('phone3DObject');
+  const screenImg = document.getElementById('phoneFaceScreen');
+  const screenBtns = document.querySelectorAll('.screen-btn');
+  const angleBtns = document.querySelectorAll('.angle-btn');
+  const btnAutoRotate = document.getElementById('btnAutoRotate');
+  const autoRotateText = document.getElementById('autoRotateText');
+  const btnReset = document.getElementById('btnResetView');
+
+  if (!modal || !stage || !phoneObj) return;
+
+  let isOpen = false;
+  let rotX = -8;
+  let rotY = 25;
+  let targetRotX = -8;
+  let targetRotY = 25;
+  let isInterpolating = false;
+  let zoom = 1;
+  let isDragging = false;
+  let lastX = 0;
+  let lastY = 0;
+  let velocityX = 0;
+  let velocityY = 0;
+  let autoRotate = true;
+  let animId = null;
+
+  const screenSources = {
+    viraj: 'assets/device/phone_front_viraj.png',
+    cyber: 'assets/device/phone_front_cyber.png',
+    stock: 'assets/device/phone_front_stock.png'
+  };
+
+  function updateTransform() {
+    phoneObj.style.setProperty('--rot-x', `${rotX.toFixed(2)}deg`);
+    phoneObj.style.setProperty('--rot-y', `${rotY.toFixed(2)}deg`);
+    phoneObj.style.setProperty('--zoom', zoom.toFixed(2));
+  }
+
+  function renderLoop() {
+    if (!isOpen) return;
+
+    if (isInterpolating) {
+      rotX += (targetRotX - rotX) * 0.15;
+      rotY += (targetRotY - rotY) * 0.15;
+      if (Math.abs(targetRotX - rotX) < 0.1 && Math.abs(targetRotY - rotY) < 0.1) {
+        rotX = targetRotX;
+        rotY = targetRotY;
+        isInterpolating = false;
+      }
+      updateTransform();
+    } else if (!isDragging) {
+      if (autoRotate) {
+        rotY = (rotY + 0.35) % 360;
+      }
+      if (Math.abs(velocityX) > 0.05 || Math.abs(velocityY) > 0.05) {
+        rotY += velocityX;
+        rotX -= velocityY;
+        rotX = Math.max(-85, Math.min(85, rotX));
+        velocityX *= 0.92;
+        velocityY *= 0.92;
+      }
+      updateTransform();
+    }
+
+    animId = requestAnimationFrame(renderLoop);
+  }
+
+  function openModal() {
+    modal.classList.add('is-open');
+    modal.setAttribute('aria-hidden', 'false');
+    isOpen = true;
+    updateTransform();
+    if (!animId) animId = requestAnimationFrame(renderLoop);
+  }
+
+  function closeModal() {
+    modal.classList.remove('is-open');
+    modal.setAttribute('aria-hidden', 'true');
+    isOpen = false;
+    if (animId) {
+      cancelAnimationFrame(animId);
+      animId = null;
+    }
+  }
+
+  if (btnOpen) {
+    btnOpen.addEventListener('click', (e) => {
       e.preventDefault();
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      openModal();
+    });
+  }
+
+  if (previewCard) {
+    previewCard.addEventListener('click', (e) => {
+      e.preventDefault();
+      openModal();
+    });
+  }
+
+  if (btnClose) {
+    btnClose.addEventListener('click', closeModal);
+  }
+
+  modal.addEventListener('click', (e) => {
+    if (e.target === modal) {
+      closeModal();
+    }
+  });
+
+  window.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && isOpen) {
+      closeModal();
+    }
+  });
+
+  // Pointer dragging rotation on stage
+  stage.addEventListener('pointerdown', (e) => {
+    isDragging = true;
+    isInterpolating = false;
+    lastX = e.clientX;
+    lastY = e.clientY;
+    velocityX = 0;
+    velocityY = 0;
+    try {
+      stage.setPointerCapture(e.pointerId);
+    } catch (err) {}
+  });
+
+  stage.addEventListener('pointermove', (e) => {
+    if (!isDragging) return;
+    const dx = e.clientX - lastX;
+    const dy = e.clientY - lastY;
+    rotY += dx * 0.45;
+    rotX -= dy * 0.45;
+    rotX = Math.max(-85, Math.min(85, rotX));
+    velocityX = dx * 0.35;
+    velocityY = dy * 0.35;
+    lastX = e.clientX;
+    lastY = e.clientY;
+    updateTransform();
+  });
+
+  function stopDrag(e) {
+    if (isDragging) {
+      isDragging = false;
+      try {
+        stage.releasePointerCapture(e.pointerId);
+      } catch (err) {}
+    }
+  }
+
+  stage.addEventListener('pointerup', stopDrag);
+  stage.addEventListener('pointercancel', stopDrag);
+
+  // Wheel zoom
+  stage.addEventListener('wheel', (e) => {
+    e.preventDefault();
+    zoom = Math.max(0.65, Math.min(1.5, zoom - e.deltaY * 0.0012));
+    updateTransform();
+  }, { passive: false });
+
+  // Screen Switcher
+  screenBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const mode = btn.dataset.screen;
+      if (screenSources[mode] && screenImg) {
+        screenImg.src = screenSources[mode];
+        screenBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      }
+    });
+  });
+
+  // Angle Presets
+  angleBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      targetRotX = parseFloat(btn.dataset.rx) || 0;
+      targetRotY = parseFloat(btn.dataset.ry) || 0;
+      isInterpolating = true;
+      autoRotate = false;
+      if (autoRotateText) autoRotateText.textContent = 'AUTO-ROTATE: OFF';
+      angleBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    });
+  });
+
+  // Auto-Rotate Toggle
+  if (btnAutoRotate && autoRotateText) {
+    btnAutoRotate.addEventListener('click', () => {
+      autoRotate = !autoRotate;
+      autoRotateText.textContent = autoRotate ? 'AUTO-ROTATE: ON' : 'AUTO-ROTATE: OFF';
+      if (autoRotate) isInterpolating = false;
+    });
+  }
+
+  // Reset View Button
+  if (btnReset) {
+    btnReset.addEventListener('click', () => {
+      targetRotX = -8;
+      targetRotY = 25;
+      zoom = 1;
+      isInterpolating = true;
+      autoRotate = true;
+      if (autoRotateText) autoRotateText.textContent = 'AUTO-ROTATE: ON';
+      angleBtns.forEach(b => b.classList.remove('active'));
+      const defaultAngle = document.querySelector('.angle-btn[data-rx="0"][data-ry="0"]');
+      if (defaultAngle) defaultAngle.classList.add('active');
     });
   }
 }
