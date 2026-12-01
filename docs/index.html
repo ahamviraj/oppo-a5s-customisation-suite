@@ -136,7 +136,14 @@
           <span class="dock-label">SOUNDS</span>
         </a>
 
-        <a href="#docs" class="dock-item" data-tooltip="06 // SYSTEM LOGS">
+        <a href="#boot-studio" class="dock-item" data-tooltip="06 // BOOT & CHARGING">
+          <span class="dock-icon">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path></svg>
+          </span>
+          <span class="dock-label">BOOT</span>
+        </a>
+
+        <a href="#docs" class="dock-item" data-tooltip="07 // SYSTEM LOGS">
           <span class="dock-icon">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
           </span>
@@ -541,10 +548,110 @@
       </div>
     </section>
 
-    <!-- 06: TECHNICAL DOCUMENTATION LOGS -->
+    <!-- 06: BOOT, REBOOT & OFFLINE CHARGING STUDIO -->
+    <section id="boot-studio" class="section-block">
+      <div class="container">
+        <div class="section-tag">06 // HARDWARE POWER-CYCLE &amp; LOGO PARTITION</div>
+        <h2 class="section-heading">BOOT, REBOOT &amp; CHARGING STUDIO</h2>
+        <p class="section-desc">
+          Zero stock OPPO flash. We repacked the MediaTek <code>logo</code> partition (<code>logo_viraj.img</code>) with a custom <strong>VIRAJ</strong> power-on splash + 71 pixel-art offline battery charging screens, alongside custom 720×1520 ColorOS boot (<code>viraj_bootanimation_oppo.zip</code>) and 8×8 dissolve reboot (<code>viraj_rbootanimation.zip</code>) animations.
+        </p>
+
+        <div class="boot-studio-grid">
+          <!-- Left: Interactive Device Screen Simulator -->
+          <div class="boot-device-stage">
+            <div class="boot-phone-bezel">
+              <div class="boot-phone-notch"></div>
+              <img id="bootStudioImg" src="assets/boot/logo_boot.png" alt="OPPO A5s Boot & Charging Preview" class="boot-screen-img" draggable="false">
+              <div class="boot-screen-scanlines"></div>
+            </div>
+            <div class="boot-screen-caption">
+              <span id="bootModeBadge" class="boot-mode-badge">LOGO PARTITION // IDX 0 &amp; 83</span>
+              <span id="bootModeRes" class="boot-mode-res">720×1520 RGBA</span>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Mode Switcher & Binary Specs -->
+          <div class="boot-controls-panel">
+            <div class="boot-control-group">
+              <div class="boot-group-label">1. POWER-CYCLE SEQUENCES</div>
+              <div class="boot-btn-row">
+                <button class="boot-mode-btn active" data-boot-mode="splash">
+                  <span class="boot-btn-icon">🌙</span>
+                  <span>POWER-ON SPLASH</span>
+                </button>
+                <button class="boot-mode-btn" data-boot-mode="boot">
+                  <span class="boot-btn-icon">🚀</span>
+                  <span>BOOT ANIMATION</span>
+                </button>
+                <button class="boot-mode-btn" data-boot-mode="reboot">
+                  <span class="boot-btn-icon">💠</span>
+                  <span>REBOOT DISSOLVE</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="boot-control-group">
+              <div class="boot-group-label">2. OFFLINE BATTERY CHARGING (POWERED OFF)</div>
+              <div class="boot-btn-row">
+                <button class="boot-mode-btn" data-boot-mode="charge-bolt">
+                  <span class="boot-btn-icon">🔌</span>
+                  <span>USB PLUG + BOLT</span>
+                </button>
+                <button class="boot-mode-btn" data-boot-mode="charge-normal">
+                  <span class="boot-btn-icon">🔋</span>
+                  <span>NORMAL ARC</span>
+                </button>
+                <button class="boot-mode-btn" data-boot-mode="charge-fast">
+                  <span class="boot-btn-icon">⚡</span>
+                  <span>FAST CHARGE</span>
+                </button>
+                <button class="boot-mode-btn" data-boot-mode="charge-full">
+                  <span class="boot-btn-icon">✨</span>
+                  <span>100% HALO</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Live Technical Telemetry Card -->
+            <div class="boot-telemetry-card">
+              <div class="boot-telemetry-header">
+                <span id="bootSpecTitle" class="boot-spec-title">logo_viraj.img — Custom Power-On Splash</span>
+                <span id="bootSpecMd5" class="boot-spec-md5">MD5: 32099d41...954</span>
+              </div>
+              <p id="bootSpecDesc" class="boot-spec-desc">
+                Replaces both MediaTek logo partition indices (0 &amp; 83) with the Moon + VIRAJ OLED splash screen, completely eliminating the second stock OPPO wordmark flash during boot.
+              </p>
+              <div class="boot-cmd-box">
+                <code id="bootInstallCmd">dd if=/external_sd/logo_viraj.img of=/dev/block/platform/bootdevice/by-name/logo</code>
+                <button id="btnCopyBootCmd" class="boot-copy-btn" title="Copy TWRP/ADB Command">COPY</button>
+              </div>
+            </div>
+
+            <!-- Binary Deliverables Summary -->
+            <div class="boot-files-strip">
+              <div class="boot-file-chip">
+                <span class="chip-name">logo_viraj.img</span>
+                <span class="chip-meta">16 MiB • Splash + 71 Charging Screens</span>
+              </div>
+              <div class="boot-file-chip">
+                <span class="chip-name">viraj_bootanimation_oppo.zip</span>
+                <span class="chip-meta">5.7 MB • 132 Frames @ 20fps</span>
+              </div>
+              <div class="boot-file-chip">
+                <span class="chip-name">viraj_rbootanimation.zip</span>
+                <span class="chip-meta">600 KB • 18-Frame 8×8 Dissolve</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07: TECHNICAL DOCUMENTATION LOGS -->
     <section id="docs" class="section-block">
       <div class="container">
-        <div class="section-tag">06 // REVERSE ENGINEERING LOGS</div>
+        <div class="section-tag">07 // REVERSE ENGINEERING LOGS</div>
         <h2 class="section-heading">15 TECHNICAL CHAPTERS</h2>
         <p class="section-desc">
           Every modification, partition flash, and reverse engineering step is thoroughly documented in markdown:

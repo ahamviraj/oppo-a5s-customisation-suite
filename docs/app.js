@@ -27,6 +27,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initBeforeAfterSlider();
   initDebloatCalculator();
   initSoundboard();
+  initBootStudio();
   initDocAccordion();
   initScrollytelling();
 });
@@ -1688,6 +1689,117 @@ function initLiquidBackground() {
 }
 
 /* -----------------------------------------------------------------------------
+ * 10. BOOT, REBOOT & OFFLINE CHARGING STUDIO
+ * ----------------------------------------------------------------------------- */
+function initBootStudio() {
+  const imgEl = document.getElementById('bootStudioImg');
+  const badgeEl = document.getElementById('bootModeBadge');
+  const resEl = document.getElementById('bootModeRes');
+  const titleEl = document.getElementById('bootSpecTitle');
+  const md5El = document.getElementById('bootSpecMd5');
+  const descEl = document.getElementById('bootSpecDesc');
+  const cmdEl = document.getElementById('bootInstallCmd');
+  const copyBtn = document.getElementById('btnCopyBootCmd');
+  const modeBtns = document.querySelectorAll('.boot-mode-btn');
+
+  if (!imgEl || !modeBtns.length) return;
+
+  const MODES = {
+    splash: {
+      src: 'assets/boot/logo_boot.png',
+      badge: 'LOGO PARTITION // IDX 0 & 83',
+      res: '720×1520 RGBA',
+      title: 'logo_viraj.img — Custom Power-On Splash',
+      md5: 'MD5: 32099d41...954',
+      desc: 'Replaces both MediaTek logo partition indices (0 & 83) with the Moon + VIRAJ OLED splash screen, completely eliminating the second stock OPPO wordmark flash during boot.',
+      cmd: 'dd if=/external_sd/logo_viraj.img of=/dev/block/platform/bootdevice/by-name/logo'
+    },
+    boot: {
+      src: 'assets/boot/boot_anim.gif',
+      badge: 'BOOTANIMATION.ZIP // 20 FPS',
+      res: '132 FRAMES • 720×1520',
+      title: 'viraj_bootanimation_oppo.zip — ColorOS Boot Animation',
+      md5: 'MD5: 3553bc9e...15d',
+      desc: '109-frame intro (part0) + 23-frame seamless loop (part1) using ColorOS\'s required "g 720 1520 0 0 20" desc.txt header so frames render full-screen without vertical offset.',
+      cmd: 'cp /external_sd/viraj_bootanimation_oppo.zip /system/media/bootanimation/bootanimation.zip'
+    },
+    reboot: {
+      src: 'assets/boot/rboot_anim.gif',
+      badge: 'RBOOTANIMATION.ZIP // 12 FPS',
+      res: '18+1 FRAMES • 8×8 DISSOLVE',
+      title: 'viraj_rbootanimation.zip — Reboot & Shutdown Dissolve',
+      md5: 'MD5: 1fad8509...e1b',
+      desc: 'Companion shutdown/reboot animation that dissolves the Moon + VIRAJ splash into OLED black in 8×8 pixel blocks across 5 brightness steps over 18 frames at 12 fps.',
+      cmd: 'cp /external_sd/viraj_rbootanimation.zip /system/media/bootanimation/rbootanimation.zip'
+    },
+    'charge-bolt': {
+      src: 'assets/boot/charge_bolt.png',
+      badge: 'OFFLINE CHARGE // IDX 2 & 31',
+      res: '180×380 LOGICAL PIXELS',
+      title: 'logo_viraj.img — Plug-In Bolt & Micro-USB Cable',
+      md5: 'MD5: 32099d41...954',
+      desc: 'Displayed by the MediaTek bootloader when plugging in a USB cable while powered off: chunky shaded cyan bolt, twinkling sparkles, and custom pixel micro-USB plug with amber bolt.',
+      cmd: 'dd if=/external_sd/logo_viraj.img of=/dev/block/platform/bootdevice/by-name/logo'
+    },
+    'charge-normal': {
+      src: 'assets/boot/charge_normal_mid.png',
+      badge: 'NORMAL CHARGE // IDX 32–57',
+      res: '26 FRAMES • CYAN ARC',
+      title: 'logo_viraj.img — Normal Offline Charging Ring',
+      md5: 'MD5: 32099d41...954',
+      desc: '26-frame clockwise pixel progress ring in Cyber Cyan with a glowing arc tip and twinkling stars. Center remains clear so the bootloader can overlay live 64×88 pixel digits.',
+      cmd: 'dd if=/external_sd/logo_viraj.img of=/dev/block/platform/bootdevice/by-name/logo'
+    },
+    'charge-fast': {
+      src: 'assets/boot/charge_fast_high.png',
+      badge: 'FAST CHARGE // IDX 3–28',
+      res: '26 FRAMES • AMBER FAST',
+      title: 'logo_viraj.img — Fast Charging Ring ("FAST" Pixel Label)',
+      md5: 'MD5: 32099d41...954',
+      desc: 'Replaces OPPO\'s stock orange VOOC ring with an Amber Gold pixel-art progress arc, twinkling sparkles, and a crisp pixel "FAST" indicator.',
+      cmd: 'dd if=/external_sd/logo_viraj.img of=/dev/block/platform/bootdevice/by-name/logo'
+    },
+    'charge-full': {
+      src: 'assets/boot/charge_100.png',
+      badge: 'BATTERY FULL // IDX 84',
+      res: 'MINT HALO • 100%',
+      title: 'logo_viraj.img — 100% Charged Mint Halo',
+      md5: 'MD5: 32099d41...954',
+      desc: 'Full-charge Neon Mint ring with dotted cosmic halo and custom 64×88 pixel-art digits (indices 68–78) rendered directly by the MediaTek bootloader.',
+      cmd: 'dd if=/external_sd/logo_viraj.img of=/dev/block/platform/bootdevice/by-name/logo'
+    }
+  };
+
+  modeBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const key = btn.getAttribute('data-boot-mode');
+      const data = MODES[key];
+      if (!data) return;
+
+      modeBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      imgEl.src = data.src;
+      if (badgeEl) badgeEl.textContent = data.badge;
+      if (resEl) resEl.textContent = data.res;
+      if (titleEl) titleEl.textContent = data.title;
+      if (md5El) md5El.textContent = data.md5;
+      if (descEl) descEl.textContent = data.desc;
+      if (cmdEl) cmdEl.textContent = data.cmd;
+    });
+  });
+
+  if (copyBtn && cmdEl) {
+    copyBtn.addEventListener('click', () => {
+      navigator.clipboard?.writeText(cmdEl.textContent).then(() => {
+        copyBtn.textContent = 'COPIED!';
+        setTimeout(() => { copyBtn.textContent = 'COPY'; }, 1400);
+      }).catch(() => {});
+    });
+  }
+}
+
+/* -----------------------------------------------------------------------------
  * 11. SHOPIFY EDITIONS SCROLLYTELLING & DOCK CHAPTER PROGRESS HUD
  * ----------------------------------------------------------------------------- */
 function initScrollytelling() {
@@ -1719,7 +1831,8 @@ function initScrollytelling() {
     { id: 'darkness', name: '04 // DARKNESS', target: document.getElementById('darkness') },
     { id: 'debloat', name: '05 // DEBLOAT', target: document.getElementById('debloat') },
     { id: 'soundboard', name: '06 // SOUNDS', target: document.getElementById('soundboard') },
-    { id: 'docs', name: '07 // LOGS', target: document.getElementById('docs') }
+    { id: 'boot-studio', name: '07 // BOOT STUDIO', target: document.getElementById('boot-studio') },
+    { id: 'docs', name: '08 // LOGS', target: document.getElementById('docs') }
   ];
 
   function updateScrollHUD() {

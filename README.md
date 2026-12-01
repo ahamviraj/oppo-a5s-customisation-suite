@@ -36,6 +36,7 @@
   - [1. Home Launcher & Handcrafted Pixel-Art Icons](#1-home-launcher--handcrafted-pixel-art-icons)
   - [2. Dialer, Contacts & Starfield InCallUI Overhaul](#2-dialer-contacts--starfield-incallui-overhaul)
   - [3. Control Panel, Quick Settings & Status Bar](#3-control-panel-quick-settings--status-bar)
+  - [4. Custom Boot Logo, Boot/Reboot Animations & Battery Charging](#4-custom-boot-logo-bootreboot-animations--battery-charging)
 - [⚡ Quick Start & Installation (Dual Tracks)](#-quick-start--installation)
   - [Track A: Zero-Root Users (2 Minutes)](#track-a-zero-root-users-2-minutes)
   - [Track B: Root & Reverse Engineers (Smali & SystemUI)](#track-b-root--reverse-engineers-smali--systemui)
@@ -85,6 +86,21 @@ The Quick Settings drawer was overhauled with dark squircle plate backgrounds, c
 
 ---
 
+### 4. Custom Boot Logo, Boot/Reboot Animations & Battery Charging
+Stock ColorOS boots with bright OEM splash screens, generic animations, and stock charging rings. We rebuilt the entire power-cycle & offline charging experience in crisp **180×380 logical pixel art** (`720×1520` integer-scaled 4×4):
+
+- **Power-On Splash Logo (`logo_viraj.img`)**: Replaces both MediaTek `logo` partition splash indices (`0` and `83`) with the custom **Moon + `VIRAJ`** splash screen, completely eliminating the stock OPPO wordmark flash on boot.
+- **Offline Battery Charging Animations (`logo_viraj.img`)**: Replaces **71 images** inside the `logo` partition — chunky shaded cyan lightning bolt with a micro-USB plug & amber bolt (`idx 2`), normal cyan & fast amber (`FAST`) charging progress arcs with twinkling sparkles (`idx 3–57`), custom pixel `0–9` digits & `%` sign (`idx 68–78`), and a glowing mint `100%` halo (`idx 84`).
+- **Custom Boot Animation (`viraj_bootanimation_oppo.zip`)**: 132-frame (`109` intro + `23` loop) animation at `20 fps` using ColorOS's required `g 720 1520 0 0 20` `desc.txt` header.
+- **Custom Reboot / Shutdown Animation (`viraj_rbootanimation.zip`)**: 18-frame `8×8` pixel-block dissolve transition at `12 fps` (`g 720 1520 0 0 12`) that fades the Moon/VIRAJ screen into OLED black.
+
+| **Power-On Splash (`logo_viraj.img`)** | **Boot Animation (`viraj_bootanimation_oppo.zip`)** | **Reboot Dissolve (`viraj_rbootanimation.zip`)** | **Offline Charging (`logo_viraj.img`)** |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/assets/boot/logo_boot.png" width="180px" alt="VIRAJ Power-On Splash" style="border-radius: 10px;" /> | <img src="docs/assets/boot/boot_anim.gif" width="180px" alt="VIRAJ Boot Animation" style="border-radius: 10px;" /> | <img src="docs/assets/boot/rboot_anim.gif" width="180px" alt="VIRAJ Reboot Animation" style="border-radius: 10px;" /> | <img src="docs/assets/boot/charge_fast_high.png" width="180px" alt="Pixel Fast Charging" style="border-radius: 10px;" /> <img src="docs/assets/boot/charge_100.png" width="180px" alt="100% Mint Halo" style="border-radius: 10px;" /> |
+| *Index 0 & 83 • Zero OEM Flash* | *132 frames • 20 fps • ColorOS `g` header* | *18-frame 8×8 block dissolve • 12 fps* | *71 screens • Bolt, Fast/Normal & 100% Halo* |
+
+---
+
 ## ⚡ Quick Start & Installation
 
 Choose your installation path depending on your device setup:
@@ -117,9 +133,17 @@ Choose your installation path depending on your device setup:
      apktool b InCallUI -o InCallUI_patched.apk
      zipalign -v 4 InCallUI_patched.apk InCallUI_aligned.apk
      ```
-2. **Custom MediaTek Boot Animation & Logo**:
-   - Check [documentation/03-logo-partition.md](file:///c:/Users/testt/Desktop/OPPO/documentation/OPPO_A5s_documentation/03-logo-partition.md) to repack the MediaTek `logo.bin` partition with retro boot art.
-   - Replace `/system/media/bootanimation.zip` with custom 60fps pixel boot animations.
+2. **Custom MediaTek Boot Logo, Charging Screens & Boot/Reboot Animations**:
+   - **Logo & Offline Charging Partition (`logo_viraj.img`, 16 MiB, MD5 `32099d41b110e3319696b39ed298d954`)**:
+     Flash directly to the `logo` partition via TWRP or MTKClient (`dd if=/external_sd/logo_viraj.img of=/dev/block/platform/bootdevice/by-name/logo`). See [03-logo-partition.md](documentation/OPPO_A5s_documentation/03-logo-partition.md) and [05-charging-screens.md](documentation/OPPO_A5s_documentation/05-charging-screens.md) for the full 88-index map.
+   - **Boot & Reboot Animations (`viraj_bootanimation_oppo.zip` & `viraj_rbootanimation.zip`)**:
+     In TWRP (with `/system` mounted writable), copy the stored uncompressed zips to `/system/media/bootanimation/`:
+     ```sh
+     cp /external_sd/viraj_bootanimation_oppo.zip /system/media/bootanimation/bootanimation.zip
+     cp /external_sd/viraj_rbootanimation.zip /system/media/bootanimation/rbootanimation.zip
+     chmod 644 /system/media/bootanimation/bootanimation.zip /system/media/bootanimation/rbootanimation.zip
+     sync
+     ```
 3. **Compile & Verify Entire Suite**:
    ```powershell
    cd icon_pack
@@ -152,6 +176,7 @@ Strictly governed by a mathematical 24×24 pixel grid with nearest-neighbor inte
 | **📞 Contacts & InCallUI** | Starfield in-call HUD, Monocraft dialpad font, smali night patches | [`contacts_and_dialer/`](contacts_and_dialer/) |
 | **🧹 SystemUI & Debloater** | Tiered ADB debloat scripts, Quick Settings squircle tiles | [`systemui_and_debloat/`](systemui_and_debloat/) |
 | **🔒 Lockscreen & Audio** | Custom XML lockstyle clock, 8-bit UI sounds, cosmic wallpapers | [`lockscreen_theme/`](lockscreen_theme/) |
+| **🚀 Boot, Logo & Charging** | `logo_viraj.img` (splash + 71 charging screens), `viraj_bootanimation_oppo.zip`, `viraj_rbootanimation.zip` | [Root Directory](.) |
 | **📚 Engineering Docs** | 14 step-by-step reverse engineering guides (TWRP, Magisk, Smali) | [`documentation/`](documentation/) |
 | **🌐 Interactive Web Demo** | Responsive dark brutalist showcase site with live icon inspector | [`docs/`](docs/) |
 
@@ -184,6 +209,9 @@ Strictly governed by a mathematical 24×24 pixel grid with nearest-neighbor inte
 
 ```text
 OPPO_A5s_Customisation_Suite/
+├── logo_viraj.img                   # 16 MiB MTK logo partition (VIRAJ splash + 71 pixel charging screens)
+├── viraj_bootanimation_oppo.zip     # 720x1520 @ 20fps custom ColorOS boot animation (132 frames)
+├── viraj_rbootanimation.zip         # 720x1520 @ 12fps 8x8 pixel-block dissolve reboot animation
 ├── assets/                          # Open Graph cards, branding assets & social previews
 │   └── social-preview.png           # 1280x640 OpenGraph card (40pt safe border compliant)
 ├── icon_pack/                       # 144px Handcrafted Pixel-Art Icon Engine
